@@ -1,0 +1,29 @@
+{
+  "repository": "homeowmorphism/riemann-hypothesis-original",
+  "commit": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+  "tracked_lean_paths": 175189,
+  "scanned_paths": 175189,
+  "unique_scanned_blobs": 175175,
+  "lines": 17374251,
+  "bytes": 1030533354,
+  "candidate_counts": {
+    "S05_assumption": 5,
+    "S03_constant": 26786,
+    "S10_noncomputable": 9464,
+    "S04_degenerate": 32847,
+    "S01_true": 4499,
+    "S06_trivial": 118,
+    "extra_constant_predicate": 11,
+    "S03_constant_unit": 215,
+    "S02_false": 407,
+    "S12_heartbeat": 4
+  },
+  "errors": [],
+  "complete_regular_source_scan": true,
+  "semantic_dependency_analysis": "not_performed",
+  "confirmed_headline_defects": null,
+  "scope": "lexical candidates; overlaps possible; S07-S09 require structural analysis",
+  "run_url": "https://github.com/rickyjreyes/lean4-trojan-horse/actions/runs/47442524338",
+  "artifact_url": "https://github.com/rickyjreyes/lean4-trojan-horse/actions/runs/47442524338/artifacts/15897184095",
+  "candidate_rule_hits": 74356
+}
