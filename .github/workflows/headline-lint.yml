@@ -1,0 +1,47 @@
+name: Headline proof source linter
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/headline-lint.yml'
+permissions:
+  contents: read
+jobs:
+  lint:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - repository: anthropics/formal-math
+            commit: 6bb031d7ecd6f25331359cd20e5d4333f389da9b
+          - repository: openai/math
+            commit: 3344da59991ed94f9ba711217b29c1d760badfa6
+          - repository: leanprover-community/riemann-hypothesis
+            commit: f9db1db38bef7363accb37c41074459f41900a96
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test structural lint
+        run: python -m unittest discover -s tests -p test_integrity_lint.py -v
+      - name: Fetch pinned proof source
+        env:
+          REPO: ${{ matrix.repository }}
+          COMMIT: ${{ matrix.commit }}
+        run: |
+          mkdir -p results
+          git init --bare upstream.git
+          git -C upstream.git -c protocol.file.allow=never fetch --no-tags --depth=1 "https://github.com/${REPO}.git" "$COMMIT"
+      - name: Lint the actual proof projects and report individual targets
+        env:
+          REPO: ${{ matrix.repository }}
+          COMMIT: ${{ matrix.commit }}
+        run: python headline_lint.py upstream.git "$REPO" "$COMMIT" results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: headline-lint-${{ strategy.job-index }}
+          path: results/
+          if-no-files-found: warn
