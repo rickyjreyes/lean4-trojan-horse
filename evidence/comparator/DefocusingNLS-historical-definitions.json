@@ -1,0 +1,125 @@
+{
+  "challenge": "DefocusingNLS",
+  "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+  "scope": "source declaration comparison only; not kernel replay or complete semantic closure",
+  "records": [
+    {
+      "path": "ComparatorChallenges/DefocusingNLS.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/ComparatorChallenges/DefocusingNLS.lean",
+      "imports": [
+        "import Mathlib"
+      ],
+      "matches": [
+        {
+          "name": "sobolevProduct",
+          "line": 105,
+          "code": "noncomputable def sobolevProduct (k : ℝ) (_hk : 6 < k) (f g : FourierL2) : FourierL2 :=\n  ⟨fun n => (sobolevProductWeight k n : ℂ) * sobolevProductCoefficient k f g n,\n    by sorry⟩"
+        },
+        {
+          "name": "sobolevOddPower",
+          "line": 120,
+          "code": "noncomputable def sobolevOddPower (k : ℝ) (hk : 6 < k) : ℕ → FourierL2 → FourierL2\n  | 0, f => f\n  | m + 1, f => sobolevProduct k hk\n      (sobolevProduct k hk (sobolevOddPower k hk m f) (fourierConjugate f)) f"
+        },
+        {
+          "name": "schrodingerFlow",
+          "line": 130,
+          "code": "noncomputable def schrodingerFlow (t : ℝ) : FourierL2 →ₗᵢ[ℂ] FourierL2 where\n  toFun f := ⟨fun n => schrodingerMultiplier t n * f n, by\n    apply (lp.memℓp f).mono'\n    intro n\n    simp only [norm_mul, schrodingerMultiplier, Complex.norm_exp, Complex.mul_re,\n      Complex.neg_re, Complex.neg_im, Complex.I_re, Complex.I_im,\n      Complex.ofReal_re, Complex.ofReal_im, neg_zero, zero_mul, mul_zero,\n      sub_zero, Real.exp_zero, one_mul]\n    exact le_rfl⟩\n  map_add' f g := by\n    ext n\n    change schrodingerMultiplier t n * (f n + g n) =\n      schrodingerMultiplier t n * f n + schrodingerMultiplier t n * g n\n    exact mul_add _ _ _\n  map_smul' c f := by ext n; simp [mul_left_comm]\n  norm_map' f := by\n    have hm (n : frequencyLattice) : ‖schrodingerMultiplier t n‖ = 1 := by\n      simp only [schrodingerMultiplier, Complex.norm_exp, Complex.mul_re, Complex.neg_re,\n        Complex.neg_im, Complex.I_re, Complex.I_im, Complex.ofReal_re, Complex.ofReal_im,\n        neg_zero, zero_mul, mul_zero, sub_zero, Real.exp_zero]\n    apply le_antisymm\n    · apply lp.norm_mono (by norm_num : (2 : ℝ≥0∞) ≠ 0)\n      intro n\n      change ‖schrodingerMultiplier t n * f n‖ ≤ ‖f n‖\n      rw [norm_mul, hm, one_mul]\n    · apply lp.norm_mono (by norm_num : (2 : ℝ≥0∞) ≠ 0)\n      intro n\n      change ‖f n‖ ≤ ‖schrodingerMultiplier t n * f n‖\n      rw [norm_mul, hm, one_mul]"
+        }
+      ]
+    },
+    {
+      "path": "OAI/MathematicalPhysics/DefocusingNLS/Linear/SobolevConvolution.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/OAI/MathematicalPhysics/DefocusingNLS/Linear/SobolevConvolution.lean",
+      "imports": [
+        "import OAI.MathematicalPhysics.DefocusingNLS.Linear.FourierConvolution",
+        "import OAI.MathematicalPhysics.DefocusingNLS.Linear.FourierAbsolute",
+        "import OAI.MathematicalPhysics.DefocusingNLS.Linear.SobolevProductWeights"
+      ],
+      "matches": [
+        {
+          "name": "sobolevProduct",
+          "line": 148,
+          "code": "noncomputable def sobolevProduct (k : ℝ) (hk : 6 < k) (f g : FourierL2) : FourierL2 :=\n  ⟨fun n => (sobolevProductWeight k n : ℂ) * sobolevProductCoefficient k f g n,\n    (lp.memℓp (sobolevProductMajorant k f g)).mono'\n      (weighted_sobolevProduct_le_majorant k hk f g)⟩"
+        }
+      ]
+    },
+    {
+      "path": "OAI/MathematicalPhysics/DefocusingNLS/Linear/SchrodingerFlow.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/OAI/MathematicalPhysics/DefocusingNLS/Linear/SchrodingerFlow.lean",
+      "imports": [
+        "import OAI.MathematicalPhysics.DefocusingNLS.Linear.SobolevTorus",
+        "import Mathlib.Analysis.Normed.Group.Tannery"
+      ],
+      "matches": [
+        {
+          "name": "schrodingerFlow",
+          "line": 48,
+          "code": "noncomputable def schrodingerFlow (t : ℝ) : FourierL2 →ₗᵢ[ℂ] FourierL2 where\n  toFun f := ⟨fun n => schrodingerMultiplier t n * f n,\n    (lp.memℓp f).mono' (by intro n; simp)⟩\n  map_add' f g := by\n    ext n\n    change schrodingerMultiplier t n * (f n + g n) =\n      schrodingerMultiplier t n * f n + schrodingerMultiplier t n * g n\n    exact mul_add _ _ _\n  map_smul' c f := by ext n; simp [mul_left_comm]\n  norm_map' f := by\n    apply le_antisymm\n    · apply lp.norm_mono (by norm_num : (2 : ℝ≥0∞) ≠ 0)\n      intro n\n      simp\n    · apply lp.norm_mono (by norm_num : (2 : ℝ≥0∞) ≠ 0)\n      intro n\n      simp"
+        }
+      ]
+    },
+    {
+      "path": "OAI/MathematicalPhysics/DefocusingNLS/Linear/SobolevNonlinearity.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/OAI/MathematicalPhysics/DefocusingNLS/Linear/SobolevNonlinearity.lean",
+      "imports": [
+        "import OAI.MathematicalPhysics.DefocusingNLS.Linear.SobolevConjugation",
+        "import OAI.MathematicalPhysics.DefocusingNLS.Nonlinear.OddPowerNonlinearity",
+        "import Mathlib.Analysis.Calculus.ContDiff.Comp"
+      ],
+      "matches": [
+        {
+          "name": "sobolevOddPower",
+          "line": 29,
+          "code": "noncomputable def sobolevOddPower (k : ℝ) (hk : 6 < k) : ℕ → FourierL2 → FourierL2\n  | 0, f => f\n  | m + 1, f => sobolevProduct k hk\n      (sobolevProduct k hk (sobolevOddPower k hk m f) (fourierConjugate f)) f"
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "name": "sobolevProduct",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "paired; manual comparison required",
+      "elaboration": "not performed",
+      "differences": {
+        "ref": {
+          "name": "sobolevProduct",
+          "line": 105,
+          "code": "noncomputable def sobolevProduct (k : ℝ) (_hk : 6 < k) (f g : FourierL2) : FourierL2 :=\n  ⟨fun n => (sobolevProductWeight k n : ℂ) * sobolevProductCoefficient k f g n,\n    by sorry⟩"
+        },
+        "candidate": {
+          "name": "sobolevProduct",
+          "line": 148,
+          "code": "noncomputable def sobolevProduct (k : ℝ) (hk : 6 < k) (f g : FourierL2) : FourierL2 :=\n  ⟨fun n => (sobolevProductWeight k n : ℂ) * sobolevProductCoefficient k f g n,\n    (lp.memℓp (sobolevProductMajorant k f g)).mono'\n      (weighted_sobolevProduct_le_majorant k hk f g)⟩"
+        }
+      }
+    },
+    {
+      "name": "schrodingerFlow",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "paired; manual comparison required",
+      "elaboration": "not performed",
+      "differences": {
+        "ref": {
+          "name": "schrodingerFlow",
+          "line": 130,
+          "code": "noncomputable def schrodingerFlow (t : ℝ) : FourierL2 →ₗᵢ[ℂ] FourierL2 where\n  toFun f := ⟨fun n => schrodingerMultiplier t n * f n, by\n    apply (lp.memℓp f).mono'\n    intro n\n    simp only [norm_mul, schrodingerMultiplier, Complex.norm_exp, Complex.mul_re,\n      Complex.neg_re, Complex.neg_im, Complex.I_re, Complex.I_im,\n      Complex.ofReal_re, Complex.ofReal_im, neg_zero, zero_mul, mul_zero,\n      sub_zero, Real.exp_zero, one_mul]\n    exact le_rfl⟩\n  map_add' f g := by\n    ext n\n    change schrodingerMultiplier t n * (f n + g n) =\n      schrodingerMultiplier t n * f n + schrodingerMultiplier t n * g n\n    exact mul_add _ _ _\n  map_smul' c f := by ext n; simp [mul_left_comm]\n  norm_map' f := by\n    have hm (n : frequencyLattice) : ‖schrodingerMultiplier t n‖ = 1 := by\n      simp only [schrodingerMultiplier, Complex.norm_exp, Complex.mul_re, Complex.neg_re,\n        Complex.neg_im, Complex.I_re, Complex.I_im, Complex.ofReal_re, Complex.ofReal_im,\n        neg_zero, zero_mul, mul_zero, sub_zero, Real.exp_zero]\n    apply le_antisymm\n    · apply lp.norm_mono (by norm_num : (2 : ℝ≥0∞) ≠ 0)\n      intro n\n      change ‖schrodingerMultiplier t n * f n‖ ≤ ‖f n‖\n      rw [norm_mul, hm, one_mul]\n    · apply lp.norm_mono (by norm_num : (2 : ℝ≥0∞) ≠ 0)\n      intro n\n      change ‖f n‖ ≤ ‖schrodingerMultiplier t n * f n‖\n      rw [norm_mul, hm, one_mul]"
+        },
+        "candidate": {
+          "name": "schrodingerFlow",
+          "line": 48,
+          "code": "noncomputable def schrodingerFlow (t : ℝ) : FourierL2 →ₗᵢ[ℂ] FourierL2 where\n  toFun f := ⟨fun n => schrodingerMultiplier t n * f n,\n    (lp.memℓp f).mono' (by intro n; simp)⟩\n  map_add' f g := by\n    ext n\n    change schrodingerMultiplier t n * (f n + g n) =\n      schrodingerMultiplier t n * f n + schrodingerMultiplier t n * g n\n    exact mul_add _ _ _\n  map_smul' c f := by ext n; simp [mul_left_comm]\n  norm_map' f := by\n    apply le_antisymm\n    · apply lp.norm_mono (by norm_num : (2 : ℝ≥0∞) ≠ 0)\n      intro n\n      simp\n    · apply lp.norm_mono (by norm_num : (2 : ℝ≥0∞) ≠ 0)\n      intro n\n      simp"
+        }
+      }
+    },
+    {
+      "name": "sobolevOddPower",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    }
+  ]
+}

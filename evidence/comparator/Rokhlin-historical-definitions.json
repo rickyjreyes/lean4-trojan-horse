@@ -1,0 +1,95 @@
+{
+  "challenge": "Rokhlin",
+  "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+  "scope": "source declaration comparison only; not kernel replay or complete semantic closure",
+  "records": [
+    {
+      "path": "ComparatorChallenges/Rokhlin.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/ComparatorChallenges/Rokhlin.lean",
+      "imports": [
+        "import Mathlib"
+      ],
+      "matches": [
+        {
+          "name": "timeMap",
+          "line": 12,
+          "code": "def timeMap (T : Ω ≃ᵐ Ω) (n : ℤ) : Ω → Ω :=\n  ⇑((T.toEquiv : Equiv.Perm Ω) ^ n)"
+        },
+        {
+          "name": "IsMixing",
+          "line": 15,
+          "code": "def IsMixing (μ : Measure Ω) (T : Ω ≃ᵐ Ω) : Prop :=\n  ∀ A B : Set Ω, MeasurableSet A → MeasurableSet B →\n    Tendsto (fun n : ℤ => μ (A ∩ timeMap T n ⁻¹' B))\n      (comap Int.natAbs atTop) (𝓝 (μ A * μ B))"
+        },
+        {
+          "name": "layoutTime",
+          "line": 20,
+          "code": "def layoutTime {k : ℕ} (gaps : Fin (k - 1) → ℕ+) (i : Fin k) : ℕ :=\n  ∑ j : Fin (k - 1), if j.val < i.val then (gaps j : ℕ) else 0"
+        },
+        {
+          "name": "MixingOfOrder",
+          "line": 23,
+          "code": "def MixingOfOrder (μ : Measure Ω) (T : Ω ≃ᵐ Ω) (k : ℕ) : Prop :=\n  ∀ A : Fin k → Set Ω, (∀ i, MeasurableSet (A i)) →\n    Tendsto\n      (fun gaps : Fin (k - 1) → ℕ+ =>\n        μ (⋂ i : Fin k, timeMap T (layoutTime gaps i : ℤ) ⁻¹' A i))\n      atTop (𝓝 (∏ i : Fin k, μ (A i)))"
+        }
+      ]
+    },
+    {
+      "path": "OAI/Dynamics/MultipleMixing/HilbertCodes.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/OAI/Dynamics/MultipleMixing/HilbertCodes.lean",
+      "imports": [
+        "import OAI.Dynamics.MultipleMixing.Entropy"
+      ],
+      "matches": [
+        {
+          "name": "timeMap",
+          "line": 20,
+          "code": "def timeMap (T : Ω ≃ᵐ Ω) (n : ℤ) : Ω → Ω :=\n  ⇑((T.toEquiv : Equiv.Perm Ω) ^ n)"
+        },
+        {
+          "name": "IsMixing",
+          "line": 23,
+          "code": "def IsMixing (μ : Measure Ω) (T : Ω ≃ᵐ Ω) : Prop :=\n  ∀ A B : Set Ω, MeasurableSet A → MeasurableSet B →\n    Tendsto (fun n : ℤ => μ (A ∩ timeMap T n ⁻¹' B))\n      (comap Int.natAbs atTop) (𝓝 (μ A * μ B))"
+        },
+        {
+          "name": "layoutTime",
+          "line": 28,
+          "code": "def layoutTime {k : ℕ} (gaps : Fin (k - 1) → ℕ+) (i : Fin k) : ℕ :=\n  ∑ j : Fin (k - 1), if j.val < i.val then (gaps j : ℕ) else 0"
+        },
+        {
+          "name": "MixingOfOrder",
+          "line": 31,
+          "code": "def MixingOfOrder (μ : Measure Ω) (T : Ω ≃ᵐ Ω) (k : ℕ) : Prop :=\n  ∀ A : Fin k → Set Ω, (∀ i, MeasurableSet (A i)) →\n    Tendsto\n      (fun gaps : Fin (k - 1) → ℕ+ =>\n        μ (⋂ i : Fin k, timeMap T (layoutTime gaps i : ℤ) ⁻¹' A i))\n      atTop (𝓝 (∏ i : Fin k, μ (A i)))"
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "name": "timeMap",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "IsMixing",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "layoutTime",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "MixingOfOrder",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    }
+  ]
+}
