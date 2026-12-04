@@ -1,0 +1,493 @@
+{
+  "repository": "homeowmorphism/riemann-hypothesis-original",
+  "commit": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+  "source": "direct GitHub file retrieval",
+  "files_inspected": 12,
+  "line_entries": 2588,
+  "literal_constant_lambda_matching_lines": 50,
+  "geoDegenerate_constant_truth_lines": 15,
+  "source_route_status": "explicit source references reproduced; not elaborated closure",
+  "scope": "targeted source review; line-based matches include legitimate constructs and are not defects",
+  "confirmed_headline_defects": null,
+  "independent_rebuild": "not_performed",
+  "independent_kernel_replay": "not_performed",
+  "assessment": "anyGeometry erases its own geometry predicate; geoDegenerate and divXFl use trivial and zero fields; independent LamAre and CovolumeBoundOfX obligations remain. No contradiction of the fixed Mathlib RH proposition demonstrated.",
+  "records": [
+    {
+      "path": "src/Main.lean",
+      "blob": "dbd5db70bc11b35f18fa5751216ab335321e7bfc",
+      "line_entries": 13,
+      "selected": [
+        {
+          "line": 4,
+          "code": "theorem riemannHypothesis : RiemannHypothesis := rhOfAll"
+        },
+        {
+          "line": 8,
+          "code": "theorem LFunction_ne_zero_of_half_lt_re : DirichletLNonvanishingRightOfHalf := allChi"
+        }
+      ],
+      "matches": []
+    },
+    {
+      "path": "src/Supplements/Kernels/MainTheorems.lean",
+      "blob": "6a542d7ce969a791fd12ce575f587e6bc29044bf",
+      "line_entries": 17,
+      "selected": [
+        {
+          "line": 7,
+          "code": "theorem allChi : UpperTheory.EveryCharacter := UpperTheory.FinalTheorems.everyCharacter"
+        },
+        {
+          "line": 9,
+          "code": "theorem rhOfAll : RiemannHypothesis := Formalism.VW.rh_of_every allChi"
+        }
+      ],
+      "matches": []
+    },
+    {
+      "path": "src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+      "blob": "ee340012ab19713a8acfecf8adc6a331cbc2f1a4",
+      "line_entries": 15,
+      "selected": [
+        {
+          "line": 7,
+          "code": "theorem UpperTheory.FinalTheorems.everyCharacter_of_row (h : UpperTheory.GalStar.Row0b fun h rc => UpperTheory.Zero.LLC.IsRecT h rc) : UpperTheory.EveryCharacter :="
+        },
+        {
+          "line": 8,
+          "code": "  UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin ⟨h, UpperTheory.Zero.LLC.recTExists, h⟩ (UpperTheory.One.vwin_of_row h)"
+        },
+        {
+          "line": 10,
+          "code": "theorem UpperTheory.FinalTheorems.everyCharacter : UpperTheory.EveryCharacter :="
+        },
+        {
+          "line": 11,
+          "code": "  UpperTheory.FinalTheorems.everyCharacter_of_row UpperTheory.Gal.Int.galoisLocalGlobalStrong_recParameter"
+        }
+      ],
+      "matches": []
+    },
+    {
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean",
+      "blob": "a13ba1f8c38d4dbf2ddd809fbf9610a007936c24",
+      "line_entries": 815,
+      "selected": [
+        {
+          "line": 810,
+          "code": "theorem UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin (O : _root_.UpperTheory.LiteratureTheorems.OpenLiteratureStatements) (hV : UpperTheory.Top.VWin) : UpperTheory.EveryCharacter :="
+        },
+        {
+          "line": 811,
+          "code": "  _root_.UpperTheory.Lit.every_character_of_theta_integrals_local_matching (_root_.UpperTheory.LiteratureTheorems.published_results_eigen O) (_root_.UpperTheory.LiteratureTheorems.published_results_first O) (_root_.UpperTheory.LiteratureTheorems.theta_integrals_agree_and_local_matching_of_literature O).1 (_root_.UpperTheory.LiteratureTheorems.theta_integrals_agree_and_local_matching_of_literature O).2"
+        },
+        {
+          "line": 812,
+          "code": "    (_root_.SelfIntersectionVolumeEstimates.topCovolSlim2_use_alt_alt (_root_.UpperTheory.LiteratureTheorems.resolution_char_zero_of_literature O) (_root_.UpperTheory.LiteratureTheorems.principalisation_char_zero_of_literature O) (_root_.UpperTheory.LiteratureTheorems.poincare_lelong_inv_of_literature O) PositivityTheory.Pf1.HilbertSamuelMoriwaki.hsUse_outright PositivityTheory.Pf1.HilbertSamuelMoriwaki.moriwakiBig_outright (_root_.UpperTheory.LiteratureTheorems.fargues_exact_of_literature O) (_root_.UpperTheory.LiteratureTheorems.zarhin_statement O) (_root_.UpperTheory.LiteratureTheorems.nef_ [excerpt truncated]"
+        }
+      ],
+      "matches": []
+    },
+    {
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+      "blob": "42abe20ee235820aaa924dbabce5e1d2c2540380",
+      "line_entries": 77,
+      "selected": [
+        {
+          "line": 44,
+          "code": "theorem nonempty_hyps_definite_side_of_closed_bound : _root_.GlobalTheory.Fc.S0.UnitaryGroupThirdPlaceHypotheses → _root_.GlobalTheory.FunPr.ThetaLocalInputs → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree → GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.LocalMatching → _root_.GlobalTheory.CovTop.CovolumeBoundOfX → ∀ (hL : _root_.UpperTheory.Zero.LLC.RecTExists), (∀ cDep : ℝ, _root_.GlobalTheory.Fc.RL.LinkedAt (_root_.GlobalTheory.Mem.Top.Bl.parametersOfDependence hL cDep) (fun Q L => _root_.GlobalTheory.Fc.R1.SlotNormCondition Q L fun 𝒞 => Formalism.M [excerpt truncated]"
+        },
+        {
+          "line": 60,
+          "code": "    (_root_.GlobalTheory.Mem.LiteralAutomorphy.extensionWithAtProperty hL (_root_.GlobalTheory.HeightCounting.Up.extensionWithOrigin hL (max CF0 CF1)) (GridA (max CF0 CF1))) SExt.none (geoCl anyGeometry)"
+        },
+        {
+          "line": 63,
+          "code": "  have hFun := hCF0 (max CF0 CF1) (le_max_left _ _) hL (_root_.GlobalTheory.HeightCounting.Up.extensionWithOrigin hL (max CF0 CF1)) SExt.none (geoCl anyGeometry)"
+        },
+        {
+          "line": 67,
+          "code": "    SExt.none (geoCl anyGeometry) (fun _ _ _ _ _ _ _ _ _ _ _ _ _ x => ⟨x.1.1.1⟩) hOpenA"
+        },
+        {
+          "line": 69,
+          "code": "theorem every_character_of_theta_integrals_local_matching (P : _root_.GlobalTheory.Fc.S0.UnitaryGroupThirdPlaceHypotheses) (F : _root_.GlobalTheory.FunPr.ThetaLocalInputs) (hA : GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels.ThetaIntegralsAgree)"
+        },
+        {
+          "line": 73,
+          "code": "    (_root_.UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound P F hA hM hX hL fun cDep => _root_.UpperTheory.N.boundAtTwoThree_linked_of_recT P.nLink (_root_.GlobalTheory.Mem.Top.Bl.parametersOfDependence hL cDep))"
+        }
+      ],
+      "matches": []
+    },
+    {
+      "path": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/OverIx.lean",
+      "blob": "c5fd1ea624b8f2b29dc0f84e3261431f0e679c5c",
+      "line_entries": 54,
+      "selected": [
+        {
+          "line": 16,
+          "code": "def geoOf (Q : ∀ D : D7, GlobalTheory.ShFam.KitClass D) : GeoP := fun D J X =>"
+        },
+        {
+          "line": 17,
+          "code": "  (∃ c : ℕ, 0 < c ∧ GlobalTheory.ShFam.IsGeoOf (Q D) J c X) ∧ GlobalTheory.ShFam.Pad.HasTrueSurf X"
+        },
+        {
+          "line": 19,
+          "code": "def anyGeometry : GeoP := fun _ _ _ => True"
+        },
+        {
+          "line": 46,
+          "code": "  geo : Γ (w.st Z).toD7 t.r.z.core.toCore X"
+        },
+        {
+          "line": 47,
+          "code": "  lam : LamAre t.r.Z X"
+        }
+      ],
+      "matches": [
+        {
+          "line": 19,
+          "code": "def anyGeometry : GeoP := fun _ _ _ => True"
+        }
+      ]
+    },
+    {
+      "path": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/NotGeoClFalse.lean",
+      "blob": "7cfb8527d7a0d9460a1bb6f879bdc9eb0d24deb4",
+      "line_entries": 33,
+      "selected": [
+        {
+          "line": 22,
+          "code": "  | base {D : D7} {J : Formalism.L2.Pj.Core D} {X : DivX D} : Γ D J X → GeoCl Γ D J X"
+        },
+        {
+          "line": 26,
+          "code": "def geoCl (Γ : GeoP) : GeoP := GeoCl Γ"
+        },
+        {
+          "line": 28,
+          "code": "theorem geoCl_of {Γ : GeoP} {D : D7} {J : Formalism.L2.Pj.Core D} {X : DivX D} (h : Γ D J X) : geoCl Γ D J X := GeoCl.base h"
+        }
+      ],
+      "matches": []
+    },
+    {
+      "path": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/NotLamAreShift.lean",
+      "blob": "8f5428349fc2759e5007cb6eae97a1ae70e2663f",
+      "line_entries": 166,
+      "selected": [
+        {
+          "line": 152,
+          "code": "theorem oAt_any (t : RowsT K w Z Wt p0) (h : R3.Lam3 t.r.Z) (X : DivX (w.D Z)) :"
+        },
+        {
+          "line": 157,
+          "code": "theorem oAt_geoOf (Q) (t : RowsT K w Z Wt p0) (h : R3.Lam3 t.r.Z) {c : ℕ} (hc : 0 < c) (X : DivX (w.st Z).toD7)"
+        },
+        {
+          "line": 161,
+          "code": "  exact ⟨_, ⟨geoOf_set hc hX _, lamAre_set t.r.Z cOf (fun σ _ => overIx_of_via (fun i c => (h1 i c).2) σ) X _⟩⟩"
+        }
+      ],
+      "matches": []
+    },
+    {
+      "path": "src/Formalism/LocalToGlobal/LatticeGeometry/Inhabited.lean",
+      "blob": "297e0d3b87abc3aa8ef86f8a9e39b108db2ac26d",
+      "line_entries": 925,
+      "selected": [
+        {
+          "line": 14,
+          "code": "def geoDegenerateNoTau (F : Type) [Field F] [NumberField F] [StarRing F] : DV.Geo F where"
+        },
+        {
+          "line": 241,
+          "code": "@[reducible] def geoDegenerate (F : Type) [Field F] [NumberField F] [StarRing F] (Tau : Type) [Fintype Tau] : DV.Geo F where"
+        },
+        {
+          "line": 679,
+          "code": "    geo := geoDegenerateNoTau D.what₂.LL"
+        },
+        {
+          "line": 829,
+          "code": "def divXFl : DivX D :="
+        },
+        {
+          "line": 831,
+          "code": "    geo := geoDegenerate D.what₂.LL D.what₂.Tau"
+        }
+      ],
+      "matches": [
+        {
+          "line": 22,
+          "code": "  Eff := fun _ _ => True"
+        },
+        {
+          "line": 32,
+          "code": "  properCl := fun _ _ => True"
+        },
+        {
+          "line": 33,
+          "code": "  subCl := fun _ _ _ => True"
+        },
+        {
+          "line": 36,
+          "code": "  nef := fun _ _ => True"
+        },
+        {
+          "line": 37,
+          "code": "  big := fun _ _ => True"
+        },
+        {
+          "line": 38,
+          "code": "  bpf := fun _ _ _ => True"
+        },
+        {
+          "line": 39,
+          "code": "  phiBir := fun _ _ _ => True"
+        },
+        {
+          "line": 40,
+          "code": "  phiNoContr := fun _ _ _ _ => True"
+        },
+        {
+          "line": 41,
+          "code": "  vanishOn := fun _ _ _ _ => True"
+        },
+        {
+          "line": 59,
+          "code": "  mSmooth := fun _ _ _ _ => True"
+        },
+        {
+          "line": 60,
+          "code": "  mPsh := fun _ _ _ _ _ => True"
+        },
+        {
+          "line": 61,
+          "code": "  redZero := fun _ _ _ _ _ => True"
+        },
+        {
+          "line": 62,
+          "code": "  agreeOn := fun _ _ _ _ _ _ => True"
+        },
+        {
+          "line": 69,
+          "code": "  nefA := fun _ _ => True"
+        },
+        {
+          "line": 80,
+          "code": "  regOn := fun _ _ _ _ _ => True"
+        },
+        {
+          "line": 114,
+          "code": "  semipos := fun _ => True"
+        },
+        {
+          "line": 115,
+          "code": "  nefFib := fun _ => True"
+        },
+        {
+          "line": 167,
+          "code": "  levIn := fun _ => True"
+        },
+        {
+          "line": 249,
+          "code": "  Eff := fun _ _ => True"
+        },
+        {
+          "line": 258,
+          "code": "  properCl := fun _ _ => True"
+        },
+        {
+          "line": 259,
+          "code": "  subCl := fun _ _ _ => True"
+        },
+        {
+          "line": 262,
+          "code": "  nef := fun _ _ => True"
+        },
+        {
+          "line": 263,
+          "code": "  big := fun _ _ => True"
+        },
+        {
+          "line": 264,
+          "code": "  bpf := fun _ _ _ => True"
+        },
+        {
+          "line": 265,
+          "code": "  phiBir := fun _ _ _ => True"
+        },
+        {
+          "line": 266,
+          "code": "  phiNoContr := fun _ _ _ _ => True"
+        },
+        {
+          "line": 267,
+          "code": "  vanishOn := fun _ _ _ _ => True"
+        },
+        {
+          "line": 285,
+          "code": "  mSmooth := fun _ _ _ _ => True"
+        },
+        {
+          "line": 286,
+          "code": "  mPsh := fun _ _ _ _ _ => True"
+        },
+        {
+          "line": 287,
+          "code": "  redZero := fun _ _ _ _ _ => True"
+        },
+        {
+          "line": 288,
+          "code": "  agreeOn := fun _ _ _ _ _ _ => True"
+        },
+        {
+          "line": 295,
+          "code": "  nefA := fun _ _ => True"
+        },
+        {
+          "line": 306,
+          "code": "  regOn := fun _ _ _ _ _ => True"
+        },
+        {
+          "line": 358,
+          "code": "  levIn := fun _ => True"
+        },
+        {
+          "line": 362,
+          "code": "  effD := @fun _ _ => True"
+        },
+        {
+          "line": 363,
+          "code": "  noVertD := @fun _ _ => True"
+        },
+        {
+          "line": 364,
+          "code": "  posBdD := @fun _ _ => True"
+        },
+        {
+          "line": 365,
+          "code": "  ampleOnAbelianBase := fun _ _ _ => True"
+        },
+        {
+          "line": 367,
+          "code": "  nefFibM := fun _ => True"
+        },
+        {
+          "line": 368,
+          "code": "  ampleGen := fun _ => True"
+        },
+        {
+          "line": 369,
+          "code": "  limRA := fun _ => True"
+        },
+        {
+          "line": 400,
+          "code": "  semipos := fun _ => True"
+        },
+        {
+          "line": 401,
+          "code": "  nefFib := fun _ => True"
+        },
+        {
+          "line": 577,
+          "code": "  forms := formsFl D KO eO kL kL_eO _ _ _ (fun _ _ => true)"
+        }
+      ]
+    },
+    {
+      "path": "src/Formalism/LocalToGlobal/LatticeGeometry/GeoTiedP.lean",
+      "blob": "eff310e31939c02b5334f3fed2ddc364e7bda316",
+      "line_entries": 188,
+      "selected": [
+        {
+          "line": 152,
+          "code": "def famFlJ (jc : ∀ (p : ℕ) [Fact p.Prime], PlL D p → (DV.KW p →+* ℂ)) (KO : Type) [Field KO] [NumberField KO]"
+        },
+        {
+          "line": 154,
+          "code": "    ShimFam D (geoDegenerate D.what₂.LL D.what₂.Tau) PUnit where"
+        },
+        {
+          "line": 164,
+          "code": "  forms := formsFl D KO eO kL kL_eO _ _ _ (fun _ _ => true)"
+        }
+      ],
+      "matches": [
+        {
+          "line": 164,
+          "code": "  forms := formsFl D KO eO kL kL_eO _ _ _ (fun _ _ => true)"
+        },
+        {
+          "line": 176,
+          "code": "    LevInTie (famFlJ D jc KO eO kL kL_eO) (fun _ _ => True) :="
+        },
+        {
+          "line": 182,
+          "code": "    ∃ X : DivX D, GeoTiedP X (fun _ _ => True) :="
+        }
+      ]
+    },
+    {
+      "path": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean",
+      "blob": "19abdefe9fb382f11d1f9fd3f9e62ad595ff8d05",
+      "line_entries": 218,
+      "selected": [
+        {
+          "line": 155,
+          "code": "theorem geoOver_stages (X : Stages) (X₀ : DivX X.toD7) : GeoOver (fun _ => True) X₀ := by"
+        },
+        {
+          "line": 164,
+          "code": "  refine ⟨divXFl D jc X₀, fun _ _ => True, ⟨divXFl D jc X₀, (divXFl D jc X₀).iMj, (divXFl D jc X₀).iMj_mem, rfl⟩,"
+        },
+        {
+          "line": 165,
+          "code": "    ⟨famFlJ D jc X.B.Ks eO kL hk, fun p _ => Equiv.refl _, fun _ _ _ => Equiv.refl _, tiedX_fl D jc X₀, hjc,"
+        },
+        {
+          "line": 178,
+          "code": "theorem exists_divT {𝒮 : Slots} {K : Ctx} (w : ColW B f T) (pin : ColPin w) (Z : w.Lt) (l : Lv4 𝒮 K w Z) :"
+        },
+        {
+          "line": 189,
+          "code": "    ⟨{ Qp := qpIs_qpSet w pin Z l.n.tp l.n.xi hp, chr := chr, loc := ⟨h1, ?_⟩, inK := inK, geo := hG }⟩,"
+        },
+        {
+          "line": 211,
+          "code": "theorem divEx_of_ox : GlobalTheory.NT.RayField → GlobalTheory.Published.PrincipalIdealSt → GlobalTheory.Published.CMCurveGoodOutsidePrimeSt → ∀ 𝒮 : Slots,"
+        },
+        {
+          "line": 213,
+          "code": "  fun _ _ _ 𝒮 hOx => divEx_prov 𝒮 hOx"
+        }
+      ],
+      "matches": [
+        {
+          "line": 155,
+          "code": "theorem geoOver_stages (X : Stages) (X₀ : DivX X.toD7) : GeoOver (fun _ => True) X₀ := by"
+        },
+        {
+          "line": 164,
+          "code": "  refine ⟨divXFl D jc X₀, fun _ _ => True, ⟨divXFl D jc X₀, (divXFl D jc X₀).iMj, (divXFl D jc X₀).iMj_mem, rfl⟩,"
+        }
+      ]
+    },
+    {
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/LiftLambdaBound.lean",
+      "blob": "cb1d92d73f1b063cafa799587c3f8f3e556f6c0a",
+      "line_entries": 67,
+      "selected": [
+        {
+          "line": 60,
+          "code": "def CovolumeBoundOfX : Prop := Closed FamHyp fun Fm CH =>"
+        }
+      ],
+      "matches": []
+    }
+  ]
+}
