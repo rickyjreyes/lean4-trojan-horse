@@ -25,7 +25,7 @@ def analyze(lines, approved=STANDARD):
         if event == "start":
             if active is not None:
                 raise ValueError("unfinished preceding audit")
-            active = dict(root=row["root"], nodes={}, findings=[], issues=[])
+            active = dict(root=row["root"], statement=row.get("statement"), nodes={}, findings=[], issues=[])
             continue
         if active is None:
             raise ValueError("event outside audit")
