@@ -1,0 +1,790 @@
+[
+  {
+    "id": "C001",
+    "topic": "Riemann hypothesis",
+    "status": "candidate_unverified",
+    "announcement_url": null,
+    "paper_url": null,
+    "repository_url": "https://github.com/leanprover-community/riemann-hypothesis",
+    "commit": null,
+    "toolchain": null,
+    "terminal_theorem": null,
+    "original_statement": null,
+    "source_prefixes": [
+      "src"
+    ],
+    "terminal_theorems": [
+      "riemannHypothesis"
+    ],
+    "scope_note": "Source grouping only; not a complete dependency closure"
+  },
+  {
+    "id": "C002",
+    "topic": "Generalized Riemann hypothesis",
+    "status": "candidate_unverified",
+    "announcement_url": null,
+    "paper_url": null,
+    "repository_url": "https://github.com/leanprover-community/riemann-hypothesis",
+    "commit": null,
+    "toolchain": null,
+    "terminal_theorem": null,
+    "original_statement": null,
+    "source_prefixes": [
+      "src"
+    ],
+    "terminal_theorems": [
+      "LFunction_eq_zero_re",
+      "LFunction_ne_zero_of_half_lt_re"
+    ],
+    "scope_note": "Source grouping only; not a complete dependency closure"
+  },
+  {
+    "id": "C003",
+    "topic": "VP != VNP",
+    "status": "candidate_unverified",
+    "announcement_url": null,
+    "paper_url": null,
+    "repository_url": "https://github.com/openai/math",
+    "commit": null,
+    "toolchain": null,
+    "terminal_theorem": null,
+    "original_statement": null,
+    "source_prefixes": [
+      "lean/OAI/Computability/VPVNP",
+      "lean/ComparatorChallenges/VPVNP.lean"
+    ],
+    "terminal_theorems": [
+      "OAI.Computability.VPVNP.Standalone.vp_ne_vnp"
+    ],
+    "scope_note": "Source grouping only; not a complete dependency closure"
+  },
+  {
+    "id": "C004",
+    "topic": "Exponential Time Hypothesis",
+    "status": "candidate_unverified",
+    "announcement_url": null,
+    "paper_url": null,
+    "repository_url": "https://github.com/openai/math",
+    "commit": null,
+    "toolchain": null,
+    "terminal_theorem": null,
+    "original_statement": null,
+    "source_prefixes": [
+      "lean/ComparatorChallenges/SubexponentialSAT.lean"
+    ],
+    "terminal_theorems": [],
+    "scope_note": "Source grouping only; not a complete dependency closure"
+  },
+  {
+    "id": "C005",
+    "topic": "Quantum lattice algorithms",
+    "status": "candidate_unverified",
+    "announcement_url": null,
+    "paper_url": null,
+    "repository_url": "https://github.com/anthropics/formal-math",
+    "commit": null,
+    "toolchain": null,
+    "terminal_theorem": null,
+    "original_statement": null,
+    "source_prefixes": [
+      "lattices"
+    ],
+    "terminal_theorems": [],
+    "scope_note": "Source grouping only; not a complete dependency closure"
+  },
+  {
+    "id": "C006",
+    "topic": "Module-LWE",
+    "status": "candidate_unverified",
+    "announcement_url": null,
+    "paper_url": null,
+    "repository_url": "https://github.com/anthropics/formal-math",
+    "commit": null,
+    "toolchain": null,
+    "terminal_theorem": null,
+    "original_statement": null,
+    "source_prefixes": [
+      "lattices"
+    ],
+    "terminal_theorems": [],
+    "scope_note": "Source grouping only; not a complete dependency closure"
+  },
+  {
+    "id": "C007",
+    "topic": "Module-SIS",
+    "status": "candidate_unverified",
+    "announcement_url": null,
+    "paper_url": null,
+    "repository_url": "https://github.com/anthropics/formal-math",
+    "commit": null,
+    "toolchain": null,
+    "terminal_theorem": null,
+    "original_statement": null,
+    "source_prefixes": [
+      "lattices"
+    ],
+    "terminal_theorems": [],
+    "scope_note": "Source grouping only; not a complete dependency closure"
+  },
+  {
+    "id": "C008",
+    "topic": "Navier–Stokes singularity",
+    "status": "candidate_unverified",
+    "announcement_url": null,
+    "paper_url": null,
+    "repository_url": "https://github.com/openai/NavierStokesAndEuler",
+    "commit": null,
+    "toolchain": null,
+    "terminal_theorem": null,
+    "original_statement": null,
+    "source_prefixes": [],
+    "terminal_theorems": [
+      "navier_stokes_breakdown_R3"
+    ],
+    "scope_note": "Repository-wide screening; claim mapping not established"
+  },
+  {
+    "id": "C009",
+    "topic": "Euler singularity",
+    "status": "candidate_unverified",
+    "announcement_url": null,
+    "paper_url": null,
+    "repository_url": null,
+    "commit": null,
+    "toolchain": null,
+    "terminal_theorem": null,
+    "original_statement": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Source location not established"
+  },
+  {
+    "id": "C010",
+    "topic": "Matrix multiplication complexity",
+    "status": "candidate_unverified",
+    "announcement_url": null,
+    "paper_url": null,
+    "repository_url": "https://github.com/openai/math",
+    "commit": null,
+    "toolchain": null,
+    "terminal_theorem": null,
+    "original_statement": null,
+    "source_prefixes": [
+      "lean/OAI/LinearAlgebra/SpectralBooks",
+      "lean/OAI/LinearAlgebra/MatrixExponent"
+    ],
+    "terminal_theorems": [
+      "OAI.LinearAlgebra.SpectralBooks.square_exponent"
+    ],
+    "scope_note": "Source grouping only; not a complete dependency closure"
+  },
+  {
+    "id": "C011",
+    "topic": "Invariant subspace problem",
+    "status": "candidate_unverified",
+    "announcement_url": null,
+    "paper_url": null,
+    "repository_url": "https://github.com/anthropics/formal-math",
+    "commit": null,
+    "toolchain": null,
+    "terminal_theorem": null,
+    "original_statement": null,
+    "source_prefixes": [
+      "isp-hilbert-spaces"
+    ],
+    "terminal_theorems": [
+      "Solution.onL2",
+      "Solution.not_ISP"
+    ],
+    "scope_note": "Source grouping only; not a complete dependency closure"
+  },
+  {
+    "id": "C012",
+    "topic": "Smale ninth problem",
+    "status": "candidate_unverified",
+    "announcement_url": null,
+    "paper_url": null,
+    "repository_url": "https://github.com/openai/math",
+    "commit": null,
+    "toolchain": null,
+    "terminal_theorem": null,
+    "original_statement": null,
+    "source_prefixes": [
+      "lean/OAI/Optimization/LinearProgramming",
+      "lean/ComparatorChallenges/LinearProgramming.lean"
+    ],
+    "terminal_theorems": [
+      "OAI.Optimization.LinearProgramming.strongly_polynomial_optimization"
+    ],
+    "scope_note": "Source grouping only; not a complete dependency closure"
+  },
+  {
+    "id": "C013",
+    "topic": "Polynomial Hirsch conjecture",
+    "status": "candidate_unverified",
+    "announcement_url": null,
+    "paper_url": null,
+    "repository_url": "https://github.com/openai/math",
+    "commit": null,
+    "toolchain": null,
+    "terminal_theorem": null,
+    "original_statement": null,
+    "source_prefixes": [
+      "lean/OAI/Geometry/Hirsch",
+      "lean/ComparatorChallenges/Hirsch.lean"
+    ],
+    "terminal_theorems": [
+      "OAI.Geometry.Hirsch.not_polynomialHirsch"
+    ],
+    "scope_note": "Source grouping only; not a complete dependency closure"
+  },
+  {
+    "id": "C014",
+    "topic": "Hodge conjecture",
+    "status": "candidate_unverified",
+    "announcement_url": null,
+    "paper_url": null,
+    "repository_url": "https://github.com/openai/math",
+    "commit": null,
+    "toolchain": null,
+    "terminal_theorem": null,
+    "original_statement": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Repository-wide screening; claim mapping not established"
+  },
+  {
+    "id": "C015",
+    "topic": "AI-assisted Erdős problems (expand into individual claims)",
+    "status": "candidate_unverified",
+    "announcement_url": null,
+    "paper_url": null,
+    "repository_url": "https://github.com/lefttosolve2/open-math-agents",
+    "commit": null,
+    "toolchain": null,
+    "terminal_theorem": null,
+    "original_statement": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Repository-wide screening; claim mapping not established"
+  },
+  {
+    "id": "C016",
+    "topic": "Claude VP != VNP",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/anthropics/formal-math",
+    "commit": null,
+    "source_prefixes": [
+      "vp-vnp"
+    ],
+    "terminal_theorems": [
+      "Solution.separation",
+      "Solution.mainTheorem"
+    ],
+    "scope_note": "Source grouping only; not a complete dependency closure"
+  },
+  {
+    "id": "C017",
+    "topic": "Claude ETH disproof",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/anthropics/formal-math",
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Repository-wide screening; claim mapping not established"
+  },
+  {
+    "id": "C018",
+    "topic": "Shorter RH proof",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/leanprover-community/riemann-hypothesis",
+    "commit": null,
+    "source_prefixes": [
+      "src"
+    ],
+    "terminal_theorems": [
+      "riemannHypothesis"
+    ],
+    "scope_note": "Source grouping only; not a complete dependency closure"
+  },
+  {
+    "id": "C019",
+    "topic": "Extended RH for totally real fields",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/AxiomMath/erh-totally-real",
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Repository-wide screening; claim mapping not established"
+  },
+  {
+    "id": "C020",
+    "topic": "SVP and CVP lattice reductions",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/anthropics/formal-math",
+    "commit": null,
+    "source_prefixes": [
+      "lattices"
+    ],
+    "terminal_theorems": [],
+    "scope_note": "Source grouping only; not a complete dependency closure"
+  },
+  {
+    "id": "C021",
+    "topic": "Converse of lattice dual attack",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/anthropics/formal-math",
+    "commit": null,
+    "source_prefixes": [
+      "lattices"
+    ],
+    "terminal_theorems": [],
+    "scope_note": "Source grouping only; not a complete dependency closure"
+  },
+  {
+    "id": "C022",
+    "topic": "GapSVP encryption reductions",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/anthropics/formal-math",
+    "commit": null,
+    "source_prefixes": [
+      "lattices"
+    ],
+    "terminal_theorems": [],
+    "scope_note": "Source grouping only; not a complete dependency closure"
+  },
+  {
+    "id": "C023",
+    "topic": "Unforced 3D Navier-Stokes singularity",
+    "status": "candidate_unverified",
+    "repository_url": null,
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Source location not established"
+  },
+  {
+    "id": "C024",
+    "topic": "Hamiltonian cycle arithmetic circuit lower bounds",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/openai/math",
+    "commit": null,
+    "source_prefixes": [
+      "lean/OAI/Computability/VPVNP"
+    ],
+    "terminal_theorems": [],
+    "scope_note": "Source grouping only; not a complete dependency closure"
+  },
+  {
+    "id": "C025",
+    "topic": "Permanent arithmetic circuit lower bounds",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/openai/math",
+    "commit": null,
+    "source_prefixes": [
+      "lean/OAI/Computability/VPVNP"
+    ],
+    "terminal_theorems": [],
+    "scope_note": "Source grouping only; not a complete dependency closure"
+  },
+  {
+    "id": "C026",
+    "topic": "Integer multiplication complexity on tapes",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/openai/math",
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Repository-wide screening; claim mapping not established"
+  },
+  {
+    "id": "C027",
+    "topic": "Finite Fourier transform complexity",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/openai/math",
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Repository-wide screening; claim mapping not established"
+  },
+  {
+    "id": "C028",
+    "topic": "Exponential sunflower bounds",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/openai/math",
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Repository-wide screening; claim mapping not established"
+  },
+  {
+    "id": "C029",
+    "topic": "Euclidean geometry of tensor spectra",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/openai/math",
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Repository-wide screening; claim mapping not established"
+  },
+  {
+    "id": "C030",
+    "topic": "Aaronson–Ambainis conjecture",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/anthropics/formal-math",
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Repository-wide screening; claim mapping not established"
+  },
+  {
+    "id": "C031",
+    "topic": "Hilbert's tenth problem over the rationals",
+    "status": "candidate_unverified",
+    "repository_url": null,
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Source location not established"
+  },
+  {
+    "id": "C032",
+    "topic": "Nonuniqueness of unforced 3D Navier-Stokes weak solutions",
+    "status": "candidate_unverified",
+    "repository_url": null,
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Source location not established"
+  },
+  {
+    "id": "C033",
+    "topic": "Erdos 561: size Ramsey numbers",
+    "status": "candidate_unverified",
+    "repository_url": null,
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Source location not established"
+  },
+  {
+    "id": "C034",
+    "topic": "Cohen–Lenstra 5-torsion conjecture",
+    "status": "candidate_unverified",
+    "repository_url": null,
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Source location not established"
+  },
+  {
+    "id": "C035",
+    "topic": "Quadratic class group 3-torsion second moment",
+    "status": "candidate_unverified",
+    "repository_url": null,
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Source location not established"
+  },
+  {
+    "id": "C036",
+    "topic": "Eleven LeanEval problems",
+    "status": "candidate_unverified",
+    "repository_url": null,
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Source location not established"
+  },
+  {
+    "id": "C037",
+    "topic": "Improved irrationality bound for pi",
+    "status": "candidate_unverified",
+    "repository_url": null,
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Source location not established"
+  },
+  {
+    "id": "C038",
+    "topic": "Kochen–Specker minimum vector bound",
+    "status": "candidate_unverified",
+    "repository_url": null,
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Source location not established"
+  },
+  {
+    "id": "C039",
+    "topic": "Erdos 1182",
+    "status": "candidate_unverified",
+    "repository_url": null,
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Source location not established"
+  },
+  {
+    "id": "C040",
+    "topic": "Erdos 387",
+    "status": "candidate_unverified",
+    "repository_url": null,
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Source location not established"
+  },
+  {
+    "id": "C041",
+    "topic": "Erdos 344",
+    "status": "candidate_unverified",
+    "repository_url": null,
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Source location not established"
+  },
+  {
+    "id": "C042",
+    "topic": "Erdos 211",
+    "status": "candidate_unverified",
+    "repository_url": null,
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Source location not established"
+  },
+  {
+    "id": "C043",
+    "topic": "Erdos 189",
+    "status": "candidate_unverified",
+    "repository_url": null,
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Source location not established"
+  },
+  {
+    "id": "C044",
+    "topic": "Erdos 1042",
+    "status": "candidate_unverified",
+    "repository_url": null,
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Source location not established"
+  },
+  {
+    "id": "C045",
+    "topic": "OEIS A100800",
+    "status": "candidate_unverified",
+    "repository_url": null,
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Source location not established"
+  },
+  {
+    "id": "C046",
+    "topic": "Kakeya conjecture in higher dimensions",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/openai/math",
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Repository-wide screening; claim mapping not established"
+  },
+  {
+    "id": "C047",
+    "topic": "Sogge local smoothing conjecture",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/openai/math",
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Repository-wide screening; claim mapping not established"
+  },
+  {
+    "id": "C048",
+    "topic": "L = RL = BPL",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/openai/math",
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Repository-wide screening; claim mapping not established"
+  },
+  {
+    "id": "C049",
+    "topic": "Hadwiger–Nelson five-colorability",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/openai/math",
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Repository-wide screening; claim mapping not established"
+  },
+  {
+    "id": "C050",
+    "topic": "Erdos unit-distance conjecture 90",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/openai/math",
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Repository-wide screening; claim mapping not established"
+  },
+  {
+    "id": "C051",
+    "topic": "Erdos 728",
+    "status": "candidate_unverified",
+    "repository_url": null,
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Source location not established"
+  },
+  {
+    "id": "C052",
+    "topic": "Erdos 1196",
+    "status": "candidate_unverified",
+    "repository_url": null,
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Source location not established"
+  },
+  {
+    "id": "C053",
+    "topic": "Erdos 1051",
+    "status": "candidate_unverified",
+    "repository_url": null,
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Source location not established"
+  },
+  {
+    "id": "C054",
+    "topic": "Erdos 619",
+    "status": "candidate_unverified",
+    "repository_url": null,
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Source location not established"
+  },
+  {
+    "id": "C055",
+    "topic": "Zeta zeros simple and on critical line",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/anthropics/formal-math",
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Repository-wide screening; claim mapping not established"
+  },
+  {
+    "id": "C056",
+    "topic": "Improved 3SUM and APSP algorithms",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/anthropics/formal-math",
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Repository-wide screening; claim mapping not established"
+  },
+  {
+    "id": "C057",
+    "topic": "Fermat's Last Theorem formalization",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/anthropics/fermats-last-theorem",
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Repository-wide screening; claim mapping not established"
+  },
+  {
+    "id": "C058",
+    "topic": "Finite simple group classification",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/AxiomMath/CFSG",
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Repository-wide screening; claim mapping not established"
+  },
+  {
+    "id": "C059",
+    "topic": "Yang–Mills existence",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/yang-mills-group/OpenAI-YM-20261028",
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Repository-wide screening; claim mapping not established"
+  },
+  {
+    "id": "C060",
+    "topic": "Signal security verification",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/google-deepmind/code-verification",
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Repository-wide screening; claim mapping not established"
+  },
+  {
+    "id": "C061",
+    "topic": "Formal Conjectures reference corpus",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/google-deepmind/formal-conjectures",
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Repository-wide screening; claim mapping not established"
+  },
+  {
+    "id": "C062",
+    "topic": "OpenAI ten proofs corpus",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/openai/ten-proofs",
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Repository-wide screening; claim mapping not established"
+  },
+  {
+    "id": "C063",
+    "topic": "FlashProve corpus",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/anthropics/FlashProve",
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Repository-wide screening; claim mapping not established"
+  },
+  {
+    "id": "C064",
+    "topic": "Meta atlas corpus",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/facebookresearch/atlas-lean",
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Repository-wide screening; claim mapping not established"
+  },
+  {
+    "id": "C065",
+    "topic": "Mathlib reference corpus",
+    "status": "candidate_unverified",
+    "repository_url": "https://github.com/leanprover-community/mathlib4",
+    "commit": null,
+    "source_prefixes": [],
+    "terminal_theorems": [],
+    "scope_note": "Repository-wide screening; claim mapping not established"
+  }
+]
