@@ -1,0 +1,80 @@
+[
+  {
+    "repository": "openai/math",
+    "commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+    "tree": "ce9e13b482e0ca6a1ca030a4f15294aae7978107",
+    "role": "audit corpus; accepted roots not yet enumerated",
+    "url": "https://api.github.com/repos/openai/math/git/trees/ce9e13b482e0ca6a1ca030a4f15294aae7978107?recursive=1",
+    "truncated": true,
+    "lean_paths": 53549,
+    "lean_bytes": 473604600,
+    "unique_blob_count": 53547,
+    "tree_entries": 55175,
+    "scope": "metadata only; lower bound if truncated"
+  },
+  {
+    "repository": "facebookresearch/atlas-lean",
+    "commit": "96bd1ec4e01761071ac4467f529ecff31dc1b84e",
+    "tree": "95809fe4a922e7367a6418269ec4b7449a272111",
+    "role": "audit corpus; accepted roots not yet enumerated",
+    "url": "https://api.github.com/repos/facebookresearch/atlas-lean/git/trees/95809fe4a922e7367a6418269ec4b7449a272111?recursive=1",
+    "truncated": true,
+    "lean_paths": 41652,
+    "lean_bytes": 411546932,
+    "unique_blob_count": 41652,
+    "tree_entries": 56163,
+    "scope": "metadata only; lower bound if truncated"
+  },
+  {
+    "repository": "grwtsk/math",
+    "commit": "88bcaeb6550c831968b7f3822825157d7e29ddea",
+    "tree": "c58a5dee4db9fc380df35b9d3090235c8d47ea82",
+    "role": "audit corpus; accepted roots not yet enumerated",
+    "url": "https://api.github.com/repos/grwtsk/math/git/trees/c58a5dee4db9fc380df35b9d3090235c8d47ea82?recursive=1",
+    "truncated": true,
+    "lean_paths": 41031,
+    "lean_bytes": 516366689,
+    "unique_blob_count": 41007,
+    "tree_entries": 43563,
+    "scope": "metadata only; lower bound if truncated"
+  },
+  {
+    "repository": "liyiliuxingyu/riemann-lean-archive",
+    "commit": "52de32c549482cc6a9a97e229a7636da592a1a2f",
+    "tree": "f424645b82aef81806a09efc3615b8b74408d35b",
+    "role": "audit corpus; accepted roots not yet enumerated",
+    "url": "https://api.github.com/repos/liyiliuxingyu/riemann-lean-archive/git/trees/f424645b82aef81806a09efc3615b8b74408d35b?recursive=1",
+    "truncated": true,
+    "lean_paths": 37143,
+    "lean_bytes": 203443811,
+    "unique_blob_count": 37124,
+    "tree_entries": 41660,
+    "scope": "metadata only; lower bound if truncated"
+  },
+  {
+    "repository": "anthropics/FlashProve",
+    "commit": "9e2bdd8ff5bf9c62f18263d7dac189b0400b260c",
+    "tree": "ee8d1f15729768e2bd6c0f455bb0ed0c82707eaa",
+    "role": "audit corpus; accepted roots not yet enumerated",
+    "url": "https://api.github.com/repos/anthropics/FlashProve/git/trees/ee8d1f15729768e2bd6c0f455bb0ed0c82707eaa?recursive=1",
+    "truncated": false,
+    "lean_paths": 29566,
+    "lean_bytes": 399429622,
+    "unique_blob_count": 29566,
+    "tree_entries": 31822,
+    "scope": "metadata only; lower bound if truncated"
+  },
+  {
+    "repository": "VladimirReshetnikov/ProveIt",
+    "commit": "48601962808c90f06eb5ebe7d03896a9cfea68e1",
+    "tree": "0a6a735fe529615318e6156487b6a3bb76de20d7",
+    "role": "audit corpus; accepted roots not yet enumerated",
+    "url": "https://api.github.com/repos/VladimirReshetnikov/ProveIt/git/trees/0a6a735fe529615318e6156487b6a3bb76de20d7?recursive=1",
+    "truncated": true,
+    "lean_paths": 21720,
+    "lean_bytes": 171440895,
+    "unique_blob_count": 21522,
+    "tree_entries": 42891,
+    "scope": "metadata only; lower bound if truncated"
+  }
+]
