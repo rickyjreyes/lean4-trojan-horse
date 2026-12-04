@@ -1,0 +1,231 @@
+{
+  "challenge": "Brenier",
+  "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+  "scope": "source declaration comparison only; not kernel replay or complete semantic closure",
+  "records": [
+    {
+      "path": "ComparatorChallenges/Brenier.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/ComparatorChallenges/Brenier.lean",
+      "imports": [
+        "import Mathlib"
+      ],
+      "matches": [
+        {
+          "name": "E",
+          "line": 12,
+          "code": "abbrev E (dimension : ℕ) := EuclideanSpace ℝ (Fin dimension)"
+        },
+        {
+          "name": "uniformMeasure",
+          "line": 14,
+          "code": "def uniformMeasure {dimension : ℕ} (source : Set (E dimension)) : Measure (E dimension) :=\n  (volume source)⁻¹ • volume.restrict source"
+        },
+        {
+          "name": "IsSupported",
+          "line": 17,
+          "code": "def IsSupported {dimension : ℕ} (measure : Measure (E dimension))\n    (container : Set (E dimension)) : Prop :=\n  measure (containerᶜ) = 0"
+        },
+        {
+          "name": "IsCoupling",
+          "line": 21,
+          "code": "def IsCoupling {dimension : ℕ} (source target : Measure (E dimension))\n    (plan : Measure (E dimension × E dimension)) : Prop :=\n  IsProbabilityMeasure plan ∧\n    Measure.map Prod.fst plan = source ∧\n    Measure.map Prod.snd plan = target"
+        },
+        {
+          "name": "quadraticPlanCost",
+          "line": 27,
+          "code": "def quadraticPlanCost {dimension : ℕ} (plan : Measure (E dimension × E dimension)) :\n    ℝ≥0∞ :=\n  ∫⁻ pair, ENNReal.ofReal (‖pair.1 - pair.2‖ ^ 2) ∂plan"
+        },
+        {
+          "name": "wasserstein2",
+          "line": 31,
+          "code": "def wasserstein2 {dimension : ℕ} (source target : Measure (E dimension)) : ℝ :=\n  Real.sqrt\n    (ENNReal.toReal\n      (sInf {cost : ℝ≥0∞ |\n        ∃ plan : Measure (E dimension × E dimension),\n          IsCoupling source target plan ∧ quadraticPlanCost plan = cost}))"
+        },
+        {
+          "name": "graphPlan",
+          "line": 38,
+          "code": "def graphPlan {dimension : ℕ} (source : Measure (E dimension))\n    (transport : E dimension → E dimension) : Measure (E dimension × E dimension) :=\n  Measure.map (fun point => (point, transport point)) source"
+        },
+        {
+          "name": "IsQuadraticOptimalMap",
+          "line": 42,
+          "code": "def IsQuadraticOptimalMap {dimension : ℕ} (source target : Measure (E dimension))\n    (transport : E dimension → E dimension) : Prop :=\n  Measurable transport ∧\n    Measure.map transport source = target ∧\n    ∀ plan : Measure (E dimension × E dimension),\n      IsCoupling source target plan →\n        quadraticPlanCost (graphPlan source transport) ≤ quadraticPlanCost plan"
+        },
+        {
+          "name": "IsUniqueQuadraticOptimalMap",
+          "line": 50,
+          "code": "def IsUniqueQuadraticOptimalMap {dimension : ℕ} (source target : Measure (E dimension))\n    (transport : E dimension → E dimension) : Prop :=\n  IsQuadraticOptimalMap source target transport ∧\n    ∀ plan : Measure (E dimension × E dimension),\n      IsCoupling source target plan →\n        quadraticPlanCost plan ≤ quadraticPlanCost (graphPlan source transport) →\n          plan = graphPlan source transport"
+        },
+        {
+          "name": "mapL2Dist",
+          "line": 58,
+          "code": "def mapL2Dist {dimension : ℕ} (source : Measure (E dimension))\n    (first second : E dimension → E dimension) : ℝ :=\n  Real.sqrt (∫ point, ‖first point - second point‖ ^ 2 ∂source)"
+        },
+        {
+          "name": "cube",
+          "line": 62,
+          "code": "def cube (dimension : ℕ) : Set (E dimension) :=\n  {point | ∀ index, |point index| ≤ 1}"
+        },
+        {
+          "name": "HasExactlyThreeAtoms",
+          "line": 65,
+          "code": "def HasExactlyThreeAtoms {dimension : ℕ} (measure : Measure (E dimension))\n    (container : Set (E dimension)) : Prop :=\n  ∃ atoms : Fin 3 → E dimension, Function.Injective atoms ∧\n    (∀ index, atoms index ∈ container) ∧\n    ∃ weights : Fin 3 → ℝ≥0∞, (∀ index, 0 < weights index) ∧\n      (∑ index, weights index) = 1 ∧\n      measure = ∑ index, weights index • Measure.dirac (atoms index)"
+        }
+      ]
+    },
+    {
+      "path": "OAI/Analysis/Brenier/Basic.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/OAI/Analysis/Brenier/Basic.lean",
+      "imports": [
+        "import Mathlib"
+      ],
+      "matches": [
+        {
+          "name": "E",
+          "line": 12,
+          "code": "abbrev E (d : ℕ) := EuclideanSpace ℝ (Fin d)"
+        },
+        {
+          "name": "uniformMeasure",
+          "line": 14,
+          "code": "def uniformMeasure {d : ℕ} (K : Set (E d)) : Measure (E d) :=\n  (volume K)⁻¹ • volume.restrict K"
+        },
+        {
+          "name": "IsSupported",
+          "line": 17,
+          "code": "def IsSupported {d : ℕ} (μ : Measure (E d)) (Y : Set (E d)) : Prop :=\n  μ (Yᶜ) = 0"
+        },
+        {
+          "name": "IsCoupling",
+          "line": 20,
+          "code": "def IsCoupling {d : ℕ} (μ ν : Measure (E d))\n    (π : Measure (E d × E d)) : Prop :=\n  IsProbabilityMeasure π ∧\n    Measure.map Prod.fst π = μ ∧\n    Measure.map Prod.snd π = ν"
+        },
+        {
+          "name": "quadraticPlanCost",
+          "line": 26,
+          "code": "def quadraticPlanCost {d : ℕ} (π : Measure (E d × E d)) : ℝ≥0∞ :=\n  ∫⁻ p, ENNReal.ofReal (‖p.1 - p.2‖ ^ 2) ∂π"
+        },
+        {
+          "name": "wasserstein2",
+          "line": 29,
+          "code": "def wasserstein2 {d : ℕ} (μ ν : Measure (E d)) : ℝ :=\n  Real.sqrt\n    (ENNReal.toReal\n      (sInf {r : ℝ≥0∞ |\n        ∃ π : Measure (E d × E d),\n          IsCoupling μ ν π ∧ quadraticPlanCost π = r}))"
+        },
+        {
+          "name": "graphPlan",
+          "line": 36,
+          "code": "def graphPlan {d : ℕ} (ρ : Measure (E d)) (T : E d → E d) :\n    Measure (E d × E d) :=\n  Measure.map (fun x => (x, T x)) ρ"
+        },
+        {
+          "name": "IsQuadraticOptimalMap",
+          "line": 40,
+          "code": "def IsQuadraticOptimalMap {d : ℕ} (ρ μ : Measure (E d))\n    (T : E d → E d) : Prop :=\n  Measurable T ∧\n    Measure.map T ρ = μ ∧\n    ∀ π : Measure (E d × E d),\n      IsCoupling ρ μ π →\n        quadraticPlanCost (graphPlan ρ T) ≤ quadraticPlanCost π"
+        },
+        {
+          "name": "IsUniqueQuadraticOptimalMap",
+          "line": 48,
+          "code": "def IsUniqueQuadraticOptimalMap {d : ℕ} (ρ μ : Measure (E d))\n    (T : E d → E d) : Prop :=\n  IsQuadraticOptimalMap ρ μ T ∧\n    ∀ π : Measure (E d × E d),\n      IsCoupling ρ μ π →\n        quadraticPlanCost π ≤ quadraticPlanCost (graphPlan ρ T) →\n          π = graphPlan ρ T"
+        },
+        {
+          "name": "mapL2Dist",
+          "line": 56,
+          "code": "def mapL2Dist {d : ℕ} (ρ : Measure (E d))\n    (T S : E d → E d) : ℝ :=\n  Real.sqrt (∫ x, ‖T x - S x‖ ^ 2 ∂ρ)"
+        },
+        {
+          "name": "cube",
+          "line": 60,
+          "code": "def cube (d : ℕ) : Set (E d) :=\n  {x | ∀ i, |x i| ≤ 1}"
+        },
+        {
+          "name": "HasExactlyThreeAtoms",
+          "line": 63,
+          "code": "def HasExactlyThreeAtoms {d : ℕ} (μ : Measure (E d))\n    (Y : Set (E d)) : Prop :=\n  ∃ y : Fin 3 → E d, Function.Injective y ∧\n    (∀ i, y i ∈ Y) ∧\n    ∃ w : Fin 3 → ℝ≥0∞, (∀ i, 0 < w i) ∧\n      (∑ i, w i) = 1 ∧\n      μ = ∑ i, (w i) • Measure.dirac (y i)"
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "name": "E",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "same visible mathematical formula up to binder renaming/formatting; transitive equivalence not established",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "uniformMeasure",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "same visible mathematical formula up to binder renaming/formatting; transitive equivalence not established",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "IsSupported",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "same visible mathematical formula up to binder renaming/formatting; transitive equivalence not established",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "IsCoupling",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "same visible mathematical formula up to binder renaming/formatting; transitive equivalence not established",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "quadraticPlanCost",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "same visible mathematical formula up to binder renaming/formatting; transitive equivalence not established",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "wasserstein2",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "same visible mathematical formula up to binder renaming/formatting; transitive equivalence not established",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "graphPlan",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "same visible mathematical formula up to binder renaming/formatting; transitive equivalence not established",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "IsQuadraticOptimalMap",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "same visible mathematical formula up to binder renaming/formatting; transitive equivalence not established",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "IsUniqueQuadraticOptimalMap",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "same visible mathematical formula up to binder renaming/formatting; transitive equivalence not established",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "mapL2Dist",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "same visible mathematical formula up to binder renaming/formatting; transitive equivalence not established",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "cube",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "same visible mathematical formula up to binder renaming/formatting; transitive equivalence not established",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "HasExactlyThreeAtoms",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "same visible mathematical formula up to binder renaming/formatting; transitive equivalence not established",
+      "elaboration": "not performed"
+    }
+  ]
+}

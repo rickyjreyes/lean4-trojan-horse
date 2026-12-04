@@ -1,0 +1,78 @@
+{
+  "challenge": "SpinAngle",
+  "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+  "scope": "source declaration comparison only; not kernel replay or complete semantic closure",
+  "records": [
+    {
+      "path": "ComparatorChallenges/SpinAngle.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/ComparatorChallenges/SpinAngle.lean",
+      "imports": [
+        "import Mathlib"
+      ],
+      "matches": [
+        {
+          "name": "row",
+          "line": 511,
+          "code": "def row (W : Finset (R × C)) (w : W) : R := w.val.1"
+        },
+        {
+          "name": "column",
+          "line": 513,
+          "code": "def column (W : Finset (R × C)) (w : W) : C := w.val.2"
+        },
+        {
+          "name": "phi",
+          "line": 515,
+          "code": "def phi (W : Finset (R × C)) : ℝ :=\n  missingCellProductFactor (Fintype.card C) (missingInRow W)"
+        }
+      ]
+    },
+    {
+      "path": "OAI/RepresentationTheory/SpinAngle/TypeAngle.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/OAI/RepresentationTheory/SpinAngle/TypeAngle.lean",
+      "imports": [
+        "import OAI.RepresentationTheory.SpinAngle.Compression"
+      ],
+      "matches": [
+        {
+          "name": "row",
+          "line": 35,
+          "code": "def row (W : Finset (R × C)) (w : W) : R := w.val.1"
+        },
+        {
+          "name": "column",
+          "line": 36,
+          "code": "def column (W : Finset (R × C)) (w : W) : C := w.val.2"
+        },
+        {
+          "name": "phi",
+          "line": 38,
+          "code": "def phi (W : Finset (R × C)) : ℝ :=\n  missingCellProductFactor (Fintype.card C) (missingInRow W)"
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "name": "row",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "same visible mathematical formula up to binder renaming/formatting; transitive equivalence not established",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "column",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "same visible mathematical formula up to binder renaming/formatting; transitive equivalence not established",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "phi",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "same visible mathematical formula up to binder renaming/formatting; transitive equivalence not established",
+      "elaboration": "not performed"
+    }
+  ]
+}

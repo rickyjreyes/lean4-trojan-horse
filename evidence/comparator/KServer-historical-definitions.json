@@ -1,0 +1,190 @@
+{
+  "challenge": "KServer",
+  "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+  "scope": "source declaration comparison only; not kernel replay or complete semantic closure",
+  "records": [
+    {
+      "path": "ComparatorChallenges/KServer.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/ComparatorChallenges/KServer.lean",
+      "imports": [
+        "import Mathlib"
+      ],
+      "matches": [
+        {
+          "name": "Configuration",
+          "line": 13,
+          "code": "abbrev Configuration (k : ℕ) (X : Type u) := Fin k → X"
+        },
+        {
+          "name": "LabelDistribution",
+          "line": 15,
+          "code": "def LabelDistribution (k : ℕ) :=\n  {probability : Fin k → ℝ //\n    (∀ label, 0 ≤ probability label) ∧ ∑ label, probability label = 1}"
+        },
+        {
+          "name": "Policy",
+          "line": 19,
+          "code": "abbrev Policy (k : ℕ) (X : Type u) :=\n  List (X × Fin k) → X → LabelDistribution k"
+        },
+        {
+          "name": "serve",
+          "line": 22,
+          "code": "def serve {k : ℕ} {X : Type u} (s : Configuration k X)\n    (label : Fin k) (request : X) : Configuration k X :=\n  Function.update s label request"
+        },
+        {
+          "name": "serviceCost",
+          "line": 26,
+          "code": "def serviceCost {k : ℕ} {X : Type u} [MetricSpace X]\n    (s : Configuration k X) : (requests : List X) → (Fin requests.length → Fin k) → ℝ\n  | [], _ => 0\n  | request :: requests, labels =>\n      dist (s (labels 0)) request +\n        serviceCost (serve s (labels 0) request) requests (fun index => labels index.succ)"
+        },
+        {
+          "name": "pathProbability",
+          "line": 33,
+          "code": "def pathProbability {k : ℕ} {X : Type u} (A : Policy k X)\n    (history : List (X × Fin k)) :\n    (requests : List X) → (Fin requests.length → Fin k) → ℝ\n  | [], _ => 1\n  | request :: requests, labels =>\n      (A history request).val (labels 0) *\n        pathProbability A (history ++ [(request, labels 0)]) requests\n          (fun index => labels index.succ)"
+        },
+        {
+          "name": "expectedCost",
+          "line": 42,
+          "code": "def expectedCost {k : ℕ} {X : Type u} [MetricSpace X]\n    (A : Policy k X) (s : Configuration k X) (requests : List X) : ℝ :=\n  ∑ labels : Fin requests.length → Fin k,\n    pathProbability A [] requests labels * serviceCost s requests labels"
+        },
+        {
+          "name": "optimalCost",
+          "line": 47,
+          "code": "def optimalCost {k : ℕ} {X : Type u} [MetricSpace X]\n    (s : Configuration k X) (requests : List X) : ℝ :=\n  sInf (Set.range (serviceCost s requests))"
+        },
+        {
+          "name": "MainStatement",
+          "line": 51,
+          "code": "def MainStatement : Prop :=\n  ∃ C : ℝ, 0 < C ∧ ∀ (k : ℕ), 2 ≤ k →\n    ∀ (X : Type u) (_ : MetricSpace X),\n      (∃ embedding : Fin (k + 1) → X, Function.Injective embedding) →\n      ∀ s : Configuration k X,\n        ∃ A : Policy k X, ∃ B : ℝ,\n          0 ≤ B ∧ (Function.Injective s → B = 0) ∧\n          ∀ requests : List X,\n            expectedCost A s requests ≤\n              C * (Real.log (k + 1)) ^ 2 * optimalCost s requests + B"
+        }
+      ]
+    },
+    {
+      "path": "OAI/Combinatorics/KServer/Basic.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/OAI/Combinatorics/KServer/Basic.lean",
+      "imports": [
+        "import Mathlib"
+      ],
+      "matches": [
+        {
+          "name": "Configuration",
+          "line": 13,
+          "code": "abbrev Configuration (k : ℕ) (X : Type u) := Fin k → X"
+        },
+        {
+          "name": "LabelDistribution",
+          "line": 16,
+          "code": "def LabelDistribution (k : ℕ) :=\n  {p : Fin k → ℝ // (∀ i, 0  ≤  p i) ∧ ∑ i, p i = 1}"
+        },
+        {
+          "name": "Policy",
+          "line": 22,
+          "code": "abbrev Policy (k : ℕ) (X : Type u) :=\n  List (X × Fin k) → X → LabelDistribution k"
+        },
+        {
+          "name": "serve",
+          "line": 26,
+          "code": "def serve {k : ℕ} {X : Type u} (s : Configuration k X) (i : Fin k) (r : X) :\n    Configuration k X := Function.update s i r"
+        },
+        {
+          "name": "serviceCost",
+          "line": 30,
+          "code": "def serviceCost {k : ℕ} {X : Type u} [MetricSpace X] (s : Configuration k X) :\n    (σ : List X) → (Fin σ.length → Fin k) → ℝ\n  | [], _ => 0\n  | r :: rs, j =>\n      dist (s (j 0)) r + serviceCost (serve s (j 0) r) rs (fun i => j i.succ)"
+        },
+        {
+          "name": "pathProbability",
+          "line": 37,
+          "code": "def pathProbability {k : ℕ} {X : Type u} (A : Policy k X)\n    (h : List (X × Fin k)) : (σ : List X) → (Fin σ.length → Fin k) → ℝ\n  | [], _ => 1\n  | r :: rs, j =>\n      (A h r).val (j 0) * pathProbability A (h ++ [(r, j 0)]) rs (fun i => j i.succ)"
+        },
+        {
+          "name": "expectedCost",
+          "line": 44,
+          "code": "def expectedCost {k : ℕ} {X : Type u} [MetricSpace X]\n    (A : Policy k X) (s : Configuration k X) (σ : List X) : ℝ :=\n  ∑ j : Fin σ.length → Fin k, pathProbability A [] σ j * serviceCost s σ j"
+        },
+        {
+          "name": "optimalCost",
+          "line": 51,
+          "code": "def optimalCost {k : ℕ} {X : Type u} [MetricSpace X]\n    (s : Configuration k X) (σ : List X) : ℝ :=\n  sInf (Set.range (serviceCost s σ))"
+        }
+      ]
+    },
+    {
+      "path": "OAI/Combinatorics/KServer/Main.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/OAI/Combinatorics/KServer/Main.lean",
+      "imports": [
+        "import Mathlib",
+        "import OAI.Combinatorics.KServer.FiniteLaw"
+      ],
+      "matches": [
+        {
+          "name": "MainStatement",
+          "line": 123,
+          "code": "def MainStatement : Prop :=\n  ∃ C : ℝ, 0 < C ∧ ∀ (k : ℕ), 2 ≤ k →\n    ∀ (X : Type u) (_ : MetricSpace X),\n      (∃ e : Fin (k + 1) → X, Function.Injective e) →\n      ∀ s : Configuration k X,\n        ∃ A : Policy k X, ∃ B : ℝ,\n          0 ≤ B ∧ (Function.Injective s → B = 0) ∧\n          ∀ σ : List X,\n            expectedCost A s σ ≤ C * (Real.log (k + 1)) ^ 2 * optimalCost s σ + B"
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "name": "Configuration",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "same visible mathematical formula up to binder renaming/formatting; transitive equivalence not established",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "LabelDistribution",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "same visible mathematical formula up to binder renaming/formatting; transitive equivalence not established",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "Policy",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "same visible mathematical formula up to binder renaming/formatting; transitive equivalence not established",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "serve",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "same visible mathematical formula up to binder renaming/formatting; transitive equivalence not established",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "serviceCost",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "same visible mathematical formula up to binder renaming/formatting; transitive equivalence not established",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "pathProbability",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "same visible mathematical formula up to binder renaming/formatting; transitive equivalence not established",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "expectedCost",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "same visible mathematical formula up to binder renaming/formatting; transitive equivalence not established",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "optimalCost",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "same visible mathematical formula up to binder renaming/formatting; transitive equivalence not established",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "MainStatement",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "same visible mathematical formula up to binder renaming/formatting; transitive equivalence not established",
+      "elaboration": "not performed"
+    }
+  ]
+}
