@@ -1,0 +1,68 @@
+[
+  {
+    "repository": "openai/math",
+    "commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+    "tree": "ce9e13b482e0ca6a1ca030a4f15294aae7978107",
+    "role": "audit corpus; accepted roots not yet enumerated"
+  },
+  {
+    "repository": "facebookresearch/atlas-lean",
+    "commit": "96bd1ec4e01761071ac4467f529ecff31dc1b84e",
+    "tree": "95809fe4a922e7367a6418269ec4b7449a272111",
+    "role": "audit corpus; accepted roots not yet enumerated"
+  },
+  {
+    "repository": "grwtsk/math",
+    "commit": "88bcaeb6550c831968b7f3822825157d7e29ddea",
+    "tree": "c58a5dee4db9fc380df35b9d3090235c8d47ea82",
+    "role": "audit corpus; accepted roots not yet enumerated"
+  },
+  {
+    "repository": "liyiliuxingyu/riemann-lean-archive",
+    "commit": "52de32c549482cc6a9a97e229a7636da592a1a2f",
+    "tree": "f424645b82aef81806a09efc3615b8b74408d35b",
+    "role": "audit corpus; accepted roots not yet enumerated"
+  },
+  {
+    "repository": "anthropics/FlashProve",
+    "commit": "9e2bdd8ff5bf9c62f18263d7dac189b0400b260c",
+    "tree": "ee8d1f15729768e2bd6c0f455bb0ed0c82707eaa",
+    "role": "audit corpus; accepted roots not yet enumerated"
+  },
+  {
+    "repository": "VladimirReshetnikov/ProveIt",
+    "commit": "48601962808c90f06eb5ebe7d03896a9cfea68e1",
+    "tree": "0a6a735fe529615318e6156487b6a3bb76de20d7",
+    "role": "audit corpus; accepted roots not yet enumerated"
+  },
+  {
+    "repository": "hironaka-iori/Snake-in-the-box-in-9",
+    "commit": "ea2a60f4d531e7f2a01b89739b7649dd1588937a",
+    "tree": "aba0b1a7ba6080a607588ad8ce2fdbde6b17a998",
+    "role": "audit corpus; accepted roots not yet enumerated"
+  },
+  {
+    "repository": "yang-mills-group/OpenAI-YM-20261028",
+    "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+    "tree": "7f4a40cdb1b5fc1586d9a2619be308dd28f45fe9",
+    "role": "audit corpus; accepted roots not yet enumerated"
+  },
+  {
+    "repository": "leanprover-community/mathlib4",
+    "commit": "abef8115f3e5c5317dd18bad77accbbdff31eb49",
+    "tree": "c27b8c0a00ade5ea43344b8bdc3e6f358a1dca0d",
+    "role": "control"
+  },
+  {
+    "repository": "leanprover/lean4",
+    "commit": "e8ac1ea20a66b2329dedf4ecade99cba2020b0c8",
+    "tree": "19b84059210b4446d1f798354c47c884a9f5d940",
+    "role": "control"
+  },
+  {
+    "repository": "anthropics/formal-math",
+    "commit": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+    "tree": "2855a2c756dd3a374c3056cd2355fe550c1045d7",
+    "role": "audit corpus; accepted roots not yet enumerated"
+  }
+]
