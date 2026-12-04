@@ -13,12 +13,16 @@ EDGE_KEYS = ("type_dependencies", "value_dependencies", "metadata_dependencies")
 def analyze(lines, approved=STANDARD):
     reports = []
     contracts = []
+    counterexamples = []
     active = None
     for raw in lines:
         if not raw.startswith(PREFIX):
             continue
         row = json.loads(raw[len(PREFIX):])
         event = row["event"]
+        if event == "counterexample":
+            counterexamples.append(row)
+            continue
         if event == "contract":
             contracts.append(row)
             continue
@@ -48,7 +52,7 @@ def analyze(lines, approved=STANDARD):
             raise ValueError("unknown event")
     if active is not None or not reports:
         raise ValueError("missing completed audit")
-    return {"reports": reports, "contracts": contracts,
+    return {"reports": reports, "contracts": contracts, "counterexamples": counterexamples,
             "independent_kernel_replay": "not_performed",
             "mathematical_correspondence": "not_established"}
 
