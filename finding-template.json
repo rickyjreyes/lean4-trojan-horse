@@ -1,0 +1,16 @@
+{
+  "claim_id": null,
+  "commit": null,
+  "path": null,
+  "line": null,
+  "code": null,
+  "category": null,
+  "terminal_theorem": null,
+  "dependency_path": null,
+  "independent_specification": null,
+  "bridge_or_counterexample": null,
+  "classification": "unresolved",
+  "evidence_urls": [],
+  "reproduction_commands": [],
+  "reviewer": null
+}
