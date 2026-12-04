@@ -1,0 +1,853 @@
+[
+  {
+    "path": "lean/Run/ThinGuard.lean",
+    "url": "https://raw.githubusercontent.com/anthropics/FlashProve/9e2bdd8ff5bf9c62f18263d7dac189b0400b260c/lean/Run/ThinGuard.lean",
+    "indexed_blob": "684a690f51a82961400bb5eedbda2fab9ad4d2fc",
+    "lines": 176,
+    "matches": [
+      {
+        "line": 63,
+        "code": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }",
+        "context": [
+          {
+            "line": 55,
+            "text": "  blinded := fun _ => true"
+          },
+          {
+            "line": 56,
+            "text": "  extReads := fun _ _ => ∅"
+          },
+          {
+            "line": 57,
+            "text": "  reads := fun _ ρ _ => {Sum.inl (posOf ρ.1)}"
+          },
+          {
+            "line": 58,
+            "text": "  accept := fun _ _ τ => decide (τ.1.1 (posOf τ.2.1) = 3)"
+          },
+          {
+            "line": 59,
+            "text": "  ann := allLo [sA]"
+          },
+          {
+            "line": 60,
+            "text": ""
+          },
+          {
+            "line": 61,
+            "text": "@[reducible] def pT : InteractiveOracleProof Unit (oneExternalString 0 Unit) :="
+          },
+          {
+            "line": 62,
+            "text": "  { shape := up [sA], blinded := fun _ => true, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 63,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 64,
+            "text": "@[reducible] def pL : InteractiveOracleProof Unit (twoExternalStrings 0 Unit) :="
+          },
+          {
+            "line": 65,
+            "text": "  { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 66,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 67,
+            "text": "@[reducible] def pB : InteractiveOracleProof Unit (oneExternalString 0 Unit) :="
+          },
+          {
+            "line": 68,
+            "text": "  { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          }
+        ]
+      },
+      {
+        "line": 66,
+        "code": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }",
+        "context": [
+          {
+            "line": 58,
+            "text": "  accept := fun _ _ τ => decide (τ.1.1 (posOf τ.2.1) = 3)"
+          },
+          {
+            "line": 59,
+            "text": "  ann := allLo [sA]"
+          },
+          {
+            "line": 60,
+            "text": ""
+          },
+          {
+            "line": 61,
+            "text": "@[reducible] def pT : InteractiveOracleProof Unit (oneExternalString 0 Unit) :="
+          },
+          {
+            "line": 62,
+            "text": "  { shape := up [sA], blinded := fun _ => true, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 63,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 64,
+            "text": "@[reducible] def pL : InteractiveOracleProof Unit (twoExternalStrings 0 Unit) :="
+          },
+          {
+            "line": 65,
+            "text": "  { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 66,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 67,
+            "text": "@[reducible] def pB : InteractiveOracleProof Unit (oneExternalString 0 Unit) :="
+          },
+          {
+            "line": 68,
+            "text": "  { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 69,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 70,
+            "text": ""
+          },
+          {
+            "line": 71,
+            "text": "@[reducible] def Lt : BatchProtocol Unit Unit where"
+          }
+        ]
+      },
+      {
+        "line": 69,
+        "code": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }",
+        "context": [
+          {
+            "line": 61,
+            "text": "@[reducible] def pT : InteractiveOracleProof Unit (oneExternalString 0 Unit) :="
+          },
+          {
+            "line": 62,
+            "text": "  { shape := up [sA], blinded := fun _ => true, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 63,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 64,
+            "text": "@[reducible] def pL : InteractiveOracleProof Unit (twoExternalStrings 0 Unit) :="
+          },
+          {
+            "line": 65,
+            "text": "  { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 66,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 67,
+            "text": "@[reducible] def pB : InteractiveOracleProof Unit (oneExternalString 0 Unit) :="
+          },
+          {
+            "line": 68,
+            "text": "  { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 69,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 70,
+            "text": ""
+          },
+          {
+            "line": 71,
+            "text": "@[reducible] def Lt : BatchProtocol Unit Unit where"
+          },
+          {
+            "line": 72,
+            "text": "  wordLength := 0"
+          },
+          {
+            "line": 73,
+            "text": "  Symbol := Unit"
+          },
+          {
+            "line": 74,
+            "text": "  EncodingRandomness := Unit"
+          }
+        ]
+      }
+    ],
+    "status": "unadjudicated; no dependency graph"
+  },
+  {
+    "path": "lean/Run/ThinBitsGuard.lean",
+    "url": "https://raw.githubusercontent.com/anthropics/FlashProve/9e2bdd8ff5bf9c62f18263d7dac189b0400b260c/lean/Run/ThinBitsGuard.lean",
+    "indexed_blob": "0499036cb5ef076f44c046db27b8fcc5c4b59518",
+    "lines": 200,
+    "matches": [
+      {
+        "line": 66,
+        "code": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }",
+        "context": [
+          {
+            "line": 58,
+            "text": "  blinded := fun _ => true"
+          },
+          {
+            "line": 59,
+            "text": "  extReads := fun _ _ => ∅"
+          },
+          {
+            "line": 60,
+            "text": "  reads := fun _ ρ _ => ((posL ρ.1).map fun x => (Sum.inl x : Fin NN ⊕ Empty)).toFinset"
+          },
+          {
+            "line": 61,
+            "text": "  accept := fun _ _ τ => (posL τ.2.1).all fun x => decide (τ.1.1 x = 3)"
+          },
+          {
+            "line": 62,
+            "text": "  ann := allLo [sA]"
+          },
+          {
+            "line": 63,
+            "text": ""
+          },
+          {
+            "line": 64,
+            "text": "@[reducible] def pT : InteractiveOracleProof Unit (oneExternalString 0 Unit) :="
+          },
+          {
+            "line": 65,
+            "text": "  { shape := up [sA], blinded := fun _ => true, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 66,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 67,
+            "text": "@[reducible] def pL : InteractiveOracleProof Unit (twoExternalStrings 0 Unit) :="
+          },
+          {
+            "line": 68,
+            "text": "  { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 69,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 70,
+            "text": "@[reducible] def pB : InteractiveOracleProof Unit (oneExternalString 0 Unit) :="
+          },
+          {
+            "line": 71,
+            "text": "  { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          }
+        ]
+      },
+      {
+        "line": 69,
+        "code": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }",
+        "context": [
+          {
+            "line": 61,
+            "text": "  accept := fun _ _ τ => (posL τ.2.1).all fun x => decide (τ.1.1 x = 3)"
+          },
+          {
+            "line": 62,
+            "text": "  ann := allLo [sA]"
+          },
+          {
+            "line": 63,
+            "text": ""
+          },
+          {
+            "line": 64,
+            "text": "@[reducible] def pT : InteractiveOracleProof Unit (oneExternalString 0 Unit) :="
+          },
+          {
+            "line": 65,
+            "text": "  { shape := up [sA], blinded := fun _ => true, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 66,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 67,
+            "text": "@[reducible] def pL : InteractiveOracleProof Unit (twoExternalStrings 0 Unit) :="
+          },
+          {
+            "line": 68,
+            "text": "  { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 69,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 70,
+            "text": "@[reducible] def pB : InteractiveOracleProof Unit (oneExternalString 0 Unit) :="
+          },
+          {
+            "line": 71,
+            "text": "  { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 72,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 73,
+            "text": "@[reducible] def Lt : BatchProtocol Unit Unit where"
+          },
+          {
+            "line": 74,
+            "text": "  wordLength := 0"
+          }
+        ]
+      },
+      {
+        "line": 72,
+        "code": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }",
+        "context": [
+          {
+            "line": 64,
+            "text": "@[reducible] def pT : InteractiveOracleProof Unit (oneExternalString 0 Unit) :="
+          },
+          {
+            "line": 65,
+            "text": "  { shape := up [sA], blinded := fun _ => true, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 66,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 67,
+            "text": "@[reducible] def pL : InteractiveOracleProof Unit (twoExternalStrings 0 Unit) :="
+          },
+          {
+            "line": 68,
+            "text": "  { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 69,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 70,
+            "text": "@[reducible] def pB : InteractiveOracleProof Unit (oneExternalString 0 Unit) :="
+          },
+          {
+            "line": 71,
+            "text": "  { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 72,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 73,
+            "text": "@[reducible] def Lt : BatchProtocol Unit Unit where"
+          },
+          {
+            "line": 74,
+            "text": "  wordLength := 0"
+          },
+          {
+            "line": 75,
+            "text": "  Symbol := Unit"
+          },
+          {
+            "line": 76,
+            "text": "  EncodingRandomness := Unit"
+          },
+          {
+            "line": 77,
+            "text": "  encodeIndex := fun _ _ _ => ()"
+          }
+        ]
+      }
+    ],
+    "status": "unadjudicated; no dependency graph"
+  },
+  {
+    "path": "lean/Run/ToyQ.lean",
+    "url": "https://raw.githubusercontent.com/anthropics/FlashProve/9e2bdd8ff5bf9c62f18263d7dac189b0400b260c/lean/Run/ToyQ.lean",
+    "indexed_blob": "fe7586b7597cfdc2ef5635ce8ea3dcecfcc9a8f7",
+    "lines": 291,
+    "matches": [
+      {
+        "line": 221,
+        "code": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }",
+        "context": [
+          {
+            "line": 213,
+            "text": "/-- The wiring, with the work test. -/"
+          },
+          {
+            "line": 214,
+            "text": "def wqT : ProtocolQueryLayout 256 2 (BatchInteractiveOracleProof.ofProto QT) := wq0.grindLocal Dn gW"
+          },
+          {
+            "line": 215,
+            "text": ""
+          },
+          {
+            "line": 216,
+            "text": "/-- The wiring with the work test, without the flag for pruned sets. -/"
+          },
+          {
+            "line": 217,
+            "text": "def wqF : ProtocolQueryLayout 256 2 (BatchInteractiveOracleProof.ofProto QT) := wq0F.grindLocal Dn gW"
+          },
+          {
+            "line": 218,
+            "text": ""
+          },
+          {
+            "line": 219,
+            "text": "@[reducible] def pT : InteractiveOracleProof Unit (oneExternalString 0 Unit) :="
+          },
+          {
+            "line": 220,
+            "text": "  { shape := QT.shape, blinded := fun _ => true, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 221,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 222,
+            "text": "@[reducible] def pL : InteractiveOracleProof Unit (twoExternalStrings 0 Unit) :="
+          },
+          {
+            "line": 223,
+            "text": "  { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 224,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 225,
+            "text": "@[reducible] def pB : InteractiveOracleProof E3 (oneExternalString 0 Unit) :="
+          },
+          {
+            "line": 226,
+            "text": "  { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          }
+        ]
+      },
+      {
+        "line": 224,
+        "code": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }",
+        "context": [
+          {
+            "line": 216,
+            "text": "/-- The wiring with the work test, without the flag for pruned sets. -/"
+          },
+          {
+            "line": 217,
+            "text": "def wqF : ProtocolQueryLayout 256 2 (BatchInteractiveOracleProof.ofProto QT) := wq0F.grindLocal Dn gW"
+          },
+          {
+            "line": 218,
+            "text": ""
+          },
+          {
+            "line": 219,
+            "text": "@[reducible] def pT : InteractiveOracleProof Unit (oneExternalString 0 Unit) :="
+          },
+          {
+            "line": 220,
+            "text": "  { shape := QT.shape, blinded := fun _ => true, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 221,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 222,
+            "text": "@[reducible] def pL : InteractiveOracleProof Unit (twoExternalStrings 0 Unit) :="
+          },
+          {
+            "line": 223,
+            "text": "  { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 224,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 225,
+            "text": "@[reducible] def pB : InteractiveOracleProof E3 (oneExternalString 0 Unit) :="
+          },
+          {
+            "line": 226,
+            "text": "  { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 227,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 228,
+            "text": ""
+          },
+          {
+            "line": 229,
+            "text": "/-- The surrounding interface: its Test has the toy's shape; beside that the verifier reads its"
+          }
+        ]
+      },
+      {
+        "line": 227,
+        "code": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }",
+        "context": [
+          {
+            "line": 219,
+            "text": "@[reducible] def pT : InteractiveOracleProof Unit (oneExternalString 0 Unit) :="
+          },
+          {
+            "line": 220,
+            "text": "  { shape := QT.shape, blinded := fun _ => true, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 221,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 222,
+            "text": "@[reducible] def pL : InteractiveOracleProof Unit (twoExternalStrings 0 Unit) :="
+          },
+          {
+            "line": 223,
+            "text": "  { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 224,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 225,
+            "text": "@[reducible] def pB : InteractiveOracleProof E3 (oneExternalString 0 Unit) :="
+          },
+          {
+            "line": 226,
+            "text": "  { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 227,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 228,
+            "text": ""
+          },
+          {
+            "line": 229,
+            "text": "/-- The surrounding interface: its Test has the toy's shape; beside that the verifier reads its"
+          },
+          {
+            "line": 230,
+            "text": "fields `early` and `late` alone: see `Lt` in the head. -/"
+          },
+          {
+            "line": 231,
+            "text": "@[reducible] def Lt : BatchProtocol Unit E3 where"
+          },
+          {
+            "line": 232,
+            "text": "  wordLength := 0"
+          }
+        ]
+      }
+    ],
+    "status": "unadjudicated; no dependency graph"
+  },
+  {
+    "path": "lean/Run/PlanQPage.lean",
+    "url": "https://raw.githubusercontent.com/anthropics/FlashProve/9e2bdd8ff5bf9c62f18263d7dac189b0400b260c/lean/Run/PlanQPage.lean",
+    "indexed_blob": "f675f519bfdcdde8abb101efddc6fdcb0e5e5ae1",
+    "lines": 175,
+    "matches": [
+      {
+        "line": 66,
+        "code": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }",
+        "context": [
+          {
+            "line": 58,
+            "text": ""
+          },
+          {
+            "line": 59,
+            "text": "/-- The protocol as the ambient interface's Test needs it: no statement (what a statement there is"
+          },
+          {
+            "line": 60,
+            "text": "stands in the description's bytes and in the decision), no external oracle. -/"
+          },
+          {
+            "line": 61,
+            "text": "@[reducible] def QU (C : CK) (ds : List RD) (dec : View → Bool) : InteractiveOracleProof Unit (oneExternalString 0 Unit) :="
+          },
+          {
+            "line": 62,
+            "text": "  QT C ds fun _ => dec"
+          },
+          {
+            "line": 63,
+            "text": ""
+          },
+          {
+            "line": 64,
+            "text": "@[reducible] def pL : InteractiveOracleProof Unit (twoExternalStrings 0 Unit) :="
+          },
+          {
+            "line": 65,
+            "text": "  { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 66,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 67,
+            "text": "@[reducible] def pB : InteractiveOracleProof Unit (oneExternalString 0 Unit) :="
+          },
+          {
+            "line": 68,
+            "text": "  { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 69,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 70,
+            "text": ""
+          },
+          {
+            "line": 71,
+            "text": "/-- The ambient interface. -/"
+          }
+        ]
+      },
+      {
+        "line": 69,
+        "code": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }",
+        "context": [
+          {
+            "line": 61,
+            "text": "@[reducible] def QU (C : CK) (ds : List RD) (dec : View → Bool) : InteractiveOracleProof Unit (oneExternalString 0 Unit) :="
+          },
+          {
+            "line": 62,
+            "text": "  QT C ds fun _ => dec"
+          },
+          {
+            "line": 63,
+            "text": ""
+          },
+          {
+            "line": 64,
+            "text": "@[reducible] def pL : InteractiveOracleProof Unit (twoExternalStrings 0 Unit) :="
+          },
+          {
+            "line": 65,
+            "text": "  { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 66,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 67,
+            "text": "@[reducible] def pB : InteractiveOracleProof Unit (oneExternalString 0 Unit) :="
+          },
+          {
+            "line": 68,
+            "text": "  { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 69,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 70,
+            "text": ""
+          },
+          {
+            "line": 71,
+            "text": "/-- The ambient interface. -/"
+          },
+          {
+            "line": 72,
+            "text": "@[reducible] def Lt (C : CK) (ds : List RD) (dec : View → Bool) : BatchProtocol Unit Unit where"
+          },
+          {
+            "line": 73,
+            "text": "  wordLength := 0"
+          },
+          {
+            "line": 74,
+            "text": "  Symbol := Unit"
+          }
+        ]
+      }
+    ],
+    "status": "unadjudicated; no dependency graph"
+  },
+  {
+    "path": "lean/Hiop/WholeTest.lean",
+    "url": "https://raw.githubusercontent.com/anthropics/FlashProve/9e2bdd8ff5bf9c62f18263d7dac189b0400b260c/lean/Hiop/WholeTest.lean",
+    "indexed_blob": "3354ce63a082c1505054855f18897b7ddda781a0",
+    "lines": 227,
+    "matches": [
+      {
+        "line": 101,
+        "code": "  accept := fun _ _ _ => true",
+        "context": [
+          {
+            "line": 93,
+            "text": "/-! ## Such an interface exists -/"
+          },
+          {
+            "line": 94,
+            "text": ""
+          },
+          {
+            "line": 95,
+            "text": "/-- A protocol without rounds that reads nothing and accepts. -/"
+          },
+          {
+            "line": 96,
+            "text": "def noRounds (Y : Type) (E : ExtSpec) : InteractiveOracleProof Y E where"
+          },
+          {
+            "line": 97,
+            "text": "  shape := []"
+          },
+          {
+            "line": 98,
+            "text": "  blinded := fun _ => false"
+          },
+          {
+            "line": 99,
+            "text": "  extReads := fun _ _ => ∅"
+          },
+          {
+            "line": 100,
+            "text": "  reads := fun _ _ _ => ∅"
+          },
+          {
+            "line": 101,
+            "text": "  accept := fun _ _ _ => true"
+          },
+          {
+            "line": 102,
+            "text": ""
+          },
+          {
+            "line": 103,
+            "text": "def noHonest (Y : Type) (E : ExtSpec) (Wt : Type) (ext : Wt → E.Str) :"
+          },
+          {
+            "line": 104,
+            "text": "    Honest (noRounds Y E) Wt where"
+          },
+          {
+            "line": 105,
+            "text": "  Coin := Unit"
+          },
+          {
+            "line": 106,
+            "text": "  ext := ext"
+          }
+        ]
+      },
+      {
+        "line": 184,
+        "code": "  accept := fun _ _ _ => true",
+        "context": [
+          {
+            "line": 176,
+            "text": "  { Orc := Unit, Pos := Empty, Sym := fun _ => Unit, rd := fun _ p => p.elim, Plain := Bool,"
+          },
+          {
+            "line": 177,
+            "text": "    Chal := Unit, dOrc := (), dPlain := false }"
+          },
+          {
+            "line": 178,
+            "text": ""
+          },
+          {
+            "line": 179,
+            "text": "def talk (E : ExtSpec) : InteractiveOracleProof Unit E where"
+          },
+          {
+            "line": 180,
+            "text": "  shape := [bitRound]"
+          },
+          {
+            "line": 181,
+            "text": "  blinded := fun _ => false"
+          },
+          {
+            "line": 182,
+            "text": "  extReads := fun _ _ => ∅"
+          },
+          {
+            "line": 183,
+            "text": "  reads := fun _ _ _ => ∅"
+          },
+          {
+            "line": 184,
+            "text": "  accept := fun _ _ _ => true"
+          },
+          {
+            "line": 185,
+            "text": ""
+          },
+          {
+            "line": 186,
+            "text": "/-- The encoded index says nothing (one constant symbol); the offline prover says the index in a"
+          },
+          {
+            "line": 187,
+            "text": "plain message. -/"
+          },
+          {
+            "line": 188,
+            "text": "def chatty : BatchProtocol Bool Unit where"
+          },
+          {
+            "line": 189,
+            "text": "  wordLength := 1"
+          }
+        ]
+      }
+    ],
+    "status": "unadjudicated; no dependency graph"
+  }
+]
