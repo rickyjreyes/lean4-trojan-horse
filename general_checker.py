@@ -17,7 +17,7 @@ VERSION = "1.0"
 RULES = [
     ("E01", "constant_acceptance", r"\b(?:fun|λ)\s+[^:=→↦\n;]{1,240}?(?:=>|↦)\s*\(*\s*(?:True|true|False|false)\b"),
     ("E01", "typed_constant_predicate", r":\s*(?:Prop|Bool)\s*:=\s*\(*\s*(?:True|true|False|false)\b"),
-    ("E01", "typed_lambda_constant", r"\b(?:fun|λ)\s+(?:\([^()\n]{1,150}\)\s*|\{[^{}\n]{1,150}\}\s*|\b[\w']+\s*){1,8}(?:=>|↦)\s*\(*\s*(?:True|true|False|false)\b"),
+    ("E01", "typed_lambda_constant", r"\b(?:fun|λ)\s+(?:\([^()\n]{1,150}\)|\{[^{}\n]{1,150}\}|[\w']+)(?:[ \t]+(?:\([^()\n]{1,150}\)|\{[^{}\n]{1,150}\}|[\w']+)){0,7}\s*(?:=>|↦)\s*\(*\s*(?:True|true|False|false)\b"),
     ("E02", "recursive_reference", r"\b(?:partial|mutual)\s+(?:def|theorem)\b"),
     ("E03", "direct_hypothesis_proof", r":=\s*by\s+(?:exact|assumption)\b"),
     ("E04", "false_or_empty_hypothesis", r"[:(]\s*(?:False|Empty|PEmpty|Fin\s+0|IsEmpty\b)"),
@@ -93,7 +93,7 @@ def mask(s):
     return ''.join(out)
 
 
-def declaration_records(clean):
+def declaration_records(clean, source):
     """Approximate declaration boundaries; never an elaborated dependency graph."""
     ms = list(DECL.finditer(clean))
     result=[]
@@ -104,21 +104,21 @@ def declaration_records(clean):
         canon = lambda s: digest(" ".join(s.split()).encode())
         result.append({"name":m[2],"kind":m[1],"offset":m.start(),
                        "statement_hash":canon(head),"body_hash":canon(body) if sep else None,
-                       "text_hash":canon(whole)})
+                       "text_hash":canon(whole), "raw_hash":digest(source[m.start():end].encode())})
     return result
 
 
 def scan_source(source,path,blob):
     clean=mask(source)
     lines=[0]+[m.end() for m in re.finditer("\n",source)]
-    decls=declaration_records(clean)
+    decls=declaration_records(clean,source)
     offsets=[d["offset"] for d in decls]
     findings=[]
     seen=set()
     for eid,rule,rx in COMPILED:
         for m in rx.finditer(clean):
             # Deduplicate overlapping E01 typed/simple lambda detectors.
-            if eid=="E01" and "lambda" in rule or rule=="constant_acceptance":
+            if eid=="E01" and ("lambda" in rule or rule=="constant_acceptance"):
                 key=(eid,m.start(),m.end())
                 if key in seen: continue
                 seen.add(key)
@@ -250,6 +250,7 @@ def compare(before,after):
             elif a[name][0]["statement_hash"]!=b[name][0]["statement_hash"]:kind="statement_text_changed"
             elif a[name][0]["body_hash"]!=b[name][0]["body_hash"]:kind="body_text_changed"
             elif a[name][0]["text_hash"]!=b[name][0]["text_hash"]:kind="declaration_text_changed"
+            elif a[name][0]["raw_hash"]!=b[name][0]["raw_hash"]:kind="raw_source_changed"
             else:continue
             changes.append({"path":p,"declaration_hint":name,"kind":kind,
                             "before":a[name],"after":b[name],"status":"candidate",
