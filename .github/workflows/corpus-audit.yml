@@ -1,0 +1,57 @@
+name: Pinned external corpus audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'corpus/pinned.json'
+      - 'corpus_scan.py'
+      - '.github/workflows/corpus-audit.yml'
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.matrix.outputs.value }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: matrix
+        run: |
+          python -c 'import json; print("value="+json.dumps({"include":json.load(open("corpus/pinned.json"))}))' >> "$GITHUB_OUTPUT"
+  scan:
+    needs: plan
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Acquire pinned source without checkout or executing upstream scripts
+        env:
+          REPOSITORY: ${{ matrix.repository }}
+          COMMIT: ${{ matrix.commit }}
+        run: |
+          set -euo pipefail
+          mkdir -p results
+          git init --bare upstream.git
+          git -C upstream.git -c protocol.file.allow=never fetch --depth=1 --no-tags "https://github.com/${REPOSITORY}.git" "$COMMIT"
+          git -C upstream.git cat-file -e "$COMMIT^{commit}"
+      - name: Inventory and screen every tracked Lean source blob
+        env:
+          REPOSITORY: ${{ matrix.repository }}
+          COMMIT: ${{ matrix.commit }}
+        run: python3 corpus_scan.py upstream.git "$COMMIT" results --repository "$REPOSITORY"
+      - name: Upload audit receipts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: source-audit-${{ strategy.job-index }}
+          path: results/
+          if-no-files-found: warn
+          retention-days: 90
