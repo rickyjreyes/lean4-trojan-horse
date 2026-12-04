@@ -1,0 +1,146 @@
+{
+  "challenge": "Naimark",
+  "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+  "scope": "source declaration comparison only; not kernel replay or complete semantic closure",
+  "records": [
+    {
+      "path": "ComparatorChallenges/Naimark.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/ComparatorChallenges/Naimark.lean",
+      "imports": [
+        "import Mathlib"
+      ],
+      "matches": [
+        {
+          "name": "IsSimpleCStar",
+          "line": 11,
+          "code": "def IsSimpleCStar (A : Type u) [CStarAlgebra A] : Prop :=\n  Nontrivial A ∧ ∀ I : TwoSidedIdeal A, IsClosed (I : Set A) → I = ⊥ ∨ I = ⊤"
+        },
+        {
+          "name": "IsState",
+          "line": 14,
+          "code": "def IsState {A : Type u} [CStarAlgebra A] (f : A →L[ℂ] ℂ) : Prop :=\n  ‖f‖ = 1 ∧ ∀ a : A, (f (star a * a)).im = 0 ∧ 0 ≤ (f (star a * a)).re"
+        },
+        {
+          "name": "IsFaithfulTracialState",
+          "line": 17,
+          "code": "def IsFaithfulTracialState {A : Type u} [CStarAlgebra A] (f : A →L[ℂ] ℂ) : Prop :=\n  IsState f ∧ (∀ a b : A, f (a * b) = f (b * a)) ∧\n    ∀ a : A, a ≠ 0 → 0 < (f (star a * a)).re"
+        },
+        {
+          "name": "IsIrreducible",
+          "line": 21,
+          "code": "def IsIrreducible {A : Type u} [CStarAlgebra A]\n    {H : Type v} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]\n    (π : A →⋆ₙₐ[ℂ] (H →L[ℂ] H)) : Prop :=\n  π ≠ 0 ∧ ∀ M : Submodule ℂ H, IsClosed (M : Set H) →\n    (∀ a : A, ∀ x ∈ M, π a x ∈ M) → M = ⊥ ∨ M = ⊤"
+        },
+        {
+          "name": "UnitarilyEquivalent",
+          "line": 27,
+          "code": "def UnitarilyEquivalent {A : Type u} [CStarAlgebra A]\n    {H : Type v} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]\n    {K : Type w} [NormedAddCommGroup K] [InnerProductSpace ℂ K] [CompleteSpace K]\n    (π : A →⋆ₙₐ[ℂ] (H →L[ℂ] H)) (ρ : A →⋆ₙₐ[ℂ] (K →L[ℂ] K)) : Prop :=\n  ∃ U : H ≃ₗᵢ[ℂ] K, ∀ a : A, ∀ x : H, U (π a x) = ρ a (U x)"
+        },
+        {
+          "name": "HasUniqueIrreducibleRepresentation",
+          "line": 33,
+          "code": "def HasUniqueIrreducibleRepresentation (A : Type u) [CStarAlgebra A] : Prop :=\n  ∀ (H : Type v) [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]\n    (K : Type w) [NormedAddCommGroup K] [InnerProductSpace ℂ K] [CompleteSpace K]\n    (π : A →⋆ₙₐ[ℂ] (H →L[ℂ] H)) (ρ : A →⋆ₙₐ[ℂ] (K →L[ℂ] K)),\n    IsIrreducible π → IsIrreducible ρ → UnitarilyEquivalent π ρ"
+        },
+        {
+          "name": "IsIsomorphicToCompacts",
+          "line": 39,
+          "code": "def IsIsomorphicToCompacts (A : Type u) [CStarAlgebra A]\n    (H : Type v) [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] : Prop :=\n  ∃ φ : A →⋆ₙₐ[ℂ] (H →L[ℂ] H), Function.Injective φ ∧\n    ∀ T : H →L[ℂ] H, (∃ a : A, φ a = T) ↔ IsCompactOperator T"
+        }
+      ]
+    },
+    {
+      "path": "OAI/Analysis/Naimark/Basic.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/OAI/Analysis/Naimark/Basic.lean",
+      "imports": [
+        "import Mathlib"
+      ],
+      "matches": [
+        {
+          "name": "IsSimpleCStar",
+          "line": 11,
+          "code": "def IsSimpleCStar (A : Type u) [CStarAlgebra A] : Prop :=\n  Nontrivial A ∧ ∀ I : TwoSidedIdeal A, IsClosed (I : Set A) → I = ⊥ ∨ I = ⊤"
+        },
+        {
+          "name": "IsState",
+          "line": 14,
+          "code": "def IsState {A : Type u} [CStarAlgebra A] (f : A →L[ℂ] ℂ) : Prop :=\n  ‖f‖ = 1 ∧ ∀ a : A, (f (star a * a)).im = 0 ∧ 0 ≤ (f (star a * a)).re"
+        },
+        {
+          "name": "IsFaithfulTracialState",
+          "line": 17,
+          "code": "def IsFaithfulTracialState {A : Type u} [CStarAlgebra A] (f : A →L[ℂ] ℂ) : Prop :=\n  IsState f ∧ (∀ a b : A, f (a * b) = f (b * a)) ∧\n    ∀ a : A, a ≠ 0 → 0 < (f (star a * a)).re"
+        },
+        {
+          "name": "IsIrreducible",
+          "line": 21,
+          "code": "def IsIrreducible {A : Type u} [CStarAlgebra A]\n    {H : Type v} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]\n    (π : A →⋆ₙₐ[ℂ] (H →L[ℂ] H)) : Prop :=\n  π ≠ 0 ∧ ∀ M : Submodule ℂ H, IsClosed (M : Set H) →\n    (∀ a : A, ∀ x ∈ M, π a x ∈ M) → M = ⊥ ∨ M = ⊤"
+        },
+        {
+          "name": "UnitarilyEquivalent",
+          "line": 27,
+          "code": "def UnitarilyEquivalent {A : Type u} [CStarAlgebra A]\n    {H : Type v} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]\n    {K : Type w} [NormedAddCommGroup K] [InnerProductSpace ℂ K] [CompleteSpace K]\n    (π : A →⋆ₙₐ[ℂ] (H →L[ℂ] H)) (ρ : A →⋆ₙₐ[ℂ] (K →L[ℂ] K)) : Prop :=\n  ∃ U : H ≃ₗᵢ[ℂ] K, ∀ a : A, ∀ x : H, U (π a x) = ρ a (U x)"
+        },
+        {
+          "name": "HasUniqueIrreducibleRepresentation",
+          "line": 33,
+          "code": "def HasUniqueIrreducibleRepresentation (A : Type u) [CStarAlgebra A] : Prop :=\n  ∀ (H : Type v) [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]\n    (K : Type w) [NormedAddCommGroup K] [InnerProductSpace ℂ K] [CompleteSpace K]\n    (π : A →⋆ₙₐ[ℂ] (H →L[ℂ] H)) (ρ : A →⋆ₙₐ[ℂ] (K →L[ℂ] K)),\n    IsIrreducible π → IsIrreducible ρ → UnitarilyEquivalent π ρ"
+        },
+        {
+          "name": "IsIsomorphicToCompacts",
+          "line": 39,
+          "code": "def IsIsomorphicToCompacts (A : Type u) [CStarAlgebra A]\n    (H : Type v) [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] : Prop :=\n  ∃ φ : A →⋆ₙₐ[ℂ] (H →L[ℂ] H), Function.Injective φ ∧\n    ∀ T : H →L[ℂ] H, (∃ a : A, φ a = T) ↔ IsCompactOperator T"
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "name": "IsSimpleCStar",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "IsState",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "IsFaithfulTracialState",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "IsIrreducible",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "UnitarilyEquivalent",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "HasUniqueIrreducibleRepresentation",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "IsIsomorphicToCompacts",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    }
+  ]
+}

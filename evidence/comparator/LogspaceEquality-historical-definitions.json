@@ -1,0 +1,367 @@
+{
+  "challenge": "LogspaceEquality",
+  "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+  "scope": "source declaration comparison only; not kernel replay or complete semantic closure",
+  "records": [
+    {
+      "path": "ComparatorChallenges/LogspaceEquality.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/ComparatorChallenges/LogspaceEquality.lean",
+      "imports": [
+        "import Mathlib"
+      ],
+      "matches": [
+        {
+          "name": "Word",
+          "line": 9,
+          "code": "abbrev Word := List Bool"
+        },
+        {
+          "name": "Language",
+          "line": 10,
+          "code": "abbrev Language := Set Word"
+        },
+        {
+          "name": "CoinTape",
+          "line": 11,
+          "code": "abbrev CoinTape := ℕ → Bool"
+        },
+        {
+          "name": "Direction.move",
+          "line": 21,
+          "code": "def Direction.move (d : Direction) (z : ℤ) : ℤ :=\n  match d with\n  | .left => z - 1\n  | .stay => z\n  | .right => z + 1"
+        },
+        {
+          "name": "Direction.moveInput",
+          "line": 27,
+          "code": "def Direction.moveInput (d : Direction) {n : ℕ} (i : Fin (n + 2)) : Fin (n + 2) :=\n  match d with\n  | .left => ⟨i.val - 1, lt_of_le_of_lt (Nat.sub_le _ _) i.isLt⟩\n  | .stay => i\n  | .right => ⟨min (i.val + 1) (n + 1), by omega⟩"
+        },
+        {
+          "name": "readInput",
+          "line": 33,
+          "code": "def readInput (x : Word) (i : Fin (x.length + 2)) : InputSymbol :=\n  if i.val = 0 then .leftMarker else\n    match x[i.val - 1]? with\n    | some b => .bit b\n    | none => .rightMarker"
+        },
+        {
+          "name": "initial",
+          "line": 61,
+          "code": "def initial (M : Machine q w h) (n : ℕ) : Configuration q w h n where\n  state := M.initialState\n  inputPos := fun _ => ⟨0, by omega⟩\n  workPos := fun _ => 0\n  work := fun _ _ => false"
+        },
+        {
+          "name": "step",
+          "line": 67,
+          "code": "def step (M : Machine q w h) (x : Word) (b : Bool)\n    (c : Configuration q w h x.length) : Configuration q w h x.length :=\n  match M.output c.state with\n  | some _ => c\n  | none =>\n    let a := M.transition c.state (fun j => readInput x (c.inputPos j))\n      (fun k => c.work k (c.workPos k)) b\n    { state := a.nextState\n      inputPos := fun j => (a.inputMove j).moveInput (c.inputPos j)\n      workPos := fun k => (a.workMove k).move (c.workPos k)\n      work := fun k => Function.update (c.work k) (c.workPos k) (a.write k) }"
+        },
+        {
+          "name": "run",
+          "line": 79,
+          "code": "def run (M : Machine q w h) (x : Word) (coins : CoinTape) :\n    ℕ → Configuration q w h x.length\n  | 0 => M.initial x.length\n  | t + 1 => M.step x (coins t) (M.run x coins t)"
+        },
+        {
+          "name": "spaceThrough",
+          "line": 84,
+          "code": "def spaceThrough (M : Machine q w h) (x : Word) (coins : CoinTape) (t : ℕ) : ℕ :=\n  ∑ k : Fin w, ((Finset.range (t + 1)).image\n    (fun s => (M.run x coins s).workPos k)).card"
+        },
+        {
+          "name": "LogSpace",
+          "line": 88,
+          "code": "def LogSpace (M : Machine q w h) : Prop :=\n  ∃ c : ℕ, 0 < c ∧ ∀ (x : Word) (coins : CoinTape) (t : ℕ),\n    M.spaceThrough x coins t ≤ c * Nat.clog 2 (x.length + 2)"
+        },
+        {
+          "name": "Deterministic",
+          "line": 92,
+          "code": "def Deterministic (M : Machine q w h) : Prop :=\n  ∀ s i v, M.transition s i v false = M.transition s i v true"
+        },
+        {
+          "name": "HaltsBy",
+          "line": 95,
+          "code": "def HaltsBy (M : Machine q w h) (x : Word) (t : ℕ) : Prop :=\n  ∀ coins : CoinTape, ∃ b : Bool, M.output (M.run x coins t).state = some b"
+        },
+        {
+          "name": "Decides",
+          "line": 98,
+          "code": "def Decides (M : Machine q w h) (A : Language) : Prop :=\n  ∀ x : Word, ∃ (t : ℕ) (b : Bool),\n    (b = true ↔ x ∈ A) ∧ ∀ coins : CoinTape,\n      M.output (M.run x coins t).state = some b"
+        },
+        {
+          "name": "extendCoins",
+          "line": 103,
+          "code": "def extendCoins {t : ℕ} (bits : Fin t → Bool) : CoinTape :=\n  fun s => if hs : s < t then bits ⟨s, hs⟩ else false"
+        },
+        {
+          "name": "acceptanceProbability",
+          "line": 106,
+          "code": "def acceptanceProbability (M : Machine q w h) (x : Word) (t : ℕ) : ℚ :=\n  ((Finset.univ.filter (fun bits : Fin t → Bool =>\n    M.output (M.run x (extendCoins bits) t).state = some true)).card : ℚ) /\n    (2 : ℚ) ^ t"
+        },
+        {
+          "name": "polynomialClock",
+          "line": 113,
+          "code": "def polynomialClock (c k n : ℕ) : ℕ := c * (n + 2) ^ k"
+        },
+        {
+          "name": "L",
+          "line": 115,
+          "code": "def L : Set Language :=\n  {A | ∃ (q w h : ℕ) (M : Machine q w h),\n    M.Deterministic ∧ M.LogSpace ∧ M.Decides A}"
+        },
+        {
+          "name": "RL",
+          "line": 119,
+          "code": "def RL : Set Language :=\n  {A | ∃ (q w h : ℕ) (M : Machine q w h),\n    M.LogSpace ∧ ∃ (c k : ℕ), 0 < c ∧ ∀ x : Word,\n      M.HaltsBy x (polynomialClock c k x.length) ∧\n      (x ∈ A → (1 / 2 : ℚ) ≤ M.acceptanceProbability x\n        (polynomialClock c k x.length)) ∧\n      (x ∉ A → M.acceptanceProbability x (polynomialClock c k x.length) = 0)}"
+        },
+        {
+          "name": "BPL",
+          "line": 127,
+          "code": "def BPL : Set Language :=\n  {A | ∃ (q w h : ℕ) (M : Machine q w h),\n    M.LogSpace ∧ ∃ (c k : ℕ), 0 < c ∧ ∀ x : Word,\n      M.HaltsBy x (polynomialClock c k x.length) ∧\n      (x ∈ A → (2 / 3 : ℚ) ≤ M.acceptanceProbability x\n        (polynomialClock c k x.length)) ∧\n      (x ∉ A → M.acceptanceProbability x (polynomialClock c k x.length) ≤ (1 / 3 : ℚ))}"
+        }
+      ]
+    },
+    {
+      "path": "OAI/Computability/Logspace/Deterministic.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/OAI/Computability/Logspace/Deterministic.lean",
+      "imports": [
+        "import Mathlib"
+      ],
+      "matches": [
+        {
+          "name": "Word",
+          "line": 9,
+          "code": "abbrev Word := List Bool"
+        },
+        {
+          "name": "Language",
+          "line": 10,
+          "code": "abbrev Language := Set Word"
+        },
+        {
+          "name": "CoinTape",
+          "line": 11,
+          "code": "abbrev CoinTape := ℕ → Bool"
+        },
+        {
+          "name": "Direction.move",
+          "line": 21,
+          "code": "def Direction.move (d : Direction) (z : ℤ) : ℤ :=\n  match d with\n  | .left => z - 1\n  | .stay => z\n  | .right => z + 1"
+        },
+        {
+          "name": "Direction.moveInput",
+          "line": 27,
+          "code": "def Direction.moveInput (d : Direction) {n : ℕ} (i : Fin (n + 2)) : Fin (n + 2) :=\n  match d with\n  | .left => ⟨i.val - 1, lt_of_le_of_lt (Nat.sub_le _ _) i.isLt⟩\n  | .stay => i\n  | .right => ⟨min (i.val + 1) (n + 1), by omega⟩"
+        },
+        {
+          "name": "readInput",
+          "line": 33,
+          "code": "def readInput (x : Word) (i : Fin (x.length + 2)) : InputSymbol :=\n  if i.val = 0 then .leftMarker else\n    match x[i.val - 1]? with\n    | some b => .bit b\n    | none => .rightMarker"
+        },
+        {
+          "name": "initial",
+          "line": 61,
+          "code": "def initial (M : Machine q w h) (n : ℕ) : Configuration q w h n where\n  state := M.initialState\n  inputPos := fun _ => ⟨0, by omega⟩\n  workPos := fun _ => 0\n  work := fun _ _ => false"
+        },
+        {
+          "name": "step",
+          "line": 67,
+          "code": "def step (M : Machine q w h) (x : Word) (b : Bool)\n    (c : Configuration q w h x.length) : Configuration q w h x.length :=\n  match M.output c.state with\n  | some _ => c\n  | none =>\n    let a := M.transition c.state (fun j => readInput x (c.inputPos j))\n      (fun k => c.work k (c.workPos k)) b\n    { state := a.nextState\n      inputPos := fun j => (a.inputMove j).moveInput (c.inputPos j)\n      workPos := fun k => (a.workMove k).move (c.workPos k)\n      work := fun k => Function.update (c.work k) (c.workPos k) (a.write k) }"
+        },
+        {
+          "name": "run",
+          "line": 79,
+          "code": "def run (M : Machine q w h) (x : Word) (coins : CoinTape) :\n    ℕ → Configuration q w h x.length\n  | 0 => M.initial x.length\n  | t + 1 => M.step x (coins t) (M.run x coins t)"
+        },
+        {
+          "name": "spaceThrough",
+          "line": 84,
+          "code": "def spaceThrough (M : Machine q w h) (x : Word) (coins : CoinTape) (t : ℕ) : ℕ :=\n  ∑ k : Fin w, ((Finset.range (t + 1)).image\n    (fun s => (M.run x coins s).workPos k)).card"
+        },
+        {
+          "name": "LogSpace",
+          "line": 88,
+          "code": "def LogSpace (M : Machine q w h) : Prop :=\n  ∃ c : ℕ, 0 < c ∧ ∀ (x : Word) (coins : CoinTape) (t : ℕ),\n    M.spaceThrough x coins t ≤ c * Nat.clog 2 (x.length + 2)"
+        },
+        {
+          "name": "Deterministic",
+          "line": 92,
+          "code": "def Deterministic (M : Machine q w h) : Prop :=\n  ∀ s i v, M.transition s i v false = M.transition s i v true"
+        },
+        {
+          "name": "HaltsBy",
+          "line": 95,
+          "code": "def HaltsBy (M : Machine q w h) (x : Word) (t : ℕ) : Prop :=\n  ∀ coins : CoinTape, ∃ b : Bool, M.output (M.run x coins t).state = some b"
+        },
+        {
+          "name": "Decides",
+          "line": 98,
+          "code": "def Decides (M : Machine q w h) (A : Language) : Prop :=\n  ∀ x : Word, ∃ (t : ℕ) (b : Bool),\n    (b = true ↔ x ∈ A) ∧ ∀ coins : CoinTape,\n      M.output (M.run x coins t).state = some b"
+        },
+        {
+          "name": "extendCoins",
+          "line": 103,
+          "code": "def extendCoins {t : ℕ} (bits : Fin t → Bool) : CoinTape :=\n  fun s => if hs : s < t then bits ⟨s, hs⟩ else false"
+        },
+        {
+          "name": "acceptanceProbability",
+          "line": 106,
+          "code": "def acceptanceProbability (M : Machine q w h) (x : Word) (t : ℕ) : ℚ :=\n  ((Finset.univ.filter (fun bits : Fin t → Bool =>\n    M.output (M.run x (extendCoins bits) t).state = some true)).card : ℚ) /\n    (2 : ℚ) ^ t"
+        },
+        {
+          "name": "polynomialClock",
+          "line": 113,
+          "code": "def polynomialClock (c k n : ℕ) : ℕ := c * (n + 2) ^ k"
+        },
+        {
+          "name": "L",
+          "line": 115,
+          "code": "def L : Set Language :=\n  {A | ∃ (q w h : ℕ) (M : Machine q w h),\n    M.Deterministic ∧ M.LogSpace ∧ M.Decides A}"
+        },
+        {
+          "name": "RL",
+          "line": 119,
+          "code": "def RL : Set Language :=\n  {A | ∃ (q w h : ℕ) (M : Machine q w h),\n    M.LogSpace ∧ ∃ (c k : ℕ), 0 < c ∧ ∀ x : Word,\n      M.HaltsBy x (polynomialClock c k x.length) ∧\n      (x ∈ A → (1 / 2 : ℚ) ≤ M.acceptanceProbability x\n        (polynomialClock c k x.length)) ∧\n      (x ∉ A → M.acceptanceProbability x (polynomialClock c k x.length) = 0)}"
+        },
+        {
+          "name": "BPL",
+          "line": 127,
+          "code": "def BPL : Set Language :=\n  {A | ∃ (q w h : ℕ) (M : Machine q w h),\n    M.LogSpace ∧ ∃ (c k : ℕ), 0 < c ∧ ∀ x : Word,\n      M.HaltsBy x (polynomialClock c k x.length) ∧\n      (x ∈ A → (2 / 3 : ℚ) ≤ M.acceptanceProbability x\n        (polynomialClock c k x.length)) ∧\n      (x ∉ A → M.acceptanceProbability x (polynomialClock c k x.length) ≤ (1 / 3 : ℚ))}"
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "name": "Word",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "Language",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "CoinTape",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "Direction.move",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "Direction.moveInput",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "readInput",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "initial",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "step",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "run",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "spaceThrough",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "LogSpace",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "Deterministic",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "HaltsBy",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "Decides",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "extendCoins",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "acceptanceProbability",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "polynomialClock",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "L",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "RL",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "BPL",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    }
+  ]
+}
