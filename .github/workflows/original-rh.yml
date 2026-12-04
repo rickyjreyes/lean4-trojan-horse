@@ -1,0 +1,47 @@
+name: Original RH priority audit
+on:
+  push:
+    paths:
+      - '.github/workflows/original-rh.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: original-rh-priority-audit
+  cancel-in-progress: false
+jobs:
+  original-rh-source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Fetch only the preserved original Lean project
+        run: |
+          set -euo pipefail
+          mkdir -p results
+          git init --bare original.git
+          git -C original.git -c protocol.file.allow=never -c core.hooksPath=/dev/null fetch --no-tags --depth=1 https://github.com/homeowmorphism/riemann-hypothesis-original.git dfb571ff830b527224f1af09b00c7cccfc3b7ab3
+          git -C original.git cat-file -e dfb571ff830b527224f1af09b00c7cccfc3b7ab3^{commit}
+      - name: Scan the complete pinned original project
+        run: |
+          python corpus_scan.py original.git dfb571ff830b527224f1af09b00c7cccfc3b7ab3 results --repository homeowmorphism/riemann-hypothesis-original
+      - name: Publish scope and resource receipt
+        if: always()
+        run: |
+          mkdir -p results
+          df -h > results/disk.txt
+          free -h > results/memory.txt
+          if [ -f results/summary.json ]; then
+            cat results/summary.json
+            cat results/summary.json >> "$GITHUB_STEP_SUMMARY"
+          fi
+          echo 'Source screening only; original proof cache requires approximately 105 GB free, independent source build may require ~1 TB. No kernel replay or semantic closure is claimed.' >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: original-rh-source-audit
+          path: results/
+          if-no-files-found: error
+          retention-days: 90
