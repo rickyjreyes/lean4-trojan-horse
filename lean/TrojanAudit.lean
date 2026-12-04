@@ -4,7 +4,7 @@ open Lean Meta Elab Command
 namespace TrojanAudit
 
 def emit (fields : List (String × Json)) : MetaM Unit := do
-  liftIO <| IO.println ("TROJAN_JSON " ++ (Json.mkObj fields).compress)
+  liftM <| IO.println ("TROJAN_JSON " ++ (Json.mkObj fields).compress)
 
 def names (xs : Array Name) : Json := toJson (xs.map Name.toString)
 
