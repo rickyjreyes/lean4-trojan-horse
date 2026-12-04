@@ -1,0 +1,163 @@
+{
+  "scope": "Reanalysis of published compiled-dependency datasets; not a fresh compilation or independent extraction",
+  "sources": [
+    {
+      "repository": "james-shore/rh-proof-dependencies",
+      "ref": "v0.2.1",
+      "path": "data/per-theorem.tsv",
+      "blob": "0a4cf184b19f106ec6a16d5f5d244915c0d3c07f"
+    },
+    {
+      "repository": "james-shore/rh-proof-dependencies",
+      "ref": "v0.2.1",
+      "path": "data/unused-hypotheses.txt",
+      "blob": "0a43a5b3155986921557d1e84f04abb70e5760a5"
+    },
+    {
+      "repository": "james-shore/rh-proof-dependencies",
+      "ref": "v0.2.1",
+      "path": "data/relevance-dropped-binders.tsv",
+      "blob": "03eb4ed4100c89ea3c0efda47d3e4f34cf2c2199"
+    },
+    {
+      "repository": "james-shore/rh-proof-dependencies",
+      "ref": "v0.2.1",
+      "path": "data/relevance-dropped-deadlet.tsv",
+      "blob": "14c4581b01b59c23389edb86c0024ad245b1d8cc"
+    },
+    {
+      "repository": "qed-codex/riemann-hypothesis-rosetta",
+      "ref": "e994a375ce7ddc6a673c43fa32ce502e59018b08",
+      "path": "results/anygeometry-path.tsv",
+      "blob": "bbcee0f6f4ed05ab8fc89acc513e990e5484a73e"
+    },
+    {
+      "repository": "qed-codex/riemann-hypothesis-rosetta",
+      "ref": "e994a375ce7ddc6a673c43fa32ce502e59018b08",
+      "path": "results/anygeometry-axioms.tsv",
+      "blob": "bda634b0b3bf0fdaa0fe7ebba4cec956302dc04b"
+    },
+    {
+      "repository": "qed-codex/riemann-hypothesis-rosetta",
+      "ref": "e994a375ce7ddc6a673c43fa32ce502e59018b08",
+      "path": "results/anygeometry-trace.tsv",
+      "blob": "6d89dfdf28f3a896e1bd8ff4dde494f0e042547b"
+    },
+    {
+      "repository": "qed-codex/riemann-hypothesis-rosetta",
+      "ref": "e994a375ce7ddc6a673c43fa32ce502e59018b08",
+      "path": "results/anygeometry-direct.tsv",
+      "blob": "4d963020bcb15940359a301f7c7e6d2fe02df2b2"
+    },
+    {
+      "repository": "qed-codex/riemann-hypothesis-rosetta",
+      "ref": "e994a375ce7ddc6a673c43fa32ce502e59018b08",
+      "path": "results/anygeometry-masks.tsv",
+      "blob": "f926ab0640016f87a0c530ce3f4f071f2b4bd3b2"
+    },
+    {
+      "repository": "qed-codex/riemann-hypothesis-rosetta",
+      "ref": "e994a375ce7ddc6a673c43fa32ce502e59018b08",
+      "path": "results/anygeometry-dependents.tsv",
+      "blob": "9b4fdd48e718e5c36e1717120369e270d39351a3"
+    }
+  ],
+  "theorem_closure_counts": [
+    {
+      "theorem": "riemannHypothesis",
+      "kernel_constants": 1484705,
+      "project_constants": 1270161,
+      "mathlib_constants": 204487,
+      "core_constants": 9796,
+      "batteries_constants": 258,
+      "aesop_constants": 3,
+      "project_decls": 804891
+    },
+    {
+      "theorem": "riemannZeta_eq_zero_re",
+      "kernel_constants": 1484707,
+      "project_constants": 1270163,
+      "mathlib_constants": 204487,
+      "core_constants": 9796,
+      "batteries_constants": 258,
+      "aesop_constants": 3,
+      "project_decls": 804892
+    },
+    {
+      "theorem": "LFunction_ne_zero_of_half_lt_re",
+      "kernel_constants": 1484697,
+      "project_constants": 1270158,
+      "mathlib_constants": 204482,
+      "core_constants": 9796,
+      "batteries_constants": 258,
+      "aesop_constants": 3,
+      "project_decls": 804889
+    },
+    {
+      "theorem": "LFunction_eq_zero_re",
+      "kernel_constants": 1484710,
+      "project_constants": 1270169,
+      "mathlib_constants": 204484,
+      "core_constants": 9796,
+      "batteries_constants": 258,
+      "aesop_constants": 3,
+      "project_decls": 804899
+    },
+    {
+      "theorem": "LFunction_eq_zero_re_of_isPrimitive",
+      "kernel_constants": 1484700,
+      "project_constants": 1270161,
+      "mathlib_constants": 204482,
+      "core_constants": 9796,
+      "batteries_constants": 258,
+      "aesop_constants": 3,
+      "project_decls": 804892
+    }
+  ],
+  "removal_table_recounts": [
+    {
+      "path": "data/relevance-dropped-binders.tsv",
+      "rows": 965,
+      "distinct_declaration_names": 965,
+      "decl_source_lines": 5659,
+      "counts": {
+        "shared_aux": 471,
+        "decl": 494
+      }
+    },
+    {
+      "path": "data/relevance-dropped-deadlet.tsv",
+      "rows": 2824,
+      "distinct_declaration_names": 2824,
+      "decl_source_lines": 27255,
+      "counts": {
+        "no_decl_row": 3,
+        "shared_aux": 674,
+        "decl": 2147
+      }
+    }
+  ],
+  "reported_removable_binder_positions": 101663,
+  "reported_constants_with_removable_positions": 67238,
+  "reported_binders_examined": 10624622,
+  "reported_unused_prop_binders": 102204,
+  "reported_project_declarations_in_union": 804912,
+  "reported_source_lines_inside_used_declarations": 10737728,
+  "reported_kernel_constant_union": 1484729,
+  "reported_proof_files_with_used_declaration": 146287,
+  "reported_total_original_modules": 175187,
+  "reported_total_lines": 17374215,
+  "geometry_path": "step\tdeclaration\tfile\tline\tnext_declaration\tkernel_via\tsource_url\n0\triemannHypothesis\tsrc/Main.lean\t4\trhOfAll\tvalue\thttps://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Main.lean#L4\n1\trhOfAll\tsrc/Supplements/Kernels/MainTheorems.lean\t9\tallChi\tvalue\thttps://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Supplements/Kernels/MainTheorems.lean#L9\n2\tallChi\tsrc/Supplements/Kernels/MainTheorems.lean\t7\tUpperTheory.FinalTheorems.everyCharacter\tvalue\thttps://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Supplements/Kernels/MainTheorems.lean#L7\n3\tUpperTheory.FinalTheorems.everyCharacter\tsrc/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean\t10\tUpperTheory.FinalTheorems.everyCharacter_of_row\tvalue\thttps://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean#L10\n4\tUpperTheory.FinalTheorems.everyCharacter_of_row\tsrc/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean\t7\tUpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin\tvalue\thttps://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean#L7\n5\tUpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin\tsrc/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean\t810\tUpperTheory.Lit.every_character_of_theta_integrals_local_matching\tvalue\thttps://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean#L810\n6\tUpperTheory.Lit.every_character_of_theta_integrals_local_matching\tsrc/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean\t69\tGlobalTheory.Mem.Top.Bl.parametersOfDependence\tvalue\thttps://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean#L69\n7\tGlobalTheory.Mem.Top.Bl.parametersOfDependence\tsrc/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/Prm1.lean\t20\tGlobalTheory.Mem.Top.Bl.anyGeometry\tvalue\thttps://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/Prm1.lean#L20\n8\tGlobalTheory.Mem.Top.Bl.anyGeometry\tsrc/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/OverIx.lean\t19\t\t\thttps://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/OverIx.lean#L19\n",
+  "geometry_axioms": "constant\tkind\torigin\tfive_target_mask\nClassical.choice\taxiom\tcore\t31\nQuot.sound\taxiom\tcore\t31\npropext\taxiom\tcore\t31\n",
+  "geometry_trace": "declaration\ttrace_reached\tsource_depth\tfile\tline\nGlobalTheory.Mem.Top.Bl.anyGeometry\t1\t8\tsrc/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/OverIx.lean\t19\nGlobalTheory.Mem.Top.Bl.geoOf\t0\t\tsrc/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/OverIx.lean\t16\nGlobalTheory.ShFam.IsGeoOf\t0\t\tsrc/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/LargeFor.lean\t78\nGlobalTheory.ShFam.Pad.HasTrueSurf\t0\t\tsrc/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/SecondChernDegreeVanishesTrueSurfaces.lean\t346\n",
+  "geometry_direct_edges": "referring_constant\tfive_target_mask\tvia\nGlobalTheory.Fc.S0.Open0ProofU.open_orbit_of_unramified_exponents_alt\t31\tvalue\nGlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt\t31\ttype\nGlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt\t31\tvalue\nGlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt\t31\ttype\nGlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt\t31\tvalue\nGlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt\t31\ttype\nGlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt\t31\tvalue\nGlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt\t31\ttype\nGlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt\t31\tvalue\nGlobalTheory.Mem.Top.Bl.parametersOfDependence\t31\tvalue\nGlobalTheory.Mem.Top.Closing.divEx_geoCl\t31\ttype\nGlobalTheory.Mem.Top.Closing.divEx_geoCl\t31\tvalue\nGlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt\t31\ttype\nGlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt\t31\tvalue\nGlobalTheory.Mem.Top.DivRec.divEx_of_ox\t31\ttype\nGlobalTheory.Mem.Top.DivRec.divEx_of_ox\t31\tvalue\nGlobalTheory.Mem.Top.DivRec.divEx_prov\t31\ttype\nGlobalTheory.Mem.Top.DivRec.divEx_prov\t31\tvalue\nGlobalTheory.T.large_unramified_exponent_bundles_exist_alt\t31\ttype\nGlobalTheory.T.member_exists_baseLattice_alt\t31\ttype\nUpperTheory.GalC.final_of_alt\t31\tvalue\nUpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound\t31\tvalue\n",
+  "geometry_masks": "declaration\tfile\tline\towned_constants\tnamed_constant_mask\tdeclaration_mask\tincoming_edge_rows\toutgoing_edge_rows\nGlobalTheory.Mem.Top.Bl.anyGeometry\tsrc/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/OverIx.lean\t19\t1\t31\t31\t22\t5\nGlobalTheory.Mem.Top.Bl.GeoCl\tsrc/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/NotGeoClFalse.lean\t21\t4\t31\t31\t5\t4\nGlobalTheory.Fc.HypsAlt\tsrc/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/Hyps.lean\t20\t49\t31\t31\t113\t2\nFormalism.L2.Geo.geoDegenerate\tsrc/Formalism/LocalToGlobal/LatticeGeometry/Inhabited.lean\t239\t7\t31\t31\t39\t113\nUpperTheory.Top.TopG\tsrc/Development/AutomorphicArithmetic/CharacterBoxes/ZeroFreeAllOfTopG.lean\t12\t1\t31\t31\t4\t15\nUpperTheory.Top.zeroFreeAll_of_topG\tsrc/Development/AutomorphicArithmetic/CharacterBoxes/ZeroFreeAllOfTopG.lean\t26\t1\t31\t31\t1\t61\nUpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin\tsrc/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean\t810\t1\t31\t31\t1\t30\nGlobalTheory.Mem.Top.Bl.geoOf\tsrc/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/OverIx.lean\t16\t0\t0\t0\t0\t0\nGlobalTheory.ShFam.IsGeoOf\tsrc/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/LargeFor.lean\t78\t0\t0\t0\t0\t0\nGlobalTheory.ShFam.Pad.HasTrueSurf\tsrc/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/SecondChernDegreeVanishesTrueSurfaces.lean\t346\t0\t0\t0\t0\t0\n",
+  "geometry_dependents": "distance_to_anyGeometry\tdeclaration\tfive_target_mask\tfile\tline\n1\tGlobalTheory.Fc.S0.Open0ProofU.open_of_hypothesesUE\t0\tsrc/Development/AbelianVarietyTheory/Proofs/DivisorProofs/OpenFirstParametersOfPublishedUE.lean\t26\n1\tGlobalTheory.Fc.S0.Open0ProofU.open_orbit_of_unramified_exponents_alt\t31\tsrc/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/OpenOrbitOfUnramifiedExponents.lean\t39\n1\tGlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt\t31\tsrc/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/HypothesesNonemptyOfUnramifiedExponents.lean\t41\n1\tGlobalTheory.Fc.S0.StageU.nonempty_hyps_of_classicalTheoremsUE\t0\tsrc/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NonemptyHypsOfPublishedUE.lean\t30\n1\tGlobalTheory.Fc.StageOneU.member_bundles_large_ue\t0\tsrc/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LinkedBundleConstructionExists.lean\t23\n1\tGlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt\t31\tsrc/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MemberBundlesLargeUnramifiedExponents.lean\t33\n1\tGlobalTheory.Mem.LiteralAutomorphy.prmA\t0\tsrc/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/GKeyFin.lean\t21\n1\tGlobalTheory.Mem.Top.Bl.OXModel.oAt_any\t0\tsrc/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/NotLamAreShift.lean\t152\n1\tGlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt\t31\tsrc/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsBaseLatticeOfPrime.lean\t36\n1\tGlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt\t31\tsrc/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsBaseLatticeOfPrime.lean\t57\n1\tGlobalTheory.Mem.Top.Bl.memberE_exBL_of_pair\t0\tsrc/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/MemberBuiltLinkedGeometric.lean\t40\n1\tGlobalTheory.Mem.Top.Bl.memberE_exBL_prm1\t0\tsrc/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/MemberBuiltLinkedGeometric.lean\t62\n1\tGlobalTheory.Mem.Top.Bl.parametersOfDependence\t31\tsrc/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/Prm1.lean\t20\n1\tGlobalTheory.Mem.Top.Bl.prm0\t0\tsrc/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/ParMem.lean\t137\n1\tGlobalTheory.Mem.Top.Bl.prm1\t0\tsrc/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/MultW.lean\t44\n1\tGlobalTheory.Mem.Top.Closing.divEx_geoCl\t31\tsrc/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/PublishedInputsImplyConclusion.lean\t39\n1\tGlobalTheory.Mem.Top.Closing.memberE_closing\t0\tsrc/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/PublishedInputsImplyConclusion.lean\t74\n1\tGlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt\t31\tsrc/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MemberEClosing.lean\t17\n1\tGlobalTheory.Mem.Top.DivRec.divEx_of_ox\t31\tsrc/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean\t211\n1\tGlobalTheory.Mem.Top.DivRec.divEx_prov\t31\tsrc/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean\t204\n1\tGlobalTheory.NLink.Final.main\t0\tsrc/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/LinkOfClosedAtFamily.lean\t68\n1\tGlobalTheory.T.large_unramified_exponent_bundles_exist_alt\t31\tsrc/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MemberBundlesLargeUnramifiedExponents.lean\t68\n1\tGlobalTheory.T.linked_bundle_construction_exists\t0\tsrc/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LinkedBundleConstructionExistsStatement.lean\t11\n1\tGlobalTheory.T.member_built_linked_geometric\t0\tsrc/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/MemberBuiltLinkedGeometricStatement.lean\t8\n1\tGlobalTheory.T.member_exists_baseLattice_alt\t31\tsrc/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsBaseLatticeOfPrime.lean\t79\n1\tGlobalTheory.T.published_inputs_imply_conclusion\t0\tsrc/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/PublishedInputsImplyConclusionStatement.lean\t32\n1\tUpperTheory.GalC.final_of_alt\t31\tsrc/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/LinkNFam.lean\t74\n1\tUpperTheory.Lit.hypsE₂\t0\tsrc/Development/AutomorphicArithmetic/ThetaCorrespondence/FockModels/EveryCharacterE.lean\t41\n1\tUpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound\t31\tsrc/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean\t44\n2\tGlobalTheory.NLink.Final.mainTheorem\t31\tsrc/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MainTyzTer.lean\t22\n2\tGlobalTheory.T.open0_of_unitary_group_hypotheses\t31\tsrc/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/OpenOrbitOfUnramifiedExponents.lean\t74\n2\tGlobalTheory.T.open_first_parameters_of_hypothesesUE\t0\tsrc/Development/AbelianVarietyTheory/Proofs/DivisorProofs/OpenFirstParametersOfPrintsUEStatement.lean\t8\n2\tUpperTheory.GalC.final_alt_alt\t31\tsrc/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/CFinal.lean\t19\n2\tUpperTheory.Lit.everyE₂\t0\tsrc/Development/AutomorphicArithmetic/ThetaCorrespondence/FockModels/EveryCharacterE.lean\t67\n2\tUpperTheory.Lit.every_character_of_theta_integrals_local_matching\t31\tsrc/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean\t69\n3\tUpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin\t31\tsrc/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean\t810\n4\tUpperTheory.FinalTheorems.everyCharacter_of_row\t31\tsrc/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean\t7\n5\tUpperTheory.FinalTheorems.everyCharacter\t31\tsrc/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean\t10\n6\tUpperTheory.FinalTheorems.riemannHypothesis\t0\tsrc/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean\t13\n6\tallChi\t31\tsrc/Supplements/Kernels/MainTheorems.lean\t7\n7\tLFunction_ne_zero_of_half_lt_re\t4\tsrc/Main.lean\t8\n7\tclaimAll\t8\tsrc/Supplements/Kernels/MainTheorems.lean\t15\n7\tcritAll\t16\tsrc/Supplements/Kernels/MainTheorems.lean\t11\n7\trhOfAll\t3\tsrc/Supplements/Kernels/MainTheorems.lean\t9\n8\tLFunction_eq_zero_re\t8\tsrc/Main.lean\t10\n8\tLFunction_eq_zero_re_of_isPrimitive\t16\tsrc/Main.lean\t12\n8\triemannHypothesis\t1\tsrc/Main.lean\t4\n8\triemannZeta_eq_zero_re\t2\tsrc/Main.lean\t6\n",
+  "conclusions": [
+    "Published graph gives a value dependency path of eight edges to anyGeometry.",
+    "Three standard axioms reported; no unapproved axiom established from these data.",
+    "Removable assumptions are not equivalent to unsound assumptions. Adjudicate against independent intended contracts.",
+    "The weaker geometry interface is not a counterexample to the fixed RH statement."
+  ],
+  "confirmed_headline_defects": null
+}
