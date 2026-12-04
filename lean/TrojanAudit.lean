@@ -47,7 +47,12 @@ def inspectPredicate (n : Name) (ci : ConstantInfo) (v : Expr) : MetaM Unit := d
     if result == mkSort Level.zero || named result "Bool" then
       let body ← withTransparency .all <| whnf (mkAppN v xs)
       if let some tag := truthKind body then
-        finding n tag "definition_result_after_unfolding"
+        let before ← ppExpr (mkAppN v xs)
+        let after ← ppExpr body
+        emit [("event", toJson "finding"), ("declaration", toJson n.toString),
+          ("rule", toJson tag), ("location", toJson "definition_result_after_unfolding"),
+          ("status", toJson "candidate"), ("before", toJson (toString before)),
+          ("after", toJson (toString after)), ("symbolic_inputs", toJson xs.size)]
 
 /-- Search elaborated subexpressions including structure fields and let expressions. -/
 def inspectExpr (n : Name) (location : String) (expr : Expr) : MetaM Unit := do
@@ -101,7 +106,10 @@ def audit (root : Name) : MetaM Unit := do
   let env ← getEnv
   unless (env.find? root).isSome do
     throwError "Unknown audit root {root}"
-  emit [("event", toJson "start"), ("root", toJson root.toString)]
+  let rootInfo ← getConstInfo root
+  let statement ← ppExpr rootInfo.type
+  emit [("event", toJson "start"), ("root", toJson root.toString),
+    ("statement", toJson (toString statement))]
   let mut queue := #[root]
   let mut seen : Std.HashSet Name := ({} : Std.HashSet Name).insert root
   let mut i := 0
