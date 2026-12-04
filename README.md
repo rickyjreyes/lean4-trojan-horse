@@ -34,3 +34,13 @@ See [audit taxonomy](docs/taxonomy.md), [claim registry](claims.json), and [find
 ## Status
 
 Initial scaffold: lexical scanner, tests, claim registry, evidence schema and dashboard generator. Independent compilation, elaborated dependency analysis and semantic correspondence remain open. Unreviewed results are unknown, not zero.
+
+## General checker
+
+See [general checker documentation](docs/general-checker.md) for the revision-pinned, read-only audit of arbitrary repositories and the expanded [target registry](targets.json).
+
+```sh
+python general_checker.py all --registry targets.json --output audit-results
+```
+
+This performs source triage, not an independent proof certification. Unavailable sources and unreviewed claims stay explicitly unresolved.
