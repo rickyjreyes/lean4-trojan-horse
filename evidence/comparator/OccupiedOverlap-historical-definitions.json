@@ -1,0 +1,142 @@
+{
+  "challenge": "OccupiedOverlap",
+  "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+  "scope": "source declaration comparison only; not kernel replay or complete semantic closure",
+  "records": [
+    {
+      "path": "ComparatorChallenges/OccupiedOverlap.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/ComparatorChallenges/OccupiedOverlap.lean",
+      "imports": [
+        "import Mathlib"
+      ],
+      "matches": [
+        {
+          "name": "hilbertSpace",
+          "line": 142,
+          "code": "noncomputable def hilbertSpace (μ : YoungDiagram) :\n    Submodule ℂ (PermutationHilbert.H (Tabloid μ)) := (space μ).map (hilbertEquiv μ).toLinearMap"
+        },
+        {
+          "name": "unitaryRepresentation",
+          "line": 148,
+          "code": "noncomputable def unitaryRepresentation (μ : YoungDiagram) :\n    Representation ℂ (Equiv.Perm (Cell μ)) (hilbertSpace μ) :=\n  ((spaceHilbertEquiv μ).conjAlgEquiv ℂ).toMonoidHom.comp (representation μ)"
+        },
+        {
+          "name": "relabelledUnitary",
+          "line": 154,
+          "code": "noncomputable def relabelledUnitary (μ : YoungDiagram) (e : α ≃ Cell μ) :\n    Representation ℂ (Equiv.Perm α) (hilbertSpace μ) :=\n  (unitaryRepresentation μ).comp e.permCongrHom.toMonoidHom"
+        },
+        {
+          "name": "IsUnitary",
+          "line": 169,
+          "code": "def IsUnitary (ρ : Representation ℂ G V) : Prop :=\n  ∀ g v w, inner ℂ (ρ g v) (ρ g w) = inner ℂ v w"
+        },
+        {
+          "name": "OccupiedOverlapEndpoint",
+          "line": 237,
+          "code": "abbrev OccupiedOverlapEndpoint : Prop :=\n  ∃ C : ℝ, 0 < C ∧ ∀ (m n : ℕ) (Ω : Finset (Board m n))\n    (a : YoungDiagram) (e : Ω ≃ Cell a) (h : ℕ),\n    1 ≤ h → h ≤ m * n → InHook a h →\n    ∀ (r c u v : ℕ)\n      (ρ : Representation ℂ (rowGroup Ω) (EuclideanSpace ℂ (Fin r)))\n      (τ : Representation ℂ (columnGroup Ω) (EuclideanSpace ℂ (Fin c))),\n      Representation.IsIrreducible ρ → Representation.IsIrreducible τ →\n      IsUnitary ρ → IsUnitary τ →\n    ∀ (I : Fin u → EuclideanSpace ℂ (Fin r) →ₗᵢ[ℂ] hilbertSpace a)\n      (J : Fin v → EuclideanSpace ℂ (Fin c) →ₗᵢ[ℂ] hilbertSpace a),\n      CompleteCopies (V := EuclideanSpace ℂ (Fin r)) (W := hilbertSpace a) ρ ((relabelledUnitary a e).comp (rowGroup Ω).subtype) I →\n      CompleteCopies (V := EuclideanSpace ℂ (Fin c)) (W := hilbertSpace a) τ ((relabelledUnitary a e).comp (columnGroup Ω).subtype) J →\n      allCopyOverlap (V := EuclideanSpace ℂ (Fin r)) (W := EuclideanSpace ℂ (Fin c))\n        (X := hilbertSpace a) I J ≤\n        Real.exp (C * (((m + n + 1 : ℕ) : ℝ) * (h : ℝ)^2 *\n          Real.log ((m * n : ℕ) + 2) + (m * n - Ω.card : ℕ))) *\n          min 1 ((r : ℝ) * c / Module.finrank ℂ (space a))"
+        }
+      ]
+    },
+    {
+      "path": "OAI/RepresentationTheory/FiniteUnitary/Coefficients.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/OAI/RepresentationTheory/FiniteUnitary/Coefficients.lean",
+      "imports": [
+        "import Mathlib"
+      ],
+      "matches": [
+        {
+          "name": "IsUnitary",
+          "line": 12,
+          "code": "def IsUnitary (ρ : Representation ℂ G V) : Prop :=\n  ∀ g v w, inner ℂ (ρ g v) (ρ g w) = inner ℂ v w"
+        }
+      ]
+    },
+    {
+      "path": "OAI/RepresentationTheory/YoungSymmetry/Dimensions.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/OAI/RepresentationTheory/YoungSymmetry/Dimensions.lean",
+      "imports": [
+        "import OAI.RepresentationTheory.YoungSymmetry.Irreducible",
+        "import OAI.RepresentationTheory.FiniteUnitary.Uncertainty"
+      ],
+      "matches": [
+        {
+          "name": "hilbertSpace",
+          "line": 13,
+          "code": "noncomputable def hilbertSpace (μ : YoungDiagram) :\n    Submodule ℂ (PermutationHilbert.H (Tabloid μ)) := (space μ).map (hilbertEquiv μ).toLinearMap"
+        }
+      ]
+    },
+    {
+      "path": "OAI/RepresentationTheory/YoungSymmetry/UnitaryModel.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/OAI/RepresentationTheory/YoungSymmetry/UnitaryModel.lean",
+      "imports": [
+        "import OAI.RepresentationTheory.YoungSymmetry.Dimensions",
+        "import OAI.RepresentationTheory.FiniteUnitary.Action",
+        "import OAI.RepresentationTheory.FiniteUnitary.KernelBounds"
+      ],
+      "matches": [
+        {
+          "name": "unitaryRepresentation",
+          "line": 13,
+          "code": "noncomputable def unitaryRepresentation (μ : YoungDiagram) :\n    Representation ℂ (Equiv.Perm (Cell μ)) (hilbertSpace μ) :=\n  ((spaceHilbertEquiv μ).conjAlgEquiv ℂ).toMonoidHom.comp (representation μ)"
+        },
+        {
+          "name": "relabelledUnitary",
+          "line": 87,
+          "code": "noncomputable def relabelledUnitary (μ : YoungDiagram) (e : α ≃ Cell μ) :\n    Representation ℂ (Equiv.Perm α) (hilbertSpace μ) :=\n  (unitaryRepresentation μ).comp e.permCongrHom.toMonoidHom"
+        }
+      ]
+    },
+    {
+      "path": "OAI/RepresentationTheory/RowColumn/Basic.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/OAI/RepresentationTheory/RowColumn/Basic.lean",
+      "imports": [
+        "import OAI.RepresentationTheory.YoungSymmetry.UnitaryModel"
+      ],
+      "matches": [
+        {
+          "name": "OccupiedOverlapEndpoint",
+          "line": 68,
+          "code": "abbrev OccupiedOverlapEndpoint : Prop :=\n  ∃ C : ℝ, 0 < C ∧ ∀ (m n : ℕ) (Ω : Finset (Board m n))\n    (a : YoungDiagram) (e : Ω ≃ Cell a) (h : ℕ),\n    1 ≤ h → h ≤ m * n → InHook a h →\n    ∀ (r c u v : ℕ)\n      (ρ : Representation ℂ (rowGroup Ω) (EuclideanSpace ℂ (Fin r)))\n      (τ : Representation ℂ (columnGroup Ω) (EuclideanSpace ℂ (Fin c))),\n      Representation.IsIrreducible ρ → Representation.IsIrreducible τ →\n      IsUnitary ρ → IsUnitary τ →\n    ∀ (I : Fin u → EuclideanSpace ℂ (Fin r) →ₗᵢ[ℂ] hilbertSpace a)\n      (J : Fin v → EuclideanSpace ℂ (Fin c) →ₗᵢ[ℂ] hilbertSpace a),\n      CompleteCopies (V := EuclideanSpace ℂ (Fin r)) (W := hilbertSpace a) ρ ((relabelledUnitary a e).comp (rowGroup Ω).subtype) I →\n      CompleteCopies (V := EuclideanSpace ℂ (Fin c)) (W := hilbertSpace a) τ ((relabelledUnitary a e).comp (columnGroup Ω).subtype) J →\n      allCopyOverlap (V := EuclideanSpace ℂ (Fin r)) (W := EuclideanSpace ℂ (Fin c))\n        (X := hilbertSpace a) I J ≤\n        Real.exp (C * (((m + n + 1 : ℕ) : ℝ) * (h : ℝ)^2 *\n          Real.log ((m * n : ℕ) + 2) + (m * n - Ω.card : ℕ))) *\n          min 1 ((r : ℝ) * c / Module.finrank ℂ (space a))"
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "name": "IsUnitary",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "hilbertSpace",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "unitaryRepresentation",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "relabelledUnitary",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    },
+    {
+      "name": "OccupiedOverlapEndpoint",
+      "reference_matches": 1,
+      "candidate_matches": 1,
+      "source_review": "identical ignoring whitespace",
+      "elaboration": "not performed"
+    }
+  ]
+}
