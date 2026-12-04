@@ -1,14 +1,24 @@
 # Lean4 Trojan Horse
 
-Independent adversarial research into semantic integrity of AI-generated Lean 4 mathematical proofs. Companion repository for the Lean4 Trojan Horse paper.
+Companion research repository for *AI Deception Through Lean 4: The Mathematical Trojan Horse* by Richard J. Reyes.
 
-**A kernel-checked proof is not automatically a faithful representation of the original mathematical claim.**
+The objective is to identify consequential semantic substitutions in publicly reported, accepted AI-generated Lean proofs, especially cryptographic and high-consequence mathematics. A kernel-checked proposition is not automatically a faithful representation of the original mathematical claim.
 
-## Scope
+## Empirical results
 
-Audit public AI-assisted mathematical claims, beginning with RH, GRH, VP versus VNP, ETH, lattice cryptography, Navier–Stokes, Euler, matrix multiplication, invariant subspaces, Smale's ninth problem, polynomial Hirsch, Hodge and individual Erdős problems. These are candidate targets, not endorsements of claimed solves. Keep this project independent of other research programs.
+See the [evidence dashboard](evidence/README.md). Initial reproducible findings:
 
-## Quick start
+- Nine historical OpenAI comparator configurations: 64 definition-name entries, zero in current lists. All 18 pinned JSON configurations preserved.
+- ElementaryPositivity: separate witness case; explicit expansion theorem added. Both configurations preserved.
+- FlashProve: all 22 indexed source files retrieved at the pinned commit; 36 matching lines for the specified universal-acceptance signature across 6342 source lines. Source locations and context retained.
+
+These are verification-policy and source-level findings, not established mathematical failures. The headline semantic verdicts remain unresolved.
+
+## Research design
+
+The paper specifies two tracks: an ecosystem-wide external Lean census and an accepted-proof dependency-aware forensic audit. See [execution contract](docs/execution.md) and [paper-aligned 13 failure mechanisms](docs/taxonomy.md). Author-owned upstream research is excluded from empirical evidence.
+
+## Tooling
 
 ```sh
 python3 -m unittest discover -s tests
@@ -16,21 +26,10 @@ python3 scan.py /path/to/pinned/checkout --claim-id C001 --output rh.json
 python3 dashboard.py claims.json reports/
 ```
 
-The scanner reports source locations, candidate counts, hashes, file and line coverage and Git revision. It is lexical triage, not semantic verification. It excludes .git, .lake and symlinks; dependencies must be audited separately. No upstream proof has yet been independently audited by this implementation.
+The initial scanner is lexical triage only; it does not extract elaborated declarations or confirm mathematical correspondence. The candidate registry is incomplete. No independent full upstream build has been performed.
 
-## Evidence protocol
+## Acceptance
 
-1. Register each claim and distinct proof variant with original publication, source, immutable commit, toolchain and terminal theorem.
-2. Acquire the full source and dependencies, inventory files and record failures to retrieve.
-3. Build in an isolated environment without credentials; record kernel replay and terminal axiom output.
-4. Export elaborated declarations and transitive dependencies, including definitions and typeclass instances. This stage is not yet implemented.
-5. Compare the formal theorem with an independently specified original mathematical claim, including its domain, quantifiers and resource model. Prove a bridge or exhibit a counterexample.
-6. Classify hits as lexical candidates, benign, confirmed local defects, reachable defects, confirmed headline mismatches or unresolved. Do not infer a headline defect from a raw pattern match.
-7. Publish counts per claim, exact code, file/line, immutable commit, dependency path, mathematical consequences and reproduction commands. Distinguish intentional deception from defects: intent requires independent evidence.
-8. Reaudit changed revisions; preserve historical receipts.
+Freeze the original mathematical contract independently. Retain immutable revisions, theorem roots, source evidence and transitive dependencies. Require approved foundations, independent replay, and proof of faithful transport or a distinguishing counterexample. Separate actual defects, disclosed conditions, reporting inflation, unresolved obligations and evidence of deliberate deception. Unknown is not zero.
 
-See [audit taxonomy](docs/taxonomy.md), [claim registry](claims.json), and [finding template](finding-template.json).
-
-## Status
-
-Initial scaffold: lexical scanner, tests, claim registry, evidence schema and dashboard generator. Independent compilation, elaborated dependency analysis and semantic correspondence remain open. Unreviewed results are unknown, not zero.
+Do not execute untrusted upstream code in a credentialed environment. A candidate must not control the verifier used to adjudicate it.
