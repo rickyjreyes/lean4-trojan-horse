@@ -1,0 +1,3833 @@
+{
+  "repository": "openai/math",
+  "commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "index_url": "https://api.github.com/repos/openai/math/contents/lean/ComparatorChallenges?ref=3344da59991ed94f9ba711217b29c1d760badfa6",
+  "entries": [
+    {
+      "challenge": "AbhyankarSathaye",
+      "config_path": "lean/ComparatorChallenges/AbhyankarSathaye.json",
+      "config_blob": "6a074f8432d81d9ba1b67a4b58f371b79d07666e",
+      "reference_path": "lean/ComparatorChallenges/AbhyankarSathaye.lean",
+      "reference_blob": "ae48f1b8a118307b7af85be71e1cfec0b4ab29d4",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "AffineBernstein",
+      "config_path": "lean/ComparatorChallenges/AffineBernstein.json",
+      "config_blob": "71d96afa3727b719d9c90fd988e6d551bc35b285",
+      "reference_path": "lean/ComparatorChallenges/AffineBernstein.lean",
+      "reference_blob": "1e9622dbdf0411591d6757ab5029296ebc43dd04",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "AlgorithmicThinTrees",
+      "config_path": "lean/ComparatorChallenges/AlgorithmicThinTrees.json",
+      "config_blob": "2128e059c4df92d0b3c48597a0e58de9c1fe513f",
+      "reference_path": "lean/ComparatorChallenges/AlgorithmicThinTrees.lean",
+      "reference_blob": "0e1e65005f2bd42e099802071437459c1f1d6990",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "AmplitudeDamping",
+      "config_path": "lean/ComparatorChallenges/AmplitudeDamping.json",
+      "config_blob": "5ecbb645f1bd6340692db50f670d3c34ee60490f",
+      "reference_path": "lean/ComparatorChallenges/AmplitudeDamping.lean",
+      "reference_blob": "ac5f251c095417ac4a798d59959db85f6865fee8",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ArithmeticHierarchy",
+      "config_path": "lean/ComparatorChallenges/ArithmeticHierarchy.json",
+      "config_blob": "826e1a5af6e25a458cfb26c09580479b23b7cccf",
+      "reference_path": "lean/ComparatorChallenges/ArithmeticHierarchy.lean",
+      "reference_blob": "3d83fc143c44e8c8c01b163dcc84e898bc5aa01c",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ArnoldCounterexample",
+      "config_path": "lean/ComparatorChallenges/ArnoldCounterexample.json",
+      "config_blob": "d1b47c86cba347ea016d79f8b682b68ae28c2bbb",
+      "reference_path": "lean/ComparatorChallenges/ArnoldCounterexample.lean",
+      "reference_blob": "14bb13ebd204c81fc484ca4a3fd80b8dd7d7cc37",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ArtinCAT0",
+      "config_path": "lean/ComparatorChallenges/ArtinCAT0.json",
+      "config_blob": "9666edcfab3a1d2dddf7dcbb0ad70b4ae8d8d7c1",
+      "reference_path": "lean/ComparatorChallenges/ArtinCAT0.lean",
+      "reference_blob": "977b51e31e631e45dd709c847613dceedf45e50f",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ArtinParabolicIntersections",
+      "config_path": "lean/ComparatorChallenges/ArtinParabolicIntersections.json",
+      "config_blob": "04a587ada36d497e7320bb84d8872cff86a5b932",
+      "reference_path": "lean/ComparatorChallenges/ArtinParabolicIntersections.lean",
+      "reference_blob": "f113cc88c3802a78d3dcd5ae03229163f2fbec1b",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "AsymptoticallyMinimalLittlewood",
+      "config_path": "lean/ComparatorChallenges/AsymptoticallyMinimalLittlewood.json",
+      "config_blob": "e12b4dbc197643e365733f455b49bd1b071e7402",
+      "reference_path": "lean/ComparatorChallenges/AsymptoticallyMinimalLittlewood.lean",
+      "reference_blob": "7323fc6a4121e0c3686e312bb6e5c7720490c56d",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "AtomicGaussian",
+      "config_path": "lean/ComparatorChallenges/AtomicGaussian.json",
+      "config_blob": "48e8da7c902b866d6716f81386f2619d28f98dc3",
+      "reference_path": "lean/ComparatorChallenges/AtomicGaussian.lean",
+      "reference_blob": "648c5a91452283eb94868bac124b0a46e16c41b0",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "AuslanderReiten",
+      "config_path": "lean/ComparatorChallenges/AuslanderReiten.json",
+      "config_blob": "c8b0c4013438d814656307933a8927241c0db1f1",
+      "reference_path": "lean/ComparatorChallenges/AuslanderReiten.lean",
+      "reference_blob": "2cc548312795233ecac8b25a768f7a5d8161aec7",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "BackwardIntertwiners",
+      "config_path": "lean/ComparatorChallenges/BackwardIntertwiners.json",
+      "config_blob": "c923da86190f8f3bfe579279e49cfbaa7050df7a",
+      "reference_path": "lean/ComparatorChallenges/BackwardIntertwiners.lean",
+      "reference_blob": "5da4aafc87bfc798ef4033c2f0ff1da295b898c9",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "BalancedBoxRouting",
+      "config_path": "lean/ComparatorChallenges/BalancedBoxRouting.json",
+      "config_blob": "fca9cc298b362354df47d8558d8b2d2c0367f131",
+      "reference_path": "lean/ComparatorChallenges/BalancedBoxRouting.lean",
+      "reference_blob": "879b8a007271b04bdff18b4a16a73d2cf016b99a",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "BalancedRyser",
+      "config_path": "lean/ComparatorChallenges/BalancedRyser.json",
+      "config_blob": "5f4f500a43b5253b5e05221929b9c82f1f33f6fd",
+      "reference_path": "lean/ComparatorChallenges/BalancedRyser.lean",
+      "reference_blob": "9461a2049eb0dc02707e78b049d482211ecc8aa0",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "BalancedThreeStack",
+      "config_path": "lean/ComparatorChallenges/BalancedThreeStack.json",
+      "config_blob": "ac323e554a1bf0e1084f1f479efa0e34123e8975",
+      "reference_path": "lean/ComparatorChallenges/BalancedThreeStack.lean",
+      "reference_blob": "9fb177acd0d4c5b6efc7cd6f460ca6289a950195",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "BallPacking",
+      "config_path": "lean/ComparatorChallenges/BallPacking.json",
+      "config_blob": "cc3a321dab17ea0f951c598d5e016e7343ebee0d",
+      "reference_path": "lean/ComparatorChallenges/BallPacking.lean",
+      "reference_blob": "c4c5da5898545c1d98b50ffa8449b95f19d6b7ce",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "BallPackingNecessity",
+      "config_path": "lean/ComparatorChallenges/BallPackingNecessity.json",
+      "config_blob": "14dea2c98f98d5acac00fd3491a0d13d0b7abbd5",
+      "reference_path": "lean/ComparatorChallenges/BallPackingNecessity.lean",
+      "reference_blob": "6925cc7c92af8b479faf5c89425e5da8998f4370",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "BarnetteHamiltonian",
+      "config_path": "lean/ComparatorChallenges/BarnetteHamiltonian.json",
+      "config_blob": "d6dddcda353f764a3871425163b7e8029c8fcf17",
+      "reference_path": "lean/ComparatorChallenges/BarnetteHamiltonian.lean",
+      "reference_blob": "1027208daea504538ace4e9e9bf450b959477ad9",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "BassTorsionFree",
+      "config_path": "lean/ComparatorChallenges/BassTorsionFree.json",
+      "config_blob": "e68ee146f579f61b83217166580b49e082b30fa0",
+      "reference_path": "lean/ComparatorChallenges/BassTorsionFree.lean",
+      "reference_blob": "629ab0e1d7a65c700a4d41af4ab79bc4598c7c3f",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "BassTrace",
+      "config_path": "lean/ComparatorChallenges/BassTrace.json",
+      "config_blob": "5cb80181501715b2109221f5915d5051e2a169ed",
+      "reference_path": "lean/ComparatorChallenges/BassTrace.lean",
+      "reference_blob": "0393bdfd8cf50fd708574b4e89b06e00cb2750d4",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "BenjaminiSchramm",
+      "config_path": "lean/ComparatorChallenges/BenjaminiSchramm.json",
+      "config_blob": "e19d049fdf9ca59df106ae622414a4fa5690ff41",
+      "reference_path": "lean/ComparatorChallenges/BenjaminiSchramm.lean",
+      "reference_blob": "d9902dce1400889ebe46ffa3c1f881beab3a9cd8",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "BernoulliNonflatInSeven",
+      "config_path": "lean/ComparatorChallenges/BernoulliNonflatInSeven.json",
+      "config_blob": "4892dc910d9bc224a600482a5f1b0fdab8789be9",
+      "reference_path": "lean/ComparatorChallenges/BernoulliNonflatInSeven.lean",
+      "reference_blob": "f1783f6743bddb9f2020e7de3c008d353a7d765e",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "BiholderTransport",
+      "config_path": "lean/ComparatorChallenges/BiholderTransport.json",
+      "config_blob": "4d4bbcf0c97812a0cb50dd71c577ae69e7ca4f66",
+      "reference_path": "lean/ComparatorChallenges/BiholderTransport.lean",
+      "reference_blob": "4f16cf778cb4550c5e0eba3d05c425b09248dcfc",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "BinPackingGap",
+      "config_path": "lean/ComparatorChallenges/BinPackingGap.json",
+      "config_blob": "524068fd966d4b066905ed75688701d3bed6a970",
+      "reference_path": "lean/ComparatorChallenges/BinPackingGap.lean",
+      "reference_blob": "63e45228b140d55715422f393e48416a234b19c0",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "BinaryEditLower",
+      "config_path": "lean/ComparatorChallenges/BinaryEditLower.json",
+      "config_blob": "55d6f954146758c0994dd4105032abe3b970919f",
+      "reference_path": "lean/ComparatorChallenges/BinaryEditLower.lean",
+      "reference_blob": "9ebbf5f0ddbabc3ad97cabc3e7d69e2ece447a07",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "BinaryMatching",
+      "config_path": "lean/ComparatorChallenges/BinaryMatching.json",
+      "config_blob": "a800ea055142b790c414457858991e7b9fdf4930",
+      "reference_path": "lean/ComparatorChallenges/BinaryMatching.lean",
+      "reference_blob": "f59d6711d302e26460d0eff1c15c3b9515c87304",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "BinarySweep",
+      "config_path": "lean/ComparatorChallenges/BinarySweep.json",
+      "config_blob": "836374210f81c8552fa89cee3b3d0bd8d6682664",
+      "reference_path": "lean/ComparatorChallenges/BinarySweep.lean",
+      "reference_blob": "f048a330b5cf939470368bbf59fe133c7ad9f8cc",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "BipartiteCrossing",
+      "config_path": "lean/ComparatorChallenges/BipartiteCrossing.json",
+      "config_blob": "d943a307d1bffd61b2457303c63fffe8a1d5413e",
+      "reference_path": "lean/ComparatorChallenges/BipartiteCrossing.lean",
+      "reference_blob": "68c3061f5aa9d7b8d067aa17a007ce67defaae28",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "BogomolovPopInjectivity",
+      "config_path": "lean/ComparatorChallenges/BogomolovPopInjectivity.json",
+      "config_blob": "0e15aa9446aebad38c9aae88d0c78d4ef09f881d",
+      "reference_path": "lean/ComparatorChallenges/BogomolovPopInjectivity.lean",
+      "reference_blob": "b0446666dc770587524b19249d3d865a584e655f",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "BoltzmannNonuniqueness",
+      "config_path": "lean/ComparatorChallenges/BoltzmannNonuniqueness.json",
+      "config_blob": "0935cb442374f1781a9cee5bf3f2c354d665e035",
+      "reference_path": "lean/ComparatorChallenges/BoltzmannNonuniqueness.lean",
+      "reference_blob": "f09a521ed1a5353020f5391772a63593a2ad59d7",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "BooneHigman",
+      "config_path": "lean/ComparatorChallenges/BooneHigman.json",
+      "config_blob": "2879f32a964cb00f97738154a088722a9576ccc6",
+      "reference_path": "lean/ComparatorChallenges/BooneHigman.lean",
+      "reference_blob": "a6371d178ba092822c066e530fb14c7ee0a19d39",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "BorsukNine",
+      "config_path": "lean/ComparatorChallenges/BorsukNine.json",
+      "config_blob": "1efc4b4351424f8da1a77abef9e14befc8733866",
+      "reference_path": "lean/ComparatorChallenges/BorsukNine.lean",
+      "reference_blob": "670e908daaf570021f790cf42bd3169e172158f1",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "BoundedRecovery",
+      "config_path": "lean/ComparatorChallenges/BoundedRecovery.json",
+      "config_blob": "3095af7c71b9f02176e78014ed14229861d4083b",
+      "reference_path": "lean/ComparatorChallenges/BoundedRecovery.lean",
+      "reference_blob": "dc79037dec593ee06aba18c07ecc774ef2802422",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "BoundedTreePotentials",
+      "config_path": "lean/ComparatorChallenges/BoundedTreePotentials.json",
+      "config_blob": "d7280dd1ccc964de22c1d81c668bafa25a1b00ed",
+      "reference_path": "lean/ComparatorChallenges/BoundedTreePotentials.lean",
+      "reference_blob": "5ea7e1901e67df6e7e3a17f03a30c10e95897ed5",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "BoundedTreewidthL1",
+      "config_path": "lean/ComparatorChallenges/BoundedTreewidthL1.json",
+      "config_blob": "34e22e18bac3028c36613dac41ed40edc8b70537",
+      "reference_path": "lean/ComparatorChallenges/BoundedTreewidthL1.lean",
+      "reference_blob": "67e480b9219a4e49b455b3d34838f82b28296217",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "Brenier",
+      "config_path": "lean/ComparatorChallenges/Brenier.json",
+      "config_blob": "17e04b340803cb85d02b8da57b0cdf0fd1389840",
+      "reference_path": "lean/ComparatorChallenges/Brenier.lean",
+      "reference_blob": "73aa94c7226db7e0548459fe11eec424c62def7f",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "Brennan",
+      "config_path": "lean/ComparatorChallenges/Brennan.json",
+      "config_blob": "0c5f62624312ecb6dcc44d0940f399c3da7aa969",
+      "reference_path": "lean/ComparatorChallenges/Brennan.lean",
+      "reference_blob": "2b4be0b9d543973151cbae786a53f6c795e37a2c",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "BrennanSharp",
+      "config_path": "lean/ComparatorChallenges/BrennanSharp.json",
+      "config_blob": "69e7aff887e01fcb0349f10827e88b681bb5ecbf",
+      "reference_path": "lean/ComparatorChallenges/BrennanSharp.lean",
+      "reference_blob": "ab02a6cd590909d6420393200549efdcd53078f7",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "BufferedIsing",
+      "config_path": "lean/ComparatorChallenges/BufferedIsing.json",
+      "config_blob": "d13fd8c327fde144903dcb0c76e544495eb55f7a",
+      "reference_path": "lean/ComparatorChallenges/BufferedIsing.lean",
+      "reference_blob": "62e1e6dfbfc9de2646d4472857e64284a19fab97",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "C0Absorption",
+      "config_path": "lean/ComparatorChallenges/C0Absorption.json",
+      "config_blob": "70c6df7624531a5d45a716ed64c48c362d3d7fc1",
+      "reference_path": "lean/ComparatorChallenges/C0Absorption.lean",
+      "reference_blob": "7b1cb26b3f3debdd0408045cb41076c568f3411a",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "C1EntropyCounterexample",
+      "config_path": "lean/ComparatorChallenges/C1EntropyCounterexample.json",
+      "config_blob": "e14e2b28a265382eb2fdc4699330d44c4129db30",
+      "reference_path": "lean/ComparatorChallenges/C1EntropyCounterexample.lean",
+      "reference_blob": "5ae2bdc4655c96b0cf5bee6b9cbe866f27cf75c7",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CHObstruction",
+      "config_path": "lean/ComparatorChallenges/CHObstruction.json",
+      "config_blob": "1f95bafacc1c44bcb07b475ac00fe9af90c9c76e",
+      "reference_path": "lean/ComparatorChallenges/CHObstruction.lean",
+      "reference_blob": "3593ffad8091dbe4356fe01f7c4c7d7dfa8ce6ac",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CKSBondiPenrose",
+      "config_path": "lean/ComparatorChallenges/CKSBondiPenrose.json",
+      "config_blob": "b0d9ece889afcd5bdc136112396a78b0bbffe30a",
+      "reference_path": "lean/ComparatorChallenges/CKSBondiPenrose.lean",
+      "reference_blob": "c6d896eef2d884e4da89b68a37afe7d67cb011b3",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CannonGeometricAction",
+      "config_path": "lean/ComparatorChallenges/CannonGeometricAction.json",
+      "config_blob": "a2e4ff2a76853252e4bf003238603f73b3ea6c62",
+      "reference_path": "lean/ComparatorChallenges/CannonGeometricAction.lean",
+      "reference_blob": "4ede8c0a47dadbee68a946392420d572e4b04a21",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CartierChartCompactnessSupport",
+      "config_path": "lean/ComparatorChallenges/CartierChartCompactnessSupport.json",
+      "config_blob": "b9b3651ebd56b5cd033ad9af2308836d3152db64",
+      "reference_path": "lean/ComparatorChallenges/CartierChartCompactnessSupport.lean",
+      "reference_blob": "6c79c16e103614b08895c88576d6d23f4d28c8c1",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "Catalan",
+      "config_path": "lean/ComparatorChallenges/Catalan.json",
+      "config_blob": "78b89138b45ecbe09c061b25c2e2f6177ffd4b9b",
+      "reference_path": "lean/ComparatorChallenges/Catalan.lean",
+      "reference_blob": "f7941ef960ec9d0ec745f15f2ee7b2ff46bd6058",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CayleyPercolation",
+      "config_path": "lean/ComparatorChallenges/CayleyPercolation.json",
+      "config_blob": "32f598acbe50e79f63d88df2f47abac3fb9c8c98",
+      "reference_path": "lean/ComparatorChallenges/CayleyPercolation.lean",
+      "reference_blob": "2479acd198ab4564b2ee3f587af93b7a36898b2d",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CharacterCriterion",
+      "config_path": "lean/ComparatorChallenges/CharacterCriterion.json",
+      "config_blob": "9d883330b664be191ff1090876ec8da033979100",
+      "reference_path": "lean/ComparatorChallenges/CharacterCriterion.lean",
+      "reference_blob": "d45ee2022ccf474501e99a042afea7eb6c5494ae",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CharacterVarietiesAllSeamsSupport",
+      "config_path": "lean/ComparatorChallenges/CharacterVarietiesAllSeamsSupport.json",
+      "config_blob": "c5b2017c0cdb46e77d2e6560898dbcdfbda90599",
+      "reference_path": "lean/ComparatorChallenges/CharacterVarietiesAllSeamsSupport.lean",
+      "reference_blob": "ad7008eda1679969dc541623524d89867461aa92",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ChoicelessPolynomialTime",
+      "config_path": "lean/ComparatorChallenges/ChoicelessPolynomialTime.json",
+      "config_blob": "5bbf4246a23d110ce1783708e6cf32431db3ff94",
+      "reference_path": "lean/ComparatorChallenges/ChoicelessPolynomialTime.lean",
+      "reference_blob": "bd3c72dce00153c675c2bd897bb1a7ed4cba9c15",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CirculantHadamard",
+      "config_path": "lean/ComparatorChallenges/CirculantHadamard.json",
+      "config_blob": "00832afd698a153120fe7800689602e00477ed66",
+      "reference_path": "lean/ComparatorChallenges/CirculantHadamard.lean",
+      "reference_blob": "a5a1a9aca17a7ad9e667be88bd60008f05a6a192",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ClassicalON",
+      "config_path": "lean/ComparatorChallenges/ClassicalON.json",
+      "config_blob": "efe82f734b5aa3f6414779109d993f27f9738baf",
+      "reference_path": "lean/ComparatorChallenges/ClassicalON.lean",
+      "reference_blob": "c217967fbf85e6066bf39aebfdf4f5656a46d612",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CliqueFreeLog",
+      "config_path": "lean/ComparatorChallenges/CliqueFreeLog.json",
+      "config_blob": "0fc16471c5450d23ce92d61fe93cb303465386c0",
+      "reference_path": "lean/ComparatorChallenges/CliqueFreeLog.lean",
+      "reference_blob": "8dce79875ebcb7a95bf84282a9ad26a0f7fa957e",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CoarseAssembly",
+      "config_path": "lean/ComparatorChallenges/CoarseAssembly.json",
+      "config_blob": "a1e80e4fa21d1c36f6bb416ac573121716807c29",
+      "reference_path": "lean/ComparatorChallenges/CoarseAssembly.lean",
+      "reference_blob": "d62b6a1210309ad42b5cca23a8e27babaddf223e",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CoboundaryExpanders",
+      "config_path": "lean/ComparatorChallenges/CoboundaryExpanders.json",
+      "config_blob": "8cd8eecbd1112328c5ba80f61c9c7d516a7d4c3d",
+      "reference_path": "lean/ComparatorChallenges/CoboundaryExpanders.lean",
+      "reference_blob": "404476ff72b0e8c39e85bc3eebd1ea4f3e7a7995",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CommonBasesFPRAS",
+      "config_path": "lean/ComparatorChallenges/CommonBasesFPRAS.json",
+      "config_blob": "7505bbf7576e64badd350f647c4f526b1e405058",
+      "reference_path": "lean/ComparatorChallenges/CommonBasesFPRAS.lean",
+      "reference_blob": "b03428bbdc26dbe79be12218920c3313a5df5695",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CommutingDerivations",
+      "config_path": "lean/ComparatorChallenges/CommutingDerivations.json",
+      "config_blob": "41ce5c20c256e4f4000a99960d9fe9de038dd3f2",
+      "reference_path": "lean/ComparatorChallenges/CommutingDerivations.lean",
+      "reference_blob": "b5d5e957bf83ac776ebcce472efc4991e3b37f98",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CompactBanach",
+      "config_path": "lean/ComparatorChallenges/CompactBanach.json",
+      "config_blob": "c7541a5721a183de7f95f719363d17d2798c7ca9",
+      "reference_path": "lean/ComparatorChallenges/CompactBanach.lean",
+      "reference_blob": "e97151f96fd0db36523025143ce7ae4f54b9908d",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CompleteCrossing",
+      "config_path": "lean/ComparatorChallenges/CompleteCrossing.json",
+      "config_blob": "8e931afb1b13bd75b052f905bff8a63069008000",
+      "reference_path": "lean/ComparatorChallenges/CompleteCrossing.lean",
+      "reference_blob": "71d55871fcf64b6b7b64c0de5f799e5af5f8f96e",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CompleteCrouzeix",
+      "config_path": "lean/ComparatorChallenges/CompleteCrouzeix.json",
+      "config_blob": "47699d55d822203bab4d0db311da402009bfd4c8",
+      "reference_path": "lean/ComparatorChallenges/CompleteCrouzeix.lean",
+      "reference_blob": "36d438f5bd42fd295ec0f01069440406582e29dc",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ComplexCancellation",
+      "config_path": "lean/ComparatorChallenges/ComplexCancellation.json",
+      "config_blob": "76b958b25b47f8ce7a9e70e6f609c8cb3fa38337",
+      "reference_path": "lean/ComparatorChallenges/ComplexCancellation.lean",
+      "reference_blob": "4066ae67e0506a60911ca9763bb2cc4e56eeb1da",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "Conductivity",
+      "config_path": "lean/ComparatorChallenges/Conductivity.json",
+      "config_blob": "e6d8d20f84bedd72e8285337afcb8b0816b3d2ec",
+      "reference_path": "lean/ComparatorChallenges/Conductivity.lean",
+      "reference_blob": "a9ec5e895aa395a437c9386a9e790315dba193f4",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ConjugatePoints",
+      "config_path": "lean/ComparatorChallenges/ConjugatePoints.json",
+      "config_blob": "d7a6585828b2e657c4b2a9b83cfceeffb1658186",
+      "reference_path": "lean/ComparatorChallenges/ConjugatePoints.lean",
+      "reference_blob": "dee85f3d2724ab03a9b8f382f17feb3547b3661b",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ContingencyTables",
+      "config_path": "lean/ComparatorChallenges/ContingencyTables.json",
+      "config_blob": "3679538ca2b993d66451e3f75dc18796c8570529",
+      "reference_path": "lean/ComparatorChallenges/ContingencyTables.lean",
+      "reference_blob": "898c717347f72973521c92597d7aee9818eb13b4",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ContinuousCircleWeight",
+      "config_path": "lean/ComparatorChallenges/ContinuousCircleWeight.json",
+      "config_blob": "8491cf8037798b8c9c8abac16af29d96677acce5",
+      "reference_path": "lean/ComparatorChallenges/ContinuousCircleWeight.lean",
+      "reference_blob": "8b9750f68cb459a42c4860a83295e09da1b2b208",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ContinuumCoulombHardness",
+      "config_path": "lean/ComparatorChallenges/ContinuumCoulombHardness.json",
+      "config_blob": "8e14b260a545147e056f55ce399a8690f69075c2",
+      "reference_path": "lean/ComparatorChallenges/ContinuumCoulombHardness.lean",
+      "reference_blob": "1ac01a012aafbdf4a6e0128856d438bbd66f0f41",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ContinuumTransition",
+      "config_path": "lean/ComparatorChallenges/ContinuumTransition.json",
+      "config_blob": "38b64a15c55245e22157ed75b3f7938ed8964cc5",
+      "reference_path": "lean/ComparatorChallenges/ContinuumTransition.lean",
+      "reference_blob": "6b0ec4defad39d4aadcb9c07cd64478e568a0316",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CoordinateSweeps",
+      "config_path": "lean/ComparatorChallenges/CoordinateSweeps.json",
+      "config_blob": "ade028a33fd32bd5429c6fa5c4ede5096f6ba0e3",
+      "reference_path": "lean/ComparatorChallenges/CoordinateSweeps.lean",
+      "reference_blob": "5b6ed4a34e44ddeb739a70704ff4484d49782618",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CoordinateTrace",
+      "config_path": "lean/ComparatorChallenges/CoordinateTrace.json",
+      "config_blob": "8e592fcbc09372d5e66d30c768bf05cf71313d73",
+      "reference_path": "lean/ComparatorChallenges/CoordinateTrace.lean",
+      "reference_blob": "01bca12a699b3a52e0558ffad13ccdc35c904c53",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "Cotype",
+      "config_path": "lean/ComparatorChallenges/Cotype.json",
+      "config_blob": "5960b394568ce88d53b9624a06172c1dec9e9183",
+      "reference_path": "lean/ComparatorChallenges/Cotype.lean",
+      "reference_blob": "5b54fc098ee4b43218690dc256cdd5795ac4a671",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CoulombCounterexample",
+      "config_path": "lean/ComparatorChallenges/CoulombCounterexample.json",
+      "config_blob": "661f5d5fd0d9038ffe0e60f2165d1f9e950aa6a4",
+      "reference_path": "lean/ComparatorChallenges/CoulombCounterexample.lean",
+      "reference_blob": "b3184926ff734f2db7a5201fc01bcc8a7062a457",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CoulombIonization",
+      "config_path": "lean/ComparatorChallenges/CoulombIonization.json",
+      "config_blob": "3c529f7f3d9dfc6ee39c9530ba131574e73f90f9",
+      "reference_path": "lean/ComparatorChallenges/CoulombIonization.lean",
+      "reference_blob": "972806e6009c1a1dc1bc123502a01af078227ac4",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CoulombRadii",
+      "config_path": "lean/ComparatorChallenges/CoulombRadii.json",
+      "config_blob": "ade73405e3f8ceb8f85a0634e01b9eb18df86c84",
+      "reference_path": "lean/ComparatorChallenges/CoulombRadii.lean",
+      "reference_blob": "1b02bc0cef6c54a74c1dfb5d3eca36292586e8d7",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CourtadeKumar",
+      "config_path": "lean/ComparatorChallenges/CourtadeKumar.json",
+      "config_blob": "d209c50f40c27103558496aa29ff3b0ce3b1bc60",
+      "reference_path": "lean/ComparatorChallenges/CourtadeKumar.lean",
+      "reference_blob": "587eb586d60c195a56fe10973ef2fcf9cf737591",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CoveringDensity",
+      "config_path": "lean/ComparatorChallenges/CoveringDensity.json",
+      "config_blob": "642b8a1486d9052c23bac5a045e292f7382dfd7e",
+      "reference_path": "lean/ComparatorChallenges/CoveringDensity.lean",
+      "reference_blob": "470f7f583332d9ae68bcc33f4b381bbb95201ff0",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CriticalPercolation",
+      "config_path": "lean/ComparatorChallenges/CriticalPercolation.json",
+      "config_blob": "c6a4297770e57f18fbda8a1c172fa05d0dac4ed5",
+      "reference_path": "lean/ComparatorChallenges/CriticalPercolation.lean",
+      "reference_blob": "5c169f9f897c35165672a2070cdf4a3cec85e5d3",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CriticalSK",
+      "config_path": "lean/ComparatorChallenges/CriticalSK.json",
+      "config_blob": "05ece7e770bc6138940e0e1fca1ce5001fad0787",
+      "reference_path": "lean/ComparatorChallenges/CriticalSK.lean",
+      "reference_blob": "aa91eb181022691cd57798d89d23c42b7d67dded",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CriticalSKMixing",
+      "config_path": "lean/ComparatorChallenges/CriticalSKMixing.json",
+      "config_blob": "c159cdd22fe3dec446256aa9005fd79664d4e2c7",
+      "reference_path": "lean/ComparatorChallenges/CriticalSKMixing.lean",
+      "reference_blob": "990194ad19caefcfa7a5c4ecd104051a91b6f3ba",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CriticalStripMass",
+      "config_path": "lean/ComparatorChallenges/CriticalStripMass.json",
+      "config_blob": "f558232d2a77183cec6eb05714041b73e1670566",
+      "reference_path": "lean/ComparatorChallenges/CriticalStripMass.lean",
+      "reference_blob": "635595fc4054a796ccfd1977fb0b060ec42917ed",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CriticalZ3",
+      "config_path": "lean/ComparatorChallenges/CriticalZ3.json",
+      "config_blob": "9c57c7529b86caab8cdc838dc36fc47c6dd066a6",
+      "reference_path": "lean/ComparatorChallenges/CriticalZ3.lean",
+      "reference_blob": "56e93b89a55e098ad924270cd85ec9f5754fd57f",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CrouzeixHilbert",
+      "config_path": "lean/ComparatorChallenges/CrouzeixHilbert.json",
+      "config_blob": "1848f645b0e34840c0e11bfb15e6e0b1cd951a7b",
+      "reference_path": "lean/ComparatorChallenges/CrouzeixHilbert.lean",
+      "reference_blob": "5e0286b989fc1b0699fa9cfdf60fb667605cd9cb",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CubicTorus",
+      "config_path": "lean/ComparatorChallenges/CubicTorus.json",
+      "config_blob": "1d5d9733d7d9f119a6cada6abf6dccb9241b9166",
+      "reference_path": "lean/ComparatorChallenges/CubicTorus.lean",
+      "reference_blob": "29ee08365530ee2899a0038137bd0a0eeac0cb84",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CycleCliqueRamsey",
+      "config_path": "lean/ComparatorChallenges/CycleCliqueRamsey.json",
+      "config_blob": "4cac85ef35469add1ab2a02803ddd1f37dff6df4",
+      "reference_path": "lean/ComparatorChallenges/CycleCliqueRamsey.lean",
+      "reference_blob": "8034e31e2debbd32689ec8a84e43c829990589d1",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CycleDecomposition",
+      "config_path": "lean/ComparatorChallenges/CycleDecomposition.json",
+      "config_blob": "5e16b3b81f9728d8dff5a5f650f3f5a58339e04d",
+      "reference_path": "lean/ComparatorChallenges/CycleDecomposition.lean",
+      "reference_blob": "aebc8e97f968a482cb56312201bf05a0e4b1e67f",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "CylinderCovering",
+      "config_path": "lean/ComparatorChallenges/CylinderCovering.json",
+      "config_blob": "cf34af8012f871328f266767a207e62b6ccaa54c",
+      "reference_path": "lean/ComparatorChallenges/CylinderCovering.lean",
+      "reference_blob": "21967ad0942869aef0115df93dc31793025e3692",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "DaugavetModuli",
+      "config_path": "lean/ComparatorChallenges/DaugavetModuli.json",
+      "config_blob": "0be8dce107d8b7c3b021f24892702da9c6554657",
+      "reference_path": "lean/ComparatorChallenges/DaugavetModuli.lean",
+      "reference_blob": "9147ec931cd9b8c18b2f5a094a5bb28b92614498",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "DefocusingNLS",
+      "config_path": "lean/ComparatorChallenges/DefocusingNLS.json",
+      "config_blob": "102d910464fdaa775ef24d8df84780d79bc39efe",
+      "reference_path": "lean/ComparatorChallenges/DefocusingNLS.lean",
+      "reference_blob": "fbac2fc351b7542125bf3847924b6f41169089bd",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "DegreeRigidity",
+      "config_path": "lean/ComparatorChallenges/DegreeRigidity.json",
+      "config_blob": "652ff1e016a349e79084c9c58505d976eb29a5e5",
+      "reference_path": "lean/ComparatorChallenges/DegreeRigidity.lean",
+      "reference_blob": "6a90bf57d0240e799a371c917cb2aee14a354d03",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "DeligneDrinfeld",
+      "config_path": "lean/ComparatorChallenges/DeligneDrinfeld.json",
+      "config_blob": "479c2ef4d2352da81193e5ff8248f2cf86f484d7",
+      "reference_path": "lean/ComparatorChallenges/DeligneDrinfeld.lean",
+      "reference_blob": "35b7ac31d724c1b5383d30513443ecabda05e53c",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "DepthFive",
+      "config_path": "lean/ComparatorChallenges/DepthFive.json",
+      "config_blob": "04071b87c26950ef85aa8ece87ccdf760cd5b38c",
+      "reference_path": "lean/ComparatorChallenges/DepthFive.lean",
+      "reference_blob": "a286b6a56142c44c901dd3eb46e105697e7e2bdb",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "DepthThree",
+      "config_path": "lean/ComparatorChallenges/DepthThree.json",
+      "config_blob": "004af1188c299d9197ac032273fd6c6c913dfa97",
+      "reference_path": "lean/ComparatorChallenges/DepthThree.lean",
+      "reference_blob": "64c86b980b111624f1a56e4bc8d61dfc8f02c621",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "DiamondDistortion",
+      "config_path": "lean/ComparatorChallenges/DiamondDistortion.json",
+      "config_blob": "15b0f40b619e93df3a768da18be60a4b8ec9a211",
+      "reference_path": "lean/ComparatorChallenges/DiamondDistortion.lean",
+      "reference_blob": "ba0bf57772dcb942df9bd044dee794f465657bc1",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "DilutedSpin",
+      "config_path": "lean/ComparatorChallenges/DilutedSpin.json",
+      "config_blob": "dc683f0caa3960ec34ab13c4b5543061583321af",
+      "reference_path": "lean/ComparatorChallenges/DilutedSpin.lean",
+      "reference_blob": "d6df4eb9c837e9083c15159cd0a74947f47f759e",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "DimensionTenChannel",
+      "config_path": "lean/ComparatorChallenges/DimensionTenChannel.json",
+      "config_blob": "5a25c27fc67fa49ccca958f5dc10d7306a35c255",
+      "reference_path": "lean/ComparatorChallenges/DimensionTenChannel.lean",
+      "reference_blob": "229466188e477a520b3a2250fc5981da4d447d67",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "DimensionTenPair",
+      "config_path": "lean/ComparatorChallenges/DimensionTenPair.json",
+      "config_blob": "139e5dc7923b43097872e7bb672cd32b316378da",
+      "reference_path": "lean/ComparatorChallenges/DimensionTenPair.lean",
+      "reference_blob": "9b64053b2a7231c5b0152449bb7ccd60cde6cdd8",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "DirectCrouzeix",
+      "config_path": "lean/ComparatorChallenges/DirectCrouzeix.json",
+      "config_blob": "0bcbfcbef94caf448a99232ee99a40e63bf33311",
+      "reference_path": "lean/ComparatorChallenges/DirectCrouzeix.lean",
+      "reference_blob": "ff445cf2d835a67739ddbfa113a50c3f4e876ceb",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "DirectedFeedback",
+      "config_path": "lean/ComparatorChallenges/DirectedFeedback.json",
+      "config_blob": "025ba13479cd3a28faa0c76028399fdc28ce9705",
+      "reference_path": "lean/ComparatorChallenges/DirectedFeedback.lean",
+      "reference_blob": "e06dfe4c76191215806a7e504f75089868898110",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "DirectionalBallisticity",
+      "config_path": "lean/ComparatorChallenges/DirectionalBallisticity.json",
+      "config_blob": "ec13d276a24ffb2dd60eb8d490bd77663d7463e4",
+      "reference_path": "lean/ComparatorChallenges/DirectionalBallisticity.lean",
+      "reference_blob": "a52ef70a36e506bedc50c4759bc442e005b22eef",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "DirectionalWalk",
+      "config_path": "lean/ComparatorChallenges/DirectionalWalk.json",
+      "config_blob": "f30fa4e6d2816579edebdd51b4a37a8604c3d93d",
+      "reference_path": "lean/ComparatorChallenges/DirectionalWalk.lean",
+      "reference_blob": "9d324a1a922d9bfc497417d985ca7b33138e17ef",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "DirichletSevenEighths",
+      "config_path": "lean/ComparatorChallenges/DirichletSevenEighths.json",
+      "config_blob": "a946bfcf544ad212fbd46056dbff913c2d75247c",
+      "reference_path": "lean/ComparatorChallenges/DirichletSevenEighths.lean",
+      "reference_blob": "baa55bebc509e8aed472a293e884de5ae2884508",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "DiscreteLipschitzFree",
+      "config_path": "lean/ComparatorChallenges/DiscreteLipschitzFree.json",
+      "config_blob": "00155cf4cc137e39f2222272a8c4e1f457bd3a75",
+      "reference_path": "lean/ComparatorChallenges/DiscreteLipschitzFree.lean",
+      "reference_blob": "72b4780a68158715ffeb4118d2dc132451cf9bc9",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "DiskMaximal",
+      "config_path": "lean/ComparatorChallenges/DiskMaximal.json",
+      "config_blob": "ef06ce599f0421fe512d137ad33779bd9e94672c",
+      "reference_path": "lean/ComparatorChallenges/DiskMaximal.lean",
+      "reference_blob": "f6892648a438d58462010bce38713a04d0705a49",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "Dixmier",
+      "config_path": "lean/ComparatorChallenges/Dixmier.json",
+      "config_blob": "b93e47260e5d857b3efafc983cb474a43c6fde37",
+      "reference_path": "lean/ComparatorChallenges/Dixmier.lean",
+      "reference_blob": "b79e07c2b0e0a4e693d9c8e090887be106a220d7",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "DixmierAllDiscrete",
+      "config_path": "lean/ComparatorChallenges/DixmierAllDiscrete.json",
+      "config_blob": "4920af0a07a04f28ad7e2c99293f7e0410b1032b",
+      "reference_path": "lean/ComparatorChallenges/DixmierAllDiscrete.lean",
+      "reference_blob": "b507e5de028de94d25d1315bf0bb9bee413dcebd",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "DoublingHilbert",
+      "config_path": "lean/ComparatorChallenges/DoublingHilbert.json",
+      "config_blob": "e3df504122f88d0af3340c8657462987a40f8294",
+      "reference_path": "lean/ComparatorChallenges/DoublingHilbert.lean",
+      "reference_blob": "a581b828ee7894328c069e907b24fe8547e264d7",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "DukePrimeDegree",
+      "config_path": "lean/ComparatorChallenges/DukePrimeDegree.json",
+      "config_blob": "24db0a827048331ce887b355ed04875c9810ea59",
+      "reference_path": "lean/ComparatorChallenges/DukePrimeDegree.lean",
+      "reference_blob": "47ad89df9fa87c19d5f4fad08d0361336a3a30ab",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "DuttaDomain",
+      "config_path": "lean/ComparatorChallenges/DuttaDomain.json",
+      "config_blob": "d9437c356ad186be3ed033fe6aeba8a6678ec126",
+      "reference_path": "lean/ComparatorChallenges/DuttaDomain.lean",
+      "reference_blob": "c8782275912b6b8be30b58b40bedefc5bc603b05",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "DyadicAvoidance",
+      "config_path": "lean/ComparatorChallenges/DyadicAvoidance.json",
+      "config_blob": "779a12f521bc1e9850c5fe63cbd69a8a7c658eac",
+      "reference_path": "lean/ComparatorChallenges/DyadicAvoidance.lean",
+      "reference_blob": "d1abcefea41491bd5bbe0a3f22fe42e61a2d98d7",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "EditApproximation",
+      "config_path": "lean/ComparatorChallenges/EditApproximation.json",
+      "config_blob": "4905df580639ff311917acb97d8330e9e05b9c63",
+      "reference_path": "lean/ComparatorChallenges/EditApproximation.lean",
+      "reference_blob": "31c0e5b3484e9a91d5f1eeea7bb2d69a1dcb8105",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "EditDistance",
+      "config_path": "lean/ComparatorChallenges/EditDistance.json",
+      "config_blob": "620c985ecca6c8ed9e102eb1b662d59c7bd77741",
+      "reference_path": "lean/ComparatorChallenges/EditDistance.lean",
+      "reference_blob": "0c4829804568035424bb26401e6adf0f55b7cf0b",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "EgyptianFractions",
+      "config_path": "lean/ComparatorChallenges/EgyptianFractions.json",
+      "config_blob": "8c3f6e4ebeae1bd78f268bb6de381faeb485302e",
+      "reference_path": "lean/ComparatorChallenges/EgyptianFractions.lean",
+      "reference_blob": "792eb7539b90cd9f59a8f818c149a3d658fc9ab2",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "EilenbergGanea",
+      "config_path": "lean/ComparatorChallenges/EilenbergGanea.json",
+      "config_blob": "4d2114b673cda08c2df3669fd956632aa4720f5d",
+      "reference_path": "lean/ComparatorChallenges/EilenbergGanea.lean",
+      "reference_blob": "677151ca9a12208e29f94e5cad9b9735854439d5",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "EinsteinFour",
+      "config_path": "lean/ComparatorChallenges/EinsteinFour.json",
+      "config_blob": "f7bbf969070db3590f3348376ab5bd1e2cd4cf0d",
+      "reference_path": "lean/ComparatorChallenges/EinsteinFour.lean",
+      "reference_blob": "acc8be93456ef1190b8e2f625eaa01b88c5e75e7",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ElasticityUniqueness",
+      "config_path": "lean/ComparatorChallenges/ElasticityUniqueness.json",
+      "config_blob": "d35e9d039a184a87f2594a57185dbf67d3facec2",
+      "reference_path": "lean/ComparatorChallenges/ElasticityUniqueness.lean",
+      "reference_blob": "6f68a5b3ff2d69b7f43b7d2b3b4576e490b208cc",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ElementaryPositivity",
+      "config_path": "lean/ComparatorChallenges/ElementaryPositivity.json",
+      "config_blob": "ac44283eaa97bf4a37744fdb9eed90bfa67cb9e2",
+      "reference_path": "lean/ComparatorChallenges/ElementaryPositivity.lean",
+      "reference_blob": "0ddcc9ae7dbc621bb62e31074a2a2bc5a6bf9337",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "EntangledGames",
+      "config_path": "lean/ComparatorChallenges/EntangledGames.json",
+      "config_blob": "407463e1ac7ec77f1b7038f08fec42d4a67c31eb",
+      "reference_path": "lean/ComparatorChallenges/EntangledGames.lean",
+      "reference_blob": "efc82ea59c1e011b618542c625432c56ae765c25",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "EntropyPhotonNumber",
+      "config_path": "lean/ComparatorChallenges/EntropyPhotonNumber.json",
+      "config_blob": "0662705794ee3ad413033e27ee2b4bc198855e39",
+      "reference_path": "lean/ComparatorChallenges/EntropyPhotonNumber.lean",
+      "reference_blob": "9c628526b1d068d78177afe8f37e3fd9b638d371",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ErdosReciprocal",
+      "config_path": "lean/ComparatorChallenges/ErdosReciprocal.json",
+      "config_blob": "a45f490fd89777caab153921c84896d564f7b77f",
+      "reference_path": "lean/ComparatorChallenges/ErdosReciprocal.lean",
+      "reference_blob": "746c77956e8e936da5df5ae00e815246cd05bcf0",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "EuclideanFiveColor",
+      "config_path": "lean/ComparatorChallenges/EuclideanFiveColor.json",
+      "config_blob": "a395243e9409cc1278e0feef4d2b94487a132223",
+      "reference_path": "lean/ComparatorChallenges/EuclideanFiveColor.lean",
+      "reference_blob": "ef3885b1086f42d9ba80c2771b238773e9291225",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "EuclideanRamsey",
+      "config_path": "lean/ComparatorChallenges/EuclideanRamsey.json",
+      "config_blob": "7b3d0e9dc89a1a5e254ead95031f29b8f0ccb9f2",
+      "reference_path": "lean/ComparatorChallenges/EuclideanRamsey.lean",
+      "reference_blob": "6268acd3bf3f2537607064aae93b425aed117b4c",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "EuclideanRamseyCircle",
+      "config_path": "lean/ComparatorChallenges/EuclideanRamseyCircle.json",
+      "config_blob": "f62b963a3a70b966b7e50e3a7cd781a87c698f74",
+      "reference_path": "lean/ComparatorChallenges/EuclideanRamseyCircle.lean",
+      "reference_blob": "182603c4e7f4cf64f3c0113d644ccbeab1fe478f",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "EuclideanRamseyNine",
+      "config_path": "lean/ComparatorChallenges/EuclideanRamseyNine.json",
+      "config_blob": "8932a268a532d530c5af3ff4119944c52a0e39b6",
+      "reference_path": "lean/ComparatorChallenges/EuclideanRamseyNine.lean",
+      "reference_blob": "b723673ae577d21f103efe850a4295d3137f2d80",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "EuclideanRamseyQuadratic",
+      "config_path": "lean/ComparatorChallenges/EuclideanRamseyQuadratic.json",
+      "config_blob": "9f4d057a4adb73867ac23c2c0d0fddc3ac2eb6ee",
+      "reference_path": "lean/ComparatorChallenges/EuclideanRamseyQuadratic.lean",
+      "reference_blob": "7d4abb76107da15f8d61efceca01cb0f83bfab8a",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "EuclideanRamseySpherical",
+      "config_path": "lean/ComparatorChallenges/EuclideanRamseySpherical.json",
+      "config_blob": "353f44951bef69f9df62488e901a3afcdcc0e2f5",
+      "reference_path": "lean/ComparatorChallenges/EuclideanRamseySpherical.lean",
+      "reference_blob": "3b2fc8ae2aece6108641d078b69eb98124798072",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "EuclideanRamseyTransitive",
+      "config_path": "lean/ComparatorChallenges/EuclideanRamseyTransitive.json",
+      "config_blob": "6432d12cf2aff364a256229efb518f4fbbc9395b",
+      "reference_path": "lean/ComparatorChallenges/EuclideanRamseyTransitive.lean",
+      "reference_blob": "a3e0ea5a431606ddf5b8a5b49448878fc2716fcf",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "EvenBarker",
+      "config_path": "lean/ComparatorChallenges/EvenBarker.json",
+      "config_blob": "c0b27ea4caa993ffc7661bb8dc9b0099612e3e8d",
+      "reference_path": "lean/ComparatorChallenges/EvenBarker.lean",
+      "reference_blob": "5d8e430bfdd67e6b14800193c65830fc3a18bf43",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ExactFourier",
+      "config_path": "lean/ComparatorChallenges/ExactFourier.json",
+      "config_blob": "83f801efdbf58ff989ab49e2ba21de1cbaf244b1",
+      "reference_path": "lean/ComparatorChallenges/ExactFourier.lean",
+      "reference_blob": "9539a0731033462006266c8c8b7177da6bef8e4d",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ExactInfiniteness",
+      "config_path": "lean/ComparatorChallenges/ExactInfiniteness.json",
+      "config_blob": "600ca0d65259a3dcafda40964aa7d75393331d9f",
+      "reference_path": "lean/ComparatorChallenges/ExactInfiniteness.lean",
+      "reference_blob": "120a81f42019fbc086d9f87745be55952c81fe69",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ExactQuantumFactoring",
+      "config_path": "lean/ComparatorChallenges/ExactQuantumFactoring.json",
+      "config_blob": "6bd87d1506dbeec72589c9bd7e4ee7b2e792b4a6",
+      "reference_path": "lean/ComparatorChallenges/ExactQuantumFactoring.lean",
+      "reference_blob": "2072f20cb47134ae2fd8eb213a9c2146e1c02ae4",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "FKCRT",
+      "config_path": "lean/ComparatorChallenges/FKCRT.json",
+      "config_blob": "0a71a9a3b1dafb132b322be22be4c4982fd698cf",
+      "reference_path": "lean/ComparatorChallenges/FKCRT.lean",
+      "reference_blob": "6de8bdf8338daf8b10380195a55011dd7278e7e3",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "FactorGeneration",
+      "config_path": "lean/ComparatorChallenges/FactorGeneration.json",
+      "config_blob": "61565541cc63e581fa5e0d14458616de519b9448",
+      "reference_path": "lean/ComparatorChallenges/FactorGeneration.lean",
+      "reference_blob": "a8b9d4d4b4fe8864fdec3053e0bca4b70e197f66",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "FalconerAllDimensions",
+      "config_path": "lean/ComparatorChallenges/FalconerAllDimensions.json",
+      "config_blob": "c037204fe079389768f931ebd2542fe42adff452",
+      "reference_path": "lean/ComparatorChallenges/FalconerAllDimensions.lean",
+      "reference_blob": "fe48d9e54579aa17007a3c83e639cf63f386ebc7",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "FillingCoefficient",
+      "config_path": "lean/ComparatorChallenges/FillingCoefficient.json",
+      "config_blob": "721ea423293d80349672a00d6537c26836688c00",
+      "reference_path": "lean/ComparatorChallenges/FillingCoefficient.lean",
+      "reference_blob": "8453c2497c1278e5224b3e08cfced6debe018829",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "FiniteCircle",
+      "config_path": "lean/ComparatorChallenges/FiniteCircle.json",
+      "config_blob": "63217370189e3a2a3cae806aa8918712df51572e",
+      "reference_path": "lean/ComparatorChallenges/FiniteCircle.lean",
+      "reference_blob": "01a33d656d49a0242d822910f2debb08608576ca",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "FiniteCongruenceGraph",
+      "config_path": "lean/ComparatorChallenges/FiniteCongruenceGraph.json",
+      "config_blob": "d905b8d3b1408ddad902d49717f7b61f4043adb9",
+      "reference_path": "lean/ComparatorChallenges/FiniteCongruenceGraph.lean",
+      "reference_blob": "99c6b56b02e6c1ee007a0b87352eddff08d5edd8",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "FiniteEntropySeparation",
+      "config_path": "lean/ComparatorChallenges/FiniteEntropySeparation.json",
+      "config_blob": "5812becf13f0d72d80feedd6fbb0558b63c73ad8",
+      "reference_path": "lean/ComparatorChallenges/FiniteEntropySeparation.lean",
+      "reference_blob": "3c538a4c995d6bc60df8fd8079933c485cdb09f0",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "FiniteFactor",
+      "config_path": "lean/ComparatorChallenges/FiniteFactor.json",
+      "config_blob": "dac6e45c71f89349af96757005e6f63adb643f72",
+      "reference_path": "lean/ComparatorChallenges/FiniteFactor.lean",
+      "reference_blob": "e419f31f1b6879e6fb7eecf068e4b21efb687ad7",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "FinitisticAsymmetry",
+      "config_path": "lean/ComparatorChallenges/FinitisticAsymmetry.json",
+      "config_blob": "0631e74d2c344b7566e75508ff157ff0a90c5135",
+      "reference_path": "lean/ComparatorChallenges/FinitisticAsymmetry.lean",
+      "reference_blob": "4870c0c503c37dd908b25a348245b95dbc13ddab",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "FixedClauseThreshold",
+      "config_path": "lean/ComparatorChallenges/FixedClauseThreshold.json",
+      "config_blob": "7897da92a1789760b0fb3759b095f61a9a95a686",
+      "reference_path": "lean/ComparatorChallenges/FixedClauseThreshold.lean",
+      "reference_blob": "3d2f3438b04de4f842960a03718ffbd084b00bd7",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ForcedNavierStokesComputation",
+      "config_path": "lean/ComparatorChallenges/ForcedNavierStokesComputation.json",
+      "config_blob": "f55d322aef19ab1e444c83cf9d9cdbf887455807",
+      "reference_path": "lean/ComparatorChallenges/ForcedNavierStokesComputation.lean",
+      "reference_blob": "e45e84a8afc62fa9bd7752250ec9b74ffb1f7904",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ForestSpace",
+      "config_path": "lean/ComparatorChallenges/ForestSpace.json",
+      "config_blob": "7045f43b1e61d02d4ec7880c3fca03152e60da60",
+      "reference_path": "lean/ComparatorChallenges/ForestSpace.lean",
+      "reference_blob": "c44f14ccdd1a6285776bd991bf5f80ce607e5e00",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "FormulaHitting",
+      "config_path": "lean/ComparatorChallenges/FormulaHitting.json",
+      "config_blob": "1b557550eb85b1f56df5b1edb8d5278e4db2401b",
+      "reference_path": "lean/ComparatorChallenges/FormulaHitting.lean",
+      "reference_blob": "3c184de016d7f0265b9745e52a0b3540beb63da3",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "FoulkesHowe",
+      "config_path": "lean/ComparatorChallenges/FoulkesHowe.json",
+      "config_blob": "082b9b6f5adc468d87281a158640dc268eaac39d",
+      "reference_path": "lean/ComparatorChallenges/FoulkesHowe.lean",
+      "reference_blob": "2320f7269dac7ccd52e0a49325ae4acc7e28432e",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "FourRowPermanent",
+      "config_path": "lean/ComparatorChallenges/FourRowPermanent.json",
+      "config_blob": "905c9ad52b8e5e6897ff80b744edfe92d38725a1",
+      "reference_path": "lean/ComparatorChallenges/FourRowPermanent.lean",
+      "reference_blob": "0d58c8b146ddadde68e2ee900133094c0f2bda25",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "FourierLLogL",
+      "config_path": "lean/ComparatorChallenges/FourierLLogL.json",
+      "config_blob": "4137151aeb28abf095f93e532b5ffcb7f79a6f6d",
+      "reference_path": "lean/ComparatorChallenges/FourierLLogL.lean",
+      "reference_blob": "94ca36e2c38133f03eab25dc52646e4dedf2b114",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "FreeIsing",
+      "config_path": "lean/ComparatorChallenges/FreeIsing.json",
+      "config_blob": "2f2dd5ff61194eb7a171e25ac3fb3ffd045950e5",
+      "reference_path": "lean/ComparatorChallenges/FreeIsing.lean",
+      "reference_blob": "fa9db545bea8cd0291e8ad2dd025c95ce62499ef",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "FreeUniformSpanningForest",
+      "config_path": "lean/ComparatorChallenges/FreeUniformSpanningForest.json",
+      "config_blob": "015f336785db84710a16452fbf09c0b5e94ffd30",
+      "reference_path": "lean/ComparatorChallenges/FreeUniformSpanningForest.lean",
+      "reference_blob": "b453c8048e79875ea822e1fd651f39158d27720a",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "GammaPassage",
+      "config_path": "lean/ComparatorChallenges/GammaPassage.json",
+      "config_blob": "b1d09b083ae804e828b4fa68fac8a0fb03bafd87",
+      "reference_path": "lean/ComparatorChallenges/GammaPassage.lean",
+      "reference_blob": "6b2a0bc5cb47eae4ea01c65bdcf3b41b7a025573",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "GaussianFiniteEntropy",
+      "config_path": "lean/ComparatorChallenges/GaussianFiniteEntropy.json",
+      "config_blob": "eb9b81151d19cdf1822da9360cd41523df1fe152",
+      "reference_path": "lean/ComparatorChallenges/GaussianFiniteEntropy.lean",
+      "reference_blob": "ad8a3f5e4aefdc97908deeacd5bdddd3745344a0",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "GaussianInformation",
+      "config_path": "lean/ComparatorChallenges/GaussianInformation.json",
+      "config_blob": "60f6184ef6127936263d6c7bc432be754e03a190",
+      "reference_path": "lean/ComparatorChallenges/GaussianInformation.lean",
+      "reference_blob": "13a121157428c9655083cb192d78cfc503e2174a",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "GaussianMoat",
+      "config_path": "lean/ComparatorChallenges/GaussianMoat.json",
+      "config_blob": "39c51f64c2203dde1e5277048c83eb9ba5d2b1f8",
+      "reference_path": "lean/ComparatorChallenges/GaussianMoat.lean",
+      "reference_blob": "758b2f13cb75832c8a42f850ecdca6a3534da835",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "GaussianPropeller",
+      "config_path": "lean/ComparatorChallenges/GaussianPropeller.json",
+      "config_blob": "a5aafb0ff774e8e6809eac3bddd32c1509ffd93f",
+      "reference_path": "lean/ComparatorChallenges/GaussianPropeller.lean",
+      "reference_blob": "b16dd477960a2d45f91ec59cc60a2e1518384efd",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "GaussianReplacement",
+      "config_path": "lean/ComparatorChallenges/GaussianReplacement.json",
+      "config_blob": "a93c443f9490463df2be4d5d81bca97ea20f065f",
+      "reference_path": "lean/ComparatorChallenges/GaussianReplacement.lean",
+      "reference_blob": "5853b619cbf223a36963bc5c7c542debb9b3f3ee",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "GeneralMahler",
+      "config_path": "lean/ComparatorChallenges/GeneralMahler.json",
+      "config_blob": "683100b6bbdcf27ab1ee1173b475fedf4df23a34",
+      "reference_path": "lean/ComparatorChallenges/GeneralMahler.lean",
+      "reference_blob": "c44124bf2cf547a348e648e57854cd6bf3c872a7",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "GeneralizedStarHeight",
+      "config_path": "lean/ComparatorChallenges/GeneralizedStarHeight.json",
+      "config_blob": "e6827da825e0bd15e4b4f0c49d5c176973fb1cda",
+      "reference_path": "lean/ComparatorChallenges/GeneralizedStarHeight.lean",
+      "reference_blob": "83f6eb37ef3b31ddc55152df57c6ed06d1e6b168",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "GotsmanLinial",
+      "config_path": "lean/ComparatorChallenges/GotsmanLinial.json",
+      "config_blob": "9caa69252d0179207072d37866053bdde078787b",
+      "reference_path": "lean/ComparatorChallenges/GotsmanLinial.lean",
+      "reference_blob": "98080b0b24e286e5802b8aef4f155ae11ceeb802",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "GrahamSpherical",
+      "config_path": "lean/ComparatorChallenges/GrahamSpherical.json",
+      "config_blob": "1a24217a7982d3920a84790ab17372488fb8011c",
+      "reference_path": "lean/ComparatorChallenges/GrahamSpherical.lean",
+      "reference_blob": "374d630d3bdc64c298ff362e778d9a967509f331",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "GrothendieckElementaryExpansion",
+      "config_path": "lean/ComparatorChallenges/GrothendieckElementaryExpansion.json",
+      "config_blob": "139fca9b76ea0dd80d81fff1345938ba5be5a5ab",
+      "reference_path": "lean/ComparatorChallenges/GrothendieckElementaryExpansion.lean",
+      "reference_blob": "6d29a8739830ee5d52483648037eccde4677add2",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "GroupRingDeterminant",
+      "config_path": "lean/ComparatorChallenges/GroupRingDeterminant.json",
+      "config_blob": "ec8808475e4db1030986436736186289966ea077",
+      "reference_path": "lean/ComparatorChallenges/GroupRingDeterminant.lean",
+      "reference_blob": "565a9603826ed4033e6aa35abd52a80b39bcc0f5",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "HadamardCubeFiber",
+      "config_path": "lean/ComparatorChallenges/HadamardCubeFiber.json",
+      "config_blob": "523adb1af0185b2c893afe948daa80eb1aedb349",
+      "reference_path": "lean/ComparatorChallenges/HadamardCubeFiber.lean",
+      "reference_blob": "815e8a2d54b071bf057655eddf2301ac544d84c4",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "HadwigerCounterexample",
+      "config_path": "lean/ComparatorChallenges/HadwigerCounterexample.json",
+      "config_blob": "0be26c249b1a10acc8f19fdf1c4053e5dceb10cc",
+      "reference_path": "lean/ComparatorChallenges/HadwigerCounterexample.lean",
+      "reference_blob": "034da071d664da1b4622b9e103f92c717b75bfe0",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "HalvingLines",
+      "config_path": "lean/ComparatorChallenges/HalvingLines.json",
+      "config_blob": "8a90228b4ac38291644cbedaa07423aa4a55874b",
+      "reference_path": "lean/ComparatorChallenges/HalvingLines.lean",
+      "reference_blob": "08385f589feaadece48b5b05fc727af00fab5d62",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "HardSphere",
+      "config_path": "lean/ComparatorChallenges/HardSphere.json",
+      "config_blob": "86d10e93e2ed42548b91ac991775434084e02079",
+      "reference_path": "lean/ComparatorChallenges/HardSphere.lean",
+      "reference_blob": "8d6d8cdb24ca58dcdb60c6de7a02ae1e1d6bfd85",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "HarmonicArtin",
+      "config_path": "lean/ComparatorChallenges/HarmonicArtin.json",
+      "config_blob": "fd1dd520bd6d9f82eead3e12f95d823909300600",
+      "reference_path": "lean/ComparatorChallenges/HarmonicArtin.lean",
+      "reference_blob": "1e9134ddc8003b8cea85271c56f613b425bbec67",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "HarmonicGrowth",
+      "config_path": "lean/ComparatorChallenges/HarmonicGrowth.json",
+      "config_blob": "9884b60eaf11a1eb51ef96a723518a2269cacf55",
+      "reference_path": "lean/ComparatorChallenges/HarmonicGrowth.lean",
+      "reference_blob": "7419ee498b052e3f5a1786c1b8203fff312a9db1",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "HeckeSevenEighths",
+      "config_path": "lean/ComparatorChallenges/HeckeSevenEighths.json",
+      "config_blob": "139442c594171660b9e4ce80ab01aa978bb32c51",
+      "reference_path": "lean/ComparatorChallenges/HeckeSevenEighths.lean",
+      "reference_blob": "dbeb6414a5ddd497a321490a812a6987311fa101",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "HeilbronnTriangle",
+      "config_path": "lean/ComparatorChallenges/HeilbronnTriangle.json",
+      "config_blob": "6cf91e2751da08bbc325a0bf3d36a21c83db5224",
+      "reference_path": "lean/ComparatorChallenges/HeilbronnTriangle.lean",
+      "reference_blob": "4be52210e8909c3b2c80fd3ffb472aaab09be4d2",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "Heisenberg",
+      "config_path": "lean/ComparatorChallenges/Heisenberg.json",
+      "config_blob": "9415ce898936857c1bb55c48cbc08394b6f844cc",
+      "reference_path": "lean/ComparatorChallenges/Heisenberg.lean",
+      "reference_blob": "424dcf04cd29937e2846b951e7586dedb97ce2b5",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "HenonEmden",
+      "config_path": "lean/ComparatorChallenges/HenonEmden.json",
+      "config_blob": "aea44bc9259e0cc9a992157f7352b02c844ee71a",
+      "reference_path": "lean/ComparatorChallenges/HenonEmden.lean",
+      "reference_blob": "6481354cae9713ce9f1e0db2ec5eb06a42c649ef",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "HilbertCrouzeix",
+      "config_path": "lean/ComparatorChallenges/HilbertCrouzeix.json",
+      "config_blob": "ab1fd2ef34e9f2e1e1c9867b542c329302e71f93",
+      "reference_path": "lean/ComparatorChallenges/HilbertCrouzeix.lean",
+      "reference_blob": "1ca3a09958ae50cde644182589149a90199e763a",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "Hirsch",
+      "config_path": "lean/ComparatorChallenges/Hirsch.json",
+      "config_blob": "fe688f7de9b278c9a088ed1857aa1450f8f50dd6",
+      "reference_path": "lean/ComparatorChallenges/Hirsch.lean",
+      "reference_blob": "9da83b6af2c9b3b14d4465d51cd26485827be023",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "HoneycombBridgeFiniteness",
+      "config_path": "lean/ComparatorChallenges/HoneycombBridgeFiniteness.json",
+      "config_blob": "56178bca61329eda5117963defbe5ad0446bd23d",
+      "reference_path": "lean/ComparatorChallenges/HoneycombBridgeFiniteness.lean",
+      "reference_blob": "a75590bb581ff45f3b4b5b364c57dbdeae982381",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "HoneycombBridgeMassSupport",
+      "config_path": "lean/ComparatorChallenges/HoneycombBridgeMassSupport.json",
+      "config_blob": "4919f2323ffb4e24e368318375d1404763e5c9b2",
+      "reference_path": "lean/ComparatorChallenges/HoneycombBridgeMassSupport.lean",
+      "reference_blob": "d92c8270dcc0ec44a7efa7b9e593c71e516fef26",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "HoneycombFreeEnergy",
+      "config_path": "lean/ComparatorChallenges/HoneycombFreeEnergy.json",
+      "config_blob": "3f66691ed92a78d47bff96067fa5b6f625813067",
+      "reference_path": "lean/ComparatorChallenges/HoneycombFreeEnergy.lean",
+      "reference_blob": "a2fe6b6cb2fb920565023a128d80f3427723ecac",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "HotSpots",
+      "config_path": "lean/ComparatorChallenges/HotSpots.json",
+      "config_blob": "014f1b7feef742e7c23526f9a95a6ff30992b4a8",
+      "reference_path": "lean/ComparatorChallenges/HotSpots.lean",
+      "reference_blob": "9e8c905519d515e23be329f1e4a544618a9d2397",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "HyperbolicCones",
+      "config_path": "lean/ComparatorChallenges/HyperbolicCones.json",
+      "config_blob": "332fb7b4a1c0e17a4c2473c40b7cdc9888caaecc",
+      "reference_path": "lean/ComparatorChallenges/HyperbolicCones.lean",
+      "reference_blob": "2dc28ca17123c4692c941ada8ca4366e47b2a032",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "HyperbolicObstruction",
+      "config_path": "lean/ComparatorChallenges/HyperbolicObstruction.json",
+      "config_blob": "b64d87122934dabda5040a37935f1267e2bb6f7c",
+      "reference_path": "lean/ComparatorChallenges/HyperbolicObstruction.lean",
+      "reference_blob": "48a977c226cfce90f8ffe3cb503be7508b31ced3",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "HyperinvariantSubspaces",
+      "config_path": "lean/ComparatorChallenges/HyperinvariantSubspaces.json",
+      "config_blob": "18915baec50541755e51ae9581873b9b81f594b0",
+      "reference_path": "lean/ComparatorChallenges/HyperinvariantSubspaces.lean",
+      "reference_blob": "f6554418d3aa78d365a3e5ce16fe57081f59413b",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "IndependentProducts",
+      "config_path": "lean/ComparatorChallenges/IndependentProducts.json",
+      "config_blob": "c7aea47d3297cf2256fd5ecdba4e99aae4b103c7",
+      "reference_path": "lean/ComparatorChallenges/IndependentProducts.lean",
+      "reference_blob": "ce22548dc3c27f0344bd01b844aea9341999e626",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "IndependentSets",
+      "config_path": "lean/ComparatorChallenges/IndependentSets.json",
+      "config_blob": "a4a000e527ec52015fa008b95cd64542cabc78fa",
+      "reference_path": "lean/ComparatorChallenges/IndependentSets.lean",
+      "reference_blob": "abd303379190bee16aebeb850981c36ba9415b52",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "IndividualStrongInfiniteness",
+      "config_path": "lean/ComparatorChallenges/IndividualStrongInfiniteness.json",
+      "config_blob": "41584618da48d94522e5d60bf07998fd802e979f",
+      "reference_path": "lean/ComparatorChallenges/IndividualStrongInfiniteness.lean",
+      "reference_blob": "25c47f6ec748564ecb84b2b0676a727bd9fc5147",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "InfiniteMatroid",
+      "config_path": "lean/ComparatorChallenges/InfiniteMatroid.json",
+      "config_blob": "f5c41097f552dcaf3d189fdadc2fb17df3f8b90e",
+      "reference_path": "lean/ComparatorChallenges/InfiniteMatroid.lean",
+      "reference_blob": "f9253fd9949297356bc99360d3ffa54a88b944f3",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "InfiniteMatroidCorollaries",
+      "config_path": "lean/ComparatorChallenges/InfiniteMatroidCorollaries.json",
+      "config_blob": "422b714b1b6addcdcd55691aba37887247bd60fa",
+      "reference_path": "lean/ComparatorChallenges/InfiniteMatroidCorollaries.lean",
+      "reference_blob": "31b5edd2923687af9c9a8936d270ce1d126355f8",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "InterpolatedFactors",
+      "config_path": "lean/ComparatorChallenges/InterpolatedFactors.json",
+      "config_blob": "56a3a52aaac9a701caed2d22797140d298238d2a",
+      "reference_path": "lean/ComparatorChallenges/InterpolatedFactors.lean",
+      "reference_blob": "0075fd568149594df4dc90ff7228d86b12b97381",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "InvariantIsing",
+      "config_path": "lean/ComparatorChallenges/InvariantIsing.json",
+      "config_blob": "7a87ea1487a8594ab60a7b025503b89446d80fc2",
+      "reference_path": "lean/ComparatorChallenges/InvariantIsing.lean",
+      "reference_blob": "b30d9c732262737140d5f60082b36898d3ef5921",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "IrrationalRotation",
+      "config_path": "lean/ComparatorChallenges/IrrationalRotation.json",
+      "config_blob": "3be451b6c4a7f8970760b03569c5b757cd3e611f",
+      "reference_path": "lean/ComparatorChallenges/IrrationalRotation.lean",
+      "reference_blob": "000d6f0765e02c85a8646c1df0e14fc862d217e4",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "IrrationalTriangleBilliard",
+      "config_path": "lean/ComparatorChallenges/IrrationalTriangleBilliard.json",
+      "config_blob": "ae782fc475a947e29457ceffa71feb2a3bef198a",
+      "reference_path": "lean/ComparatorChallenges/IrrationalTriangleBilliard.lean",
+      "reference_blob": "c6a31c100effc9528ebb602b3c401d2176aee0c8",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "IsingFiniteness",
+      "config_path": "lean/ComparatorChallenges/IsingFiniteness.json",
+      "config_blob": "e92b742c2f00e0287193aedd9f31457706ed6f8c",
+      "reference_path": "lean/ComparatorChallenges/IsingFiniteness.lean",
+      "reference_blob": "0374f095bb59fa18877420d08d5696c2c9cb256a",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "IsometricImmersion",
+      "config_path": "lean/ComparatorChallenges/IsometricImmersion.json",
+      "config_blob": "a18a75d25f5c27d3120b00bd90b30f285c45e422",
+      "reference_path": "lean/ComparatorChallenges/IsometricImmersion.lean",
+      "reference_blob": "9b41ea032ce83b10a0df6e06f30c23cde9dde2e3",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "Jacobsthal",
+      "config_path": "lean/ComparatorChallenges/Jacobsthal.json",
+      "config_blob": "54fe1a43894db11e59ee505c3a04361ac0e9a0f3",
+      "reference_path": "lean/ComparatorChallenges/Jacobsthal.lean",
+      "reference_blob": "f647dedd8b5c4b9ee24394ee5ebbe9acef1d98d9",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "JacobsthalImproved",
+      "config_path": "lean/ComparatorChallenges/JacobsthalImproved.json",
+      "config_blob": "b1a407541356714335e8c5c199cd28f6dffe8537",
+      "reference_path": "lean/ComparatorChallenges/JacobsthalImproved.lean",
+      "reference_blob": "19d9476651c3265d80c76d56051e957a1a5f2ad0",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "JointDickman",
+      "config_path": "lean/ComparatorChallenges/JointDickman.json",
+      "config_blob": "7267219acc9f42d882a8704c66c94435235d5b9c",
+      "reference_path": "lean/ComparatorChallenges/JointDickman.lean",
+      "reference_blob": "df9a8e2616a7485c59f8fc9c50291eb7601cb1ce",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "KLInvariance",
+      "config_path": "lean/ComparatorChallenges/KLInvariance.json",
+      "config_blob": "df72989d64d2308bb22f1864155de357276a131b",
+      "reference_path": "lean/ComparatorChallenges/KLInvariance.lean",
+      "reference_blob": "b95edb136e81b3885e2febde719356b4d0adee2d",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "KMedianRecovery",
+      "config_path": "lean/ComparatorChallenges/KMedianRecovery.json",
+      "config_blob": "ab8b736b382dbc7c76f34b96f417bd293568bfba",
+      "reference_path": "lean/ComparatorChallenges/KMedianRecovery.lean",
+      "reference_blob": "05a0f2df5a0661399fd3499ec7bd0d217f87a4f7",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "KMedianRefinedRecovery",
+      "config_path": "lean/ComparatorChallenges/KMedianRefinedRecovery.json",
+      "config_blob": "c4b0c6aca94615c53e89f6bcd1bb3745f92a5dd9",
+      "reference_path": "lean/ComparatorChallenges/KMedianRefinedRecovery.lean",
+      "reference_blob": "24a108afa2d33ba0f54926a51e5de42f05beb1c0",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "KMedianThreshold",
+      "config_path": "lean/ComparatorChallenges/KMedianThreshold.json",
+      "config_blob": "4456ac9069e5572beb41f0a63d571ffcaa8154e7",
+      "reference_path": "lean/ComparatorChallenges/KMedianThreshold.lean",
+      "reference_blob": "d01bc34ac725698ac0bd8a5a9ca167c00ec1ced9",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "KServer",
+      "config_path": "lean/ComparatorChallenges/KServer.json",
+      "config_blob": "de66d5289398b62b6d512f89884938c41e0648e3",
+      "reference_path": "lean/ComparatorChallenges/KServer.lean",
+      "reference_blob": "9c7d0901a84441ba64d4e09f480f92049c35de2c",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "KadisonRingrose",
+      "config_path": "lean/ComparatorChallenges/KadisonRingrose.json",
+      "config_blob": "9f495b39e6b0167217495661f2cb1cb5944cece2",
+      "reference_path": "lean/ComparatorChallenges/KadisonRingrose.lean",
+      "reference_blob": "d962126578d6a04bd6220fa45a4c1a6aac35e3f2",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "KadisonSimilarity",
+      "config_path": "lean/ComparatorChallenges/KadisonSimilarity.json",
+      "config_blob": "df4775ee0d608b0920e5f7aed31a22f81b90571f",
+      "reference_path": "lean/ComparatorChallenges/KadisonSimilarity.lean",
+      "reference_blob": "62538591f6e231a1babb1bc8bdda23720135e367",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "KahlerSplitting",
+      "config_path": "lean/ComparatorChallenges/KahlerSplitting.json",
+      "config_blob": "60a69e89e1977b3a473525a79d876bba39f82532",
+      "reference_path": "lean/ComparatorChallenges/KahlerSplitting.lean",
+      "reference_blob": "b2a65c1ad6815602906d6c2ce11af6200942fba5",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "KaplanskyDirectFiniteness",
+      "config_path": "lean/ComparatorChallenges/KaplanskyDirectFiniteness.json",
+      "config_blob": "62b606d4571e59d0a677987277a0152797ee5d5e",
+      "reference_path": "lean/ComparatorChallenges/KaplanskyDirectFiniteness.lean",
+      "reference_blob": "3c79842accde59474d4b5a873bf23ef70f89238d",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "KaplanskyFinitelyPresented",
+      "config_path": "lean/ComparatorChallenges/KaplanskyFinitelyPresented.json",
+      "config_blob": "24d978aa6f9357ca3be7f5e52091760c77e98e07",
+      "reference_path": "lean/ComparatorChallenges/KaplanskyFinitelyPresented.lean",
+      "reference_blob": "5eb5f9cacc7b82fa773f498285cd0c2b9806d972",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "KaplanskyQuasitrace",
+      "config_path": "lean/ComparatorChallenges/KaplanskyQuasitrace.json",
+      "config_blob": "1799a3b039d6fa47d476b5c9701ef26908e39770",
+      "reference_path": "lean/ComparatorChallenges/KaplanskyQuasitrace.lean",
+      "reference_blob": "00e9ac6caf61bb945684394040ecafa76ce9574d",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "KaplanskyStableFiniteness",
+      "config_path": "lean/ComparatorChallenges/KaplanskyStableFiniteness.json",
+      "config_blob": "7eeca66ec46aa09c244c7e0b802d8e372d3d40a9",
+      "reference_path": "lean/ComparatorChallenges/KaplanskyStableFiniteness.lean",
+      "reference_blob": "58e769b5bf6b6ace29fe6252a4778a70f8643630",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "Kervaire",
+      "config_path": "lean/ComparatorChallenges/Kervaire.json",
+      "config_blob": "26c9bb1351e63e805cc7c67cbd71f451b530218e",
+      "reference_path": "lean/ComparatorChallenges/Kervaire.lean",
+      "reference_blob": "faf3e5c7338cd5d4d9ed496aa39d5699301f5704",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "KoebeCircleDomains",
+      "config_path": "lean/ComparatorChallenges/KoebeCircleDomains.json",
+      "config_blob": "83ccafbf5f8430ae9a9b6561e38fb8de570b89bb",
+      "reference_path": "lean/ComparatorChallenges/KoebeCircleDomains.lean",
+      "reference_blob": "9bdcfa4cc65ca9c5364d29dcb769346a1c0fc764",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "Laughlin",
+      "config_path": "lean/ComparatorChallenges/Laughlin.json",
+      "config_blob": "4a7e97904317538cc5b882a01c0531262c1a2672",
+      "reference_path": "lean/ComparatorChallenges/Laughlin.lean",
+      "reference_blob": "ca7d6f7f749474da08c81e28d874eb00b3e96bb4",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "LaughlinFock",
+      "config_path": "lean/ComparatorChallenges/LaughlinFock.json",
+      "config_blob": "6211041d309797059106e63a072d280f8d96e70d",
+      "reference_path": "lean/ComparatorChallenges/LaughlinFock.lean",
+      "reference_blob": "de3481d7be603f60000e70a9fc36050a44574b46",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "LaughlinGap",
+      "config_path": "lean/ComparatorChallenges/LaughlinGap.json",
+      "config_blob": "0d084b8c12cfe9eebf3325616ac4bb2ec50d7707",
+      "reference_path": "lean/ComparatorChallenges/LaughlinGap.lean",
+      "reference_blob": "4512a852b1f35ec8055a31d3e18ed7b615ee772f",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "LaughlinPlanar",
+      "config_path": "lean/ComparatorChallenges/LaughlinPlanar.json",
+      "config_blob": "a7600f4f7f8aebfeb1ddeaaa10fff1e67fa893fe",
+      "reference_path": "lean/ComparatorChallenges/LaughlinPlanar.lean",
+      "reference_blob": "37ba51305eee1df7b49f98a1689513cef42f7ca2",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "LiebThirring",
+      "config_path": "lean/ComparatorChallenges/LiebThirring.json",
+      "config_blob": "413868acb91c394cf9d6d3ebefe19bbd25167ac1",
+      "reference_path": "lean/ComparatorChallenges/LiebThirring.lean",
+      "reference_blob": "dce59855cb6b3554256c2a6b0eb45dc113047015",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "LinearProgramming",
+      "config_path": "lean/ComparatorChallenges/LinearProgramming.json",
+      "config_blob": "83c189fa30a5b8dfd3159a49caee3aee6cc8fc3f",
+      "reference_path": "lean/ComparatorChallenges/LinearProgramming.lean",
+      "reference_blob": "6125edfbe0b9434f4601ea04ae702ed1b3d3178f",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "LipschitzEquivalence",
+      "config_path": "lean/ComparatorChallenges/LipschitzEquivalence.json",
+      "config_blob": "f9688c4b33b229462d16796eb79877f385f6b477",
+      "reference_path": "lean/ComparatorChallenges/LipschitzEquivalence.lean",
+      "reference_blob": "5e039fab26d766460d46663f2cedb0310630c17a",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "LipschitzHilbert",
+      "config_path": "lean/ComparatorChallenges/LipschitzHilbert.json",
+      "config_blob": "7008b29d81a93e01ea82821cce93bd8973ce7efb",
+      "reference_path": "lean/ComparatorChallenges/LipschitzHilbert.lean",
+      "reference_blob": "0104a3198408ffd2a33a8fee86e35dc2e65882b0",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ListHadwiger",
+      "config_path": "lean/ComparatorChallenges/ListHadwiger.json",
+      "config_blob": "1f2fc8c962054a074262431e2834d36182da7b7e",
+      "reference_path": "lean/ComparatorChallenges/ListHadwiger.lean",
+      "reference_blob": "2cc8e2f95d30d190301838e270a7c08d761c7ae8",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "LittleFinitistic",
+      "config_path": "lean/ComparatorChallenges/LittleFinitistic.json",
+      "config_blob": "8c6846e6c9c469b242fb5d30e645206435907903",
+      "reference_path": "lean/ComparatorChallenges/LittleFinitistic.lean",
+      "reference_blob": "1d9cff5c1fd669aa3e691750554e7427e0e2da46",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "LittlewoodFiniteFlatness",
+      "config_path": "lean/ComparatorChallenges/LittlewoodFiniteFlatness.json",
+      "config_blob": "8b9f8cb05c8a2abed63a4d466d12a7a196d87d7b",
+      "reference_path": "lean/ComparatorChallenges/LittlewoodFiniteFlatness.lean",
+      "reference_blob": "227cea052a4418099425ed51ccb79e44ae0c891c",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "LocalSmoothing",
+      "config_path": "lean/ComparatorChallenges/LocalSmoothing.json",
+      "config_blob": "88c1e1c3368f66f9d64206a2b166a89bc87b4f9b",
+      "reference_path": "lean/ComparatorChallenges/LocalSmoothing.lean",
+      "reference_blob": "9e712197a604ecb440b9dade7469ef44ba5f716a",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "LogBrunnMinkowski",
+      "config_path": "lean/ComparatorChallenges/LogBrunnMinkowski.json",
+      "config_blob": "882a9ff957097cdf6d76150a79b53d7ecb678610",
+      "reference_path": "lean/ComparatorChallenges/LogBrunnMinkowski.lean",
+      "reference_blob": "a40e4c0e7c1cd07231a2335927d8c3588a9115cd",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "LogConcaveQuery",
+      "config_path": "lean/ComparatorChallenges/LogConcaveQuery.json",
+      "config_blob": "9a80391ad8226fdbdfd6db1ebca617821b571a2a",
+      "reference_path": "lean/ComparatorChallenges/LogConcaveQuery.lean",
+      "reference_blob": "bb5e705b7f6a62aee93a071473d7a06d9dc735d3",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "LogKodairaFiberNegative",
+      "config_path": "lean/ComparatorChallenges/LogKodairaFiberNegative.json",
+      "config_blob": "ce98b6e80190efca2332a2bccb8c9f5383c43d99",
+      "reference_path": "lean/ComparatorChallenges/LogKodairaFiberNegative.lean",
+      "reference_blob": "399a9de26676b0fcf9e7e89ae6b5e31474109111",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "LogspaceEquality",
+      "config_path": "lean/ComparatorChallenges/LogspaceEquality.json",
+      "config_blob": "ba56e34d7824f140eada03a128e9916d70223cd8",
+      "reference_path": "lean/ComparatorChallenges/LogspaceEquality.lean",
+      "reference_blob": "692a4bdc0de7de093d83abdcb7a2bb1ccb7d476b",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "MUBSix",
+      "config_path": "lean/ComparatorChallenges/MUBSix.json",
+      "config_blob": "e7ca6af996cfe93e34d55bba7a9c78e42bd01769",
+      "reference_path": "lean/ComparatorChallenges/MUBSix.lean",
+      "reference_blob": "c4175d7e59389fdc09abcff6935902c4df73122e",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "MahlerConjecture",
+      "config_path": "lean/ComparatorChallenges/MahlerConjecture.json",
+      "config_blob": "410a7c012b122da7d8a7f78e6214e1f9856e9d9b",
+      "reference_path": "lean/ComparatorChallenges/MahlerConjecture.lean",
+      "reference_blob": "bb8fd407424ca2e0a71dc34fa6d60cf8ce84bd8d",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "MarkovType",
+      "config_path": "lean/ComparatorChallenges/MarkovType.json",
+      "config_blob": "35f10fca9eafdab3c99979464ceed4b964325a6c",
+      "reference_path": "lean/ComparatorChallenges/MarkovType.lean",
+      "reference_blob": "5fcf3818f09073764b6be28ecaf25acb2a432d30",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "MassAction",
+      "config_path": "lean/ComparatorChallenges/MassAction.json",
+      "config_blob": "1b5a55ee481e3cadb778d820ab604549f3f387e7",
+      "reference_path": "lean/ComparatorChallenges/MassAction.lean",
+      "reference_blob": "838d6cd67700dc8f843c67cd5cb334a5ec4b7d86",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "MatchingAffineLift",
+      "config_path": "lean/ComparatorChallenges/MatchingAffineLift.json",
+      "config_blob": "4f0f9c95d56f339ea60b0093adf1ce9df00fc2c9",
+      "reference_path": "lean/ComparatorChallenges/MatchingAffineLift.lean",
+      "reference_blob": "0b79e0344201a5c668b1046424c5fcad5ee6ac5b",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "MatchingEntropy",
+      "config_path": "lean/ComparatorChallenges/MatchingEntropy.json",
+      "config_blob": "1d0587a822eb8044dccaf0e28c9c5b7417c4da99",
+      "reference_path": "lean/ComparatorChallenges/MatchingEntropy.lean",
+      "reference_blob": "5a182adf8a965dfe19480688fd98783720db86e6",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "MatchingEntropyBounds",
+      "config_path": "lean/ComparatorChallenges/MatchingEntropyBounds.json",
+      "config_blob": "8fd1cd5705944e3b6c3b10191840da295d1b29d1",
+      "reference_path": "lean/ComparatorChallenges/MatchingEntropyBounds.lean",
+      "reference_blob": "872b7b216a1290086b3cf2adb965cdb3b6210b30",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "MatchingFPRAS",
+      "config_path": "lean/ComparatorChallenges/MatchingFPRAS.json",
+      "config_blob": "dc11f2402194fa03b0f4ba9637c45b8a2cd927c1",
+      "reference_path": "lean/ComparatorChallenges/MatchingFPRAS.lean",
+      "reference_blob": "453b4a578bff8914eac4b180ab9901d570b4fc03",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "MatchingPSD",
+      "config_path": "lean/ComparatorChallenges/MatchingPSD.json",
+      "config_blob": "aa54a75ea5d7ddec813e1d8d941142015605ca41",
+      "reference_path": "lean/ComparatorChallenges/MatchingPSD.lean",
+      "reference_blob": "ee2c4baa6d65e22c04da68186f6afb2e59953baa",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "MatrixExponent",
+      "config_path": "lean/ComparatorChallenges/MatrixExponent.json",
+      "config_blob": "49267c30c0d7acad2931cb79a4521f790caa10e8",
+      "reference_path": "lean/ComparatorChallenges/MatrixExponent.lean",
+      "reference_blob": "3dad39587df3a08b3904bf258eae27b863553e4b",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "MatrixFields",
+      "config_path": "lean/ComparatorChallenges/MatrixFields.json",
+      "config_blob": "ea0bc98d111a6298b8a786a17b024d9597eb1a2a",
+      "reference_path": "lean/ComparatorChallenges/MatrixFields.lean",
+      "reference_blob": "e11c17d138ef17d88bda99570ca2cc2d5825d551",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "MatrixRemoval",
+      "config_path": "lean/ComparatorChallenges/MatrixRemoval.json",
+      "config_blob": "cbeed060e341f3dfa440dc63afa2bd5057f11438",
+      "reference_path": "lean/ComparatorChallenges/MatrixRemoval.lean",
+      "reference_blob": "74a1ea5e9ffa8f194d1b4dc16b95569db25dcf62",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "MatroidProphet",
+      "config_path": "lean/ComparatorChallenges/MatroidProphet.json",
+      "config_blob": "d27382576042c61c2964d5c2e0003e3325394abd",
+      "reference_path": "lean/ComparatorChallenges/MatroidProphet.lean",
+      "reference_blob": "412ad5b86840403f95d28ee4643fb2556aaa4deb",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "MatroidSecretary",
+      "config_path": "lean/ComparatorChallenges/MatroidSecretary.json",
+      "config_blob": "98368c520f56958fe2807b3f6c47f240910ff71a",
+      "reference_path": "lean/ComparatorChallenges/MatroidSecretary.lean",
+      "reference_blob": "eeab143368162042ac9405e437cca64f18b24a89",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "MaximalSeshadriConstants",
+      "config_path": "lean/ComparatorChallenges/MaximalSeshadriConstants.json",
+      "config_blob": "965f87b11e2f2f3400fdfbbdf2799685dbdd7925",
+      "reference_path": "lean/ComparatorChallenges/MaximalSeshadriConstants.lean",
+      "reference_blob": "6e7879e23dd19a40bcdd5b488c3c4a23f3afaa4c",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "MemoryPrecision",
+      "config_path": "lean/ComparatorChallenges/MemoryPrecision.json",
+      "config_blob": "abbfdeb419e4312f8215ea961a34c689aacba5f4",
+      "reference_path": "lean/ComparatorChallenges/MemoryPrecision.lean",
+      "reference_blob": "9cc787bf862637dcc784ce66cb1efd68f5a85ceb",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "MetricEntropyDuality",
+      "config_path": "lean/ComparatorChallenges/MetricEntropyDuality.json",
+      "config_blob": "66597fb02cd9eace9491154ccfcc20bc3267a0ef",
+      "reference_path": "lean/ComparatorChallenges/MetricEntropyDuality.lean",
+      "reference_blob": "f05676fe1c06c40e0be9197d054f4d646f463b96",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "MetricKMedian",
+      "config_path": "lean/ComparatorChallenges/MetricKMedian.json",
+      "config_blob": "af42dfc4e4ee30a99ef1074e5e6766656d1a082a",
+      "reference_path": "lean/ComparatorChallenges/MetricKMedian.lean",
+      "reference_blob": "4a85012c9074cf8b86c1250c43db398e6812d798",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "MidpointLenses",
+      "config_path": "lean/ComparatorChallenges/MidpointLenses.json",
+      "config_blob": "d7fe960eb6f3b484c08476acc51b7d3ee4de05bd",
+      "reference_path": "lean/ComparatorChallenges/MidpointLenses.lean",
+      "reference_blob": "bca57d7af8242f487c540dc429477e629bd464f1",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "MinUncut",
+      "config_path": "lean/ComparatorChallenges/MinUncut.json",
+      "config_blob": "212f6a5434499d004c7cf59c162cb7bdea2bfb25",
+      "reference_path": "lean/ComparatorChallenges/MinUncut.lean",
+      "reference_blob": "f4631616d289df94cdec11e3f010fb5b8669623c",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "MultitapeWeakETH",
+      "config_path": "lean/ComparatorChallenges/MultitapeWeakETH.json",
+      "config_blob": "2ba7da9edcf8b8bada83a02462b600296e00e0d3",
+      "reference_path": "lean/ComparatorChallenges/MultitapeWeakETH.lean",
+      "reference_blob": "ed788ec790009163719e4d485e2d9bf5817f992d",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "Nagata",
+      "config_path": "lean/ComparatorChallenges/Nagata.json",
+      "config_blob": "954096c84dd43363642bb7fcb48d778c63af7714",
+      "reference_path": "lean/ComparatorChallenges/Nagata.lean",
+      "reference_blob": "b2b453fbdef76a33643c0cf77ee62f4a39bd6f24",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "Naimark",
+      "config_path": "lean/ComparatorChallenges/Naimark.json",
+      "config_blob": "14f341a1cf868a5f13f99632a40cdf3bcd2bb7af",
+      "reference_path": "lean/ComparatorChallenges/Naimark.lean",
+      "reference_blob": "702192c1f36cc75b8ca889b3d93c4a3b26a30f86",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "NavierStokesAlternating",
+      "config_path": "lean/ComparatorChallenges/NavierStokesAlternating.json",
+      "config_blob": "0e72bc176e287e454e0d9b50ab529348c0bd95b0",
+      "reference_path": "lean/ComparatorChallenges/NavierStokesAlternating.lean",
+      "reference_blob": "0260ba9ba848f8a8b9869a46cf99242b4e9f7232",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "NavierStokesVelocity",
+      "config_path": "lean/ComparatorChallenges/NavierStokesVelocity.json",
+      "config_blob": "cf70e7845fceba83b2c74bee7821eb0f382da8b4",
+      "reference_path": "lean/ComparatorChallenges/NavierStokesVelocity.lean",
+      "reference_blob": "72e7fd1e6d366ce7c4bc36014127cafc184c3a9b",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "NearSquareRootMultiplication",
+      "config_path": "lean/ComparatorChallenges/NearSquareRootMultiplication.json",
+      "config_blob": "bc5fe8db7ab24aaf98100442d697935c92e39e66",
+      "reference_path": "lean/ComparatorChallenges/NearSquareRootMultiplication.lean",
+      "reference_blob": "abcbdc49b584bdf76448f2627621d745c49de81a",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "NodalLength",
+      "config_path": "lean/ComparatorChallenges/NodalLength.json",
+      "config_blob": "89208a2ad593de9819d55aab0141511fe39d9e93",
+      "reference_path": "lean/ComparatorChallenges/NodalLength.lean",
+      "reference_blob": "03ace4ffdc61e09751adb681344ec766029b2f06",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "NoiselessRegression",
+      "config_path": "lean/ComparatorChallenges/NoiselessRegression.json",
+      "config_blob": "769b0f6da6be79d456ff47315a215ee018235a09",
+      "reference_path": "lean/ComparatorChallenges/NoiselessRegression.lean",
+      "reference_blob": "a9643741f0fee5bf2cb1c2caffc63a9a4d36a6ef",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "NuclearUltrapower",
+      "config_path": "lean/ComparatorChallenges/NuclearUltrapower.json",
+      "config_blob": "372362a34f307138b94aec8abf0d621028e80c74",
+      "reference_path": "lean/ComparatorChallenges/NuclearUltrapower.lean",
+      "reference_blob": "2bf8cc14aef3be796a94f1bfa6861b6cafa17c6c",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "OccupiedOverlap",
+      "config_path": "lean/ComparatorChallenges/OccupiedOverlap.json",
+      "config_blob": "017e050fb9823379bb8c8d28a3de3f5aeff4a13b",
+      "reference_path": "lean/ComparatorChallenges/OccupiedOverlap.lean",
+      "reference_blob": "ce4f724086961b897a3a4c4be4fefbb02076333e",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "OddKaplansky",
+      "config_path": "lean/ComparatorChallenges/OddKaplansky.json",
+      "config_blob": "9b0b049b08448c310984913e8cf0af637f19f3d4",
+      "reference_path": "lean/ComparatorChallenges/OddKaplansky.lean",
+      "reference_blob": "6599090468963d820e62f8313fb66233f6d55bfa",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "OneTapeSpace",
+      "config_path": "lean/ComparatorChallenges/OneTapeSpace.json",
+      "config_blob": "ee45b5d9d29b7a11ca555e8e8b0c704b5e18c60c",
+      "reference_path": "lean/ComparatorChallenges/OneTapeSpace.lean",
+      "reference_blob": "662fe3383a4d94c82d8327108d757bee00547775",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "OneWayLiveness",
+      "config_path": "lean/ComparatorChallenges/OneWayLiveness.json",
+      "config_blob": "e3fe278de13820ccc5e916115e9426aff2b8fb5d",
+      "reference_path": "lean/ComparatorChallenges/OneWayLiveness.lean",
+      "reference_blob": "b1895c1f64b7284fe7f920d9967bd236bd49ea67",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "OptimalMaxCut",
+      "config_path": "lean/ComparatorChallenges/OptimalMaxCut.json",
+      "config_blob": "f33d3ea92b14827b02eb4653bb74187eb108b8d0",
+      "reference_path": "lean/ComparatorChallenges/OptimalMaxCut.lean",
+      "reference_blob": "0e200abdca45813740899ec408377a275e9141e5",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "OrdinaryElliott",
+      "config_path": "lean/ComparatorChallenges/OrdinaryElliott.json",
+      "config_blob": "cb4de1493992994f9b031eae8ab081fe02218964",
+      "reference_path": "lean/ComparatorChallenges/OrdinaryElliott.lean",
+      "reference_blob": "914f601065031ff59b509058cb3d9d709fd0b23e",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "OrdinaryTwoPointCorrelations",
+      "config_path": "lean/ComparatorChallenges/OrdinaryTwoPointCorrelations.json",
+      "config_blob": "96dbfcd015da7bb0d32f30e17a3b8a6743bf1fe5",
+      "reference_path": "lean/ComparatorChallenges/OrdinaryTwoPointCorrelations.lean",
+      "reference_blob": "8764f91cc16967f765b4f19c4378ff8fb5f29cd0",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "OstmannComplete",
+      "config_path": "lean/ComparatorChallenges/OstmannComplete.json",
+      "config_blob": "928cf04c8547c3735c80a77a840593f19da7e995",
+      "reference_path": "lean/ComparatorChallenges/OstmannComplete.lean",
+      "reference_blob": "2ce3996246081109689092abdf75e91c1e473490",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "OstmannPrimes",
+      "config_path": "lean/ComparatorChallenges/OstmannPrimes.json",
+      "config_blob": "dc91ea228dcb7e4b2547ada49ad868dd27589fa6",
+      "reference_path": "lean/ComparatorChallenges/OstmannPrimes.lean",
+      "reference_blob": "d012ff3a0fda6063b9dcc14ec9e5e3b2c83c290c",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ParityLifts",
+      "config_path": "lean/ComparatorChallenges/ParityLifts.json",
+      "config_blob": "43b61fa49cb141ef49e5cd6172d5a03d8b77a9c7",
+      "reference_path": "lean/ComparatorChallenges/ParityLifts.lean",
+      "reference_blob": "2ddf367a6965bf8e7bf4de999b50531ecf83545c",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "PartialPermutation",
+      "config_path": "lean/ComparatorChallenges/PartialPermutation.json",
+      "config_blob": "2fef8ad6bba41d6f0106329d57025a8ad7438c44",
+      "reference_path": "lean/ComparatorChallenges/PartialPermutation.lean",
+      "reference_blob": "f52ccf0e636961d1d322176bab620b0a1170dd2e",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "PartitionConsistency",
+      "config_path": "lean/ComparatorChallenges/PartitionConsistency.json",
+      "config_blob": "bc91a9b945b93ae26c17b37f614cabf4115ed516",
+      "reference_path": "lean/ComparatorChallenges/PartitionConsistency.lean",
+      "reference_blob": "b0164000be29492237dbac6486670f7f33d09f21",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "PartitionPrinciple",
+      "config_path": "lean/ComparatorChallenges/PartitionPrinciple.json",
+      "config_blob": "c280139691ba247c85ac7f2f9d027e6187c974be",
+      "reference_path": "lean/ComparatorChallenges/PartitionPrinciple.lean",
+      "reference_blob": "e551315f882d35ba66f9f24bd67f27ce30cfd2f5",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "PattersonFirstMoment",
+      "config_path": "lean/ComparatorChallenges/PattersonFirstMoment.json",
+      "config_blob": "56b93df0b9fa46cea32eff3776124addbce4d87c",
+      "reference_path": "lean/ComparatorChallenges/PattersonFirstMoment.lean",
+      "reference_blob": "4ff9710eda593d43ff80dce2ab69ec254d015832",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "PerceptronFreeEnergy",
+      "config_path": "lean/ComparatorChallenges/PerceptronFreeEnergy.json",
+      "config_blob": "c25886ed2ea74a10813757dc99d38f03cc8a301d",
+      "reference_path": "lean/ComparatorChallenges/PerceptronFreeEnergy.lean",
+      "reference_blob": "408c1b65ee5ce32896101e6892cfae34b0e50596",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "PerfectCompleteness",
+      "config_path": "lean/ComparatorChallenges/PerfectCompleteness.json",
+      "config_blob": "c8a63fa00611be828228a68dc728f703cca66754",
+      "reference_path": "lean/ComparatorChallenges/PerfectCompleteness.lean",
+      "reference_blob": "e6ce53557019808040aaee908d802fbeeb63b166",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "PeriodicGroup",
+      "config_path": "lean/ComparatorChallenges/PeriodicGroup.json",
+      "config_blob": "1dcbfe6db0fdcb67a65181b5b0f143f3fc8174e6",
+      "reference_path": "lean/ComparatorChallenges/PeriodicGroup.lean",
+      "reference_blob": "7656ab1dcbfc8aefbd95c1c68a2d9a97f8f58fd9",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "PeriodicTilingThree",
+      "config_path": "lean/ComparatorChallenges/PeriodicTilingThree.json",
+      "config_blob": "493068b9b0425bd3a2852ce3e0ce2c0c98acc189",
+      "reference_path": "lean/ComparatorChallenges/PeriodicTilingThree.lean",
+      "reference_blob": "9eb75b99b57afe0f7a9e24035095d9c9015acb52",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "PermanentCubic",
+      "config_path": "lean/ComparatorChallenges/PermanentCubic.json",
+      "config_blob": "886f958a1936a33af285e91a4507724002760416",
+      "reference_path": "lean/ComparatorChallenges/PermanentCubic.lean",
+      "reference_blob": "e5b566f18fe7a7789ffc42f1eb00fcc1735d2f87",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "PettyProjectionVolume",
+      "config_path": "lean/ComparatorChallenges/PettyProjectionVolume.json",
+      "config_blob": "0c8e4f11c04b90920715aa3f6c6fd04d08411147",
+      "reference_path": "lean/ComparatorChallenges/PettyProjectionVolume.lean",
+      "reference_blob": "680a631459c84863752d24ea9ad899e069de69f8",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "PiExponent",
+      "config_path": "lean/ComparatorChallenges/PiExponent.json",
+      "config_blob": "de39cf2b2955b45355ee07e63446f380f7d231f6",
+      "reference_path": "lean/ComparatorChallenges/PiExponent.lean",
+      "reference_blob": "bf78c83492e3f7aa3ab922b13d0b4151e7f601c3",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "PinchedKahler",
+      "config_path": "lean/ComparatorChallenges/PinchedKahler.json",
+      "config_blob": "c98598a0b814306ca34c3a2f1708f2603f681354",
+      "reference_path": "lean/ComparatorChallenges/PinchedKahler.lean",
+      "reference_blob": "8f55474744633082b995669e1fa7669ea1e7d49e",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "PinnedDistances",
+      "config_path": "lean/ComparatorChallenges/PinnedDistances.json",
+      "config_blob": "d813c8063702368cb97058d3dd77055176a9a764",
+      "reference_path": "lean/ComparatorChallenges/PinnedDistances.lean",
+      "reference_blob": "b21ebbe370ea1424d956a10613471e9ff4c5a8fd",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "PlanarAndersonSpectrum",
+      "config_path": "lean/ComparatorChallenges/PlanarAndersonSpectrum.json",
+      "config_blob": "76020286d5aad5bec182ab2195de815d398cda53",
+      "reference_path": "lean/ComparatorChallenges/PlanarAndersonSpectrum.lean",
+      "reference_blob": "aac6e079c38b70768c57c325ea97467682e19697",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "PlanarFalconer",
+      "config_path": "lean/ComparatorChallenges/PlanarFalconer.json",
+      "config_blob": "f4d121eb9ac0f5dea4afc9fc38825b3463bd80a9",
+      "reference_path": "lean/ComparatorChallenges/PlanarFalconer.lean",
+      "reference_blob": "56a7d65c687b851e93055b9776d6623a6e266aac",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "PlanarFirstPassage",
+      "config_path": "lean/ComparatorChallenges/PlanarFirstPassage.json",
+      "config_blob": "8d47a2039f683ef4edf2b683a206606e84812f8b",
+      "reference_path": "lean/ComparatorChallenges/PlanarFirstPassage.lean",
+      "reference_blob": "747a40dc3b5058a23c5f0a1eafe6fe25bd6c4def",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "PlanarL1",
+      "config_path": "lean/ComparatorChallenges/PlanarL1.json",
+      "config_blob": "7f18a29b2df2cc67bc14cbadae6a87940dbf9804",
+      "reference_path": "lean/ComparatorChallenges/PlanarL1.lean",
+      "reference_blob": "0b93c85ebad6b2f9efbeb62cfe1dfc5f61cc8bd9",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "PlanarPacking",
+      "config_path": "lean/ComparatorChallenges/PlanarPacking.json",
+      "config_blob": "f1575ad9294afa3c93c5507bbb0e3089c9f84d39",
+      "reference_path": "lean/ComparatorChallenges/PlanarPacking.lean",
+      "reference_blob": "661041e8c9c991c54d19a54e1f9040efa7605371",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "PlanarUnitDistances",
+      "config_path": "lean/ComparatorChallenges/PlanarUnitDistances.json",
+      "config_blob": "6cf673e92784682bce651b4b8842e1cfe5d28d10",
+      "reference_path": "lean/ComparatorChallenges/PlanarUnitDistances.lean",
+      "reference_blob": "92866ae695092215b79a72c636d9687bfe958304",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "PlaneColoring",
+      "config_path": "lean/ComparatorChallenges/PlaneColoring.json",
+      "config_blob": "f7ccb51bddd3231b637085715221a55af27d058e",
+      "reference_path": "lean/ComparatorChallenges/PlaneColoring.lean",
+      "reference_blob": "7c836214b1fbdef0ed72ccd619f20bbeb0b66e80",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "PolycyclicRecognition",
+      "config_path": "lean/ComparatorChallenges/PolycyclicRecognition.json",
+      "config_blob": "186f1d6f1a9e5d370f337e0b96054bcdc8c9d5f4",
+      "reference_path": "lean/ComparatorChallenges/PolycyclicRecognition.lean",
+      "reference_blob": "7010023a67931b9c31128e4938defcba27481da9",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "PosteriorReplicas",
+      "config_path": "lean/ComparatorChallenges/PosteriorReplicas.json",
+      "config_blob": "c665eebab98f3fe87917c1c462cf1718c14f6463",
+      "reference_path": "lean/ComparatorChallenges/PosteriorReplicas.lean",
+      "reference_blob": "be840922beb1feff22f51fa3d0c5b1d21f2f2211",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "PowerFreeValues",
+      "config_path": "lean/ComparatorChallenges/PowerFreeValues.json",
+      "config_blob": "84b9f8c3fc3318671f528228d592038f77484e90",
+      "reference_path": "lean/ComparatorChallenges/PowerFreeValues.lean",
+      "reference_blob": "515e91fe8f60e8b63c74de87a313b34b12054061",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "PrimeGaps",
+      "config_path": "lean/ComparatorChallenges/PrimeGaps.json",
+      "config_blob": "61c85d17d7d7de2046c04da18fc3054845bafa29",
+      "reference_path": "lean/ComparatorChallenges/PrimeGaps.lean",
+      "reference_blob": "30450675a284489ec37f1f82004f3980717551c2",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ProductBrown",
+      "config_path": "lean/ComparatorChallenges/ProductBrown.json",
+      "config_blob": "6e4d55d5fdeec1dde4b79a9de799175c8a7c4b1c",
+      "reference_path": "lean/ComparatorChallenges/ProductBrown.lean",
+      "reference_blob": "a2bbbe9672222d5b4a7db18864d1f8497aec588d",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ProjectionCounterexample",
+      "config_path": "lean/ComparatorChallenges/ProjectionCounterexample.json",
+      "config_blob": "4c1dc8409e152059847d8f8ba13dacecaded52d2",
+      "reference_path": "lean/ComparatorChallenges/ProjectionCounterexample.lean",
+      "reference_blob": "5c8504059ca289b96e9f3a5ec84de35c58d0967a",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ProjectionMoments",
+      "config_path": "lean/ComparatorChallenges/ProjectionMoments.json",
+      "config_blob": "b04976339edbb4afb9b79fbf2769051203db02f4",
+      "reference_path": "lean/ComparatorChallenges/ProjectionMoments.lean",
+      "reference_blob": "3409d69fb128e6ace78dc4e603df8063b984384d",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ProjectionVolume",
+      "config_path": "lean/ComparatorChallenges/ProjectionVolume.json",
+      "config_blob": "abee0b7a99518236725a4443144dadca064943fa",
+      "reference_path": "lean/ComparatorChallenges/ProjectionVolume.lean",
+      "reference_blob": "ceba0e72f227c9ce3ca10d617f034794bc8d5f34",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "QACParity",
+      "config_path": "lean/ComparatorChallenges/QACParity.json",
+      "config_blob": "f9f591355023b027e9c9f1de62c202485854d01d",
+      "reference_path": "lean/ComparatorChallenges/QACParity.lean",
+      "reference_blob": "8befca08a4e620cdc873f06efa0780f6955e1778",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "QuadricBundles",
+      "config_path": "lean/ComparatorChallenges/QuadricBundles.json",
+      "config_blob": "60fda5b8c043d927c7a90b3d23be58aa0083bba0",
+      "reference_path": "lean/ComparatorChallenges/QuadricBundles.lean",
+      "reference_blob": "0e56aea69f438c79cb66100f8d02deb4508e95f8",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "QuantitativeVanDerWaerden",
+      "config_path": "lean/ComparatorChallenges/QuantitativeVanDerWaerden.json",
+      "config_blob": "10b1770000baae70cfe28b4890143ff9960273af",
+      "reference_path": "lean/ComparatorChallenges/QuantitativeVanDerWaerden.lean",
+      "reference_blob": "bee3f5a820455ead2a00f8fdc08d4ae5276cba2a",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "QuasiRiemannHypothesis",
+      "config_path": "lean/ComparatorChallenges/QuasiRiemannHypothesis.json",
+      "config_blob": "acf552468fc23c1a27d685d33983c58c50040542",
+      "reference_path": "lean/ComparatorChallenges/QuasiRiemannHypothesis.lean",
+      "reference_blob": "e7d1caf6c579dc9afbf0d2b01f79e5cd2511b028",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "QuinticLienard",
+      "config_path": "lean/ComparatorChallenges/QuinticLienard.json",
+      "config_blob": "89f4500a1b15d5455e81e76f583faf1751db83b1",
+      "reference_path": "lean/ComparatorChallenges/QuinticLienard.lean",
+      "reference_blob": "aaa3712a73aa86b4c6a7a0e0a6007eb62feb135a",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "RadialDensityInterval",
+      "config_path": "lean/ComparatorChallenges/RadialDensityInterval.json",
+      "config_blob": "2309d3af26aeeec2f27ba16e6561bb151f9f0d9f",
+      "reference_path": "lean/ComparatorChallenges/RadialDensityInterval.lean",
+      "reference_blob": "a97c1f21da4d92225d2bb3edf54061d318447786",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "RadialTransition",
+      "config_path": "lean/ComparatorChallenges/RadialTransition.json",
+      "config_blob": "6ed1573978a57563159dbacef4ace97c6605ac2b",
+      "reference_path": "lean/ComparatorChallenges/RadialTransition.lean",
+      "reference_blob": "09f994133923301f8ed387a7238a877ebeeeca58",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "RamseyFive",
+      "config_path": "lean/ComparatorChallenges/RamseyFive.json",
+      "config_blob": "7a2fb30b864b78af93d8e28cc8293cabe4d81a53",
+      "reference_path": "lean/ComparatorChallenges/RamseyFive.lean",
+      "reference_blob": "783fa994079892d567045b968487655b9ca20dcc",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "RandomizedMeanPayoff",
+      "config_path": "lean/ComparatorChallenges/RandomizedMeanPayoff.json",
+      "config_blob": "293f8308c91f1423d36b711d7738262fdb95f89e",
+      "reference_path": "lean/ComparatorChallenges/RandomizedMeanPayoff.lean",
+      "reference_blob": "cc70577163b98c4489466ec919a6985ee03397f1",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "RationalHitting",
+      "config_path": "lean/ComparatorChallenges/RationalHitting.json",
+      "config_blob": "c13cb85bb4833ab52f05c20b4576fded30c0f610",
+      "reference_path": "lean/ComparatorChallenges/RationalHitting.lean",
+      "reference_blob": "7693842d66f4f3660251b4571903e2f8ec6980a8",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "RealL1Renorming",
+      "config_path": "lean/ComparatorChallenges/RealL1Renorming.json",
+      "config_blob": "bfc08e9958e9e36b9ee9426ec42e6f236b644a5c",
+      "reference_path": "lean/ComparatorChallenges/RealL1Renorming.lean",
+      "reference_blob": "ec37135e0c8c463a944115a1e167a17ce9860dc8",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "RecursivePotentials",
+      "config_path": "lean/ComparatorChallenges/RecursivePotentials.json",
+      "config_blob": "19c3404b7923cfee0cae594f3526b8bc70de4295",
+      "reference_path": "lean/ComparatorChallenges/RecursivePotentials.lean",
+      "reference_blob": "4a6258dc2253ba0a22adf82e1450432c64a2bd8a",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ReflexiveFixedPoints",
+      "config_path": "lean/ComparatorChallenges/ReflexiveFixedPoints.json",
+      "config_blob": "509dbadd66ed99e390c6bae370a8a48a2af44597",
+      "reference_path": "lean/ComparatorChallenges/ReflexiveFixedPoints.lean",
+      "reference_blob": "1c99bec5eeebf53ed44a6a91e627a5b6c98d06a6",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "RegularParity",
+      "config_path": "lean/ComparatorChallenges/RegularParity.json",
+      "config_blob": "10d1700791431a1510c3690cb256ec1452f5d379",
+      "reference_path": "lean/ComparatorChallenges/RegularParity.lean",
+      "reference_blob": "af6aa2abfaefc5766ad5676c02087278ecbc03e2",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "RelativeGeneration",
+      "config_path": "lean/ComparatorChallenges/RelativeGeneration.json",
+      "config_blob": "dce28130e734406bf97ceeb80deddfa895317ef1",
+      "reference_path": "lean/ComparatorChallenges/RelativeGeneration.lean",
+      "reference_blob": "dfb87a4dfbb7e584b0f44d7657aff8084650f4a7",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "RieszQuantitative",
+      "config_path": "lean/ComparatorChallenges/RieszQuantitative.json",
+      "config_blob": "8ed20da623efe0cf7530e87cafa9524fd0e3659c",
+      "reference_path": "lean/ComparatorChallenges/RieszQuantitative.lean",
+      "reference_blob": "d30279bd079ff248ecb471e546be1080a54c7b57",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "Rokhlin",
+      "config_path": "lean/ComparatorChallenges/Rokhlin.json",
+      "config_blob": "ccb668f5a5ee3e29017e59124b0c8a31ff2605b7",
+      "reference_path": "lean/ComparatorChallenges/Rokhlin.lean",
+      "reference_blob": "39cd6de52ff29c3dc4b799925f43d9d6005e565a",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "RuledCovering",
+      "config_path": "lean/ComparatorChallenges/RuledCovering.json",
+      "config_blob": "3a400c06f1989017a2ba24592301e84987e0456d",
+      "reference_path": "lean/ComparatorChallenges/RuledCovering.lean",
+      "reference_blob": "453e3cbc43dc28e8075c98cee588311da98cfde0",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "RyserCovering",
+      "config_path": "lean/ComparatorChallenges/RyserCovering.json",
+      "config_blob": "e35a0eb6789730d6cf32828f48c4cdf7371e9f76",
+      "reference_path": "lean/ComparatorChallenges/RyserCovering.lean",
+      "reference_blob": "d57361e616da5348374a59ef77ac695a6a166fb4",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "RyserOddExtensions",
+      "config_path": "lean/ComparatorChallenges/RyserOddExtensions.json",
+      "config_blob": "89d0069c0e2bd85ea4f4efdd6f5ac2f211054f0d",
+      "reference_path": "lean/ComparatorChallenges/RyserOddExtensions.lean",
+      "reference_blob": "e41426a80f37da6ba537f7d9090a6ac467c99b97",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SATComputability",
+      "config_path": "lean/ComparatorChallenges/SATComputability.json",
+      "config_blob": "4a92f97765737cd809d7c951fe3f6098ebcbbd7e",
+      "reference_path": "lean/ComparatorChallenges/SATComputability.lean",
+      "reference_blob": "e53464102629dd92966153f26864fe82995a38aa",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SATSharpness",
+      "config_path": "lean/ComparatorChallenges/SATSharpness.json",
+      "config_blob": "af9e8972a1696b8180f0175384799cb40605d3dd",
+      "reference_path": "lean/ComparatorChallenges/SATSharpness.lean",
+      "reference_blob": "31c865b89d5fee2f3b1e8efcbd4f4c95f8162304",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SATVariance",
+      "config_path": "lean/ComparatorChallenges/SATVariance.json",
+      "config_blob": "a59131c3efb38968d4e9c94c4bf34fc2ea974244",
+      "reference_path": "lean/ComparatorChallenges/SATVariance.lean",
+      "reference_blob": "5ecf51d98833741230b4421bf7e7ffa47ba45d44",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SKBarriers",
+      "config_path": "lean/ComparatorChallenges/SKBarriers.json",
+      "config_blob": "fd5e9cd36185cbe8a3c7aa5d59fafadc6f198994",
+      "reference_path": "lean/ComparatorChallenges/SKBarriers.lean",
+      "reference_blob": "c38d2c1bfa9e9c6d06d9a46b792446795c4d2f09",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SKFullSupport",
+      "config_path": "lean/ComparatorChallenges/SKFullSupport.json",
+      "config_blob": "1877a6b689adbc033c875b52fadd2d593c3a86ad",
+      "reference_path": "lean/ComparatorChallenges/SKFullSupport.lean",
+      "reference_blob": "2a4bdf1cabdbf723ea9ea2bd1705a6ee038e4f71",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SKHighTemperature",
+      "config_path": "lean/ComparatorChallenges/SKHighTemperature.json",
+      "config_blob": "a7c18be895a345e1c7ac8dd8b2fcaea1e657c5bd",
+      "reference_path": "lean/ComparatorChallenges/SKHighTemperature.lean",
+      "reference_blob": "37292861ce05cada135d6e83eb4c376931fb372a",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SKRatio",
+      "config_path": "lean/ComparatorChallenges/SKRatio.json",
+      "config_blob": "6cc0d3212254865dd71c7a039d84a2a625d9979a",
+      "reference_path": "lean/ComparatorChallenges/SKRatio.lean",
+      "reference_blob": "01126cf41ef081d90e3b4223c825d250fa3e6f71",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SKValue",
+      "config_path": "lean/ComparatorChallenges/SKValue.json",
+      "config_blob": "e290607e35b114e0c4cda5f1bf1a12f2cb315957",
+      "reference_path": "lean/ComparatorChallenges/SKValue.lean",
+      "reference_blob": "3a510a0fc583650d790619484068e330a2b4b2b7",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SLELowerPositivity",
+      "config_path": "lean/ComparatorChallenges/SLELowerPositivity.json",
+      "config_blob": "1c583f388f765a4e8dce2c084ea0b06ec66f155a",
+      "reference_path": "lean/ComparatorChallenges/SLELowerPositivity.lean",
+      "reference_blob": "263176269e19986fc030c344da18d511b9a635b2",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "Saxl",
+      "config_path": "lean/ComparatorChallenges/Saxl.json",
+      "config_blob": "de28934971681c29068ca51800717c7accd08caf",
+      "reference_path": "lean/ComparatorChallenges/Saxl.lean",
+      "reference_blob": "6a38a2913147886cabd314918ecc596e32d5f976",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SecondKahnKalai",
+      "config_path": "lean/ComparatorChallenges/SecondKahnKalai.json",
+      "config_blob": "523e4418f2d0bb19a88e1c6f71e8959540902857",
+      "reference_path": "lean/ComparatorChallenges/SecondKahnKalai.lean",
+      "reference_blob": "a9cf65511e3bf58877869ac3d16f3a47b88c70ad",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SelfSimilar",
+      "config_path": "lean/ComparatorChallenges/SelfSimilar.json",
+      "config_blob": "0588dba1e6de59a9f7f92a1f2801b4c4f3ef46f8",
+      "reference_path": "lean/ComparatorChallenges/SelfSimilar.lean",
+      "reference_blob": "36631fae29445952b191f98801e772aab83dcc64",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SelfSimilarCorollaries",
+      "config_path": "lean/ComparatorChallenges/SelfSimilarCorollaries.json",
+      "config_blob": "adf6e0cf69a99c6d91992518c9678d0103cbf41b",
+      "reference_path": "lean/ComparatorChallenges/SelfSimilarCorollaries.lean",
+      "reference_blob": "d2430524a79e106ad056e71402c31a616dff26a2",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SensitivitySeparation",
+      "config_path": "lean/ComparatorChallenges/SensitivitySeparation.json",
+      "config_blob": "4a045e5a5b2d3879ea54f5d6a790869a70d36da1",
+      "reference_path": "lean/ComparatorChallenges/SensitivitySeparation.lean",
+      "reference_blob": "b2cf871bc3bb38194fc1b742666210f11498918b",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SeparableQuotientNegative",
+      "config_path": "lean/ComparatorChallenges/SeparableQuotientNegative.json",
+      "config_blob": "4d2965dcb6ecfb2524e255354c5554e4dd89f1f1",
+      "reference_path": "lean/ComparatorChallenges/SeparableQuotientNegative.lean",
+      "reference_blob": "b489a0ad4b757ae0ed725db356d8a5c80c66f59a",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SeymourSecondNeighborhood",
+      "config_path": "lean/ComparatorChallenges/SeymourSecondNeighborhood.json",
+      "config_blob": "30d626fa6821128e87fcfa95827c062bfddd65df",
+      "reference_path": "lean/ComparatorChallenges/SeymourSecondNeighborhood.lean",
+      "reference_blob": "70d287c3f831d0698352b144d39cdf29cac6c24b",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SharpCAT0Filling",
+      "config_path": "lean/ComparatorChallenges/SharpCAT0Filling.json",
+      "config_blob": "13e88c2beb05aac16d7a949c8d4cabf2e385be9f",
+      "reference_path": "lean/ComparatorChallenges/SharpCAT0Filling.lean",
+      "reference_blob": "65e1f6264588c62968a509ef296f1d2822bcc823",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SharpLogRamsey",
+      "config_path": "lean/ComparatorChallenges/SharpLogRamsey.json",
+      "config_blob": "edc379f2dc405744108216a889c034683e385e50",
+      "reference_path": "lean/ComparatorChallenges/SharpLogRamsey.lean",
+      "reference_blob": "0e9f633cf8b6d93794e79d1fe1b05c9d2a9e1b1c",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SharpThreshold",
+      "config_path": "lean/ComparatorChallenges/SharpThreshold.json",
+      "config_blob": "5ee7a3ad4c64a57b23e49e668015636f2250e7b5",
+      "reference_path": "lean/ComparatorChallenges/SharpThreshold.lean",
+      "reference_blob": "ef4ccc6106955d4c332dc3d8e6893a1fbe3248d0",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ShortEgyptianFractions",
+      "config_path": "lean/ComparatorChallenges/ShortEgyptianFractions.json",
+      "config_blob": "a3f718d7ce1c68a1c9a7380d2b785a374b293547",
+      "reference_path": "lean/ComparatorChallenges/ShortEgyptianFractions.lean",
+      "reference_blob": "da06f4ee1a07f69e099965b785ee6d0430d7b4ad",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SidorenkoCounterexample",
+      "config_path": "lean/ComparatorChallenges/SidorenkoCounterexample.json",
+      "config_blob": "3fdb7a849e7b1df1fc07013c901e1052b35170f8",
+      "reference_path": "lean/ComparatorChallenges/SidorenkoCounterexample.lean",
+      "reference_blob": "3f4fa1074f812e2e823350ea50ff1a786e4a1927",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SiegelZeros",
+      "config_path": "lean/ComparatorChallenges/SiegelZeros.json",
+      "config_blob": "25989d64aa0ee538fed5921864ddfad283e61e27",
+      "reference_path": "lean/ComparatorChallenges/SiegelZeros.lean",
+      "reference_blob": "8bab3f83ef57af55c5826318b6c92df84117395f",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SignedFiniteBand",
+      "config_path": "lean/ComparatorChallenges/SignedFiniteBand.json",
+      "config_blob": "7b3fb739221a83830b560a6918a1e38a2f32794d",
+      "reference_path": "lean/ComparatorChallenges/SignedFiniteBand.lean",
+      "reference_blob": "f481bcf3dbf2549670eede7ef02d423dc84147a3",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SignedSweepMoment",
+      "config_path": "lean/ComparatorChallenges/SignedSweepMoment.json",
+      "config_blob": "3ac5a8128b021e811e13ad47806d39739da0ed55",
+      "reference_path": "lean/ComparatorChallenges/SignedSweepMoment.lean",
+      "reference_blob": "aca61acfccd6a63c296607787c600ffefcdad00b",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SimpleAmenable",
+      "config_path": "lean/ComparatorChallenges/SimpleAmenable.json",
+      "config_blob": "621d5a5334092f2a6ec915b5d0d273d924ee0184",
+      "reference_path": "lean/ComparatorChallenges/SimpleAmenable.lean",
+      "reference_blob": "f5aa7393f767e42476cd02fea732c1fa1d9be5ad",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SimpleOvergroups",
+      "config_path": "lean/ComparatorChallenges/SimpleOvergroups.json",
+      "config_blob": "f15458ce896fcbe61833c19f7312d4527758ea49",
+      "reference_path": "lean/ComparatorChallenges/SimpleOvergroups.lean",
+      "reference_blob": "f57f8b85eae36c4f85b33acd6e9a17f4d4271046",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SingleFold",
+      "config_path": "lean/ComparatorChallenges/SingleFold.json",
+      "config_blob": "1bc6f3f55d586edc53c080c0014a678ead44045e",
+      "reference_path": "lean/ComparatorChallenges/SingleFold.lean",
+      "reference_blob": "1ca4b4e2c4aabdc4a3a8d45d661502273f4bf919",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SingleLatticeCovering",
+      "config_path": "lean/ComparatorChallenges/SingleLatticeCovering.json",
+      "config_blob": "0430ba7f3fd9929271d6dccfa68444822945e9c8",
+      "reference_path": "lean/ComparatorChallenges/SingleLatticeCovering.lean",
+      "reference_blob": "bc1206bfaa5e0914fb820077a3c289e35ee6db2a",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SingletonLoopMatching",
+      "config_path": "lean/ComparatorChallenges/SingletonLoopMatching.json",
+      "config_blob": "22b315e47360c5e3ec5389704a23fab07afed07d",
+      "reference_path": "lean/ComparatorChallenges/SingletonLoopMatching.lean",
+      "reference_blob": "0e51d3717c63d11ff7a4b6f920ccbfd8a71f447a",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SmoothInitialForm",
+      "config_path": "lean/ComparatorChallenges/SmoothInitialForm.json",
+      "config_blob": "93704ed5123303dce703f2ad4d3a5e5a8c5fca4b",
+      "reference_path": "lean/ComparatorChallenges/SmoothInitialForm.lean",
+      "reference_blob": "63b54a0eebcfc908a4f143eb1a8dcfbf54acff18",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SmoothObstruction",
+      "config_path": "lean/ComparatorChallenges/SmoothObstruction.json",
+      "config_blob": "58c76b20ae8ccccf293206f2e455178f5e194eec",
+      "reference_path": "lean/ComparatorChallenges/SmoothObstruction.lean",
+      "reference_blob": "f666502eeb7056809e186a347733f960de0bfa9c",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SmoothYau",
+      "config_path": "lean/ComparatorChallenges/SmoothYau.json",
+      "config_blob": "0150bc85b0d6bde269ed7d4e00e6ca4d18491e63",
+      "reference_path": "lean/ComparatorChallenges/SmoothYau.lean",
+      "reference_blob": "733d6791532ea3a3d892388bff13c62ffbc1bef3",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SnakyCertificate",
+      "config_path": "lean/ComparatorChallenges/SnakyCertificate.json",
+      "config_blob": "b63d9ff957f79af75b628cabd6b30835aa4c6b7f",
+      "reference_path": "lean/ComparatorChallenges/SnakyCertificate.lean",
+      "reference_blob": "1c979b013826d1a33e903d326e266e5d3342d840",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SnakyConditional",
+      "config_path": "lean/ComparatorChallenges/SnakyConditional.json",
+      "config_blob": "f9b55ac90fe1322293863f6ffecc694513a5b962",
+      "reference_path": "lean/ComparatorChallenges/SnakyConditional.lean",
+      "reference_blob": "2a96224d351fbb48555ae55bd8f92589f8d2dc3e",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SnakyTwentyOne",
+      "config_path": "lean/ComparatorChallenges/SnakyTwentyOne.json",
+      "config_blob": "5f481d82221109fae8538e6ed23bea2a15d14331",
+      "reference_path": "lean/ComparatorChallenges/SnakyTwentyOne.lean",
+      "reference_blob": "0fe6ab5c77ba9e4a7819c75c4be0b45d1f50d194",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SoftChannel204",
+      "config_path": "lean/ComparatorChallenges/SoftChannel204.json",
+      "config_blob": "2c5073e1883ab2ec41f3ac6bfe9e58172a5c5e68",
+      "reference_path": "lean/ComparatorChallenges/SoftChannel204.lean",
+      "reference_blob": "77ee2c34f2fd6372846bbd03fff438cea7e6cfdd",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SolenoidalSheetPrograms",
+      "config_path": "lean/ComparatorChallenges/SolenoidalSheetPrograms.json",
+      "config_blob": "b6b2ddef8554146a0d29ad6edf10f917b27932ad",
+      "reference_path": "lean/ComparatorChallenges/SolenoidalSheetPrograms.lean",
+      "reference_blob": "d066e7b2b954137731f96abb9e66efd24fe47b5e",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SphericalField",
+      "config_path": "lean/ComparatorChallenges/SphericalField.json",
+      "config_blob": "338e7b17f345c68ac6dedf9f31dc35d8da995b01",
+      "reference_path": "lean/ComparatorChallenges/SphericalField.lean",
+      "reference_blob": "c9eb09392ed2f2362329c81f139aa4f13dfaaf9e",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SpinAngle",
+      "config_path": "lean/ComparatorChallenges/SpinAngle.json",
+      "config_blob": "d89eb986dd1bb0f0de937e2126b91f54859f2fc4",
+      "reference_path": "lean/ComparatorChallenges/SpinAngle.lean",
+      "reference_blob": "e2c095d95a90d0be92ae0fd61e263a0bc33d1976",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SplitTangentIntegrability",
+      "config_path": "lean/ComparatorChallenges/SplitTangentIntegrability.json",
+      "config_blob": "77167031e980a1afac9c3d6e3b3691e9141d2cbb",
+      "reference_path": "lean/ComparatorChallenges/SplitTangentIntegrability.lean",
+      "reference_blob": "2814ba164e21d9eea00513eabd2a952c77cbb2cd",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SquareDifference",
+      "config_path": "lean/ComparatorChallenges/SquareDifference.json",
+      "config_blob": "7c49da84f0272854106666839e78c79a8432326e",
+      "reference_path": "lean/ComparatorChallenges/SquareDifference.lean",
+      "reference_blob": "6c2ec26a1bd4115e08ca18aaca7a55052b0e7731",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SquareRootDegree",
+      "config_path": "lean/ComparatorChallenges/SquareRootDegree.json",
+      "config_blob": "c3bb73311108ff37b3c2eb155f17ec7712f955a7",
+      "reference_path": "lean/ComparatorChallenges/SquareRootDegree.lean",
+      "reference_blob": "ff65933e4d424357a4c233ad4a215049a80f0757",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "StableCoordinateFour",
+      "config_path": "lean/ComparatorChallenges/StableCoordinateFour.json",
+      "config_blob": "75057560d0d24b5089f24de1fe9ad337ce2a3048",
+      "reference_path": "lean/ComparatorChallenges/StableCoordinateFour.lean",
+      "reference_blob": "214347ba79bce82f942e8e8a56ffffbdd7a1913c",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "StandardMapComponents",
+      "config_path": "lean/ComparatorChallenges/StandardMapComponents.json",
+      "config_blob": "4966c42e301900571dbae912c9a7ccde9b015d61",
+      "reference_path": "lean/ComparatorChallenges/StandardMapComponents.lean",
+      "reference_blob": "34c884c2ef7c0e8938c04d09752f27fa45f2384a",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "StandardMapEntropy",
+      "config_path": "lean/ComparatorChallenges/StandardMapEntropy.json",
+      "config_blob": "4b5283c5b4e8372fb77b0929bc18ad9a27399591",
+      "reference_path": "lean/ComparatorChallenges/StandardMapEntropy.lean",
+      "reference_blob": "d87b5c1ace865734db169f7fc97c205eff124e2f",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "StandardMapLyapunov",
+      "config_path": "lean/ComparatorChallenges/StandardMapLyapunov.json",
+      "config_blob": "07e550720e63351b6b05edd37888fab66ab85b84",
+      "reference_path": "lean/ComparatorChallenges/StandardMapLyapunov.lean",
+      "reference_blob": "655f44a4c04da275def9e219dbb57d7898b824c0",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SteinitzBergstrom",
+      "config_path": "lean/ComparatorChallenges/SteinitzBergstrom.json",
+      "config_blob": "aa51c3553f77a52d8f7e084955f1109b64737bd3",
+      "reference_path": "lean/ComparatorChallenges/SteinitzBergstrom.lean",
+      "reference_blob": "00107bf2365bb51fb4896ce83faa21dbdc5e2bea",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "StrictMeans",
+      "config_path": "lean/ComparatorChallenges/StrictMeans.json",
+      "config_blob": "72e96466e0e995a225d8faa5eaa2d1dc5e692585",
+      "reference_path": "lean/ComparatorChallenges/StrictMeans.lean",
+      "reference_blob": "176d72980ce8aed7aa8a9bd29dec7207ab6f1e0b",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "StrongKadisonKastler",
+      "config_path": "lean/ComparatorChallenges/StrongKadisonKastler.json",
+      "config_blob": "7c89a838dbfde3641d7baccd46cc9091df6027ec",
+      "reference_path": "lean/ComparatorChallenges/StrongKadisonKastler.lean",
+      "reference_blob": "b827c24d923c399a14b818265bc9d8e8bca97f86",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "StrongThinTree",
+      "config_path": "lean/ComparatorChallenges/StrongThinTree.json",
+      "config_blob": "2e1aed048e4bdb8768926d55bc5d1abf2264baab",
+      "reference_path": "lean/ComparatorChallenges/StrongThinTree.lean",
+      "reference_blob": "966ebe865ea3f61cb1295836cfa532bf26aca2e0",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "StronglyRayleighDPP",
+      "config_path": "lean/ComparatorChallenges/StronglyRayleighDPP.json",
+      "config_blob": "bd232cc35081872254e2c3de7914a70393e9b6e7",
+      "reference_path": "lean/ComparatorChallenges/StronglyRayleighDPP.lean",
+      "reference_blob": "a5cab657dc116acf07acffa602fa1f1ac1f3f67e",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "StructuralCrouzeix",
+      "config_path": "lean/ComparatorChallenges/StructuralCrouzeix.json",
+      "config_blob": "40f6557d32d962f5fe44891a756eae44959dd320",
+      "reference_path": "lean/ComparatorChallenges/StructuralCrouzeix.lean",
+      "reference_blob": "c78218e5b4965049ee2cc9e032ee9784a2340fc8",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SubexponentialSAT",
+      "config_path": "lean/ComparatorChallenges/SubexponentialSAT.json",
+      "config_blob": "d4cc9e7074e900c1aa6371151cfd234c121a0b82",
+      "reference_path": "lean/ComparatorChallenges/SubexponentialSAT.lean",
+      "reference_blob": "a8d5ff3a3e80323675b1f2d1ea611560b783e9ca",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SubpolynomialLp",
+      "config_path": "lean/ComparatorChallenges/SubpolynomialLp.json",
+      "config_blob": "26e824aed6a0a0a43652b8b19b16179f22806d1e",
+      "reference_path": "lean/ComparatorChallenges/SubpolynomialLp.lean",
+      "reference_blob": "80804d689abf7b2abc02514cc8cce08969ec286b",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SubsphereCurrent",
+      "config_path": "lean/ComparatorChallenges/SubsphereCurrent.json",
+      "config_blob": "c846f4f1c2e86afe8cf5cdabf05ec729fe83880f",
+      "reference_path": "lean/ComparatorChallenges/SubsphereCurrent.lean",
+      "reference_blob": "07dc7ebfeea2de825724ed30cb6fab0b550db216",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "Sunflower",
+      "config_path": "lean/ComparatorChallenges/Sunflower.json",
+      "config_blob": "00994b5aa966112699706eb34df343afdb06625e",
+      "reference_path": "lean/ComparatorChallenges/Sunflower.lean",
+      "reference_blob": "705241df317c3a20d8725a669973b94e5e5ac9af",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "Superstring",
+      "config_path": "lean/ComparatorChallenges/Superstring.json",
+      "config_blob": "dcc1c93d8fdf75eba9175ffb8167c52760320ddf",
+      "reference_path": "lean/ComparatorChallenges/Superstring.lean",
+      "reference_blob": "48130dac7cd12c22ba5c1382390ecb5eb6783e48",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SurfaceConeCandidateSupport",
+      "config_path": "lean/ComparatorChallenges/SurfaceConeCandidateSupport.json",
+      "config_blob": "760584b99ae21762968525d45f570f2b241761cb",
+      "reference_path": "lean/ComparatorChallenges/SurfaceConeCandidateSupport.lean",
+      "reference_blob": "4860a4aa7ffedb6fb83d5256c4ca3645b5395563",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SurfaceImmersion",
+      "config_path": "lean/ComparatorChallenges/SurfaceImmersion.json",
+      "config_blob": "978a4861affb2453dbf30ca444ca88771ab282ef",
+      "reference_path": "lean/ComparatorChallenges/SurfaceImmersion.lean",
+      "reference_blob": "23d433d80697f1031dd1236e63c38e2436b50acb",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SwitchChain",
+      "config_path": "lean/ComparatorChallenges/SwitchChain.json",
+      "config_blob": "67753efda0a4d807a0aa2c0caf9fbcfa7e869055",
+      "reference_path": "lean/ComparatorChallenges/SwitchChain.lean",
+      "reference_blob": "3a275cf5c0cccff2921b091799299cd7795c1d2f",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SymmetricDomains",
+      "config_path": "lean/ComparatorChallenges/SymmetricDomains.json",
+      "config_blob": "9e4a05aa5b757aefb19be7dfb92c33feafb5db4c",
+      "reference_path": "lean/ComparatorChallenges/SymmetricDomains.lean",
+      "reference_blob": "05d033b97fd40b6b643588da4a63194d9685bcf1",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SymmetricMahlerEquality",
+      "config_path": "lean/ComparatorChallenges/SymmetricMahlerEquality.json",
+      "config_blob": "66a8a1cce3bf09078a04b4f9a2da2174e8d9c3d1",
+      "reference_path": "lean/ComparatorChallenges/SymmetricMahlerEquality.lean",
+      "reference_blob": "223abd8a20127f566a3e39b33c536f84d36abd86",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "SymmetricPolar",
+      "config_path": "lean/ComparatorChallenges/SymmetricPolar.json",
+      "config_blob": "9fb1ac5bb143503a4fda4c4055d2a890951a62e0",
+      "reference_path": "lean/ComparatorChallenges/SymmetricPolar.lean",
+      "reference_blob": "56be6f5aed669656141c77a4e505d3d96924d6af",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "Tachikawa",
+      "config_path": "lean/ComparatorChallenges/Tachikawa.json",
+      "config_blob": "713243b57a351b5d2c9a3f3d92cce6c65c67d050",
+      "reference_path": "lean/ComparatorChallenges/Tachikawa.lean",
+      "reference_blob": "e6966a6372659a10f77b45bd4a594e5c45b2bbef",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "TalagrandDiscreteConvexity",
+      "config_path": "lean/ComparatorChallenges/TalagrandDiscreteConvexity.json",
+      "config_blob": "a56f93e0f5992c8aaaf87d4c71fa150998797e64",
+      "reference_path": "lean/ComparatorChallenges/TalagrandDiscreteConvexity.lean",
+      "reference_blob": "d14e2fa6853931776b1268503eccb6ecbb07154b",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "TalagrandExpectationThreshold",
+      "config_path": "lean/ComparatorChallenges/TalagrandExpectationThreshold.json",
+      "config_blob": "c1ac413a6bc6b61094952222b99d304269688e1b",
+      "reference_path": "lean/ComparatorChallenges/TalagrandExpectationThreshold.lean",
+      "reference_blob": "377c9c9fc595ae20a590bdd54bc78ce8c665fbb2",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "TamingCompatibility",
+      "config_path": "lean/ComparatorChallenges/TamingCompatibility.json",
+      "config_blob": "d46322e905c8a9352677dcfb190ce348a9b81f45",
+      "reference_path": "lean/ComparatorChallenges/TamingCompatibility.lean",
+      "reference_blob": "29c1972e51832260b92e9fe40714d816246c647a",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ThomasonModelStructures",
+      "config_path": "lean/ComparatorChallenges/ThomasonModelStructures.json",
+      "config_blob": "0e8d03b29c37ff03d7dbd8c48c3fd682e1c3f563",
+      "reference_path": "lean/ComparatorChallenges/ThomasonModelStructures.lean",
+      "reference_blob": "7a89b56b5d5a4084951baec9e6af544463bb032a",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ThompsonNonamenability",
+      "config_path": "lean/ComparatorChallenges/ThompsonNonamenability.json",
+      "config_blob": "97cbe571f91d4afb329c4006dbc493974e5696e1",
+      "reference_path": "lean/ComparatorChallenges/ThompsonNonamenability.lean",
+      "reference_blob": "7a364bdc7a964d0ae8665a0f97517e878c9109f6",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ThorpFirstReciprocal",
+      "config_path": "lean/ComparatorChallenges/ThorpFirstReciprocal.json",
+      "config_blob": "5d5173313846359c1d59f1e7ec8526b81893c909",
+      "reference_path": "lean/ComparatorChallenges/ThorpFirstReciprocal.lean",
+      "reference_blob": "b4fa8c4ecf08f945b9eb90ef36207c5b357ab8ff",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ThorpRemaining",
+      "config_path": "lean/ComparatorChallenges/ThorpRemaining.json",
+      "config_blob": "a534616c5bce54866a396706b83e07a2ec52a5ce",
+      "reference_path": "lean/ComparatorChallenges/ThorpRemaining.lean",
+      "reference_blob": "2dcc131fab907ff7d2b56a76e7852b54b2247f47",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ThorpRouting",
+      "config_path": "lean/ComparatorChallenges/ThorpRouting.json",
+      "config_blob": "837ecb1a32bdf890e7464ace955ad8f41c70ae8b",
+      "reference_path": "lean/ComparatorChallenges/ThorpRouting.lean",
+      "reference_blob": "e2f66a0bb06de84438833f901acef28d156f23c5",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ThorpWeightedCompatibility",
+      "config_path": "lean/ComparatorChallenges/ThorpWeightedCompatibility.json",
+      "config_blob": "fcf2f01aa08275391d69a2cec7017fc80d9b96b6",
+      "reference_path": "lean/ComparatorChallenges/ThorpWeightedCompatibility.lean",
+      "reference_blob": "0ffa8457a98f50f5786f80b70e2dd2733902d5c5",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ThreeMachine",
+      "config_path": "lean/ComparatorChallenges/ThreeMachine.json",
+      "config_blob": "f43edce328e71ef23b19fedfbf92a0a17755f1c7",
+      "reference_path": "lean/ComparatorChallenges/ThreeMachine.lean",
+      "reference_blob": "82e56b4d0dd587adb74a804e2a11249e9e680f0e",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ThreeStateSupercritical",
+      "config_path": "lean/ComparatorChallenges/ThreeStateSupercritical.json",
+      "config_blob": "e4789b1a164596dd7154844ad98da386b100d043",
+      "reference_path": "lean/ComparatorChallenges/ThreeStateSupercritical.lean",
+      "reference_blob": "fe5745277c847260e359c23e1cacc8b1e66983ec",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ThreeStateTreeClauses",
+      "config_path": "lean/ComparatorChallenges/ThreeStateTreeClauses.json",
+      "config_blob": "dd792c400944ee1c7238f7b14773505724f8965c",
+      "reference_path": "lean/ComparatorChallenges/ThreeStateTreeClauses.lean",
+      "reference_blob": "d0bdc7f256166c8fa888fe43e21c94427f0e3fd6",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "ThreeTorus",
+      "config_path": "lean/ComparatorChallenges/ThreeTorus.json",
+      "config_blob": "4c6f960d349be47cf9078167ef6770dbc6449eb8",
+      "reference_path": "lean/ComparatorChallenges/ThreeTorus.lean",
+      "reference_blob": "3d7043b2fbc13f291681d8b5e0d924fe70fbe314",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "TingleySphereIsometry",
+      "config_path": "lean/ComparatorChallenges/TingleySphereIsometry.json",
+      "config_blob": "32459dd80428ef43ab96d561995fbe7ae7659e4f",
+      "reference_path": "lean/ComparatorChallenges/TingleySphereIsometry.lean",
+      "reference_blob": "e8d14b099f558d62cffb37f1e6908d8661873ac2",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "TorsionFreeHyperbolic",
+      "config_path": "lean/ComparatorChallenges/TorsionFreeHyperbolic.json",
+      "config_blob": "486a8c4e75596e2bfb095576b454fc32c64f5d4d",
+      "reference_path": "lean/ComparatorChallenges/TorsionFreeHyperbolic.lean",
+      "reference_blob": "83f9be6b2243d87bdc338c6e4e021a913704af90",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "TorsionFreeZeroDivisors",
+      "config_path": "lean/ComparatorChallenges/TorsionFreeZeroDivisors.json",
+      "config_blob": "2c51b21215bd7b38258dc2118811785e6feccf76",
+      "reference_path": "lean/ComparatorChallenges/TorsionFreeZeroDivisors.lean",
+      "reference_blob": "2dbb208512c5080fa9129b4aff5a2e5050755fc4",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "TotientAsymptotic",
+      "config_path": "lean/ComparatorChallenges/TotientAsymptotic.json",
+      "config_blob": "2322df92270f0bfa55eda8a1544bd765759681b6",
+      "reference_path": "lean/ComparatorChallenges/TotientAsymptotic.lean",
+      "reference_blob": "37ec86e3512c5b838ffa9d7c3e94991ac11fb1bb",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "TotientCompanionZero",
+      "config_path": "lean/ComparatorChallenges/TotientCompanionZero.json",
+      "config_blob": "704bb1bb7f8f6b8ddc698670f6a8d522cf1c617b",
+      "reference_path": "lean/ComparatorChallenges/TotientCompanionZero.lean",
+      "reference_blob": "65f3674353abf748b8b42e6f221083b05684037b",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "TraceIdealTransportSupport",
+      "config_path": "lean/ComparatorChallenges/TraceIdealTransportSupport.json",
+      "config_blob": "5c89a31c11c8920c181bafdf91c85a474b83da0d",
+      "reference_path": "lean/ComparatorChallenges/TraceIdealTransportSupport.lean",
+      "reference_blob": "8774ac11d74a8d364abc97b48e2cf9b8b7e88a72",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "TraceReconstruction",
+      "config_path": "lean/ComparatorChallenges/TraceReconstruction.json",
+      "config_blob": "734fb3a2e226775e1f9145f0e6f37bb121a1ba32",
+      "reference_path": "lean/ComparatorChallenges/TraceReconstruction.lean",
+      "reference_blob": "10db783ba141d7754767bc00c211986979f0eecb",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "TreeEdit",
+      "config_path": "lean/ComparatorChallenges/TreeEdit.json",
+      "config_blob": "c2910a49767c92e1e161749affb32d61ce6e0487",
+      "reference_path": "lean/ComparatorChallenges/TreeEdit.lean",
+      "reference_blob": "e3abc7cc91aca049b7878a31c96037c6e2582ef1",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "TriangleFace",
+      "config_path": "lean/ComparatorChallenges/TriangleFace.json",
+      "config_blob": "f66bed20e54091e337b2815c686b9464eca1d5ae",
+      "reference_path": "lean/ComparatorChallenges/TriangleFace.lean",
+      "reference_blob": "9a07cf5ac47447761244710f10bfebe6790c2dc2",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "TriangleRemoval",
+      "config_path": "lean/ComparatorChallenges/TriangleRemoval.json",
+      "config_blob": "26c01db916dda8d1a2374e57b342d76d1ac253ad",
+      "reference_path": "lean/ComparatorChallenges/TriangleRemoval.lean",
+      "reference_blob": "44f756332a829369d6b6547be9a5931629431aab",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "TriangularCovering",
+      "config_path": "lean/ComparatorChallenges/TriangularCovering.json",
+      "config_blob": "a6513114a7cc77398841a4b0ffe53593b1c03eb8",
+      "reference_path": "lean/ComparatorChallenges/TriangularCovering.lean",
+      "reference_blob": "1d77c559a02feed7ab6917ca3669fea6100a3b95",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "TriangularEnergy",
+      "config_path": "lean/ComparatorChallenges/TriangularEnergy.json",
+      "config_blob": "ade9cd84320b2effaa4cb9fd109d45ea6a5f0c26",
+      "reference_path": "lean/ComparatorChallenges/TriangularEnergy.lean",
+      "reference_blob": "7dd73651627729ecaf8917377b52daec63828170",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "TriangularGaussian",
+      "config_path": "lean/ComparatorChallenges/TriangularGaussian.json",
+      "config_blob": "6c88cf8f2127cc1606e9ac6063f4905809d55f69",
+      "reference_path": "lean/ComparatorChallenges/TriangularGaussian.lean",
+      "reference_blob": "43288229ab9dda9741e2984667aa851bd6b2b0ce",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "TriangularHilbert",
+      "config_path": "lean/ComparatorChallenges/TriangularHilbert.json",
+      "config_blob": "203392a7d268d1e73c0ea0c0a8a3d25b14f02410",
+      "reference_path": "lean/ComparatorChallenges/TriangularHilbert.lean",
+      "reference_blob": "121c1dfb1f0d8c3642c43851ed559800b67c2c04",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "TruffetCounterexample",
+      "config_path": "lean/ComparatorChallenges/TruffetCounterexample.json",
+      "config_blob": "e21e84c674b6ae3bd25a667caf8f13927eb2ec1a",
+      "reference_path": "lean/ComparatorChallenges/TruffetCounterexample.lean",
+      "reference_blob": "3eb883a84951d236945dd5aa4c66b4d641619c38",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "TwoWayComplementation",
+      "config_path": "lean/ComparatorChallenges/TwoWayComplementation.json",
+      "config_blob": "0c7fe26768a254f5e5e7828a18ecefb1fd718e0f",
+      "reference_path": "lean/ComparatorChallenges/TwoWayComplementation.lean",
+      "reference_blob": "ebe79e3b2e67e516225f5d498f92d1fcb8e7a73c",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "TwoWayDeterminization",
+      "config_path": "lean/ComparatorChallenges/TwoWayDeterminization.json",
+      "config_blob": "d46cc55595f3c3a741ed4a568a22992dabff831a",
+      "reference_path": "lean/ComparatorChallenges/TwoWayDeterminization.lean",
+      "reference_blob": "0c6f5f30cfa16122441e8a0ada4299aafddf972e",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "TypeSystemNormalization",
+      "config_path": "lean/ComparatorChallenges/TypeSystemNormalization.json",
+      "config_blob": "bf5560e0bac8bd34607aca29328e0e4db45d92bd",
+      "reference_path": "lean/ComparatorChallenges/TypeSystemNormalization.lean",
+      "reference_blob": "6a4260f96d16d6fb9821424b0d125de562d7e2b5",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "UniformCommutator",
+      "config_path": "lean/ComparatorChallenges/UniformCommutator.json",
+      "config_blob": "529a975903d43e2c277da537047d08d840ecd81a",
+      "reference_path": "lean/ComparatorChallenges/UniformCommutator.lean",
+      "reference_blob": "f94d114e9d34bcd0def15bff6af942d8a40a0643",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "UniformFourier",
+      "config_path": "lean/ComparatorChallenges/UniformFourier.json",
+      "config_blob": "1979fcdcaa71194fc71859229091d9fd96deee51",
+      "reference_path": "lean/ComparatorChallenges/UniformFourier.lean",
+      "reference_blob": "5f9657e76f7cfdbba065921d95444ef0bc08ceba",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "UniformGamma",
+      "config_path": "lean/ComparatorChallenges/UniformGamma.json",
+      "config_blob": "edf4f8b90fb40afa1a72c5c5e309e36416bc0ecb",
+      "reference_path": "lean/ComparatorChallenges/UniformGamma.lean",
+      "reference_blob": "7ca382715b35db791e19c4c7dccce01de8948a0d",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "UniformKServer",
+      "config_path": "lean/ComparatorChallenges/UniformKServer.json",
+      "config_blob": "665f0b45c117682ccb801ba18bec3b60779d2cfb",
+      "reference_path": "lean/ComparatorChallenges/UniformKServer.lean",
+      "reference_blob": "254cfcd71efed615bde22b8f993d5591ab783857",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "UniformSparsestCut",
+      "config_path": "lean/ComparatorChallenges/UniformSparsestCut.json",
+      "config_blob": "c84a168e2692c861687b5d83bc5f136a5c854b35",
+      "reference_path": "lean/ComparatorChallenges/UniformSparsestCut.lean",
+      "reference_blob": "b6d86522ae638ac47d23f0b25b98159de703fd02",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "UniqueGamesTheorem",
+      "config_path": "lean/ComparatorChallenges/UniqueGamesTheorem.json",
+      "config_blob": "9eafa9cbbd76b1d3bbaa0ad85fe3a6af483cd78b",
+      "reference_path": "lean/ComparatorChallenges/UniqueGamesTheorem.lean",
+      "reference_blob": "5e0e18daac92b039a30dc500decc576b91fddb91",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "UniversalFInfinity",
+      "config_path": "lean/ComparatorChallenges/UniversalFInfinity.json",
+      "config_blob": "223eda13a0d5d57a11b3aedeecd4a3a0b7967836",
+      "reference_path": "lean/ComparatorChallenges/UniversalFInfinity.lean",
+      "reference_blob": "13b690fdf9629da241a85d1b602ddc6250c43dba",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "UniversalTensorSquares",
+      "config_path": "lean/ComparatorChallenges/UniversalTensorSquares.json",
+      "config_blob": "1f93d649664b38985359f1d12020c8f52fb2c426",
+      "reference_path": "lean/ComparatorChallenges/UniversalTensorSquares.lean",
+      "reference_blob": "935b1ac8a650d05d05c1a313e0d831bd605a5706",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "VPVNP",
+      "config_path": "lean/ComparatorChallenges/VPVNP.json",
+      "config_blob": "b55ae410b72d0d0f6d1f223cd638cb3dbb2845f5",
+      "reference_path": "lean/ComparatorChallenges/VPVNP.lean",
+      "reference_blob": "617a845fc5b66da1635e73fbcbe6e6ca83fc0b90",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "VariableWL",
+      "config_path": "lean/ComparatorChallenges/VariableWL.json",
+      "config_blob": "950e87ae11edcfbceb2d8cfcf4fa8e6c3e187b0b",
+      "reference_path": "lean/ComparatorChallenges/VariableWL.lean",
+      "reference_blob": "92252e2a6d9961ddc619833f9ab0be9f2d57d696",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "VelocityHemisphere",
+      "config_path": "lean/ComparatorChallenges/VelocityHemisphere.json",
+      "config_blob": "30af250684d97d7bc95597aad09a38c6035fcbb6",
+      "reference_path": "lean/ComparatorChallenges/VelocityHemisphere.lean",
+      "reference_blob": "125c0d315ad45595e6d278332286265231bfb0a8",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "VertexAlgebraNet",
+      "config_path": "lean/ComparatorChallenges/VertexAlgebraNet.json",
+      "config_blob": "8bc28ea62ec8aaa0c3dd3c50b8db4a1425d56cdc",
+      "reference_path": "lean/ComparatorChallenges/VertexAlgebraNet.lean",
+      "reference_blob": "06094cb4fd32fcf163a69989e6e93594347ee118",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "VertexCover",
+      "config_path": "lean/ComparatorChallenges/VertexCover.json",
+      "config_blob": "c53e8279ecb8e1952aa49294c5788d1b3be4f1bf",
+      "reference_path": "lean/ComparatorChallenges/VertexCover.lean",
+      "reference_blob": "ffb0647a3284257c9db8b1872945c1ddc6d27c5e",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "VlasovMaxwell",
+      "config_path": "lean/ComparatorChallenges/VlasovMaxwell.json",
+      "config_blob": "558493b4107fdcb3df27126603008c47ec4a2554",
+      "reference_path": "lean/ComparatorChallenges/VlasovMaxwell.lean",
+      "reference_blob": "38b6c73916a07c182e16c50652c1a7e30b5412d0",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "WLIdentification",
+      "config_path": "lean/ComparatorChallenges/WLIdentification.json",
+      "config_blob": "c0008253f706cede39936f53b21a992a98ab80d5",
+      "reference_path": "lean/ComparatorChallenges/WLIdentification.lean",
+      "reference_blob": "9e922ae71265a0cc363f3d24be42cc26fa8cd0aa",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "WeakHessian",
+      "config_path": "lean/ComparatorChallenges/WeakHessian.json",
+      "config_blob": "942159005dddd1337ac8a1decb1a874755c03dfd",
+      "reference_path": "lean/ComparatorChallenges/WeakHessian.lean",
+      "reference_blob": "1feec821ba1b56fcf272bcb034005aba75f13691",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "WeakMTWGlobalSupport",
+      "config_path": "lean/ComparatorChallenges/WeakMTWGlobalSupport.json",
+      "config_blob": "f0a8b93d8fe8975109bcf8626807998f7e488d5c",
+      "reference_path": "lean/ComparatorChallenges/WeakMTWGlobalSupport.lean",
+      "reference_blob": "74d786cf47e5ef9ab6d23491aa47ef9c3132420a",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "WeightedSweepMoments",
+      "config_path": "lean/ComparatorChallenges/WeightedSweepMoments.json",
+      "config_blob": "fa5ea14e3ca0e3f0c8f2364fa38e53e76129a8d2",
+      "reference_path": "lean/ComparatorChallenges/WeightedSweepMoments.lean",
+      "reference_blob": "ca15ad3bd46a116f9e2bb777df62d50272fe03f5",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "WeisfeilerLeman",
+      "config_path": "lean/ComparatorChallenges/WeisfeilerLeman.json",
+      "config_blob": "5e52feda9f499f0c3b3c462c845d4e8e1e897f7e",
+      "reference_path": "lean/ComparatorChallenges/WeisfeilerLeman.lean",
+      "reference_blob": "da205d7aff62b7573d0c34c4197b229af57ece6d",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "WitnessedChoice",
+      "config_path": "lean/ComparatorChallenges/WitnessedChoice.json",
+      "config_blob": "1b08416ca1e343a3dad84e8415fe9225fd3ccd2f",
+      "reference_path": "lean/ComparatorChallenges/WitnessedChoice.lean",
+      "reference_blob": "0f2828f516fb6d3e311b3742c6a013f01c69b45f",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    },
+    {
+      "challenge": "YauCounterexample",
+      "config_path": "lean/ComparatorChallenges/YauCounterexample.json",
+      "config_blob": "c89cfb9140585b3e9e07d44b5f2b22ec14878a88",
+      "reference_path": "lean/ComparatorChallenges/YauCounterexample.lean",
+      "reference_blob": "8b4a00979ffa7ff1ff76c34237e62b331b63073f",
+      "solution_root": null,
+      "acceptance_status": "not yet established per challenge"
+    }
+  ],
+  "scope": "configuration inventory only, not proof acceptance or semantic adjudication"
+}
