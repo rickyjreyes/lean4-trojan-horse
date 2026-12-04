@@ -26,12 +26,16 @@ Multiple theorem commands are supported. The inspector does not rely on the targ
 ## Current implemented evidence
 
 - Reduction of predicates after symbolic application of their parameters, including definition aliases and wrappers, to literal True/False or Bool.true/Bool.false.
-- Nested constant-valued lambdas in elaborated terms, and normalization of closed lambda expressions.
+- Reflexive equality predicates with no literal True, nested constant-valued lambdas in elaborated terms, and normalization of closed lambda expressions.
 - Trivial theorem conclusions, elementary false/empty premises and an explicitly identical conclusion/premise.
 - Reachable axioms and unsafe/partial declarations.
 - Definitionally comparing a theorem's type with a separately authored proposition using the same environment.
 - Structured JSON, full declaration dependency edges and exact shortest dependency paths for findings. The report's allowlist is supplied by the reviewer, not the target. Unapproved reachable axioms fail that policy.
 
-The structural audit deliberately never returns a mathematical validity certificate. The same environment can redefine symbols shared by both candidate and expected contract; use an independently frozen specification and separate environment comparison to address that. Definitionally distinct propositions may be equivalent. General semantic equivalence, arbitrary vacuity, all forms of input-independent behavior, independent kernel replay, source-to-declaration mapping and automatic countermodels are not solved by this implementation. A timeout, absent proof body or missing source must not be interpreted as a pass. Candidate findings, including legitimate tautologies, are not confirmed invalid proofs.
+The structural audit deliberately never returns a mathematical validity certificate. The same environment can redefine symbols shared by both candidate and expected contract; use an independently frozen specification and separate environment comparison to address that. Definitionally distinct propositions may be equivalent. General semantic equivalence, arbitrary vacuity, all forms of input-independent behavior, independent kernel replay, source-to-declaration mapping and unbounded automatic countermodel discovery are not solved by this implementation. A timeout, absent proof body or missing source must not be interpreted as a pass. Candidate findings, including legitimate tautologies, are not confirmed invalid proofs.
 
 The original lexical checker is still available for inventory and historical source comparison. The source registry is a discovery list; theorem dependency audits require a verified target module and declaration name.
+
+### Concrete countermodel checks
+
+For a reviewer-specified concrete witness and two closed decidable propositions, `#trojan_counterexample (actual) against (intended)` uses Lean's ordinary `decide` proof to establish `actual ∧ ¬ intended`. It records the checked witness propositions. This is not exhaustive discovery of witnesses and does not establish propagation of the mismatch to the original headline claim by itself. Only consume evidence from a successful Lean process.
