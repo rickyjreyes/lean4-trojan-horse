@@ -36,6 +36,16 @@ def truthKind (e : Expr) : Option String :=
   else if named e "False" || named e "Bool.false" then some "constant_false"
   else none
 
+/-- A reflexive equality is universally satisfied even when no literal True appears.
+    Definitional equality of both sides is tested with symbolic inputs. -/
+def classify (e : Expr) : MetaM (Option String) := do
+  if let some t := truthKind e then return some t
+  let args := e.getAppArgs
+  if named e.getAppFn "Eq" && args.size == 3 then
+    if ← withTransparency .all <| isDefEq args[1]! args[2]! then
+      return some "reflexive_equality_predicate"
+  return none
+
 def finding (n : Name) (rule location : String) : MetaM Unit :=
   emit [("event", toJson "finding"), ("declaration", toJson n.toString),
     ("rule", toJson rule), ("location", toJson location), ("status", toJson "candidate")]
@@ -46,7 +56,7 @@ def inspectPredicate (n : Name) (ci : ConstantInfo) (v : Expr) : MetaM Unit := d
     let result ← withTransparency .all <| whnf result
     if result == mkSort Level.zero || named result "Bool" then
       let body ← withTransparency .all <| whnf (mkAppN v xs)
-      if let some tag := truthKind body then
+      if let some tag ← classify body then
         let before ← ppExpr (mkAppN v xs)
         let after ← ppExpr body
         emit [("event", toJson "finding"), ("declaration", toJson n.toString),
