@@ -1,0 +1,82 @@
+[
+  {
+    "challenge": "OccupiedOverlap",
+    "historical": {
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/ComparatorChallenges/OccupiedOverlap.json",
+      "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+      "definitions": [
+        "OAI.CubeShuffle.UnitaryFinite.IsUnitary",
+        "OAI.CubeShuffle.Specht.hilbertSpace",
+        "OAI.CubeShuffle.Specht.unitaryRepresentation",
+        "OAI.CubeShuffle.Specht.relabelledUnitary",
+        "OAI.RowColumn.OccupiedOverlapEndpoint"
+      ],
+      "theorems": [
+        "OAI.RowColumn.occupied_overlap_endpoint",
+        "OAI.RowColumn.occupied_overlap"
+      ],
+      "nanoda": false
+    },
+    "current": {
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/OccupiedOverlap.json",
+      "commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+      "definitions": [],
+      "theorems": [
+        "OAI.RowColumn.occupied_overlap_endpoint",
+        "OAI.RowColumn.occupied_overlap"
+      ],
+      "nanoda": false
+    }
+  },
+  {
+    "challenge": "Rokhlin",
+    "historical": {
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/ComparatorChallenges/Rokhlin.json",
+      "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+      "definitions": [
+        "OAI.Rokhlin.timeMap",
+        "OAI.Rokhlin.IsMixing",
+        "OAI.Rokhlin.layoutTime",
+        "OAI.Rokhlin.MixingOfOrder"
+      ],
+      "theorems": [
+        "OAI.Rokhlin.mixing_all_finite_orders"
+      ],
+      "nanoda": false
+    },
+    "current": {
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/Rokhlin.json",
+      "commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+      "definitions": [],
+      "theorems": [
+        "OAI.Rokhlin.mixing_all_finite_orders"
+      ],
+      "nanoda": false
+    }
+  },
+  {
+    "challenge": "SpinAngle",
+    "historical": {
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/ComparatorChallenges/SpinAngle.json",
+      "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+      "definitions": [
+        "OAI.SpinAngle.TypeAngle.row",
+        "OAI.SpinAngle.TypeAngle.column",
+        "OAI.SpinAngle.TypeAngle.phi"
+      ],
+      "theorems": [
+        "OAI.SpinAngle.TypeAngle.one_sided_type_angle"
+      ],
+      "nanoda": false
+    },
+    "current": {
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/SpinAngle.json",
+      "commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+      "definitions": [],
+      "theorems": [
+        "OAI.SpinAngle.TypeAngle.one_sided_type_angle"
+      ],
+      "nanoda": false
+    }
+  }
+]
