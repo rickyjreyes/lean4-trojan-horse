@@ -29,3 +29,6 @@ set_option maxHeartbeats 20000000
 #trojan_audit Fixtures.valid
 #trojan_audit Fixtures.disguised
 #trojan_contract Fixtures.valid : (0 : Nat) = 0
+
+abbrev acceptsEverything (_ : Nat) : Prop := True
+#trojan_counterexample (acceptsEverything 1) against ((1 : Nat) = 0)
