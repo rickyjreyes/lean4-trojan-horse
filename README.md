@@ -44,3 +44,7 @@ python general_checker.py all --registry targets.json --output audit-results
 ```
 
 This performs source triage, not an independent proof certification. Unavailable sources and unreviewed claims stay explicitly unresolved.
+
+## Theorem-rooted verification
+
+The primary semantic inspection is [TrojanAudit.lean](lean/TrojanAudit.lean). See [the theorem-rooted checker guide](docs/semantic-checker.md) for running it in an isolated target build. Use `semantic_report.py` to validate and reconstruct dependency paths from its evidence stream. The lexical scan is only supplementary.
