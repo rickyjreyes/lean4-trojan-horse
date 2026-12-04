@@ -1,0 +1,54 @@
+name: Original RH geometry witnesses
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'evidence/riemann/original-export/GeometryWitness.lean'
+      - 'semantic/restore_original_modules.py'
+      - '.github/workflows/rh-witness.yml'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Fetch original source and exact toolchain
+        run: |
+          set -eu
+          mkdir -p "$RUNNER_TEMP/rh"
+          cd "$RUNNER_TEMP/rh"
+          git init -q
+          git fetch -q --depth 1 https://github.com/leanprover-community/riemann-hypothesis.git 40e56bab026552e089d7afcfeff08d2defb9c005
+          git checkout -q --detach FETCH_HEAD
+          curl -fsSL --retry 3 https://github.com/leanprover/lean4/releases/download/v4.33.1/lean-4.33.1-linux.tar.zst -o "$RUNNER_TEMP/lean.zst"
+          echo "890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235  $RUNNER_TEMP/lean.zst" | sha256sum -c -
+          tar --zstd -xf "$RUNNER_TEMP/lean.zst" -C "$RUNNER_TEMP"
+          rm "$RUNNER_TEMP/lean.zst"
+          echo "$RUNNER_TEMP/lean-4.33.1-linux/bin" >> "$GITHUB_PATH"
+      - name: Restore pinned Mathlib and project artifacts
+        env:
+          MATHLIB_CACHE_GET_URL: https://cache.mathlib.org/mathlib4
+        run: |
+          set -eu
+          cd "$RUNNER_TEMP/rh"
+          lake exe mathlib/cache get
+          python "$GITHUB_WORKSPACE/semantic/restore_original_modules.py" . "$GITHUB_WORKSPACE/evidence/riemann/original-export/GeometryWitness.lean"
+      - name: Elaborate witnesses and replay the witness module
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/rh"
+          cp "$GITHUB_WORKSPACE/evidence/riemann/original-export/GeometryWitness.lean" GeometryWitness.lean
+          export LEAN_PATH=".:$(lake env printenv LEAN_PATH)"
+          lean -o GeometryWitness.olean GeometryWitness.lean | tee witness.log
+          leanchecker --fresh GeometryWitness | tee -a witness.log
+          sha256sum GeometryWitness.lean GeometryWitness.olean >> witness.log
+          cat witness.log >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: geometry-witness-receipt
+          path: ${{ runner.temp }}/rh/witness.log
