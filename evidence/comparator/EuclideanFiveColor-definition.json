@@ -1,0 +1,92 @@
+{
+  "claim": "OAI.EuclideanFiveColor.no_proper_five_coloring",
+  "definition": "OAI.EuclideanFiveColor.ProperColoring",
+  "scope": "Pinned source excerpts only; no independent elaboration or kernel replay",
+  "historical_import_path": [
+    "OAI.Geometry.PlaneColoring.Five",
+    "OAI.Geometry.PlaneColoring.BorelTransfer",
+    "OAI.Geometry.PlaneColoring.Coloring"
+  ],
+  "records": [
+    {
+      "label": "historical",
+      "role": "reference",
+      "sha": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+      "path": "ComparatorChallenges/EuclideanFiveColor.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/ComparatorChallenges/EuclideanFiveColor.lean",
+      "matches": [
+        {
+          "line": 7,
+          "code": [
+            "def ProperColoring (colorCount : ℕ) (coloring : ℂ → Fin colorCount) : Prop :=",
+            "  ∀ point otherPoint : ℂ, ‖point - otherPoint‖ = 1 → coloring point ≠ coloring otherPoint",
+            ""
+          ]
+        }
+      ],
+      "imports": [
+        "import Mathlib"
+      ]
+    },
+    {
+      "label": "historical",
+      "role": "implementation",
+      "sha": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+      "path": "OAI/Geometry/PlaneColoring/Coloring.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/OAI/Geometry/PlaneColoring/Coloring.lean",
+      "matches": [
+        {
+          "line": 7,
+          "code": [
+            "def ProperColoring (k : ℕ) (c : ℂ → Fin k) : Prop :=",
+            "  ∀ x y : ℂ, ‖x - y‖ = 1 → c x ≠ c y",
+            ""
+          ]
+        }
+      ],
+      "imports": [
+        "import Mathlib"
+      ]
+    },
+    {
+      "label": "current",
+      "role": "reference",
+      "sha": "3344da59991ed94f9ba711217b29c1d760badfa6",
+      "path": "ComparatorChallenges/EuclideanFiveColor.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/EuclideanFiveColor.lean",
+      "matches": [
+        {
+          "line": 7,
+          "code": [
+            "def ProperColoring (colorCount : ℕ) (coloring : ℂ → Fin colorCount) : Prop :=",
+            "  ∀ point otherPoint : ℂ, ‖point - otherPoint‖ = 1 → coloring point ≠ coloring otherPoint",
+            ""
+          ]
+        }
+      ],
+      "imports": [
+        "import Mathlib"
+      ]
+    },
+    {
+      "label": "current",
+      "role": "implementation",
+      "sha": "3344da59991ed94f9ba711217b29c1d760badfa6",
+      "path": "OAI/Geometry/PlaneColoring/Coloring.lean",
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/lean/OAI/Geometry/PlaneColoring/Coloring.lean",
+      "matches": [
+        {
+          "line": 7,
+          "code": [
+            "def ProperColoring (k : ℕ) (c : ℂ → Fin k) : Prop :=",
+            "  ∀ x y : ℂ, ‖x - y‖ = 1 → c x ≠ c y",
+            ""
+          ]
+        }
+      ],
+      "imports": [
+        "import Mathlib"
+      ]
+    }
+  ]
+}
