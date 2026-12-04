@@ -1,0 +1,61 @@
+name: Parallel source integrity linter
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/integrity-lint.yml'
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.targets.outputs.value }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: targets
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          rows=json.load(open("corpus/pinned.json"))
+          rows=[r for r in rows if r["repository"]!="liyiliuxingyu/riemann-lean-archive"]
+          rows.append({"repository":"homeowmorphism/riemann-hypothesis-original","commit":"dfb571ff830b527224f1af09b00c7cccfc3b7ab3"})
+          rows.append({"repository":"leanprover-community/riemann-hypothesis","commit":"f9db1db38bef7363accb37c41074459f41900a96"})
+          print("value="+json.dumps({"include":rows}))
+          PY
+  lint:
+    needs: plan
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Run structural lint regression tests
+        run: python -m unittest discover -s tests -p test_integrity_lint.py -v
+      - name: Fetch immutable source only
+        env:
+          REPOSITORY: ${{ matrix.repository }}
+          COMMIT: ${{ matrix.commit }}
+        run: |
+          set -euo pipefail
+          mkdir -p results
+          git init --bare upstream.git
+          git -C upstream.git -c protocol.file.allow=never fetch --depth=1 --no-tags "https://github.com/${REPOSITORY}.git" "$COMMIT"
+      - name: Inspect declarations, tautologies and circularity
+        env:
+          REPOSITORY: ${{ matrix.repository }}
+          COMMIT: ${{ matrix.commit }}
+        run: python integrity_lint.py upstream.git "$COMMIT" results --repository "$REPOSITORY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: structural-lint-${{ strategy.job-index }}
+          path: results/
+          if-no-files-found: warn
