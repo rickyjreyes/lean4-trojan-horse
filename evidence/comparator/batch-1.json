@@ -1,0 +1,90 @@
+[
+  {
+    "challenge": "Brenier",
+    "historical": {
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/ComparatorChallenges/Brenier.json",
+      "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+      "definitions": [
+        "OAI.Problem358.E",
+        "OAI.Problem358.uniformMeasure",
+        "OAI.Problem358.IsSupported",
+        "OAI.Problem358.IsCoupling",
+        "OAI.Problem358.quadraticPlanCost",
+        "OAI.Problem358.wasserstein2",
+        "OAI.Problem358.graphPlan",
+        "OAI.Problem358.IsQuadraticOptimalMap",
+        "OAI.Problem358.IsUniqueQuadraticOptimalMap",
+        "OAI.Problem358.mapL2Dist",
+        "OAI.Problem358.cube",
+        "OAI.Problem358.HasExactlyThreeAtoms"
+      ],
+      "theorems": [
+        "OAI.Problem358.one_third_stability",
+        "OAI.Problem358.one_third_exponent_is_sharp"
+      ],
+      "nanoda": false
+    },
+    "current": {
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/Brenier.json",
+      "commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+      "definitions": [],
+      "theorems": [
+        "OAI.Problem358.one_third_stability",
+        "OAI.Problem358.one_third_exponent_is_sharp"
+      ],
+      "nanoda": false
+    }
+  },
+  {
+    "challenge": "DefocusingNLS",
+    "historical": {
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/ComparatorChallenges/DefocusingNLS.json",
+      "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+      "definitions": [
+        "OAI.DefocusingNLS.sobolevProduct",
+        "OAI.DefocusingNLS.schrodingerFlow",
+        "OAI.DefocusingNLS.sobolevOddPower"
+      ],
+      "theorems": [
+        "OAI.DefocusingNLS.stable_blowup",
+        "OAI.DefocusingNLS.gaussian_blowup",
+        "OAI.DefocusingNLS.gaussian_not_almost_sure_global"
+      ],
+      "nanoda": false
+    },
+    "current": {
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/DefocusingNLS.json",
+      "commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+      "definitions": [],
+      "theorems": [
+        "OAI.DefocusingNLS.stable_blowup",
+        "OAI.DefocusingNLS.gaussian_blowup",
+        "OAI.DefocusingNLS.gaussian_not_almost_sure_global"
+      ],
+      "nanoda": false
+    }
+  },
+  {
+    "challenge": "EuclideanFiveColor",
+    "historical": {
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/ComparatorChallenges/EuclideanFiveColor.json",
+      "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+      "definitions": [
+        "OAI.EuclideanFiveColor.ProperColoring"
+      ],
+      "theorems": [
+        "OAI.EuclideanFiveColor.no_proper_five_coloring"
+      ],
+      "nanoda": false
+    },
+    "current": {
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/EuclideanFiveColor.json",
+      "commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+      "definitions": [],
+      "theorems": [
+        "OAI.EuclideanFiveColor.no_proper_five_coloring"
+      ],
+      "nanoda": false
+    }
+  }
+]
