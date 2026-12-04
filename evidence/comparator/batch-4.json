@@ -1,0 +1,25 @@
+[
+  {
+    "challenge": "ElementaryPositivity",
+    "historical": {
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/ComparatorChallenges/ElementaryPositivity.json",
+      "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+      "definitions": [
+        "OAI.elementaryPositivityWitness"
+      ],
+      "theorems": [],
+      "nanoda": false
+    },
+    "current": {
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/ElementaryPositivity.json",
+      "commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+      "definitions": [
+        "OAI.elementaryPositivityWitness"
+      ],
+      "theorems": [
+        "OAI.elementaryPositivityExpansion"
+      ],
+      "nanoda": false
+    }
+  }
+]
