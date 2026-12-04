@@ -1,0 +1,476 @@
+[
+  {
+    "path": "lean/OnBytes/TypedOracleCompiler/Slice/EntryX.lean",
+    "url": "https://raw.githubusercontent.com/anthropics/FlashProve/9e2bdd8ff5bf9c62f18263d7dac189b0400b260c/lean/OnBytes/TypedOracleCompiler/Slice/EntryX.lean",
+    "lines": 214,
+    "matches": [
+      {
+        "line": 129,
+        "code": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }",
+        "context": [
+          {
+            "line": 121,
+            "text": "protocol on one external string, without an instance; wT, eT, pT: its wiring and its two ways of"
+          },
+          {
+            "line": 122,
+            "text": "writing a symbol -/"
+          },
+          {
+            "line": 123,
+            "text": "variable {Bd : Type} (B : BodyD Bd) (E : OwnE Bd D) (early : X → X)"
+          },
+          {
+            "line": 124,
+            "text": "  (T : InteractiveOracleProof Unit (oneExternalString (2 ^ D.a) SgX))"
+          },
+          {
+            "line": 125,
+            "text": ""
+          },
+          {
+            "line": 126,
+            "text": "/-- A protocol without a round on one string, with instances. -/"
+          },
+          {
+            "line": 127,
+            "text": "@[reducible] def pX1 (X : Type) (n : ℕ) : InteractiveOracleProof X (oneExternalString n SgX) :="
+          },
+          {
+            "line": 128,
+            "text": "  { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 129,
+            "text": "    reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 130,
+            "text": ""
+          },
+          {
+            "line": 131,
+            "text": "/-- The interface of an entry with instances: strings of 2 ^ a symbols; its Link has the shape"
+          },
+          {
+            "line": 132,
+            "text": "of the written link (it is `Link0` at the decision \"yes\"); its Test is the given protocol T; its"
+          },
+          {
+            "line": 133,
+            "text": "Batch has no round; one slot; a first query holds `early x` of an instance x, and no later query"
+          },
+          {
+            "line": 134,
+            "text": "holds the instance; the honest sides are the library's dummies. -/"
+          }
+        ]
+      }
+    ],
+    "status": "unadjudicated; no dependency graph"
+  },
+  {
+    "path": "lean/OnBytes/TypedOracleCompiler/Joined/ToyFile.lean",
+    "url": "https://raw.githubusercontent.com/anthropics/FlashProve/9e2bdd8ff5bf9c62f18263d7dac189b0400b260c/lean/OnBytes/TypedOracleCompiler/Joined/ToyFile.lean",
+    "lines": 528,
+    "matches": [
+      {
+        "line": 183,
+        "code": "  accept := fun _ _ _ => true",
+        "context": [
+          {
+            "line": 175,
+            "text": "/-! ## The interface record -/"
+          },
+          {
+            "line": 176,
+            "text": ""
+          },
+          {
+            "line": 177,
+            "text": "/-- a protocol without rounds, in the place of Test -/"
+          },
+          {
+            "line": 178,
+            "text": "@[reducible] def pT : InteractiveOracleProof Unit (oneExternalString 0 Unit) where"
+          },
+          {
+            "line": 179,
+            "text": "  shape := []"
+          },
+          {
+            "line": 180,
+            "text": "  blinded := fun _ => false"
+          },
+          {
+            "line": 181,
+            "text": "  extReads := fun _ _ => ∅"
+          },
+          {
+            "line": 182,
+            "text": "  reads := fun _ _ _ => ∅"
+          },
+          {
+            "line": 183,
+            "text": "  accept := fun _ _ _ => true"
+          },
+          {
+            "line": 184,
+            "text": ""
+          },
+          {
+            "line": 185,
+            "text": "/-- a protocol without rounds, in the place of Link -/"
+          },
+          {
+            "line": 186,
+            "text": "@[reducible] def pK : InteractiveOracleProof Unit (twoExternalStrings 0 Unit) where"
+          },
+          {
+            "line": 187,
+            "text": "  shape := []"
+          },
+          {
+            "line": 188,
+            "text": "  blinded := fun _ => false"
+          }
+        ]
+      },
+      {
+        "line": 191,
+        "code": "  accept := fun _ _ _ => true",
+        "context": [
+          {
+            "line": 183,
+            "text": "  accept := fun _ _ _ => true"
+          },
+          {
+            "line": 184,
+            "text": ""
+          },
+          {
+            "line": 185,
+            "text": "/-- a protocol without rounds, in the place of Link -/"
+          },
+          {
+            "line": 186,
+            "text": "@[reducible] def pK : InteractiveOracleProof Unit (twoExternalStrings 0 Unit) where"
+          },
+          {
+            "line": 187,
+            "text": "  shape := []"
+          },
+          {
+            "line": 188,
+            "text": "  blinded := fun _ => false"
+          },
+          {
+            "line": 189,
+            "text": "  extReads := fun _ _ => ∅"
+          },
+          {
+            "line": 190,
+            "text": "  reads := fun _ _ _ => ∅"
+          },
+          {
+            "line": 191,
+            "text": "  accept := fun _ _ _ => true"
+          },
+          {
+            "line": 192,
+            "text": ""
+          },
+          {
+            "line": 193,
+            "text": "/-- The interface record: the file stands in the place of the batch protocol; two slots; the first"
+          },
+          {
+            "line": 194,
+            "text": "query holds the whole instance. The body of a leaf is a position with its symbol, or nothing. -/"
+          },
+          {
+            "line": 195,
+            "text": "@[reducible] def L : BatchProtocolWithLeafBody Unit Bool where"
+          },
+          {
+            "line": 196,
+            "text": "  wordLength := 0"
+          }
+        ]
+      }
+    ],
+    "status": "unadjudicated; no dependency graph"
+  },
+  {
+    "path": "lean/OnBytes/TypedOracleCompiler/Slice/Plain3X.lean",
+    "url": "https://raw.githubusercontent.com/anthropics/FlashProve/9e2bdd8ff5bf9c62f18263d7dac189b0400b260c/lean/OnBytes/TypedOracleCompiler/Slice/Plain3X.lean",
+    "lines": 234,
+    "matches": [
+      {
+        "line": 130,
+        "code": "            reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }",
+        "context": [
+          {
+            "line": 122,
+            "text": "@[reducible] def LX3 : _root_.Iop.BatchProtocol Unit X where"
+          },
+          {
+            "line": 123,
+            "text": "  wordLength := 2 ^ G.a"
+          },
+          {
+            "line": 124,
+            "text": "  Symbol := PQ.SgX"
+          },
+          {
+            "line": 125,
+            "text": "  EncodingRandomness := Unit"
+          },
+          {
+            "line": 126,
+            "text": "  encodeIndex := fun _ _ p => (p.val, [])"
+          },
+          {
+            "line": 127,
+            "text": "  decodeIndex := fun _ => some ()"
+          },
+          {
+            "line": 128,
+            "text": "  offline := T"
+          },
+          {
+            "line": 129,
+            "text": "  link := { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 130,
+            "text": "            reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 131,
+            "text": "  maxBatchSize := 1"
+          },
+          {
+            "line": 132,
+            "text": "  onlineBatch := BatchInteractiveOracleProof.ofProto (Plain3X G dec)"
+          },
+          {
+            "line": 133,
+            "text": "  honestOfflineProver := _root_.Run.dummyH _ fun _ p => (p.val, [])"
+          },
+          {
+            "line": 134,
+            "text": "  honestLinkProver := _root_.Run.dummyH _ fun _ => (fun p => (p.val, []), fun p => (p.val, []))"
+          },
+          {
+            "line": 135,
+            "text": "  honestOnlineBatchProver := _root_.Run.dummyB _ fun _ p => (p.val, [])"
+          }
+        ]
+      }
+    ],
+    "status": "unadjudicated; no dependency graph"
+  },
+  {
+    "path": "lean/OnBytes/TypedOracleCompiler/Slice/Plain3Strings.lean",
+    "url": "https://raw.githubusercontent.com/anthropics/FlashProve/9e2bdd8ff5bf9c62f18263d7dac189b0400b260c/lean/OnBytes/TypedOracleCompiler/Slice/Plain3Strings.lean",
+    "lines": 402,
+    "matches": [
+      {
+        "line": 268,
+        "code": "            reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }",
+        "context": [
+          {
+            "line": 260,
+            "text": "@[reducible] def L3 : _root_.Iop.BatchProtocol Unit Unit where"
+          },
+          {
+            "line": 261,
+            "text": "  wordLength := 2 ^ G.a"
+          },
+          {
+            "line": 262,
+            "text": "  Symbol := PQ.SgX"
+          },
+          {
+            "line": 263,
+            "text": "  EncodingRandomness := Unit"
+          },
+          {
+            "line": 264,
+            "text": "  encodeIndex := fun _ _ p => (p.val, [])"
+          },
+          {
+            "line": 265,
+            "text": "  decodeIndex := fun _ => some ()"
+          },
+          {
+            "line": 266,
+            "text": "  offline := Plain3 G dec"
+          },
+          {
+            "line": 267,
+            "text": "  link := { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 268,
+            "text": "            reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 269,
+            "text": "  maxBatchSize := 1"
+          },
+          {
+            "line": 270,
+            "text": "  onlineBatch := BatchInteractiveOracleProof.ofProto"
+          },
+          {
+            "line": 271,
+            "text": "    { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 272,
+            "text": "      reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 273,
+            "text": "  honestOfflineProver := _root_.Run.dummyH _ fun _ p => (p.val, [])"
+          }
+        ]
+      },
+      {
+        "line": 272,
+        "code": "      reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }",
+        "context": [
+          {
+            "line": 264,
+            "text": "  encodeIndex := fun _ _ p => (p.val, [])"
+          },
+          {
+            "line": 265,
+            "text": "  decodeIndex := fun _ => some ()"
+          },
+          {
+            "line": 266,
+            "text": "  offline := Plain3 G dec"
+          },
+          {
+            "line": 267,
+            "text": "  link := { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 268,
+            "text": "            reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 269,
+            "text": "  maxBatchSize := 1"
+          },
+          {
+            "line": 270,
+            "text": "  onlineBatch := BatchInteractiveOracleProof.ofProto"
+          },
+          {
+            "line": 271,
+            "text": "    { shape := [], blinded := fun _ => false, extReads := fun _ _ => ∅,"
+          },
+          {
+            "line": 272,
+            "text": "      reads := fun _ _ _ => ∅, accept := fun _ _ _ => true }"
+          },
+          {
+            "line": 273,
+            "text": "  honestOfflineProver := _root_.Run.dummyH _ fun _ p => (p.val, [])"
+          },
+          {
+            "line": 274,
+            "text": "  honestLinkProver := _root_.Run.dummyH _ fun _ => (fun p => (p.val, []), fun p => (p.val, []))"
+          },
+          {
+            "line": 275,
+            "text": "  honestOnlineBatchProver := _root_.Run.dummyB _ fun _ p => (p.val, [])"
+          },
+          {
+            "line": 276,
+            "text": "  early := id"
+          },
+          {
+            "line": 277,
+            "text": "  late := none"
+          }
+        ]
+      }
+    ],
+    "status": "unadjudicated; no dependency graph"
+  },
+  {
+    "path": "lean/Johnson/TypedOracleCompiler/Joined/ToyLinksTie.lean",
+    "url": "https://raw.githubusercontent.com/anthropics/FlashProve/9e2bdd8ff5bf9c62f18263d7dac189b0400b260c/lean/Johnson/TypedOracleCompiler/Joined/ToyLinksTie.lean",
+    "lines": 392,
+    "matches": [
+      {
+        "line": 282,
+        "code": "  accept := fun _ _ _ => true",
+        "context": [
+          {
+            "line": 274,
+            "text": "/-! ## The interface with records -/"
+          },
+          {
+            "line": 275,
+            "text": ""
+          },
+          {
+            "line": 276,
+            "text": "/-- A protocol without a round that accepts. -/"
+          },
+          {
+            "line": 277,
+            "text": "@[reducible] def idle (X : Type) (E : ExtSpec) : InteractiveOracleProof X E where"
+          },
+          {
+            "line": 278,
+            "text": "  shape := []"
+          },
+          {
+            "line": 279,
+            "text": "  blinded := fun p => nomatch p"
+          },
+          {
+            "line": 280,
+            "text": "  extReads := fun _ _ => ∅"
+          },
+          {
+            "line": 281,
+            "text": "  reads := fun _ _ _ => ∅"
+          },
+          {
+            "line": 282,
+            "text": "  accept := fun _ _ _ => true"
+          },
+          {
+            "line": 283,
+            "text": ""
+          },
+          {
+            "line": 284,
+            "text": "/-- The interface: 64 slots; the index is one bit; a record decodes to its answer; no seed is a"
+          },
+          {
+            "line": 285,
+            "text": "collision seed; every query of a session holds `early x`; no later query takes in the reply. Test"
+          },
+          {
+            "line": 286,
+            "text": "and Link are idle. -/"
+          },
+          {
+            "line": 287,
+            "text": "@[reducible] def L : HolographicProtocol Bool Y2 where"
+          }
+        ]
+      }
+    ],
+    "status": "unadjudicated; no dependency graph"
+  }
+]
