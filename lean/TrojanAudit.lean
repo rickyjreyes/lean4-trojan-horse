@@ -178,4 +178,19 @@ elab "#trojan_contract " target:ident " : " expected:term : command => do
       ("definitionally_equal", toJson ok)]
     unless ok do throwError "Independent contract mismatch"
 
+/-- Check a concrete proposed countermodel with Lean's ordinary decidable proof,
+    not native_decide. The two propositions must be closed and independently
+    specified by the reviewer. Failure to find a proof is not a positive verdict. -/
+elab "#trojan_counterexample " actual:term " against " intended:term : command => do
+  elabCommand (← `(example : $actual ∧ ¬ $intended := by decide))
+  liftTermElabM do
+    let a ← Term.elabTerm actual (some (mkSort Level.zero))
+    let p ← Term.elabTerm intended (some (mkSort Level.zero))
+    Term.synthesizeSyntheticMVarsNoPostponing
+    let a ← ppExpr (← instantiateMVars a)
+    let p ← ppExpr (← instantiateMVars p)
+    emit [("event", toJson "counterexample"), ("actual", toJson (toString a)),
+      ("intended", toJson (toString p)), ("checked", toJson true)]
+
+
 end TrojanAudit
