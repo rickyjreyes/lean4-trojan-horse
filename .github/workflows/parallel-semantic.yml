@@ -1,0 +1,61 @@
+name: Parallel external theorem semantic audits
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/parallel-semantic.yml'
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.targets.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: targets
+        run: |
+          python -c 'import json; print("matrix="+json.dumps({"include":[{"target":x["id"]} for x in json.load(open("corpus/semantic-targets.json"))]}))' >> "$GITHUB_OUTPUT"
+  audit:
+    needs: plan
+    strategy:
+      fail-fast: false
+      max-parallel: 14
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Isolate toolchain and upstream build
+        run: |
+          set -euo pipefail
+          mkdir -p work/home results
+          docker build -t trojan-audit-runtime -f corpus/audit-runtime.Dockerfile .
+      - name: Prepare pinned external proof
+        env:
+          TARGET: ${{ matrix.target }}
+        run: |
+          set -o pipefail
+          docker run --rm --cap-drop ALL --security-opt no-new-privileges --pids-limit 2048 \
+            --user "$(id -u):$(id -g)" -e HOME=/work/home -e PATH=/work/home/.elan/bin:/usr/local/bin:/usr/bin:/bin \
+            -v "$PWD:/audit:ro" -v "$PWD/work:/work:rw" -w /work trojan-audit-runtime \
+            bash -c 'set -e; curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none; python3 /audit/corpus/run_semantic_target.py prepare "$1"' _ "$TARGET" \
+            2>&1 | tee results/prepare.log
+      - name: Inspect actual theorem dependency graph offline
+        env:
+          TARGET: ${{ matrix.target }}
+        run: |
+          set -euo pipefail
+          python3 corpus/run_parallel_host.py "$TARGET" "$PWD"
+      - name: Upload evidence and failure receipts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: semantic-${{ matrix.target }}
+          path: results/
+          if-no-files-found: warn
+          retention-days: 90
