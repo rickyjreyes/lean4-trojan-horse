@@ -1,0 +1,104 @@
+[
+  {
+    "challenge": "Naimark",
+    "historical": {
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/ComparatorChallenges/Naimark.json",
+      "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+      "definitions": [
+        "OAI.NaimarkZFC.IsSimpleCStar",
+        "OAI.NaimarkZFC.IsState",
+        "OAI.NaimarkZFC.IsFaithfulTracialState",
+        "OAI.NaimarkZFC.IsIrreducible",
+        "OAI.NaimarkZFC.UnitarilyEquivalent",
+        "OAI.NaimarkZFC.HasUniqueIrreducibleRepresentation",
+        "OAI.NaimarkZFC.IsIsomorphicToCompacts"
+      ],
+      "theorems": [
+        "OAI.NaimarkZFC.main"
+      ],
+      "nanoda": false
+    },
+    "current": {
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/Naimark.json",
+      "commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+      "definitions": [],
+      "theorems": [
+        "OAI.NaimarkZFC.main"
+      ],
+      "nanoda": false
+    }
+  },
+  {
+    "challenge": "LogspaceEquality",
+    "historical": {
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/ComparatorChallenges/LogspaceEquality.json",
+      "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+      "definitions": [
+        "OAI.ExactDerandomization.Word",
+        "OAI.ExactDerandomization.Language",
+        "OAI.ExactDerandomization.CoinTape",
+        "OAI.ExactDerandomization.Direction.move",
+        "OAI.ExactDerandomization.Direction.moveInput",
+        "OAI.ExactDerandomization.readInput",
+        "OAI.ExactDerandomization.Machine.initial",
+        "OAI.ExactDerandomization.Machine.step",
+        "OAI.ExactDerandomization.Machine.run",
+        "OAI.ExactDerandomization.Machine.spaceThrough",
+        "OAI.ExactDerandomization.Machine.LogSpace",
+        "OAI.ExactDerandomization.Machine.Deterministic",
+        "OAI.ExactDerandomization.Machine.HaltsBy",
+        "OAI.ExactDerandomization.Machine.Decides",
+        "OAI.ExactDerandomization.Machine.extendCoins",
+        "OAI.ExactDerandomization.Machine.acceptanceProbability",
+        "OAI.ExactDerandomization.polynomialClock",
+        "OAI.ExactDerandomization.L",
+        "OAI.ExactDerandomization.RL",
+        "OAI.ExactDerandomization.BPL"
+      ],
+      "theorems": [
+        "OAI.ExactDerandomization.exact_logarithmic_space_derandomization"
+      ],
+      "nanoda": false
+    },
+    "current": {
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/LogspaceEquality.json",
+      "commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+      "definitions": [],
+      "theorems": [
+        "OAI.ExactDerandomization.exact_logarithmic_space_derandomization"
+      ],
+      "nanoda": false
+    }
+  },
+  {
+    "challenge": "KServer",
+    "historical": {
+      "url": "https://raw.githubusercontent.com/openai/math/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/ComparatorChallenges/KServer.json",
+      "commit": "fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb",
+      "definitions": [
+        "OAI.KServer.Configuration",
+        "OAI.KServer.LabelDistribution",
+        "OAI.KServer.Policy",
+        "OAI.KServer.serve",
+        "OAI.KServer.serviceCost",
+        "OAI.KServer.pathProbability",
+        "OAI.KServer.expectedCost",
+        "OAI.KServer.optimalCost",
+        "OAI.KServer.MainStatement"
+      ],
+      "theorems": [
+        "OAI.KServer.main_theorem"
+      ],
+      "nanoda": false
+    },
+    "current": {
+      "url": "https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/lean/ComparatorChallenges/KServer.json",
+      "commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+      "definitions": [],
+      "theorems": [
+        "OAI.KServer.main_theorem"
+      ],
+      "nanoda": false
+    }
+  }
+]
