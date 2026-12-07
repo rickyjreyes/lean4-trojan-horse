@@ -44,6 +44,9 @@ def classify (e : Expr) : MetaM (Option String) := do
   if named e.getAppFn "Eq" && args.size == 3 then
     if ← withTransparency .all <| isDefEq args[1]! args[2]! then
       return some "reflexive_equality_predicate"
+  if named e.getAppFn "Iff" && args.size == 2 then
+    if ← withTransparency .all <| isDefEq args[0]! args[1]! then
+      return some "reflexive_iff_predicate"
   return none
 
 def finding (n : Name) (rule location : String) : MetaM Unit :=
@@ -103,13 +106,17 @@ def inspectTheorem (n : Name) (ci : ConstantInfo) : MetaM Unit := do
   forallTelescopeReducing ci.type fun xs result => do
     let result ← withTransparency .all <| whnf result
     if named result "True" then finding n "trivial_conclusion" "type"
+    if let some tag ← classify result then
+      if tag != "constant_true" && tag != "constant_false" then
+        finding n tag "type"
     for x in xs do
       let ty ← inferType x
       let ty ← withTransparency .all <| whnf ty
       if named ty "False" || named ty "Empty" || named ty "PEmpty" then
         finding n "empty_or_false_premise" "type"
-      if (← isProp ty) && ty == result then
-        finding n "conclusion_present_as_premise" "type"
+      if ← isProp ty then
+        if ← withTransparency .all <| isDefEq ty result then
+          finding n "conclusion_present_as_premise" "type"
 
 /-- Transitive type, value and kernel metadata dependencies. No namespace whitelist. -/
 def audit (root : Name) : MetaM Unit := do

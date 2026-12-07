@@ -11,6 +11,9 @@ on:
       - 'scan.py'
       - 'ai_scope.py'
       - 'corpus/ai-targets.json'
+      - 'source_dependencies.py'
+      - 'finite_contracts.py'
+      - 'corpus/independent-contracts.json'
 permissions:
   contents: read
 jobs:
@@ -53,6 +56,16 @@ jobs:
           REPOSITORY: ${{ matrix.repository }}
           COMMIT: ${{ matrix.commit }}
         run: python integrity_lint.py upstream.git "$COMMIT" results --repository "$REPOSITORY" --ai-only
+      - name: Trace registered theorem roots and cross-file alias candidates
+        env:
+          REPOSITORY: ${{ matrix.repository }}
+          COMMIT: ${{ matrix.commit }}
+        run: python source_dependencies.py upstream.git "$COMMIT" results --repository "$REPOSITORY"
+      - name: Check independently registered finite contracts
+        env:
+          REPOSITORY: ${{ matrix.repository }}
+          COMMIT: ${{ matrix.commit }}
+        run: python finite_contracts.py upstream.git "$COMMIT" results --repository "$REPOSITORY"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

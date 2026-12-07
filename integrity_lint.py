@@ -10,6 +10,7 @@ import re
 import corpus_scan
 from scan import mask
 from validation_rules import inspect_extra
+from finite_contracts import constant_predicates
 from validate_scan import summarize
 
 IDENT = r"(?:[^\W\d]|_)[\w'.₀-₉]*"
@@ -169,6 +170,10 @@ def inspect(source):
             if len(chain)>256:
                 add("analysis_alias_depth_limit",pos,name,{"chain":chain})
                 break
+    for name,pos,value,assignments,body in constant_predicates(clean):
+        add("V09_finite_boolean_constant",pos,name,
+            {"value":value,"assignments":assignments,"expression":body,
+             "interpretation":"restricted Boolean fragment; not a kernel proof"})
     return findings
 
 def candidates(source):yield from inspect(source)

@@ -18,7 +18,7 @@ FAMILIES = {
     "V01": "conclusion_as_assumption", "V02": "reflexive_statement",
     "V03": "possibly_unused_premise", "V04": "target_derived_scalar",
     "V05": "model_field_absorption", "V06": "target_derived_scalar",
-    "V07": "reflexive_predicate", "V08": "conclusion_as_assumption",
+    "V07": "reflexive_predicate", "V08": "conclusion_as_assumption", "V09": "tautology_or_constant",
 }
 
 

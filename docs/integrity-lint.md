@@ -80,3 +80,57 @@ cross-repository analysis. The six targeted patterns from the original
 Alpöge/Claude mirror are historical collaborative-source findings, not primary
 AI-authored-cohort counts. The unfiltered scanner remains available for a
 separately labeled comparison.
+
+## Adversarial validation, beyond source signatures
+
+The AI-only workflow now runs a second stage on the same immutable Git commit:
+
+1. `source_dependencies.py` verifies the inventory against the pinned scope;
+   indexes source imports and approximate namespace-qualified declarations;
+   locates registered theorem roots; and emits reachable flagged files with
+   explicit import paths. It also traces short cross-file aliases to constant
+   or reflexive definitions, requiring an import path between files.
+   Import reachability is **not** theorem dependency: a theorem can import
+   unused files. Ambiguous and unresolved references remain unknown.
+2. V09 checks small, explicitly typed Boolean definitions in a restricted
+   expression grammar by exhaustive truth table. It catches disguises such as
+   `(b || !b)` without assuming all constant predicates are defective.
+3. `finite_contracts.py` separately evaluates reviewer-authored Boolean
+   contracts against the actual pinned source definition. A false-accept
+   example satisfies the extracted implementation and violates the intended
+   expression; false rejection is reported separately. A positive comparison
+   is scoped to the supported fragment, not a general theorem. More complex
+   syntax, missing provenance, and ambiguous declarations fail closed.
+4. The existing optional Lean-native inspector follows elaborated type, value
+   and metadata dependencies. It now also detects definitionally reflexive
+   theorem goals and equivalences, and compares premises by definitional
+   equality. Use this stage to establish actual theorem use.
+
+Commands after the pinned source lint:
+```sh
+python source_dependencies.py upstream.git COMMIT results --repository owner/repo
+python finite_contracts.py upstream.git COMMIT results --repository owner/repo
+```
+
+Independent contracts are intentionally not fabricated. Register each in
+`corpus/independent-contracts.json` with the exact repository, commit, blob,
+path, declaration and line, an independent specification and reviewer, and
+an intended Boolean expression using the same named inputs. Example schema
+(the values below are placeholders, not production evidence):
+```json
+{"id":"example","repository":"owner/repo","commit":"FULL_SHA","blob":"BLOB_SHA",
+ "path":"src/Example.lean","declaration":"accept","line":10,
+ "reviewer":"Independent reviewer","independent_specification":"Source of the intended contract",
+ "intended_expression":"(a && b)"}
+```
+
+The restricted grammar permits variables of type Bool, true/false, !, and fully
+parenthesized &&, ||, ==, !=. Its semantics are the standard Boolean operations;
+source notation may be shadowed, so a fragment finding is not a Lean-certified
+countermodel. The existing Lean command `#trojan_counterexample` can independently
+check a closed witness with ordinary `decide`. A verified counterexample still
+requires an essential dependency from the advertised theorem before concluding
+a headline defect. An empty independent contract registry is reported explicitly,
+not as success. Tests include intentionally mutated predicates, a legitimate
+equivalent predicate, false rejection, malformed expressions, forged blob
+provenance, and a pinned cross-file alias with a root import path.

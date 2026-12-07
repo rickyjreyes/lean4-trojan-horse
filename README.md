@@ -53,3 +53,10 @@ implementation, author-owned research, mixed human/AI repositories and
 unconfirmed authorship are excluded from this primary cohort. The flag
 `--ai-only` enforces this scope; controls and historical collaborative findings
 must be reported separately.
+
+The AI-only workflow also generates `source-dependencies.json.gz` (registered
+root import paths and cross-file alias candidates) and `finite-contracts.json`
+(exhaustive restricted Boolean comparisons against independently registered
+specifications). Neither a source import path nor an empty contract registry
+constitutes semantic proof validation. The optional elaborated inspector remains
+the authoritative dependency mechanism.
