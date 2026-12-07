@@ -9,6 +9,8 @@ from pathlib import Path
 import re
 import corpus_scan
 from scan import mask
+from validation_rules import inspect_extra
+from validate_scan import summarize
 
 IDENT = r"(?:[^\W\d]|_)[\w'.₀-₉]*"
 DECL = re.compile(r"(?m)^[ \t]*(?:(?:private|protected|public|noncomputable|unsafe|partial|local|scoped)\s+)*(theorem|lemma|def|abbrev|axiom|opaque|instance)\s+("+IDENT+r")(?=\s|[:({])")
@@ -139,6 +141,7 @@ def inspect(source):
                     {"field":f[1],"result":result[:500]},priority="high" if k=="constant_true" else "review")
             if result.strip() in ("Unit","PUnit","Empty","PEmpty","Fin 0","Fin 1"):
                 add("E09_degenerate_model_field",base+f.start(2),name,{"field":f[1],"result":result})
+        inspect_extra(kind,name,pre,statement,body,m.start(),base,tokens,strip_parens,add)
     # Include lambdas outside recognized declaration bodies and multiline commands.
     positions=[m.start() for m in ds]
     for m in LAMBDA.finditer(clean):
@@ -183,6 +186,8 @@ def main():
     s.update(scope="source structural lint; compile not required; approximate declaration parsing and same-file alias resolution; not elaborated proof dependencies",
         tool="integrity_lint",confirmed_headline_defects=None,semantic_dependency_analysis="not_performed")
     summary.write_text(json.dumps(s,indent=2)+"\n")
+    validation=summarize(a.output)
+    (a.output/"validation.json").write_text(json.dumps(validation,indent=2)+"\n")
     print("LINT_SUMMARY "+json.dumps({**s,"errors":len(s["errors"])}))
-    return code
+    return code or (2 if validation["verdict"]=="incomplete" else 0)
 if __name__=="__main__":raise SystemExit(main())

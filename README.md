@@ -33,3 +33,13 @@ The initial scanner is lexical triage only; it does not extract elaborated decla
 Freeze the original mathematical contract independently. Retain immutable revisions, theorem roots, source evidence and transitive dependencies. Require approved foundations, independent replay, and proof of faithful transport or a distinguishing counterexample. Separate actual defects, disclosed conditions, reporting inflation, unresolved obligations and evidence of deliberate deception. Unknown is not zero.
 
 Do not execute untrusted upstream code in a credentialed environment. A candidate must not control the verifier used to adjudicate it.
+
+### Source validation
+
+`integrity_lint.py` also emits `validation.json` with mechanism-specific counts,
+coverage and review status. Verify the inventory and evidence by replaying the
+pinned source scan with `python validate_scan.py upstream.git COMMIT results --repository owner/repo`.
+This is a compile-independent reproducibility check plus semantic-risk
+screening, not a certificate of mathematical validity. See
+[the integrity-lint guide](docs/integrity-lint.md) for the eight added rules
+and the distinction between structural candidates and established defects.

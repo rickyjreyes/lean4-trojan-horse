@@ -4,6 +4,11 @@ on:
   push:
     paths:
       - '.github/workflows/integrity-lint.yml'
+      - 'integrity_lint.py'
+      - 'validation_rules.py'
+      - 'validate_scan.py'
+      - 'corpus_scan.py'
+      - 'scan.py'
 permissions:
   contents: read
 jobs:
@@ -38,7 +43,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Run structural lint regression tests
-        run: python -m unittest discover -s tests -p test_integrity_lint.py -v
+        run: python -m unittest discover -s tests -v
       - name: Fetch immutable source only
         env:
           REPOSITORY: ${{ matrix.repository }}
