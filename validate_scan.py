@@ -80,6 +80,9 @@ def summarize(directory):
     if not isinstance(summary.get("repository"), str) or not summary["repository"].strip() or not re.fullmatch(r"[0-9a-f]{40}", summary.get("commit", "")):
         issues.append("missing pinned repository/commit")
     return dict(repository=summary.get("repository"), commit=summary.get("commit"),
+                ai_provenance=summary.get("ai_provenance"),
+                total_repository_lean_paths=summary.get("total_repository_lean_paths"),
+                out_of_scope_lean_paths=summary.get("out_of_scope_lean_paths"),
                 coverage=expected, candidate_hits=sum(counts.values()),
                 candidate_family_counts=dict(families),
                 candidate_file_name_groups=len(sites),
@@ -108,14 +111,24 @@ def replay(root, directory, commit, repository):
     report = summarize(directory)
     if (report["commit"], report["repository"]) != (commit, repository):
         report["issues"].append("requested repository/commit differs from report")
+    target = None
+    if report["ai_provenance"] is not None:
+        from ai_scope import target_for
+        target = target_for(repository, commit)
+        if target != report["ai_provenance"]:
+            report["issues"].append("AI provenance registry mismatch")
     if not report["issues"]:
         with tempfile.TemporaryDirectory() as temp:
             previous = corpus_scan.candidates
             try:
                 corpus_scan.candidates = integrity_lint.candidates
-                result = corpus_scan.run(Path(root), commit, Path(temp), repository)
+                result = corpus_scan.run(Path(root), commit, Path(temp), repository, ai_target=target)
             finally:
                 corpus_scan.candidates = previous
+            replay_summary = json.loads((Path(temp) / "summary.json").read_text())
+            for field in ("total_repository_lean_paths","out_of_scope_lean_paths"):
+                if replay_summary.get(field) != report[field]:
+                    report["issues"].append("replay mismatch: " + field)
             for filename in ("inventory.jsonl.gz", "candidates.jsonl.gz"):
                 if digest_rows(directory / filename) != digest_rows(Path(temp) / filename):
                     report["issues"].append("replay mismatch: " + filename)

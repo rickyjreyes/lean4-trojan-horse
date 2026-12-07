@@ -55,3 +55,28 @@ statement fails to imply it (for example, via a countermodel). See the optional
 Lean-native audit commands and `semantic_report.py` for dependency and contract
 evidence. No source-only report asserts mathematical invalidity or absence of
 defects. The report deliberately leaves confirmed-invalid-proof counts null.
+
+## Primary cohort: documented AI-generated Lean
+
+The default hosted source workflow uses `corpus/ai-targets.json`, not the
+historical ecosystem-wide corpus. Every entry pins the upstream revision,
+source directory scope, reported model and exact provenance-document blob(s).
+The scanner refuses repositories/revisions outside that registry when invoked
+with `--ai-only`, verifies provenance blob identities against the Git commit,
+excludes challenge stubs and tooling, and reports excluded Lean path counts.
+
+```sh
+python integrity_lint.py upstream.git COMMIT results --repository owner/repo --ai-only
+python validate_scan.py upstream.git COMMIT results --repository owner/repo
+```
+
+This cohort measures reported AI-generated source, not whether every individual
+line was written by a model. Human/AI collaborations, human-maintained derivatives,
+controls and repositories with unconfirmed Lean authorship are not pooled with
+the primary cohort. The two Claude GRH editions are related and must not be
+treated as independent mathematical proofs. ATLAS is autoformalization rather
+than necessarily novel mathematical discovery. Keep these distinctions in
+cross-repository analysis. The six targeted patterns from the original
+Alpöge/Claude mirror are historical collaborative-source findings, not primary
+AI-authored-cohort counts. The unfiltered scanner remains available for a
+separately labeled comparison.

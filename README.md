@@ -43,3 +43,13 @@ This is a compile-independent reproducibility check plus semantic-risk
 screening, not a certificate of mathematical validity. See
 [the integrity-lint guide](docs/integrity-lint.md) for the eight added rules
 and the distinction between structural candidates and established defects.
+
+### AI-generated evidence cohort
+
+The primary hosted scanner is restricted to external, documented AI-generated
+Lean source (OpenAI, Anthropic/Claude, and Meta AutoformBot). See
+[the immutable provenance registry](corpus/ai-targets.json). Mathlib, Lean's
+implementation, author-owned research, mixed human/AI repositories and
+unconfirmed authorship are excluded from this primary cohort. The flag
+`--ai-only` enforces this scope; controls and historical collaborative findings
+must be reported separately.

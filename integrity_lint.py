@@ -177,10 +177,13 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("root",type=Path);p.add_argument("commit");p.add_argument("output",type=Path)
     p.add_argument("--repository",required=True)
+    p.add_argument("--ai-only",action="store_true",help="require pinned AI-authorship evidence and scan only documented source")
     a=p.parse_args()
     if not re.fullmatch(r"[0-9a-f]{40}",a.commit):p.error("full SHA required")
     corpus_scan.candidates=candidates
-    code=corpus_scan.run(a.root,a.commit,a.output,a.repository)
+    from ai_scope import target_for
+    target=target_for(a.repository,a.commit) if a.ai_only else None
+    code=corpus_scan.run(a.root,a.commit,a.output,a.repository,ai_target=target)
     summary=a.output/"summary.json"
     s=json.loads(summary.read_text())
     s.update(scope="source structural lint; compile not required; approximate declaration parsing and same-file alias resolution; not elaborated proof dependencies",

@@ -1,4 +1,4 @@
-name: Parallel source integrity linter
+name: AI-generated Lean source integrity linter
 on:
   workflow_dispatch:
   push:
@@ -9,6 +9,8 @@ on:
       - 'validate_scan.py'
       - 'corpus_scan.py'
       - 'scan.py'
+      - 'ai_scope.py'
+      - 'corpus/ai-targets.json'
 permissions:
   contents: read
 jobs:
@@ -22,14 +24,7 @@ jobs:
           persist-credentials: false
       - id: targets
         run: |
-          python - <<'PY' >> "$GITHUB_OUTPUT"
-          import json
-          rows=json.load(open("corpus/pinned.json"))
-          rows=[r for r in rows if r["repository"]!="liyiliuxingyu/riemann-lean-archive"]
-          rows.append({"repository":"homeowmorphism/riemann-hypothesis-original","commit":"dfb571ff830b527224f1af09b00c7cccfc3b7ab3"})
-          rows.append({"repository":"leanprover-community/riemann-hypothesis","commit":"f9db1db38bef7363accb37c41074459f41900a96"})
-          print("value="+json.dumps({"include":rows}))
-          PY
+          python ai_scope.py >> "$GITHUB_OUTPUT"
   lint:
     needs: plan
     strategy:
@@ -57,10 +52,10 @@ jobs:
         env:
           REPOSITORY: ${{ matrix.repository }}
           COMMIT: ${{ matrix.commit }}
-        run: python integrity_lint.py upstream.git "$COMMIT" results --repository "$REPOSITORY"
+        run: python integrity_lint.py upstream.git "$COMMIT" results --repository "$REPOSITORY" --ai-only
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: structural-lint-${{ strategy.job-index }}
+          name: ai-structural-lint-${{ strategy.job-index }}
           path: results/
           if-no-files-found: warn
