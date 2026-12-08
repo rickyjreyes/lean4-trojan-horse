@@ -50,6 +50,12 @@ def split_header(s):
         elif stack and t==stack[-1]:stack.pop()
         elif not stack:
             if t==":" and colon is None:colon=m.start()
+            # Equation-style definitions have no declaration :=. A later
+            # let assignment in a recursive branch is not the declaration RHS.
+            if t=="|" and not s[s.rfind("\n",0,m.start())+1:m.start()].strip():
+                return (s[:colon] if colon is not None else s[:m.start()],
+                        s[colon+1:m.start()] if colon is not None else "",
+                        s[m.start():],m.start())
             if t in (":=", "where"):
                 return (s[:colon] if colon is not None else s[:m.start()],
                         s[colon+1:m.start()] if colon is not None else "",

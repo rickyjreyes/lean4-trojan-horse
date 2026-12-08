@@ -19,6 +19,8 @@ on:
       - 'adjudicate.py'
       - 'corpus/bounded-contracts.json'
       - 'corpus/headline-contracts.json'
+      - 'reviewed_candidates.py'
+      - 'corpus/reviewed-candidates.json'
 permissions:
   contents: read
 jobs:
@@ -79,6 +81,7 @@ jobs:
           python headline_contracts.py upstream.git "$COMMIT" results --repository "$REPOSITORY"
           python bounded_contracts.py upstream.git "$COMMIT" results --repository "$REPOSITORY"
           python adjudicate.py results
+          python reviewed_candidates.py upstream.git "$COMMIT" results --repository "$REPOSITORY"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

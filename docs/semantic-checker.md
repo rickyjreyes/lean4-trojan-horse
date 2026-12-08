@@ -110,3 +110,17 @@ statuses for incomplete analysis, contract mismatch, dependency-policy
 violation, and loaded-environment contract/dependency-policy pass. The latter
 is not a global mathematical validity certificate. Use only the receipts from
 the actual isolated auditor, not arbitrary logs supplied by the target.
+
+The reviewed-candidate registry preserves manually investigated local fidelity
+gaps with exact source anchors and external mathematical references. A
+review is only revalidated when its repository, revision, blob, candidate
+signature and source excerpt agree with the current scan. The first entry
+records Atlas's openly documented `isPrincipal := True` skeleton; it has a
+mathematical degree-one divisor counterexample to the intended predicate, not a
+Lean-certified model correspondence or a disproved headline theorem.
+
+Two source alias-cycle reports in OpenAI's corpus were investigated and excluded:
+equation-style structural recursion in `ProbeStopping.lean` and
+`OperationalEpisode.lean` previously caused a later `let ... :=` to be mistaken
+for the declaration assignment. The revised lexer treats equation branches
+as bodies, and the regression fixture covers this case.

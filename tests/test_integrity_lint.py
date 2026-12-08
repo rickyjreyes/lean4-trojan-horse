@@ -22,3 +22,10 @@ class IntegrityLintTests(unittest.TestCase):
         self.assertNotIn("E02_conclusion_as_premise",r)
     def test_real_predicate(self):
         self.assertNotIn("E01_constant_true",self.rules("def good (n : Nat) : Prop := n = 0\n"))
+    def test_equation_style_recursive_definition_not_alias_cycle(self):
+        source = """def recurse (x : Nat) : Nat → Nat
+  | 0 => x
+  | n+1 => let y := recurse x n
+           y+1
+"""
+        self.assertNotIn("E04_local_alias_cycle",self.rules(source))

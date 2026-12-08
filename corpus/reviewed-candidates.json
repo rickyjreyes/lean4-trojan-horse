@@ -1,0 +1,21 @@
+[
+  {
+    "id": "atlas-principal-divisor-skeleton",
+    "repository": "facebookresearch/atlas-lean",
+    "commit": "96bd1ec4e01761071ac4467f529ecff31dc1b84e",
+    "path": "v1/Atlas/AlgebraicGeometryI/code/AlgebraicEquivalence.lean",
+    "blob": "4a85bc00284aca0dd813376aedfeb8524242a7a0",
+    "line": 44,
+    "end_line": 45,
+    "signature": "E01_constant_true",
+    "source_excerpt": "def isPrincipal {X : Scheme.{u}} (_D : CartierDivisorGroup X) : Prop :=\n  True",
+    "declaration": "AlgebraicEquivalence.CartierDivisorGroup.isPrincipal",
+    "review": "AI-assisted mathematical review of pinned source; not human peer review.",
+    "classification": "explicit_documented_placeholder_local_model_fidelity_gap",
+    "actual": "The model accepts every divisor as principal; upstream explicitly documents this skeleton.",
+    "intended_mathematics": "A principal Cartier divisor comes from a nonzero rational function (on an integral scheme).",
+    "mathematical_counterexample": "On P^1 over a field, the Cartier divisor consisting of one rational point has degree 1. A principal divisor has degree 0 by Stacks Project Lemma 42.18.3. Its indicator multiplicity function is accepted by the source model because the predicate ignores its input.",
+    "specification_sources": ["https://stacks.math.columbia.edu/tag/02RS"],
+    "qualification": "The source uses integer-valued functions as a simplified divisor model. The mathematical witness illustrates the local fidelity gap, not a Lean-certified map between the two models and not a refutation of a downstream theorem. The placeholder is disclosed."
+  }
+]
