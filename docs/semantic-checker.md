@@ -101,3 +101,12 @@ A certificate policy pass requires a complete graph, a path to the named root
 (and bridge if applicable), no unapproved axioms, and no unsafe/partial
 dependencies. The intended expression still needs an independently reviewed
 binding to the mathematical claim; the inspector does not infer one.
+
+When optional native audits have completed, merge their host-produced
+`summary.json` files with the source report using
+`python adjudicate.py results --native-summary /path/to/summary.json`.
+This rejects mismatched repository/commit/root receipts and preserves distinct
+statuses for incomplete analysis, contract mismatch, dependency-policy
+violation, and loaded-environment contract/dependency-policy pass. The latter
+is not a global mathematical validity certificate. Use only the receipts from
+the actual isolated auditor, not arbitrary logs supplied by the target.

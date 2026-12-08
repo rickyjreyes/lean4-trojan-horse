@@ -45,3 +45,21 @@ class HeadlineTests(unittest.TestCase):
         self.assertIsNone(r["confirmed_headline_defects"])
         self.assertEqual(r["predicate_witnesses"][0]["verdict"],"predicate_witness_not_headline_refutation")
         with self.assertRaises(ValueError):adjudicate(d,c,f,{"repository":"other","commit":"p","reports":[]})
+
+    def test_native_policy_is_not_global_validity(self):
+        pin={"repository":"r","commit":"p"}
+        d={**pin,"roots":[{"scope":"project/src","root":"T","status":"source_import_reachability"}],"file_closures":{}}
+        c={**pin,"reports":[{"scope":"project/src","root":"T","verdict":"source_contract_match","contract_id":"id"}]}
+        empty={**pin,"reports":[]}
+        row={"root":"T","commit":"p","status":"structural_review_required","graph_complete":True,"analysis_complete":True,
+             "contract_id":"id","contract_status":"definitionally_equal_in_loaded_environment","unapproved_axioms":[],"trust_flags":[]}
+        native={**pin,"project":"project","receipts":[row]}
+        a=adjudicate(d,c,empty,empty,[native])
+        self.assertEqual(a["roots"][0]["status"],"loaded_environment_contract_and_dependency_policy_pass")
+        self.assertIsNone(a["confirmed_headline_defects"])
+        self.assertEqual(a["mathematical_validity"],"not_established")
+        row["unapproved_axioms"]=["A"]
+        a=adjudicate(d,c,empty,empty,[native])
+        self.assertEqual(a["roots"][0]["status"],"native_dependency_policy_violation_review_required")
+        row["commit"]="wrong"
+        with self.assertRaises(ValueError):adjudicate(d,c,empty,empty,[native])
