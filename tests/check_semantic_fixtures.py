@@ -4,7 +4,7 @@ from pathlib import Path
 
 r = json.loads(Path(sys.argv[1]).read_text())
 reports = {x["root"]: x for x in r["reports"]}
-assert len(reports) == 6
+assert len(reports) == 9
 assert all(x["analysis_complete"] for x in reports.values())
 cert = reports["Fixtures.certified"]
 for n in ("Fixtures.hiddenAccept", "Fixtures.aliasAccept", "Fixtures.wrappedAccept"):
@@ -26,4 +26,9 @@ assert len(r["root_counterexamples"]) == 1
 assert r["root_counterexamples"][0]["root"] == "Fixtures.certified"
 assert r["root_counterexamples"][0]["checked"] is True
 assert len(r["counterexamples"]) == 1 and r["counterexamples"][0]["checked"] is True
+certificates={x["certificate"]:x for x in r["certificates"]}
+assert certificates["witnessCertificate"]["verdict"]=="certificate_dependency_policy_pass"
+assert certificates["bridgeCertificate"]["verdict"]=="certificate_dependency_policy_pass"
+assert certificates["axiomCertificate"]["verdict"]=="certificate_review_required"
+assert "Fixtures.missingMath" in certificates["axiomCertificate"]["unapproved_axioms"]
 print("All semantic fixtures passed")

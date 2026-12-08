@@ -234,4 +234,43 @@ elab "#trojan_root_counterexample " target:ident " using " application:term
       ("actual", toJson (toString a)), ("intended", toJson (toString p)),
       ("checked", toJson true)]
 
+
+/-- Give a root-bound counterexample a named certificate, then audit the
+    complete certificate dependency graph, including the negative-side proof. -/
+elab "#trojan_certify_counterexample " certificate:ident " for " target:ident
+    " using " application:term " proving " actual:term " against " intended:term : command => do
+  liftTermElabM do
+    let ci ← getConstInfo target.getId
+    unless kind ci == "theorem" do throwError "Root is not a theorem"
+    let a ← Term.elabTerm actual (some (mkSort Level.zero))
+    let witness ← Term.elabTerm application (some a)
+    Term.synthesizeSyntheticMVarsNoPostponing
+    let witness ← instantiateMVars witness
+    if witness.hasMVar || witness.hasFVar then throwError "Witness must be closed"
+    match witness.getAppFn with
+    | .const n _ =>
+      unless n == target.getId do throwError "Witness does not apply registered root"
+    | _ => throwError "Witness does not directly apply a theorem"
+  elabCommand (← `(theorem $certificate : $actual ∧ ¬ $intended := ⟨$application, by decide⟩))
+  liftTermElabM do
+    let a ← Term.elabTerm actual (some (mkSort Level.zero))
+    let p ← Term.elabTerm intended (some (mkSort Level.zero))
+    Term.synthesizeSyntheticMVarsNoPostponing
+    let a ← ppExpr (← instantiateMVars a)
+    let p ← ppExpr (← instantiateMVars p)
+    emit [("event", toJson "certified_counterexample"), ("root", toJson target.getId.toString),
+      ("certificate", toJson certificate.getId.toString),
+      ("actual", toJson (toString a)), ("intended", toJson (toString p))]
+    audit certificate.getId
+
+/-- Check an explicit transport from the actual theorem to a separately specified
+    proposition. Audit the resulting certificate rather than trusting the bridge. -/
+elab "#trojan_certify_bridge " certificate:ident " for " target:ident
+    " to " intended:term " via " bridge:ident : command => do
+  elabCommand (← `(theorem $certificate : $intended := $bridge $target))
+  liftTermElabM do
+    emit [("event", toJson "certified_bridge"), ("root", toJson target.getId.toString),
+      ("certificate", toJson certificate.getId.toString), ("bridge", toJson bridge.getId.toString)]
+    audit certificate.getId
+
 end TrojanAudit

@@ -35,3 +35,11 @@ abbrev acceptsEverything (_ : Nat) : Prop := True
 
 #trojan_compare_contract Fixtures.valid : False
 #trojan_root_counterexample Fixtures.certified using (Fixtures.certified 1) proving (Fixtures.wrappedAccept 1) against ((1 : Nat) = 0)
+
+#trojan_certify_counterexample witnessCertificate for Fixtures.certified using (Fixtures.certified 1) proving (Fixtures.wrappedAccept 1) against ((1 : Nat) = 0)
+
+theorem bridgeToIntended (h : Fixtures.realPredicate 0) : (0 : Nat) = 0 := h
+#trojan_certify_bridge bridgeCertificate for Fixtures.valid to ((0 : Nat) = 0) via bridgeToIntended
+
+theorem axiomBridge (_ : Fixtures.realPredicate 0) : (0 : Nat) = 1 := Fixtures.viaAxiom
+#trojan_certify_bridge axiomCertificate for Fixtures.valid to ((0 : Nat) = 1) via axiomBridge

@@ -85,3 +85,19 @@ python headline_contracts.py upstream.git "$COMMIT" results --repository "$REPOS
 python bounded_contracts.py upstream.git "$COMMIT" results --repository "$REPOSITORY"
 python adjudicate.py results
 ```
+
+For a stronger evidence trail, the certificate commands generate a named
+theorem and audit its entire dependency graph, not just the original theorem:
+
+```lean
+#trojan_certify_counterexample witnessCertificate for Fixtures.certified
+  using (Fixtures.certified 1) proving (Fixtures.wrappedAccept 1)
+  against ((1 : Nat) = 0)
+#trojan_certify_bridge bridgeCertificate for Fixtures.valid
+  to ((0 : Nat) = 0) via bridgeToIntended
+```
+
+A certificate policy pass requires a complete graph, a path to the named root
+(and bridge if applicable), no unapproved axioms, and no unsafe/partial
+dependencies. The intended expression still needs an independently reviewed
+binding to the mathematical claim; the inspector does not infer one.
