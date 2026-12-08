@@ -14,6 +14,11 @@ on:
       - 'source_dependencies.py'
       - 'finite_contracts.py'
       - 'corpus/independent-contracts.json'
+      - 'bounded_contracts.py'
+      - 'headline_contracts.py'
+      - 'adjudicate.py'
+      - 'corpus/bounded-contracts.json'
+      - 'corpus/headline-contracts.json'
 permissions:
   contents: read
 jobs:
@@ -66,6 +71,14 @@ jobs:
           REPOSITORY: ${{ matrix.repository }}
           COMMIT: ${{ matrix.commit }}
         run: python finite_contracts.py upstream.git "$COMMIT" results --repository "$REPOSITORY"
+      - name: Compare externally referenced headline statements and bounded contracts
+        env:
+          REPOSITORY: ${{ matrix.repository }}
+          COMMIT: ${{ matrix.commit }}
+        run: |
+          python headline_contracts.py upstream.git "$COMMIT" results --repository "$REPOSITORY"
+          python bounded_contracts.py upstream.git "$COMMIT" results --repository "$REPOSITORY"
+          python adjudicate.py results
       - uses: actions/upload-artifact@v4
         if: always()
         with:

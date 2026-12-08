@@ -107,8 +107,22 @@ def inspect(r, index):
     if checked_output(["git","status","--porcelain","--untracked-files=no"], SRC):
         raise ValueError("tracked upstream files changed during preparation")
     driver = DRIVER/"AuditDriver.lean"
+    contracts = json.loads((AUDIT/"corpus/headline-contracts.json").read_text())
+    matched = [c for c in contracts if (c["repository"],c["commit"],c["scope"],c["root"]) ==
+               (r["repository"],r["commit"],r["project"]+"/src",root)]
+    if len(matched)>1:
+        raise ValueError("ambiguous independent contract")
+    command = ""
+    if matched:
+        c = matched[0]
+        for path_key,blob_key in (("root_path","root_blob"),("statement_path","statement_blob")):
+            if path_key in c:
+                if checked_output(["git","rev-parse",r["commit"]+":"+c[path_key]],SRC)!=c[blob_key]:
+                    raise ValueError("headline contract pin mismatch")
+        command = "#trojan_compare_contract "+root+" : ("+c["expected_expression"]+")\n"
+        print("CONTRACT_ID",c["id"],flush=True)
     driver.write_text("import TrojanAudit\nimport "+r["module"]+
-                      "\nset_option maxHeartbeats 100000000\nset_option maxRecDepth 4096\n#trojan_audit "+root+"\n")
+                      "\nset_option maxHeartbeats 100000000\nset_option maxRecDepth 4096\n#trojan_audit "+root+"\n"+command)
     env = dict(os.environ, ELAN_TOOLCHAIN=prepared["toolchain"], LEAN_ABORT_ON_PANIC="1")
     # Lake supplies project search path; prepend the trusted inspector directory.
     args = ["lake", "env", "bash", "-c",

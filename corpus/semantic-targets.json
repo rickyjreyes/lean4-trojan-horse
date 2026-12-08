@@ -669,5 +669,49 @@
       "Classical.choice"
     ],
     "scope": "upstream-declared comparator targets; acceptance not independently established"
+  },
+  {
+    "id": "claude-grh",
+    "repository": "lsernau/grh-lean",
+    "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+    "project": "grh",
+    "config": "comparator.json",
+    "config_blob": "41af22dfbc5566ecd62268b4fed5548c30a8f529",
+    "module": "Main",
+    "roots": [
+      "riemannHypothesis",
+      "riemannZeta_eq_zero_re",
+      "LFunction_ne_zero_of_half_lt_re",
+      "LFunction_eq_zero_re",
+      "LFunction_eq_zero_re_of_isPrimitive"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "scope": "AI-reported Claude-generated sources; upstream comparator roots, not independent verification"
+  },
+  {
+    "id": "claude-grh-compact",
+    "repository": "lsernau/grh-lean",
+    "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+    "project": "grh-compact",
+    "config": "comparator.json",
+    "config_blob": "41af22dfbc5566ecd62268b4fed5548c30a8f529",
+    "module": "Main",
+    "roots": [
+      "riemannHypothesis",
+      "riemannZeta_eq_zero_re",
+      "LFunction_ne_zero_of_half_lt_re",
+      "LFunction_eq_zero_re",
+      "LFunction_eq_zero_re_of_isPrimitive"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "scope": "AI-reported Claude-generated sources; upstream comparator roots, not independent verification"
   }
 ]

@@ -32,3 +32,6 @@ set_option maxHeartbeats 20000000
 
 abbrev acceptsEverything (_ : Nat) : Prop := True
 #trojan_counterexample (acceptsEverything 1) against ((1 : Nat) = 0)
+
+#trojan_compare_contract Fixtures.valid : False
+#trojan_root_counterexample Fixtures.certified using (Fixtures.certified 1) proving (Fixtures.wrappedAccept 1) against ((1 : Nat) = 0)

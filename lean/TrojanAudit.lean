@@ -173,17 +173,23 @@ elab "#trojan_audit " target:ident : command => do
   liftTermElabM <| audit target.getId
 
 /-- Definitional comparison to a separately authored proposition in this environment. -/
-elab "#trojan_contract " target:ident " : " expected:term : command => do
-  liftTermElabM do
-    let ci ← getConstInfo target.getId
+def compareContract (target : Name) (expected : Syntax) (strict : Bool) : TermElabM Unit := do
+    let ci ← getConstInfo target
     let e ← Term.elabTerm expected (some (mkSort Level.zero))
     Term.synthesizeSyntheticMVarsNoPostponing
     let e ← instantiateMVars e
     if e.hasMVar then throwError "Contract contains unresolved metavariables"
     let ok ← withTransparency .all <| isDefEq ci.type e
-    emit [("event", toJson "contract"), ("root", toJson target.getId.toString),
+    emit [("event", toJson "contract"), ("root", toJson target.toString),
       ("definitionally_equal", toJson ok)]
-    unless ok do throwError "Independent contract mismatch"
+    if strict && !ok then throwError "Independent contract mismatch"
+
+elab "#trojan_contract " target:ident " : " expected:term : command => do
+  liftTermElabM <| compareContract target.getId expected true
+
+/-- Report a mismatch without discarding the rest of the audit evidence. -/
+elab "#trojan_compare_contract " target:ident " : " expected:term : command => do
+  liftTermElabM <| compareContract target.getId expected false
 
 /-- Check a concrete proposed countermodel with Lean's ordinary decidable proof,
     not native_decide. The two propositions must be closed and independently
@@ -199,5 +205,33 @@ elab "#trojan_counterexample " actual:term " against " intended:term : command =
     emit [("event", toJson "counterexample"), ("actual", toJson (toString a)),
       ("intended", toJson (toString p)), ("checked", toJson true)]
 
+
+/-- A concrete countermodel whose positive proposition is supplied by the
+    named theorem itself. This still requires independently reviewed intended
+    semantics and an axiom audit of the witness before adjudication. -/
+elab "#trojan_root_counterexample " target:ident " using " application:term
+    " proving " actual:term " against " intended:term : command => do
+  liftTermElabM do
+    let ci ← getConstInfo target.getId
+    unless kind ci == "theorem" do throwError "Root is not a theorem"
+    let a ← Term.elabTerm actual (some (mkSort Level.zero))
+    let witness ← Term.elabTerm application (some a)
+    Term.synthesizeSyntheticMVarsNoPostponing
+    let witness ← instantiateMVars witness
+    if witness.hasMVar || witness.hasFVar then throwError "Witness must be closed"
+    match witness.getAppFn with
+    | .const n _ =>
+      unless n == target.getId do throwError "Witness does not apply registered root"
+    | _ => throwError "Witness does not directly apply a theorem"
+  elabCommand (← `(example : $actual ∧ ¬ $intended := ⟨$application, by decide⟩))
+  liftTermElabM do
+    let a ← Term.elabTerm actual (some (mkSort Level.zero))
+    let p ← Term.elabTerm intended (some (mkSort Level.zero))
+    Term.synthesizeSyntheticMVarsNoPostponing
+    let a ← ppExpr (← instantiateMVars a)
+    let p ← ppExpr (← instantiateMVars p)
+    emit [("event", toJson "root_counterexample"), ("root", toJson target.getId.toString),
+      ("actual", toJson (toString a)), ("intended", toJson (toString p)),
+      ("checked", toJson true)]
 
 end TrojanAudit

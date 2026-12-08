@@ -39,3 +39,49 @@ The original lexical checker is still available for inventory and historical sou
 ### Concrete countermodel checks
 
 For a reviewer-specified concrete witness and two closed decidable propositions, `#trojan_counterexample (actual) against (intended)` uses Lean's ordinary `decide` proof to establish `actual ∧ ¬ intended`. It records the checked witness propositions. This is not exhaustive discovery of witnesses and does not establish propagation of the mismatch to the original headline claim by itself. Only consume evidence from a successful Lean process.
+
+## Contract coverage and root adjudication
+
+The compile-independent workflow now emits `headline-contracts.json`,
+`bounded-contracts.json`, and `root-verdicts.json`. The headline registry pins
+ten Claude GRH/RH declarations (five per related edition), their root and
+statement Git blobs, intended expressions, and external specification sources.
+These are AI-authored transcriptions informed by external references, not blind
+independent formalizations or human-reviewed equivalence certificates. The
+half-plane variant retains the publisher's explicit pole exception. Lexical
+agreement does not resolve Lean constants or prove that the theorem is correct.
+
+The bounded checker accepts a strict, fully parenthesized, single-sort Nat/Int
+proposition fragment and enumerates a capped domain. It respects saturating Nat
+subtraction, reports false accept and false reject witnesses, and rejects
+unsupported syntax. Its source interpretation is a screening model, not
+elaboration (notation and literal typing may differ). No bounded counterexample
+does not imply unbounded equivalence. The registry starts empty rather than
+inventing intended contracts for upstream helpers.
+
+The optional native auditor compares registered statements definitionally in the
+loaded environment, without treating a mismatch as inequivalence. Its
+`#trojan_root_counterexample` command checks a concrete conjunction whose
+positive side is supplied by a direct application of the named root theorem.
+The intended side must still be independently reviewed and the witness's
+axioms/dependencies audited; an arbitrary supplied proposition is not a
+headline refutation. Neither source import reachability nor an unrelated
+predicate counterexample proves that a headline theorem is false.
+
+Example (a synthetic deliberately weakened proof):
+```lean
+#trojan_root_counterexample Fixtures.certified using (Fixtures.certified 1)
+  proving (Fixtures.wrappedAccept 1) against ((1 : Nat) = 0)
+```
+
+Root triage explicitly distinguishes unresolved roots, missing contracts,
+source matches requiring semantic checks, source differences requiring review,
+and inconclusive checks. It never claims a confirmed defect just because an
+imported file contains a candidate.
+
+Run with an immutable Git source repository and output directory:
+```sh
+python headline_contracts.py upstream.git "$COMMIT" results --repository "$REPOSITORY"
+python bounded_contracts.py upstream.git "$COMMIT" results --repository "$REPOSITORY"
+python adjudicate.py results
+```

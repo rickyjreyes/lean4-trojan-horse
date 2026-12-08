@@ -14,12 +14,16 @@ def analyze(lines, approved=STANDARD):
     reports = []
     contracts = []
     counterexamples = []
+    root_counterexamples = []
     active = None
     for raw in lines:
         if not raw.startswith(PREFIX):
             continue
         row = json.loads(raw[len(PREFIX):])
         event = row["event"]
+        if event == "root_counterexample":
+            root_counterexamples.append(row)
+            continue
         if event == "counterexample":
             counterexamples.append(row)
             continue
@@ -53,6 +57,7 @@ def analyze(lines, approved=STANDARD):
     if active is not None or not reports:
         raise ValueError("missing completed audit")
     return {"reports": reports, "contracts": contracts, "counterexamples": counterexamples,
+            "root_counterexamples": root_counterexamples,
             "independent_kernel_replay": "not_performed",
             "mathematical_correspondence": "not_established"}
 
