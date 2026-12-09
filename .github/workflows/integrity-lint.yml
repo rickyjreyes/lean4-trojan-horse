@@ -21,6 +21,9 @@ on:
       - 'corpus/headline-contracts.json'
       - 'reviewed_candidates.py'
       - 'corpus/reviewed-candidates.json'
+      - 'candidate_triage.py'
+      - 'corpus/triage-reviews.json'
+      - 'k3_counterexample.py'
 permissions:
   contents: read
 jobs:
@@ -82,6 +85,8 @@ jobs:
           python bounded_contracts.py upstream.git "$COMMIT" results --repository "$REPOSITORY"
           python adjudicate.py results
           python reviewed_candidates.py upstream.git "$COMMIT" results --repository "$REPOSITORY"
+          python candidate_triage.py results --git upstream.git
+          python k3_counterexample.py upstream.git "$COMMIT" results --repository "$REPOSITORY"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

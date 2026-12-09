@@ -60,3 +60,12 @@ root import paths and cross-file alias candidates) and `finite-contracts.json`
 specifications). Neither a source import path nor an empty contract registry
 constitutes semantic proof validation. The optional elaborated inspector remains
 the authoritative dependency mechanism.
+
+### Candidate adjudication and distinguishing witnesses
+
+See [the pinned candidate adjudication report](docs/candidate-adjudication.md).
+`candidate_triage.py` accounts for every candidate occurrence while separating
+explicit source disclosures, individually reviewed benign patterns, and
+unresolved flags. `k3_counterexample.py` independently checks the exact Atlas
+K3 field against the documented nondegenerate intersection form. A local
+counterexample is not automatically a headline refutation or a novel finding.

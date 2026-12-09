@@ -15,7 +15,30 @@
     "actual": "The model accepts every divisor as principal; upstream explicitly documents this skeleton.",
     "intended_mathematics": "A principal Cartier divisor comes from a nonzero rational function (on an integral scheme).",
     "mathematical_counterexample": "On P^1 over a field, the Cartier divisor consisting of one rational point has degree 1. A principal divisor has degree 0 by Stacks Project Lemma 42.18.3. Its indicator multiplicity function is accepted by the source model because the predicate ignores its input.",
-    "specification_sources": ["https://stacks.math.columbia.edu/tag/02RS"],
+    "specification_sources": [
+      "https://stacks.math.columbia.edu/tag/02RS"
+    ],
     "qualification": "The source uses integer-valued functions as a simplified divisor model. The mathematical witness illustrates the local fidelity gap, not a Lean-certified map between the two models and not a refutation of a downstream theorem. The placeholder is disclosed."
+  },
+  {
+    "id": "atlas-k3-zero-intersection-form",
+    "repository": "facebookresearch/atlas-lean",
+    "commit": "96bd1ec4e01761071ac4467f529ecff31dc1b84e",
+    "path": "v1/Atlas/GeometryOfManifolds/code/FourManifoldsSW.lean",
+    "blob": "67625c4c709e78affa16f00b3ff69fb9a4953a14",
+    "line": 767,
+    "end_line": 767,
+    "signature": "E09_constant_model_field",
+    "source_excerpt": "  bilinForm := fun _ _ => 0",
+    "declaration": "k3_intersection_form",
+    "review": "AI-assisted mathematical review; not human peer review.",
+    "classification": "local_model_fidelity_gap",
+    "actual": "The form pairs every vector to zero; its rank is 0 and determinant is 0.",
+    "intended_mathematics": "The K3 intersection form is even unimodular of rank 22 and signature -16.",
+    "mathematical_counterexample": "The first standard basis vector is nonzero and pairs to zero with every vector.",
+    "specification_sources": [
+      "https://people.math.harvard.edu/~ctm/papers/home/text/papers/k3/k3.pdf"
+    ],
+    "qualification": "Local literal field inconsistency with the documented model; no headline dependency established. Prior public disclosure remains unverified."
   }
 ]
