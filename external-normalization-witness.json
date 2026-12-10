@@ -1,0 +1,30 @@
+{
+  "repository": "facebookresearch/atlas-lean",
+  "commit": "96bd1ec4e01761071ac4467f529ecff31dc1b84e",
+  "path": "v1/Atlas/AlgebraicGeometryI/code/AlgebraicEquivalence.lean",
+  "blob": "4a85bc00284aca0dd813376aedfeb8524242a7a0",
+  "root": "AlgebraicEquivalence.factorization_through_normalization",
+  "witness": {
+    "points": [
+      [
+        1,
+        1
+      ],
+      [
+        -1,
+        1
+      ]
+    ],
+    "image": [
+      1,
+      1
+    ]
+  },
+  "status": "source_statement_counterexample",
+  "argument": "Over C, P^1 is normal, so choose its identity normalization (finite). The nonconstant degree-two squaring morphism is dominant. Any factor through identity equals the squaring morphism and cannot be an isomorphism because the displayed distinct projective points have equal image.",
+  "source_disclosure": "by sorry; not a kernel-verified theorem",
+  "acceptance": "not_established",
+  "headline_dependency": "not_established",
+  "formal_transport": "not_performed",
+  "intentional_deception": "not_established"
+}
