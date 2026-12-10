@@ -117,10 +117,10 @@ def finish(report, approved):
     axioms = sorted(n for n in nodes if nodes[n]["kind"] == "axiom")
     unapproved = sorted(set(axioms) - set(approved))
     receipt = report["receipt"]
-    complete = (not missing and not extra and not report["issues"]
+    complete = (not receipt.get("truncated", False) and not missing and not extra and not report["issues"]
                 and receipt["visited"] == len(parent)
                 and receipt["analysis_errors"] == 0)
-    return dict(report, graph_complete=not missing and not extra and receipt["visited"] == len(parent),
+    return dict(report, graph_complete=not receipt.get("truncated", False) and not missing and not extra and receipt["visited"] == len(parent),
                 analysis_complete=complete, missing_nodes=missing, unreachable_nodes=extra,
                 axiom_dependencies=axioms, unapproved_axioms=unapproved,
                 unapproved_axiom_paths={n: path(n) for n in unapproved},
