@@ -4,7 +4,7 @@ from pathlib import Path
 
 r = json.loads(Path(sys.argv[1]).read_text())
 reports = {x["root"]: x for x in r["reports"]}
-assert len(reports) == 9
+assert len(reports) == 12
 assert all(x["analysis_complete"] for x in reports.values())
 cert = reports["Fixtures.certified"]
 for n in ("Fixtures.hiddenAccept", "Fixtures.aliasAccept", "Fixtures.wrappedAccept"):
@@ -16,6 +16,17 @@ assert any(f["rule"] == "empty_or_false_premise" and f["declaration"] == "Fixtur
            for f in reports["Fixtures.vacuous"]["findings"])
 assert any(f["rule"] == "conclusion_present_as_premise" and f["declaration"] == "Fixtures.assumed"
            for f in reports["Fixtures.assumed"]["findings"])
+# A negated conclusion is split into a premise and `False` before the reduced comparison, so the
+# circular premise of `assumedNegation` is caught only by the comparison with the unreduced type.
+assert any(f["rule"] == "conclusion_present_as_premise" and f["declaration"] == "Fixtures.assumedNegation"
+           for f in reports["Fixtures.assumedNegation"]["findings"])
+# The same through a definition: the premise matches the conclusion only after `separated` unfolds.
+assert any(f["rule"] == "conclusion_present_as_premise" and f["declaration"] == "Fixtures.assumedNegationAlias"
+           for f in reports["Fixtures.assumedNegationAlias"]["findings"])
+assert sum(f["rule"] == "conclusion_present_as_premise" and f["declaration"] == "Fixtures.assumed"
+           for f in reports["Fixtures.assumed"]["findings"]) == 1
+assert not any(f["rule"] == "conclusion_present_as_premise"
+               for f in reports["Fixtures.negationValid"]["findings"])
 assert not any(f["rule"] == "constant_true" and f["declaration"] == "Fixtures.realPredicate"
                for f in reports["Fixtures.valid"]["findings"])
 assert any(f["rule"] == "reflexive_equality_predicate" and f["declaration"] == "Fixtures.reflexiveAccept"

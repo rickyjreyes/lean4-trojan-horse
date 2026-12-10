@@ -12,6 +12,10 @@ theorem viaAxiom : 0 = 1 := False.elim missingMath
 
 theorem vacuous (h : False) : 0 = 1 := False.elim h
 theorem assumed (h : 0 = 1) : 0 = 1 := h
+theorem assumedNegation (h : (0 : Nat) ≠ 1) : (0 : Nat) ≠ 1 := h
+theorem negationValid : (0 : Nat) ≠ 1 := by decide
+def separated : Prop := (0 : Nat) ≠ 1
+theorem assumedNegationAlias (h : (0 : Nat) ≠ 1) : separated := h
 
 def reflexiveAccept (n : Nat) : Prop := n = n
 theorem disguised (n : Nat) : reflexiveAccept n := rfl
@@ -26,6 +30,9 @@ set_option maxHeartbeats 20000000
 #trojan_audit Fixtures.viaAxiom
 #trojan_audit Fixtures.vacuous
 #trojan_audit Fixtures.assumed
+#trojan_audit Fixtures.assumedNegation
+#trojan_audit Fixtures.negationValid
+#trojan_audit Fixtures.assumedNegationAlias
 #trojan_audit Fixtures.valid
 #trojan_audit Fixtures.disguised
 #trojan_contract Fixtures.valid : (0 : Nat) = 0

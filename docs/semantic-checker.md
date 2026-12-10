@@ -27,7 +27,7 @@ Multiple theorem commands are supported. The inspector does not rely on the targ
 
 - Reduction of predicates after symbolic application of their parameters, including definition aliases and wrappers, to literal True/False or Bool.true/Bool.false.
 - Reflexive equality predicates with no literal True, nested constant-valued lambdas in elaborated terms, and normalization of closed lambda expressions.
-- Trivial theorem conclusions, elementary false/empty premises and an explicitly identical conclusion/premise.
+- Trivial theorem conclusions, elementary false/empty premises and an explicitly identical conclusion/premise. The premise comparison is made twice: after `.all`-transparency normalization of both sides, and against the conclusion as written, again with `isDefEq` at `.all` transparency. The second comparison is needed for negated conclusions: telescoping `¬ P` splits it into a premise `P` and the conclusion `False`, so the circular statement `(h : P ≠ Q) : P ≠ Q` is missed by the first comparison alone (`Fixtures.assumedNegation`, and `Fixtures.assumedNegationAlias`, where the conclusion is a definition that unfolds to the premise). The finding is reported once per theorem.
 - Reachable axioms and unsafe/partial declarations.
 - Definitionally comparing a theorem's type with a separately authored proposition using the same environment.
 - Structured JSON, full declaration dependency edges and exact shortest dependency paths for findings. The report's allowlist is supplied by the reviewer, not the target. Unapproved reachable axioms fail that policy.
