@@ -44,3 +44,17 @@ as unknown, not zero defects. No author-owned research in primary evidence.
 
 - [Pinned census run 48626585136](https://github.com/rickyjreyes/lean4-trojan-horse/actions/runs/48626585136), head a296752b: 12/12 revision trees complete; 692,919 Lean paths, 691,164 regular paths, 1,755 nonregular paths, 642,723 globally unique regular blobs. Inventory SHA-256: `38762344d30b79e980869f8c97374edb8187b310b6af9cd1ac7d9cb378e42870`. This is metadata, not source coverage.
 - [Contract and external source witness run 48626604563](https://github.com/rickyjreyes/lean4-trojan-horse/actions/runs/48626604563), head b620fe5: 61 Python tests passed; two true positives, two true negatives, zero false positives/negatives/unknowns on four synthetic contract fixtures. Both distinguishing certificates passed dependency policy. Pinned external source witness replay succeeded. No accepted-proof headline defect inferred.
+
+
+### Replay and procedural evidence hardening
+
+The bounded replay now refuses an empty audit stream as a complete structural
+review, rejects empty or duplicate expected-root manifests, and records the
+command, working directory and expected roots. The census summary explicitly
+accounts for nonregular Lean paths. Synthetic procedural controls for E11–E13
+exercise positive, negative and missing-evidence cases; these classify supplied
+evidence, not intent, and are not independently adjudicated external cases.
+
+Local Python suite: 66 tests passed. Independent external Lean replay, held-out
+accuracy, verified accepted-AI provenance, and manuscript empirical closure
+remain outstanding. No issue is closed solely on these changes.
