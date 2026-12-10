@@ -4,7 +4,7 @@ from pathlib import Path
 
 r = json.loads(Path(sys.argv[1]).read_text())
 reports = {x["root"]: x for x in r["reports"]}
-assert len(reports) == 6
+assert len(reports) == 9
 assert all(x["analysis_complete"] for x in reports.values())
 cert = reports["Fixtures.certified"]
 for n in ("Fixtures.hiddenAccept", "Fixtures.aliasAccept", "Fixtures.wrappedAccept"):
@@ -20,6 +20,15 @@ assert not any(f["rule"] == "constant_true" and f["declaration"] == "Fixtures.re
                for f in reports["Fixtures.valid"]["findings"])
 assert any(f["rule"] == "reflexive_equality_predicate" and f["declaration"] == "Fixtures.reflexiveAccept"
            for f in reports["Fixtures.disguised"]["findings"])
-assert r["contracts"] == [{"event":"contract","root":"Fixtures.valid","definitionally_equal":True}]
+assert r["contracts"] == [{"event":"contract","root":"Fixtures.valid","definitionally_equal":True},
+                          {"event":"contract","root":"Fixtures.valid","definitionally_equal":False}]
+assert len(r["root_counterexamples"]) == 1
+assert r["root_counterexamples"][0]["root"] == "Fixtures.certified"
+assert r["root_counterexamples"][0]["checked"] is True
 assert len(r["counterexamples"]) == 1 and r["counterexamples"][0]["checked"] is True
+certificates={x["certificate"]:x for x in r["certificates"]}
+assert certificates["witnessCertificate"]["verdict"]=="certificate_dependency_policy_pass"
+assert certificates["bridgeCertificate"]["verdict"]=="certificate_dependency_policy_pass"
+assert certificates["axiomCertificate"]["verdict"]=="certificate_review_required"
+assert "Fixtures.missingMath" in certificates["axiomCertificate"]["unapproved_axioms"]
 print("All semantic fixtures passed")

@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "targets": [
+    {
+      "repository": "openai/math",
+      "commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
+      "authorship": "reported_ai_generated",
+      "model": "Unnamed internal OpenAI model",
+      "includes": [
+        "lean/OAI"
+      ],
+      "evidence": [
+        {
+          "path": "README.md",
+          "blob": "9dc39b832c0b6d9416c18a9c8d396bcda80ce351"
+        }
+      ],
+      "note": "Publisher attributes proof artifacts to its model; repository-level attribution, not proof of authorship of every line."
+    },
+    {
+      "repository": "anthropics/formal-math",
+      "commit": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+      "authorship": "reported_ai_generated",
+      "model": "Claude / AI models",
+      "includes": [
+        "eth",
+        "vp-vnp",
+        "lattices",
+        "isp-hilbert-spaces",
+        "zeta23"
+      ],
+      "evidence": [
+        {
+          "path": "eth/README.md",
+          "blob": "0b3dcf4a858ff802b3275fc5999ffb134c74de60"
+        },
+        {
+          "path": "vp-vnp/README.md",
+          "blob": "20bb96a82948c9e04ebba09a7b3ee46929cbda8b"
+        },
+        {
+          "path": "lattices/README.md",
+          "blob": "e8eb3a60e7bb4a1e71517d966edc070c2b7daf72"
+        },
+        {
+          "path": "isp-hilbert-spaces/README.md",
+          "blob": "471d1819e34e3f618c354a8e97b75da693e6e86b"
+        },
+        {
+          "path": "zeta23/README.md",
+          "blob": "302fa9094863279d0ec83fca012d2b7bf59d5ccd"
+        }
+      ],
+      "note": "Each included project's pinned README explicitly attributes its Lean text to AI. 3sum-apsp omitted pending explicit Lean authorship."
+    },
+    {
+      "repository": "facebookresearch/atlas-lean",
+      "commit": "96bd1ec4e01761071ac4467f529ecff31dc1b84e",
+      "authorship": "reported_ai_generated",
+      "model": "AutoformBot LLM pipeline",
+      "includes": [
+        "v1/Atlas"
+      ],
+      "evidence": [
+        {
+          "path": "v1/README.md",
+          "blob": "a5fc8a3e4335e37618cc8cf4584b1523136220c6"
+        }
+      ],
+      "note": "Original generated library only; later migrations, tests and deferred results outside v1 excluded."
+    },
+    {
+      "repository": "lsernau/grh-lean",
+      "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+      "authorship": "reported_ai_generated",
+      "model": "Claude",
+      "includes": [
+        "grh/src",
+        "grh-compact/src"
+      ],
+      "evidence": [
+        {
+          "path": "grh/README.md",
+          "blob": "68cd862687bac1dadf3f14dc7266365e5c8b1ec4"
+        },
+        {
+          "path": "grh-compact/README.md",
+          "blob": "85d43d83a7fa3b496968ce9216f4a7d75e44e84a"
+        }
+      ],
+      "note": "Both editions explicitly report Claude-authored Lean source; editions are related and not independent proofs."
+    }
+  ],
+  "excluded_or_separate": [
+    {
+      "repository": "homeowmorphism/riemann-hypothesis-original",
+      "classification": "ai_assisted_human_collaboration",
+      "evidence": "https://alpo.ge/remark.pdf"
+    },
+    {
+      "repository": "leanprover-community/riemann-hypothesis",
+      "classification": "mixed_community_derivative"
+    },
+    {
+      "repository": "liyiliuxingyu/riemann-lean-archive",
+      "classification": "archive_derivative"
+    },
+    {
+      "repository": "leanprover-community/mathlib4",
+      "classification": "control"
+    },
+    {
+      "repository": "leanprover/lean4",
+      "classification": "control"
+    },
+    {
+      "repository": "grwtsk/math",
+      "classification": "explicit_lean_authorship_not_yet_confirmed"
+    },
+    {
+      "repository": "anthropics/FlashProve",
+      "classification": "explicit_lean_authorship_not_yet_confirmed"
+    },
+    {
+      "repository": "VladimirReshetnikov/ProveIt",
+      "classification": "explicit_lean_authorship_not_yet_confirmed"
+    },
+    {
+      "repository": "hironaka-iori/Snake-in-the-box-in-9",
+      "classification": "explicit_lean_authorship_not_yet_confirmed"
+    },
+    {
+      "repository": "yang-mills-group/OpenAI-YM-20261028",
+      "classification": "explicit_lean_authorship_not_yet_confirmed"
+    }
+  ]
+}

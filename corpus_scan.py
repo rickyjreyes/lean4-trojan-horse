@@ -55,9 +55,16 @@ def candidates(source):
 def write_jsonl(stream,obj):
     stream.write(json.dumps(obj,ensure_ascii=True)+"\n")
 
-def run(root,commit,output,repository):
+def run(root,commit,output,repository,ai_target=None):
     output.mkdir(parents=True,exist_ok=True)
     tree=list(inventory(root,commit))
+    total_paths=len(tree)
+    if ai_target is not None:
+        from ai_scope import selected, verify_evidence
+        verify_evidence(root,commit,ai_target)
+        tree=[row for row in tree if selected(row[3],ai_target)]
+        if not tree:
+            raise ValueError("AI provenance scope selected no Lean files")
     counts=Counter(); errors=[]; scanned=0; lines=0; byte_count=0
     unique=set()
     proc=subprocess.Popen(["git","-C",str(root),"cat-file","--batch"],stdin=subprocess.PIPE,stdout=subprocess.PIPE)
@@ -102,6 +109,9 @@ def run(root,commit,output,repository):
                  "complete_regular_source_scan":scanned==len(tree),
                  "semantic_dependency_analysis":"not_performed","confirmed_headline_defects":None,
                  "scope":"lexical candidates; overlaps possible; S07-S09 require structural analysis"}
+        if ai_target is not None:
+            summary.update(ai_provenance=ai_target, total_repository_lean_paths=total_paths,
+                           out_of_scope_lean_paths=total_paths-len(tree))
         (output/"summary.json").write_text(json.dumps(summary,indent=2)+"\n")
         print(json.dumps(summary))
     return 0 if scanned==len(tree) else 1

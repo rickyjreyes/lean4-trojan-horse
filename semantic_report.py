@@ -14,12 +14,20 @@ def analyze(lines, approved=STANDARD):
     reports = []
     contracts = []
     counterexamples = []
+    root_counterexamples = []
+    certificates = []
     active = None
     for raw in lines:
         if not raw.startswith(PREFIX):
             continue
         row = json.loads(raw[len(PREFIX):])
         event = row["event"]
+        if event in ("certified_counterexample","certified_bridge"):
+            certificates.append(row)
+            continue
+        if event == "root_counterexample":
+            root_counterexamples.append(row)
+            continue
         if event == "counterexample":
             counterexamples.append(row)
             continue
@@ -52,7 +60,26 @@ def analyze(lines, approved=STANDARD):
             raise ValueError("unknown event")
     if active is not None or not reports:
         raise ValueError("missing completed audit")
+    certificate_evidence=[]
+    for c in certificates:
+        matches=[r for r in reports if r["root"]==c["certificate"]]
+        if len(matches)!=1:raise ValueError("missing or nonunique certificate audit")
+        r=matches[0]
+        root_reachable=c["root"] in r["nodes"] and c["root"]!=c["certificate"]
+        if c["event"]=="certified_bridge":
+            root_reachable=root_reachable and c["bridge"] in r["nodes"]
+        trust_flags=[n for n,v in r["nodes"].items() if v.get("unsafe") or v.get("partial")]
+        certificate_evidence.append({**c,"root_reachable":root_reachable,
+                                     "trust_flags":trust_flags,
+                                     "analysis_complete":r["analysis_complete"],
+                                     "unapproved_axioms":r["unapproved_axioms"],
+                                     "verdict":"certificate_dependency_policy_pass" if root_reachable
+                                     and r["analysis_complete"] and not r["unapproved_axioms"] and not trust_flags
+                                     else "certificate_review_required",
+                                     "independent_semantic_correspondence":"not_established"})
     return {"reports": reports, "contracts": contracts, "counterexamples": counterexamples,
+            "root_counterexamples": root_counterexamples,
+            "certificates":certificate_evidence,
             "independent_kernel_replay": "not_performed",
             "mathematical_correspondence": "not_established"}
 

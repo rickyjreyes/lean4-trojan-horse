@@ -8,6 +8,7 @@ from semantic_report import analyze
 def main():
     target, base = sys.argv[1], Path(sys.argv[2]).resolve()
     r=next(x for x in json.loads((base/"corpus/semantic-targets.json").read_text()) if x["id"]==target)
+    contracts=json.loads((base/"corpus/headline-contracts.json").read_text())
     out=base/"results"
     rows=[]
     start=time.monotonic()
@@ -35,14 +36,30 @@ def main():
                     if len(result["reports"])!=1 or result["reports"][0]["root"]!=root:
                         raise ValueError("unexpected audit roots")
                     report=result["reports"][0]
+                    matched=[c for c in contracts if (c["repository"],c["commit"],c["scope"],c["root"])==
+                             (r["repository"],r["commit"],r["project"]+"/src",root)]
+                    if len(matched)>1:raise ValueError("ambiguous registered contract")
+                    events=result["contracts"]
+                    if matched:
+                        if len(events)!=1 or events[0]["root"]!=root or not isinstance(events[0]["definitionally_equal"],bool):
+                            raise ValueError("missing or invalid contract event")
+                        rec.update(contract_id=matched[0]["id"],
+                                   contract_status="definitionally_equal_in_loaded_environment" if events[0]["definitionally_equal"]
+                                   else "not_definitionally_equal_review_required")
+                    elif events:
+                        raise ValueError("unexpected contract event")
+                    else:rec["contract_status"]="not_registered"
+                    rec["mathematical_validity"]="not_established"
                     (out/f"root-{i:04d}.json").write_text(json.dumps(result,indent=2))
                     rec.update(status="structural_review_required" if report["analysis_complete"] else "incomplete_graph",
                                reachable_nodes=len(report["nodes"]),candidate_counts=report["candidate_counts"],
-                               unapproved_axioms=report["unapproved_axioms"],graph_complete=report["graph_complete"])
+                               unapproved_axioms=report["unapproved_axioms"],graph_complete=report["graph_complete"],
+                               analysis_complete=report["analysis_complete"],
+                               trust_flags=[n for n,v in report["nodes"].items() if v.get("unsafe") or v.get("partial")])
                 except Exception as e:
                     rec.update(status="invalid_receipt",error=str(e))
         rows.append(rec)
-        (out/"summary.json").write_text(json.dumps({"target":target,"repository":r["repository"],"commit":r["commit"],
+        (out/"summary.json").write_text(json.dumps({"target":target,"repository":r["repository"],"commit":r["commit"],"project":r["project"],
             "scope":"cache-assisted Lean environment inspection, not independent kernel replay or mathematical equivalence",
             "registered_roots":len(r["roots"]),"receipts":rows,"pending_roots":len(r["roots"])-len(rows)},indent=2)+"\n")
         print(root, rec["status"], rec.get("reachable_nodes"), flush=True)
