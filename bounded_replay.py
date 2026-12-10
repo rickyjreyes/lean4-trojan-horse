@@ -13,7 +13,7 @@ import time
 from semantic_report import analyze
 
 
-def replay(argv, directory, budgets=(30, 120), cwd=None):
+def replay(argv, directory, budgets=(30, 120), cwd=None, expected_roots=None):
     directory = Path(directory)
     directory.mkdir(parents=True, exist_ok=False)
     attempts = []
@@ -46,10 +46,13 @@ def replay(argv, directory, budgets=(30, 120), cwd=None):
             try:
                 with log.open(encoding="utf-8") as f:
                     report = analyze(f)
+                roots = [r["root"] for r in report["reports"]]
+                if expected_roots is not None and (len(roots) != len(set(roots)) or set(roots) != set(expected_roots)):
+                    raise ValueError("unexpected audit roots")
                 if all(r["analysis_complete"] for r in report["reports"]):
                     attempt["status"] = "complete_structural_review_required"
                 (directory / f"report-{index}.json").write_text(json.dumps(report))
-            except (ValueError, KeyError, TypeError) as e:
+            except (ValueError, KeyError, TypeError, UnicodeError) as e:
                 attempt["parse_error"] = str(e)
         attempts.append(attempt)
         if attempt["status"] != "unknown":
@@ -58,3 +61,15 @@ def replay(argv, directory, budgets=(30, 120), cwd=None):
                "mathematical_correspondence": "not_established"}
     (directory / "receipt.json").write_text(json.dumps(receipt, indent=2))
     return receipt
+
+if __name__ == "__main__":
+    import argparse
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("directory",type=Path)
+    p.add_argument("--root",action="append",required=True)
+    p.add_argument("--budget",action="append",type=float,default=[])
+    p.add_argument("command",nargs="+")
+    a=p.parse_args()
+    result=replay(a.command,a.directory,tuple(a.budget or [30,120]),expected_roots=a.root)
+    print(json.dumps(result))
+    raise SystemExit(0 if result["status"]=="complete_structural_review_required" else 2)
