@@ -100,16 +100,27 @@ def inspectExpr (n : Name) (location : String) (expr : Expr) : MetaM Unit := do
   if negativeReduced then finding n "constant_false_lambda_normalized" location
 
 def inspectTheorem (n : Name) (ci : ConstantInfo) : MetaM Unit := do
-  forallTelescopeReducing ci.type fun xs result => do
+  let circular ← forallTelescopeReducing ci.type fun xs result => do
     let result ← withTransparency .all <| whnf result
     if named result "True" then finding n "trivial_conclusion" "type"
+    let mut circular := false
     for x in xs do
       let ty ← inferType x
       let ty ← withTransparency .all <| whnf ty
       if named ty "False" || named ty "Empty" || named ty "PEmpty" then
         finding n "empty_or_false_premise" "type"
       if (← isProp ty) && ty == result then
-        finding n "conclusion_present_as_premise" "type"
+        circular := true
+    pure circular
+  -- `forallTelescopeReducing` splits a negated conclusion `¬ P` into a premise `P` and the
+  -- conclusion `False`, so a premise `h : ¬ P` is never compared with `¬ P`, and a circular
+  -- statement such as `(h : P ≠ Q) : P ≠ Q` is missed. Also compare the premises with the
+  -- conclusion as written, up to reducible unfolding.
+  let circular ← if circular then pure true else
+    forallTelescope ci.type fun xs result => xs.anyM fun x => do
+      let ty ← inferType x
+      pure ((← isProp ty) && (← withReducible <| isDefEq ty result))
+  if circular then finding n "conclusion_present_as_premise" "type"
 
 /-- Transitive type, value and kernel metadata dependencies. No namespace whitelist. -/
 def audit (root : Name) : MetaM Unit := do
