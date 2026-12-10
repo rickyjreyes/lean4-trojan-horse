@@ -22,7 +22,14 @@ jobs:
         run: |
           lean -o TrojanAudit.olean TrojanAudit.lean
           LEAN_PATH=. lean ContractBenchmark.lean > contract.log
+          LEAN_PATH=. lean -o TaxonomyCases.olean TaxonomyCases.lean
+          LEAN_PATH=. lean TaxonomyContracts.lean > taxonomy.log
       - run: python contract_benchmark.py lean/contract.log
+      - run: python taxonomy_benchmark.py lean/taxonomy.log
+      - uses: actions/upload-artifact@v4
+        with:
+          name: paired-taxonomy
+          path: lean/taxonomy.log
   source-witness:
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -42,3 +49,4 @@ jobs:
         with:
           name: external-source-witness
           path: source-witness.json
+
