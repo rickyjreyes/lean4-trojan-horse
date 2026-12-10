@@ -28,6 +28,8 @@ jobs:
             exit 1
           fi
           grep -q "Independent contract mismatch" mismatch.log
+          lean K3ModelWitness.lean > k3-witness.log
+          ! grep -q sorryAx k3-witness.log
       - name: Validate evidence and dependency paths
         run: |
           python -m unittest discover -s tests -v
@@ -40,3 +42,4 @@ jobs:
             semantic-fixtures.json
             lean/fixtures.log
             lean/mismatch.log
+            lean/k3-witness.log

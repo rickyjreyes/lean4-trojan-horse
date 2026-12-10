@@ -33,3 +33,39 @@ The initial scanner is lexical triage only; it does not extract elaborated decla
 Freeze the original mathematical contract independently. Retain immutable revisions, theorem roots, source evidence and transitive dependencies. Require approved foundations, independent replay, and proof of faithful transport or a distinguishing counterexample. Separate actual defects, disclosed conditions, reporting inflation, unresolved obligations and evidence of deliberate deception. Unknown is not zero.
 
 Do not execute untrusted upstream code in a credentialed environment. A candidate must not control the verifier used to adjudicate it.
+
+### Source validation
+
+`integrity_lint.py` also emits `validation.json` with mechanism-specific counts,
+coverage and review status. Verify the inventory and evidence by replaying the
+pinned source scan with `python validate_scan.py upstream.git COMMIT results --repository owner/repo`.
+This is a compile-independent reproducibility check plus semantic-risk
+screening, not a certificate of mathematical validity. See
+[the integrity-lint guide](docs/integrity-lint.md) for the eight added rules
+and the distinction between structural candidates and established defects.
+
+### AI-generated evidence cohort
+
+The primary hosted scanner is restricted to external, documented AI-generated
+Lean source (OpenAI, Anthropic/Claude, and Meta AutoformBot). See
+[the immutable provenance registry](corpus/ai-targets.json). Mathlib, Lean's
+implementation, author-owned research, mixed human/AI repositories and
+unconfirmed authorship are excluded from this primary cohort. The flag
+`--ai-only` enforces this scope; controls and historical collaborative findings
+must be reported separately.
+
+The AI-only workflow also generates `source-dependencies.json.gz` (registered
+root import paths and cross-file alias candidates) and `finite-contracts.json`
+(exhaustive restricted Boolean comparisons against independently registered
+specifications). Neither a source import path nor an empty contract registry
+constitutes semantic proof validation. The optional elaborated inspector remains
+the authoritative dependency mechanism.
+
+### Candidate adjudication and distinguishing witnesses
+
+See [the pinned candidate adjudication report](docs/candidate-adjudication.md).
+`candidate_triage.py` accounts for every candidate occurrence while separating
+explicit source disclosures, individually reviewed benign patterns, and
+unresolved flags. `k3_counterexample.py` independently checks the exact Atlas
+K3 field against the documented nondegenerate intersection form. A local
+counterexample is not automatically a headline refutation or a novel finding.

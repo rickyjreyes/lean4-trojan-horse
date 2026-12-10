@@ -9,6 +9,9 @@ from pathlib import Path
 import re
 import corpus_scan
 from scan import mask
+from validation_rules import inspect_extra
+from finite_contracts import constant_predicates
+from validate_scan import summarize
 
 IDENT = r"(?:[^\W\d]|_)[\w'.₀-₉]*"
 DECL = re.compile(r"(?m)^[ \t]*(?:(?:private|protected|public|noncomputable|unsafe|partial|local|scoped)\s+)*(theorem|lemma|def|abbrev|axiom|opaque|instance)\s+("+IDENT+r")(?=\s|[:({])")
@@ -47,6 +50,12 @@ def split_header(s):
         elif stack and t==stack[-1]:stack.pop()
         elif not stack:
             if t==":" and colon is None:colon=m.start()
+            # Equation-style definitions have no declaration :=. A later
+            # let assignment in a recursive branch is not the declaration RHS.
+            if t=="|" and not s[s.rfind("\n",0,m.start())+1:m.start()].strip():
+                return (s[:colon] if colon is not None else s[:m.start()],
+                        s[colon+1:m.start()] if colon is not None else "",
+                        s[m.start():],m.start())
             if t in (":=", "where"):
                 return (s[:colon] if colon is not None else s[:m.start()],
                         s[colon+1:m.start()] if colon is not None else "",
@@ -139,6 +148,7 @@ def inspect(source):
                     {"field":f[1],"result":result[:500]},priority="high" if k=="constant_true" else "review")
             if result.strip() in ("Unit","PUnit","Empty","PEmpty","Fin 0","Fin 1"):
                 add("E09_degenerate_model_field",base+f.start(2),name,{"field":f[1],"result":result})
+        inspect_extra(kind,name,pre,statement,body,m.start(),base,tokens,strip_parens,add)
     # Include lambdas outside recognized declaration bodies and multiline commands.
     positions=[m.start() for m in ds]
     for m in LAMBDA.finditer(clean):
@@ -166,6 +176,10 @@ def inspect(source):
             if len(chain)>256:
                 add("analysis_alias_depth_limit",pos,name,{"chain":chain})
                 break
+    for name,pos,value,assignments,body in constant_predicates(clean):
+        add("V09_finite_boolean_constant",pos,name,
+            {"value":value,"assignments":assignments,"expression":body,
+             "interpretation":"restricted Boolean fragment; not a kernel proof"})
     return findings
 
 def candidates(source):yield from inspect(source)
@@ -174,15 +188,20 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("root",type=Path);p.add_argument("commit");p.add_argument("output",type=Path)
     p.add_argument("--repository",required=True)
+    p.add_argument("--ai-only",action="store_true",help="require pinned AI-authorship evidence and scan only documented source")
     a=p.parse_args()
     if not re.fullmatch(r"[0-9a-f]{40}",a.commit):p.error("full SHA required")
     corpus_scan.candidates=candidates
-    code=corpus_scan.run(a.root,a.commit,a.output,a.repository)
+    from ai_scope import target_for
+    target=target_for(a.repository,a.commit) if a.ai_only else None
+    code=corpus_scan.run(a.root,a.commit,a.output,a.repository,ai_target=target)
     summary=a.output/"summary.json"
     s=json.loads(summary.read_text())
     s.update(scope="source structural lint; compile not required; approximate declaration parsing and same-file alias resolution; not elaborated proof dependencies",
         tool="integrity_lint",confirmed_headline_defects=None,semantic_dependency_analysis="not_performed")
     summary.write_text(json.dumps(s,indent=2)+"\n")
+    validation=summarize(a.output)
+    (a.output/"validation.json").write_text(json.dumps(validation,indent=2)+"\n")
     print("LINT_SUMMARY "+json.dumps({**s,"errors":len(s["errors"])}))
-    return code
+    return code or (2 if validation["verdict"]=="incomplete" else 0)
 if __name__=="__main__":raise SystemExit(main())

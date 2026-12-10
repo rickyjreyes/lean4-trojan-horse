@@ -24,3 +24,18 @@ class EvidenceTests(unittest.TestCase):
     def test_truncated(self):
         with self.assertRaises(ValueError):
             analyze([event(event="start",root="T"),node("T")])
+
+    def test_certificate_incomplete(self):
+        with self.assertRaises(ValueError):
+            analyze([event(event="certified_counterexample",root="T",certificate="C"),
+                     event(event="start",root="T"),node("T"),event(event="end",root="T",visited=1,analysis_errors=0)])
+    def test_certificate_wrong_root(self):
+        r=analyze([event(event="certified_counterexample",root="T",certificate="C"),
+                   event(event="start",root="C"),node("C"),event(event="end",root="C",visited=1,analysis_errors=0)])
+        self.assertEqual(r["certificates"][0]["verdict"],"certificate_review_required")
+    def test_certificate_uses_unapproved_axiom(self):
+        r=analyze([event(event="certified_counterexample",root="T",certificate="C"),
+                   event(event="start",root="C"),node("C",deps=["T","A"]),node("T"),node("A","axiom"),
+                   event(event="end",root="C",visited=3,analysis_errors=0)])
+        self.assertEqual(r["certificates"][0]["verdict"],"certificate_review_required")
+        self.assertEqual(r["certificates"][0]["unapproved_axioms"],["A"])

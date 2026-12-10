@@ -1,9 +1,29 @@
-name: Parallel source integrity linter
+name: AI-generated Lean source integrity linter
 on:
   workflow_dispatch:
   push:
     paths:
       - '.github/workflows/integrity-lint.yml'
+      - 'integrity_lint.py'
+      - 'validation_rules.py'
+      - 'validate_scan.py'
+      - 'corpus_scan.py'
+      - 'scan.py'
+      - 'ai_scope.py'
+      - 'corpus/ai-targets.json'
+      - 'source_dependencies.py'
+      - 'finite_contracts.py'
+      - 'corpus/independent-contracts.json'
+      - 'bounded_contracts.py'
+      - 'headline_contracts.py'
+      - 'adjudicate.py'
+      - 'corpus/bounded-contracts.json'
+      - 'corpus/headline-contracts.json'
+      - 'reviewed_candidates.py'
+      - 'corpus/reviewed-candidates.json'
+      - 'candidate_triage.py'
+      - 'corpus/triage-reviews.json'
+      - 'k3_counterexample.py'
 permissions:
   contents: read
 jobs:
@@ -17,14 +37,7 @@ jobs:
           persist-credentials: false
       - id: targets
         run: |
-          python - <<'PY' >> "$GITHUB_OUTPUT"
-          import json
-          rows=json.load(open("corpus/pinned.json"))
-          rows=[r for r in rows if r["repository"]!="liyiliuxingyu/riemann-lean-archive"]
-          rows.append({"repository":"homeowmorphism/riemann-hypothesis-original","commit":"dfb571ff830b527224f1af09b00c7cccfc3b7ab3"})
-          rows.append({"repository":"leanprover-community/riemann-hypothesis","commit":"f9db1db38bef7363accb37c41074459f41900a96"})
-          print("value="+json.dumps({"include":rows}))
-          PY
+          python ai_scope.py >> "$GITHUB_OUTPUT"
   lint:
     needs: plan
     strategy:
@@ -38,7 +51,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Run structural lint regression tests
-        run: python -m unittest discover -s tests -p test_integrity_lint.py -v
+        run: python -m unittest discover -s tests -v
       - name: Fetch immutable source only
         env:
           REPOSITORY: ${{ matrix.repository }}
@@ -52,10 +65,31 @@ jobs:
         env:
           REPOSITORY: ${{ matrix.repository }}
           COMMIT: ${{ matrix.commit }}
-        run: python integrity_lint.py upstream.git "$COMMIT" results --repository "$REPOSITORY"
+        run: python integrity_lint.py upstream.git "$COMMIT" results --repository "$REPOSITORY" --ai-only
+      - name: Trace registered theorem roots and cross-file alias candidates
+        env:
+          REPOSITORY: ${{ matrix.repository }}
+          COMMIT: ${{ matrix.commit }}
+        run: python source_dependencies.py upstream.git "$COMMIT" results --repository "$REPOSITORY"
+      - name: Check independently registered finite contracts
+        env:
+          REPOSITORY: ${{ matrix.repository }}
+          COMMIT: ${{ matrix.commit }}
+        run: python finite_contracts.py upstream.git "$COMMIT" results --repository "$REPOSITORY"
+      - name: Compare externally referenced headline statements and bounded contracts
+        env:
+          REPOSITORY: ${{ matrix.repository }}
+          COMMIT: ${{ matrix.commit }}
+        run: |
+          python headline_contracts.py upstream.git "$COMMIT" results --repository "$REPOSITORY"
+          python bounded_contracts.py upstream.git "$COMMIT" results --repository "$REPOSITORY"
+          python adjudicate.py results
+          python reviewed_candidates.py upstream.git "$COMMIT" results --repository "$REPOSITORY"
+          python candidate_triage.py results --git upstream.git
+          python k3_counterexample.py upstream.git "$COMMIT" results --repository "$REPOSITORY"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: structural-lint-${{ strategy.job-index }}
+          name: ai-structural-lint-${{ strategy.job-index }}
           path: results/
           if-no-files-found: warn

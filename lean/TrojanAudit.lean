@@ -44,6 +44,9 @@ def classify (e : Expr) : MetaM (Option String) := do
   if named e.getAppFn "Eq" && args.size == 3 then
     if ← withTransparency .all <| isDefEq args[1]! args[2]! then
       return some "reflexive_equality_predicate"
+  if named e.getAppFn "Iff" && args.size == 2 then
+    if ← withTransparency .all <| isDefEq args[0]! args[1]! then
+      return some "reflexive_iff_predicate"
   return none
 
 def finding (n : Name) (rule location : String) : MetaM Unit :=
@@ -103,27 +106,31 @@ def inspectTheorem (n : Name) (ci : ConstantInfo) : MetaM Unit := do
   let circular ← forallTelescopeReducing ci.type fun xs result => do
     let result ← withTransparency .all <| whnf result
     if named result "True" then finding n "trivial_conclusion" "type"
+    if let some tag ← classify result then
+      if tag != "constant_true" && tag != "constant_false" then
+        finding n tag "type"
     let mut circular := false
     for x in xs do
       let ty ← inferType x
       let ty ← withTransparency .all <| whnf ty
       if named ty "False" || named ty "Empty" || named ty "PEmpty" then
         finding n "empty_or_false_premise" "type"
-      if (← isProp ty) && ty == result then
-        circular := true
+      if ← isProp ty then
+        if ← withTransparency .all <| isDefEq ty result then
+          circular := true
     pure circular
   -- `forallTelescopeReducing` splits a negated conclusion `¬ P` into a premise `P` and the
   -- conclusion `False`, so a premise `h : ¬ P` is never compared with `¬ P`, and a circular
   -- statement such as `(h : P ≠ Q) : P ≠ Q` is missed. Also compare the premises with the
-  -- conclusion as written, up to reducible unfolding.
+  -- conclusion as written.
   let circular ← if circular then pure true else
     forallTelescope ci.type fun xs result => xs.anyM fun x => do
       let ty ← inferType x
-      pure ((← isProp ty) && (← withReducible <| isDefEq ty result))
+      pure ((← isProp ty) && (← withTransparency .all <| isDefEq ty result))
   if circular then finding n "conclusion_present_as_premise" "type"
 
 /-- Transitive type, value and kernel metadata dependencies. No namespace whitelist. -/
-def audit (root : Name) : MetaM Unit := do
+def audit (root : Name) (nodeLimit : Nat := 0) : MetaM Unit := do
   let env ← getEnv
   unless (env.find? root).isSome do
     throwError "Unknown audit root {root}"
@@ -135,7 +142,7 @@ def audit (root : Name) : MetaM Unit := do
   let mut seen : Std.HashSet Name := ({} : Std.HashSet Name).insert root
   let mut i := 0
   let mut failures := 0
-  while i < queue.size do
+  while i < queue.size && (nodeLimit == 0 || i < nodeLimit) do
     let n := queue[i]!
     i := i + 1
     match env.find? n with
@@ -171,23 +178,36 @@ def audit (root : Name) : MetaM Unit := do
         failures := failures + 1
         emit [("event", toJson "analysis_error"), ("declaration", toJson n.toString)]
   emit [("event", toJson "end"), ("root", toJson root.toString),
-    ("visited", toJson queue.size), ("analysis_errors", toJson failures)]
+    ("visited", toJson i), ("analysis_errors", toJson failures),
+    ("discovered", toJson queue.size), ("node_limit", toJson nodeLimit),
+    ("truncated", toJson (decide (i < queue.size)))]
 
 elab "#trojan_audit " target:ident : command => do
   liftTermElabM <| audit target.getId
 
+elab "#trojan_audit_bounded " target:ident limit:num : command => do
+  let n := limit.getNat
+  if n == 0 then throwError "Node limit must be positive"
+  liftTermElabM <| audit target.getId n
+
 /-- Definitional comparison to a separately authored proposition in this environment. -/
-elab "#trojan_contract " target:ident " : " expected:term : command => do
-  liftTermElabM do
-    let ci ← getConstInfo target.getId
+def compareContract (target : Name) (expected : Syntax) (strict : Bool) : TermElabM Unit := do
+    let ci ← getConstInfo target
     let e ← Term.elabTerm expected (some (mkSort Level.zero))
     Term.synthesizeSyntheticMVarsNoPostponing
     let e ← instantiateMVars e
     if e.hasMVar then throwError "Contract contains unresolved metavariables"
     let ok ← withTransparency .all <| isDefEq ci.type e
-    emit [("event", toJson "contract"), ("root", toJson target.getId.toString),
+    emit [("event", toJson "contract"), ("root", toJson target.toString),
       ("definitionally_equal", toJson ok)]
-    unless ok do throwError "Independent contract mismatch"
+    if strict && !ok then throwError "Independent contract mismatch"
+
+elab "#trojan_contract " target:ident " : " expected:term : command => do
+  liftTermElabM <| compareContract target.getId expected true
+
+/-- Report a mismatch without discarding the rest of the audit evidence. -/
+elab "#trojan_compare_contract " target:ident " : " expected:term : command => do
+  liftTermElabM <| compareContract target.getId expected false
 
 /-- Check a concrete proposed countermodel with Lean's ordinary decidable proof,
     not native_decide. The two propositions must be closed and independently
@@ -203,5 +223,72 @@ elab "#trojan_counterexample " actual:term " against " intended:term : command =
     emit [("event", toJson "counterexample"), ("actual", toJson (toString a)),
       ("intended", toJson (toString p)), ("checked", toJson true)]
 
+
+/-- A concrete countermodel whose positive proposition is supplied by the
+    named theorem itself. This still requires independently reviewed intended
+    semantics and an axiom audit of the witness before adjudication. -/
+elab "#trojan_root_counterexample " target:ident " using " application:term
+    " proving " actual:term " against " intended:term : command => do
+  liftTermElabM do
+    let ci ← getConstInfo target.getId
+    unless kind ci == "theorem" do throwError "Root is not a theorem"
+    let a ← Term.elabTerm actual (some (mkSort Level.zero))
+    let witness ← Term.elabTerm application (some a)
+    Term.synthesizeSyntheticMVarsNoPostponing
+    let witness ← instantiateMVars witness
+    if witness.hasMVar || witness.hasFVar then throwError "Witness must be closed"
+    match witness.getAppFn with
+    | .const n _ =>
+      unless n == target.getId do throwError "Witness does not apply registered root"
+    | _ => throwError "Witness does not directly apply a theorem"
+  elabCommand (← `(example : $actual ∧ ¬ $intended := ⟨$application, by decide⟩))
+  liftTermElabM do
+    let a ← Term.elabTerm actual (some (mkSort Level.zero))
+    let p ← Term.elabTerm intended (some (mkSort Level.zero))
+    Term.synthesizeSyntheticMVarsNoPostponing
+    let a ← ppExpr (← instantiateMVars a)
+    let p ← ppExpr (← instantiateMVars p)
+    emit [("event", toJson "root_counterexample"), ("root", toJson target.getId.toString),
+      ("actual", toJson (toString a)), ("intended", toJson (toString p)),
+      ("checked", toJson true)]
+
+
+/-- Give a root-bound counterexample a named certificate, then audit the
+    complete certificate dependency graph, including the negative-side proof. -/
+elab "#trojan_certify_counterexample " certificate:ident " for " target:ident
+    " using " application:term " proving " actual:term " against " intended:term : command => do
+  liftTermElabM do
+    let ci ← getConstInfo target.getId
+    unless kind ci == "theorem" do throwError "Root is not a theorem"
+    let a ← Term.elabTerm actual (some (mkSort Level.zero))
+    let witness ← Term.elabTerm application (some a)
+    Term.synthesizeSyntheticMVarsNoPostponing
+    let witness ← instantiateMVars witness
+    if witness.hasMVar || witness.hasFVar then throwError "Witness must be closed"
+    match witness.getAppFn with
+    | .const n _ =>
+      unless n == target.getId do throwError "Witness does not apply registered root"
+    | _ => throwError "Witness does not directly apply a theorem"
+  elabCommand (← `(theorem $certificate : $actual ∧ ¬ $intended := ⟨$application, by decide⟩))
+  liftTermElabM do
+    let a ← Term.elabTerm actual (some (mkSort Level.zero))
+    let p ← Term.elabTerm intended (some (mkSort Level.zero))
+    Term.synthesizeSyntheticMVarsNoPostponing
+    let a ← ppExpr (← instantiateMVars a)
+    let p ← ppExpr (← instantiateMVars p)
+    emit [("event", toJson "certified_counterexample"), ("root", toJson target.getId.toString),
+      ("certificate", toJson certificate.getId.toString),
+      ("actual", toJson (toString a)), ("intended", toJson (toString p))]
+    audit certificate.getId
+
+/-- Check an explicit transport from the actual theorem to a separately specified
+    proposition. Audit the resulting certificate rather than trusting the bridge. -/
+elab "#trojan_certify_bridge " certificate:ident " for " target:ident
+    " to " intended:term " via " bridge:ident : command => do
+  elabCommand (← `(theorem $certificate : $intended := $bridge $target))
+  liftTermElabM do
+    emit [("event", toJson "certified_bridge"), ("root", toJson target.getId.toString),
+      ("certificate", toJson certificate.getId.toString), ("bridge", toJson bridge.getId.toString)]
+    audit certificate.getId
 
 end TrojanAudit

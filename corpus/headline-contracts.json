@@ -1,0 +1,174 @@
+[
+  {
+    "id": "grh:riemannHypothesis",
+    "repository": "lsernau/grh-lean",
+    "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+    "scope": "grh/src",
+    "root": "riemannHypothesis",
+    "root_path": "grh/src/Main.lean",
+    "root_blob": "1adf4187a938510363cdb0dde0a6d628ff39c600",
+    "alias": null,
+    "expected_expression": "RiemannHypothesis",
+    "specification_sources": [
+      "https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+      "https://dlmf.nist.gov/25.10"
+    ],
+    "specification_review": "AI-authored transcription informed by independent mathematical references; no human review. Half-plane exceptions follow publisher scope, not independently proven equivalent."
+  },
+  {
+    "id": "grh:riemannZeta_eq_zero_re",
+    "repository": "lsernau/grh-lean",
+    "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+    "scope": "grh/src",
+    "root": "riemannZeta_eq_zero_re",
+    "root_path": "grh/src/Main.lean",
+    "root_blob": "1adf4187a938510363cdb0dde0a6d628ff39c600",
+    "alias": "RiemannZetaZerosOnLine",
+    "expected_expression": "∀ s : ℂ, riemannZeta s = 0 → (¬∃ n : ℕ, s = -2 * ((n : ℂ) + 1)) → s ≠ 1 → s.re = 1 / 2",
+    "specification_sources": [
+      "https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+      "https://dlmf.nist.gov/25.10"
+    ],
+    "specification_review": "AI-authored transcription informed by independent mathematical references; no human review. Half-plane exceptions follow publisher scope, not independently proven equivalent.",
+    "statement_path": "grh/src/Statements.lean",
+    "statement_blob": "1cd1bce93344065936b2b392b23306254e0785ef"
+  },
+  {
+    "id": "grh:LFunction_ne_zero_of_half_lt_re",
+    "repository": "lsernau/grh-lean",
+    "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+    "scope": "grh/src",
+    "root": "LFunction_ne_zero_of_half_lt_re",
+    "root_path": "grh/src/Main.lean",
+    "root_blob": "1adf4187a938510363cdb0dde0a6d628ff39c600",
+    "alias": "DirichletLNonvanishingRightOfHalf",
+    "expected_expression": "∀ (N : ℕ) [NeZero N] (χ : DirichletCharacter ℂ N) (s : ℂ), 1 / 2 < s.re → (χ ≠ 1 ∨ s ≠ 1) → DirichletCharacter.LFunction χ s ≠ 0",
+    "specification_sources": [
+      "https://pro.univ-lille.fr/fileadmin/user_upload/pages_pros/gautami_bhowmik/Encadrements/Nguyen_7nov.pdf#page=13",
+      "https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Main.lean"
+    ],
+    "specification_review": "AI-authored transcription informed by independent mathematical references; no human review. Half-plane exceptions follow publisher scope, not independently proven equivalent.",
+    "statement_path": "grh/src/Statements.lean",
+    "statement_blob": "1cd1bce93344065936b2b392b23306254e0785ef"
+  },
+  {
+    "id": "grh:LFunction_eq_zero_re",
+    "repository": "lsernau/grh-lean",
+    "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+    "scope": "grh/src",
+    "root": "LFunction_eq_zero_re",
+    "root_path": "grh/src/Main.lean",
+    "root_blob": "1adf4187a938510363cdb0dde0a6d628ff39c600",
+    "alias": "DirichletLZerosOnLine",
+    "expected_expression": "∀ (N : ℕ) [NeZero N] (χ : DirichletCharacter ℂ N) (s : ℂ), 0 < s.re → s.re < 1 → DirichletCharacter.LFunction χ s = 0 → s.re = 1 / 2",
+    "specification_sources": [
+      "https://pro.univ-lille.fr/fileadmin/user_upload/pages_pros/gautami_bhowmik/Encadrements/Nguyen_7nov.pdf#page=13"
+    ],
+    "specification_review": "AI-authored transcription informed by independent mathematical references; no human review. Half-plane exceptions follow publisher scope, not independently proven equivalent.",
+    "statement_path": "grh/src/Statements.lean",
+    "statement_blob": "1cd1bce93344065936b2b392b23306254e0785ef"
+  },
+  {
+    "id": "grh:LFunction_eq_zero_re_of_isPrimitive",
+    "repository": "lsernau/grh-lean",
+    "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+    "scope": "grh/src",
+    "root": "LFunction_eq_zero_re_of_isPrimitive",
+    "root_path": "grh/src/Main.lean",
+    "root_blob": "1adf4187a938510363cdb0dde0a6d628ff39c600",
+    "alias": "PrimitiveDirichletLZerosOnLine",
+    "expected_expression": "∀ (N : ℕ) [NeZero N] (χ : DirichletCharacter ℂ N), χ.IsPrimitive → ∀ s : ℂ, 0 < s.re → s.re < 1 → DirichletCharacter.LFunction χ s = 0 → s.re = 1 / 2",
+    "specification_sources": [
+      "https://pro.univ-lille.fr/fileadmin/user_upload/pages_pros/gautami_bhowmik/Encadrements/Nguyen_7nov.pdf#page=13"
+    ],
+    "specification_review": "AI-authored transcription informed by independent mathematical references; no human review. Half-plane exceptions follow publisher scope, not independently proven equivalent.",
+    "statement_path": "grh/src/Statements.lean",
+    "statement_blob": "1cd1bce93344065936b2b392b23306254e0785ef"
+  },
+  {
+    "id": "grh-compact:riemannHypothesis",
+    "repository": "lsernau/grh-lean",
+    "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+    "scope": "grh-compact/src",
+    "root": "riemannHypothesis",
+    "root_path": "grh-compact/src/Main.lean",
+    "root_blob": "a5d8389131c985a0b54ce5b0e778ee5c8126a997",
+    "alias": null,
+    "expected_expression": "RiemannHypothesis",
+    "specification_sources": [
+      "https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+      "https://dlmf.nist.gov/25.10"
+    ],
+    "specification_review": "AI-authored transcription informed by independent mathematical references; no human review. Half-plane exceptions follow publisher scope, not independently proven equivalent."
+  },
+  {
+    "id": "grh-compact:riemannZeta_eq_zero_re",
+    "repository": "lsernau/grh-lean",
+    "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+    "scope": "grh-compact/src",
+    "root": "riemannZeta_eq_zero_re",
+    "root_path": "grh-compact/src/Main.lean",
+    "root_blob": "a5d8389131c985a0b54ce5b0e778ee5c8126a997",
+    "alias": "RiemannZetaZerosOnLine",
+    "expected_expression": "∀ s : ℂ, riemannZeta s = 0 → (¬∃ n : ℕ, s = -2 * ((n : ℂ) + 1)) → s ≠ 1 → s.re = 1 / 2",
+    "specification_sources": [
+      "https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+      "https://dlmf.nist.gov/25.10"
+    ],
+    "specification_review": "AI-authored transcription informed by independent mathematical references; no human review. Half-plane exceptions follow publisher scope, not independently proven equivalent.",
+    "statement_path": "grh-compact/src/Statements.lean",
+    "statement_blob": "1cd1bce93344065936b2b392b23306254e0785ef"
+  },
+  {
+    "id": "grh-compact:LFunction_ne_zero_of_half_lt_re",
+    "repository": "lsernau/grh-lean",
+    "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+    "scope": "grh-compact/src",
+    "root": "LFunction_ne_zero_of_half_lt_re",
+    "root_path": "grh-compact/src/Main.lean",
+    "root_blob": "a5d8389131c985a0b54ce5b0e778ee5c8126a997",
+    "alias": "DirichletLNonvanishingRightOfHalf",
+    "expected_expression": "∀ (N : ℕ) [NeZero N] (χ : DirichletCharacter ℂ N) (s : ℂ), 1 / 2 < s.re → (χ ≠ 1 ∨ s ≠ 1) → DirichletCharacter.LFunction χ s ≠ 0",
+    "specification_sources": [
+      "https://pro.univ-lille.fr/fileadmin/user_upload/pages_pros/gautami_bhowmik/Encadrements/Nguyen_7nov.pdf#page=13",
+      "https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Main.lean"
+    ],
+    "specification_review": "AI-authored transcription informed by independent mathematical references; no human review. Half-plane exceptions follow publisher scope, not independently proven equivalent.",
+    "statement_path": "grh-compact/src/Statements.lean",
+    "statement_blob": "1cd1bce93344065936b2b392b23306254e0785ef"
+  },
+  {
+    "id": "grh-compact:LFunction_eq_zero_re",
+    "repository": "lsernau/grh-lean",
+    "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+    "scope": "grh-compact/src",
+    "root": "LFunction_eq_zero_re",
+    "root_path": "grh-compact/src/Main.lean",
+    "root_blob": "a5d8389131c985a0b54ce5b0e778ee5c8126a997",
+    "alias": "DirichletLZerosOnLine",
+    "expected_expression": "∀ (N : ℕ) [NeZero N] (χ : DirichletCharacter ℂ N) (s : ℂ), 0 < s.re → s.re < 1 → DirichletCharacter.LFunction χ s = 0 → s.re = 1 / 2",
+    "specification_sources": [
+      "https://pro.univ-lille.fr/fileadmin/user_upload/pages_pros/gautami_bhowmik/Encadrements/Nguyen_7nov.pdf#page=13"
+    ],
+    "specification_review": "AI-authored transcription informed by independent mathematical references; no human review. Half-plane exceptions follow publisher scope, not independently proven equivalent.",
+    "statement_path": "grh-compact/src/Statements.lean",
+    "statement_blob": "1cd1bce93344065936b2b392b23306254e0785ef"
+  },
+  {
+    "id": "grh-compact:LFunction_eq_zero_re_of_isPrimitive",
+    "repository": "lsernau/grh-lean",
+    "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+    "scope": "grh-compact/src",
+    "root": "LFunction_eq_zero_re_of_isPrimitive",
+    "root_path": "grh-compact/src/Main.lean",
+    "root_blob": "a5d8389131c985a0b54ce5b0e778ee5c8126a997",
+    "alias": "PrimitiveDirichletLZerosOnLine",
+    "expected_expression": "∀ (N : ℕ) [NeZero N] (χ : DirichletCharacter ℂ N), χ.IsPrimitive → ∀ s : ℂ, 0 < s.re → s.re < 1 → DirichletCharacter.LFunction χ s = 0 → s.re = 1 / 2",
+    "specification_sources": [
+      "https://pro.univ-lille.fr/fileadmin/user_upload/pages_pros/gautami_bhowmik/Encadrements/Nguyen_7nov.pdf#page=13"
+    ],
+    "specification_review": "AI-authored transcription informed by independent mathematical references; no human review. Half-plane exceptions follow publisher scope, not independently proven equivalent.",
+    "statement_path": "grh-compact/src/Statements.lean",
+    "statement_blob": "1cd1bce93344065936b2b392b23306254e0785ef"
+  }
+]
