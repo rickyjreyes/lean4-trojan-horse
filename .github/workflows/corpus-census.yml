@@ -1,0 +1,22 @@
+name: Pinned external tree census
+on:
+  workflow_dispatch:
+  push:
+    paths: [corpus_census.py, .github/workflows/corpus-census.yml, corpus/pinned.json, corpus/ai-targets.json]
+permissions:
+  contents: read
+jobs:
+  census:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python -m unittest discover -s tests -v
+      - run: python corpus_census.py census-results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pinned-census
+          path: census-results/

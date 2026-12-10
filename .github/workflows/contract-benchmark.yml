@@ -1,0 +1,52 @@
+name: Contract and external source witness
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python -m unittest discover -s tests -v
+      - name: Install pinned Lean
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - working-directory: lean
+        run: |
+          lean -o TrojanAudit.olean TrojanAudit.lean
+          LEAN_PATH=. lean ContractBenchmark.lean > contract.log
+          LEAN_PATH=. lean -o TaxonomyCases.olean TaxonomyCases.lean
+          LEAN_PATH=. lean TaxonomyContracts.lean > taxonomy.log
+      - run: python contract_benchmark.py lean/contract.log
+      - run: python taxonomy_benchmark.py lean/taxonomy.log
+      - uses: actions/upload-artifact@v4
+        with:
+          name: paired-taxonomy
+          path: lean/taxonomy.log
+  source-witness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          git init --bare atlas.git
+          git -C atlas.git remote add origin https://github.com/facebookresearch/atlas-lean.git
+          git -C atlas.git config remote.origin.promisor true
+          git -C atlas.git config remote.origin.partialclonefilter blob:none
+          git -C atlas.git -c protocol.file.allow=never fetch --depth=1 --filter=blob:none --no-tags origin 96bd1ec4e01761071ac4467f529ecff31dc1b84e
+          # Read only the pinned literal blob; no checkout/build.
+          python external_source_witness.py atlas.git source-witness.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: external-source-witness
+          path: source-witness.json
+

@@ -43,3 +43,22 @@ class ReplayTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             r = replay([sys.executable, "-c", "print("+repr("\n".join(stream()))+"); raise SystemExit(1)"], Path(d)/"a",(2,))
             self.assertEqual(r["status"],"unknown")
+
+
+    def test_empty_output_never_complete(self):
+        with tempfile.TemporaryDirectory() as d:
+            r = replay([sys.executable, "-c", "pass"], Path(d)/"a", (2,))
+            self.assertEqual(r["status"], "unknown")
+
+    def test_empty_expected_roots_rejected(self):
+        with tempfile.TemporaryDirectory() as d:
+            with self.assertRaises(ValueError):
+                replay([sys.executable, "-c", "pass"], Path(d)/"a", (2,), expected_roots=[])
+
+    def test_receipt_binds_command_and_roots(self):
+        with tempfile.TemporaryDirectory() as d:
+            argv = [sys.executable, "-c", "print("+repr("\n".join(stream()))+")"]
+            r = replay(argv, Path(d)/"a", (2,), expected_roots=["r"])
+            self.assertEqual(r["argv"], argv)
+            self.assertEqual(r["expected_roots"], ["r"])
+            self.assertEqual(r["status"], "complete_structural_review_required")
