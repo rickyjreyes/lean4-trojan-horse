@@ -61,6 +61,7 @@ def summarize(records, expected):
     return dict(pinned_revisions=len(expected), complete_trees=len(good),
                 paths=sum(r["paths"] for r in good),
                 regular_paths=sum(r["regular_paths"] for r in good),
+                nonregular_paths=sum(r["paths"]-r["regular_paths"] for r in good),
                 globally_unique_regular_blobs=len(blobs),
                 complete=len(good)==len(expected),
                 unresolved=[r["repository"] for r in records if r["status"]!="tree_complete"],
@@ -99,3 +100,4 @@ def main():
     return 0 if report["complete"] else 2
 if __name__=="__main__":
     raise SystemExit(main())
+
