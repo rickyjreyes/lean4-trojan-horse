@@ -169,7 +169,7 @@ def audit (root : Name) (nodeLimit : Nat := 0) : MetaM Unit := do
   emit [("event", toJson "end"), ("root", toJson root.toString),
     ("visited", toJson i), ("analysis_errors", toJson failures),
     ("discovered", toJson queue.size), ("node_limit", toJson nodeLimit),
-    ("truncated", toJson (i < queue.size))]
+    ("truncated", toJson (decide (i < queue.size)))]
 
 elab "#trojan_audit " target:ident : command => do
   liftTermElabM <| audit target.getId
