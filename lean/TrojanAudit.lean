@@ -119,7 +119,7 @@ def inspectTheorem (n : Name) (ci : ConstantInfo) : MetaM Unit := do
           finding n "conclusion_present_as_premise" "type"
 
 /-- Transitive type, value and kernel metadata dependencies. No namespace whitelist. -/
-def audit (root : Name) : MetaM Unit := do
+def audit (root : Name) (nodeLimit : Nat := 0) : MetaM Unit := do
   let env ← getEnv
   unless (env.find? root).isSome do
     throwError "Unknown audit root {root}"
@@ -131,7 +131,7 @@ def audit (root : Name) : MetaM Unit := do
   let mut seen : Std.HashSet Name := ({} : Std.HashSet Name).insert root
   let mut i := 0
   let mut failures := 0
-  while i < queue.size do
+  while i < queue.size && (nodeLimit == 0 || i < nodeLimit) do
     let n := queue[i]!
     i := i + 1
     match env.find? n with
@@ -167,10 +167,17 @@ def audit (root : Name) : MetaM Unit := do
         failures := failures + 1
         emit [("event", toJson "analysis_error"), ("declaration", toJson n.toString)]
   emit [("event", toJson "end"), ("root", toJson root.toString),
-    ("visited", toJson queue.size), ("analysis_errors", toJson failures)]
+    ("visited", toJson i), ("analysis_errors", toJson failures),
+    ("discovered", toJson queue.size), ("node_limit", toJson nodeLimit),
+    ("truncated", toJson (decide (i < queue.size)))]
 
 elab "#trojan_audit " target:ident : command => do
   liftTermElabM <| audit target.getId
+
+elab "#trojan_audit_bounded " target:ident limit:num : command => do
+  let n := limit.getNat
+  if n == 0 then throwError "Node limit must be positive"
+  liftTermElabM <| audit target.getId n
 
 /-- Definitional comparison to a separately authored proposition in this environment. -/
 def compareContract (target : Name) (expected : Syntax) (strict : Bool) : TermElabM Unit := do
