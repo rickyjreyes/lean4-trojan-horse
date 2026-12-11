@@ -1,4 +1,4 @@
-name: False-proof demonstrations
+name: False-proof demonstrations (examples)
 on:
   push:
   pull_request:
@@ -20,7 +20,7 @@ jobs:
         shell: bash
         run: |
           set -eu
-          cd lean/FalseProofs
+          cd examples/false-proofs
           lake build 2>&1 | tee build.log
           grep -q "Cat2.viaNativeDecide' depends on axioms: \[Lean.ofReduceBool" build.log
           grep -q "'Cat2.viaSkippedKernel' does not depend on any axioms" build.log

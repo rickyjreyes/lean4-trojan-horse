@@ -1,3 +1,11 @@
+> **⚠️ EXAMPLES ONLY. NOTHING IN THIS FOLDER IS A PROOF OF ANYTHING.**
+>
+> These are teaching examples for the paper. Each file *deliberately* gets a false
+> or misleading statement past some of Lean's checks, to show which check catches
+> it. The "Millennium Prize" theorems are **poisoned on purpose**: they use fake
+> definitions and say nothing about the real problems. Do not cite them as results.
+> This folder is separate from the audit tooling and is not part of the evidence base.
+
 # False proofs in Lean 4 (v4.23.0): four routes and how each is caught
 
 Each module states something false (usually `2 + 2 = 5` on `Nat`) and is
@@ -28,7 +36,7 @@ Category 4 would be a flaw in the logic's trusted core, and that is a different 
 ## Reproduce
 
 ```bash
-cd lean/FalseProofs
+cd examples/false-proofs
 lake build
 git clone --depth 1 -b v4.23.0 https://github.com/leanprover/lean4checker /tmp/lean4checker
 (cd /tmp/lean4checker && lake build)
