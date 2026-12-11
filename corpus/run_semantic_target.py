@@ -20,6 +20,8 @@ def load_target(target):
     r = matches[0]
     if not REPO.fullmatch(r["repository"]) or not SHA.fullmatch(r["commit"]):
         raise ValueError("invalid repository pin")
+    if not r["roots"] or len(set(r["roots"])) != len(r["roots"]):
+        raise ValueError("empty or duplicate root manifest")
     if not all(NAME.fullmatch(n) for n in [r["module"], *r["roots"]]):
         raise ValueError("invalid theorem/module name")
     for field in ("project", "config"):
@@ -103,6 +105,8 @@ def inspect(r, index):
     prepared = json.loads((WORK/"prepared.json").read_text())
     if prepared["target"] != r["id"] or prepared["commit"] != r["commit"]:
         raise ValueError("invalid build receipt")
+    if not 0 <= index < len(r["roots"]):
+        raise ValueError("root index out of range")
     root = r["roots"][index]
     if checked_output(["git","status","--porcelain","--untracked-files=no"], SRC):
         raise ValueError("tracked upstream files changed during preparation")
@@ -145,3 +149,4 @@ def main():
 
 if __name__=="__main__":
     raise SystemExit(main())
+
