@@ -46,3 +46,54 @@ done
   gives more independence against Category-4 bugs.
 - `#print axioms` runs inside the environment it audits. Cat2b shows that a
   metaprogram in the candidate's own source can make it report "no axioms".
+
+# The seven Millennium Prize problems, "proved" by poisoned definitions
+
+`FalseProofs/Millennium/` has one file per problem. Each states something that
+**reads like** the Clay problem, and Lean accepts each proof:
+
+- `lake build` accepts every file;
+- every file passes lean4checker replay;
+- `#print axioms` shows nothing beyond `propext`, `Classical.choice`, `Quot.sound`
+  (three of the seven use no axioms at all).
+
+**None of these is a proof of anything.** Lean checked each theorem correctly. The
+theorem is true *about the definitions in the file*, and those definitions are
+not the mathematical objects named. Each file says up front how it was poisoned.
+
+| File | Theorem | Poison technique | Axioms |
+|---|---|---|---|
+| `RiemannHypothesis` | `riemann_hypothesis` | vacuous hypothesis: `riemannZeta` is the constant 1, so it has no zeros | `propext` |
+| `PvsNP` | `P_eq_NP` | a "machine" is any function, including a non-computable oracle | standard 3 |
+| `NavierStokes` | `navier_stokes_global_regularity` | degenerate number type: `ℝ` has one element | `propext` |
+| `YangMills` | `yang_mills_mass_gap` | trivial one-state model; "is Yang–Mills" only checks a label | none |
+| `Hodge` | `hodge_conjecture` | an "algebraic cycle" is a structure that just stores a class | none |
+| `BirchSwinnertonDyer` | `birch_swinnerton_dyer` | hidden zero parameter: both ranks computed with search bound `0` | none |
+| `Poincare` | `poincare_conjecture` | "homeomorphic" = continuous maps both ways, not inverse (the conjecture is true, proved by Perelman) | standard 3 |
+
+`FalseProofs/Millennium/Audit.lean` runs `#print axioms` (passes everything) and
+`#audit` from `FalseProofs/StatementAudit.lean`. `#audit` walks each statement's
+definitions to every constant not defined in an allowlisted module (`Init`,
+`Std`, `Lean`). It reports `AUDIT FAIL` for all seven and `AUDIT PASS` for an
+honest control.
+
+## What this shows, and what it does not
+
+It shows that **a kernel-checked Lean theorem certifies the statement as
+written, not the statement as named.** A Lean check is sufficient for
+correctness *relative to the definitions*. It is not sufficient evidence that a
+famous problem was solved. You also need:
+
+1. a statement frozen independently of the prover, ideally built only from
+   pinned library definitions (Mathlib, for example, already contains a
+   `RiemannHypothesis` definition);
+2. an audit of every definition the statement reaches;
+3. the axiom check and independent replay from Categories 1–2.
+
+It does **not** show that Lean's logic or kernel is unsound. That would be
+Category 4, which is still not demonstrated.
+
+The `#audit` allowlist is a screen, not a judge. A real formalization outside
+Mathlib would also fail it because it defines its own objects. `AUDIT FAIL` means
+"a human must compare these definitions against the real mathematics", not
+"this is wrong".
