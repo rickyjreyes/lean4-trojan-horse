@@ -2,23 +2,28 @@ name: Remediation smoke test
 on:
   push:
   pull_request:
+permissions:
+  contents: read
 jobs:
   smoke:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - uses: leanprover/lean-action@v1
         with:
-          auto-config: false
-          build: false
-          test: false
+          persist-credentials: false
+      - name: Install pinned Lean
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
       - name: Exercise actual Lean builds and rollback
         shell: bash
         run: |
           set -eu
           export ROOT="$PWD"
           export PROJECT="$(mktemp -d)"
-          cp lean-toolchain "$PROJECT/"
+          cp lean/lean-toolchain "$PROJECT/"
+          (cd "$PROJECT" && lean --version && lake --version)
           cat > "$PROJECT/lakefile.lean" <<'EOF'
           import Lake
           open Lake DSL
@@ -32,6 +37,9 @@ jobs:
           theorem dependent : ∃ n : Nat, n = n := by
             let witness : Nat := 7
             exact ⟨witness, rfl⟩
+          theorem implicitDependency : ∃ n : Nat, n = n := by
+            let hidden : Nat := 13
+            exact ⟨(by assumption : Nat), rfl⟩
           EOF
           python - <<'PY'
           import os, sys
@@ -44,7 +52,10 @@ jobs:
           source = (root / "Smoke.lean").read_text()
           assert "let unused" not in source, events
           assert "let witness" in source, events
+          assert "let hidden" in source, events
+          assert any(e["status"] == "build_failed" and e["line"] == 8 for e in events), events
           assert any(e["status"] == "removed_build_verified" for e in events), events
           PY
           cd "$PROJECT"
           lake build
+          rm -rf "$PROJECT"
