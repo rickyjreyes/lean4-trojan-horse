@@ -14,6 +14,14 @@ See the [evidence dashboard](evidence/README.md). Initial reproducible findings:
 
 These are verification-policy and source-level findings, not established mathematical failures. The headline semantic verdicts remain unresolved.
 
+## Examples (not evidence)
+
+[`examples/false-proofs/`](examples/false-proofs/README.md) holds **deliberately
+false or poisoned Lean proofs, for illustration only.** They include seven
+"Millennium Prize" statements that pass `lake build`, lean4checker and
+`#print axioms` but are true only of fake definitions. They show why the
+statement itself has to be audited. They are not findings and not proofs.
+
 ## Research design
 
 The paper specifies two tracks: an ecosystem-wide external Lean census and an accepted-proof dependency-aware forensic audit. See [execution contract](docs/execution.md) and [paper-aligned 13 failure mechanisms](docs/taxonomy.md). Author-owned upstream research is excluded from empirical evidence.

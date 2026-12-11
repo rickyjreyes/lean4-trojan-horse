@@ -1,0 +1,47 @@
+name: False-proof demonstrations (examples)
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install pinned Lean
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Build demos and check expected detections
+        shell: bash
+        run: |
+          set -eu
+          cd examples/false-proofs
+          lake build 2>&1 | tee build.log
+          grep -q "Cat2.viaNativeDecide' depends on axioms: \[Lean.ofReduceBool" build.log
+          grep -q "'Cat2.viaSkippedKernel' does not depend on any axioms" build.log
+          grep -q "statement depends on untrusted local definitions \[Cat3.poisonFive\]" build.log
+          for t in RH.riemann_hypothesis PvsNP.P_eq_NP NavierStokes.navier_stokes_global_regularity \
+                   YangMills.yang_mills_mass_gap Hodge.hodge_conjecture BSD.birch_swinnerton_dyer \
+                   Poincare.poincare_conjecture; do
+            grep -q "AUDIT FAIL Millennium.$t" build.log
+          done
+          grep -q "AUDIT PASS honest_control" build.log
+          ! grep -E "Millennium.*depends on axioms: .*(sorryAx|ofReduceBool)" build.log
+          git clone --depth 1 -b v4.23.0 https://github.com/leanprover/lean4checker "$RUNNER_TEMP/lc"
+          (cd "$RUNNER_TEMP/lc" && lake build)
+          CK="$RUNNER_TEMP/lc/.lake/build/bin/lean4checker"
+          lake env "$CK" FalseProofs.Cat1_AxiomsSorry
+          lake env "$CK" FalseProofs.Cat3_DefinitionPoisoning
+          lake env "$CK" FalseProofs.Cat4_KernelBug
+          for m in RiemannHypothesis PvsNP NavierStokes YangMills Hodge BirchSwinnertonDyer Poincare; do
+            lake env "$CK" FalseProofs.Millennium.$m
+          done
+          ! lake env "$CK" FalseProofs.Cat2a_NativeDecide
+          out="$(lake env "$CK" FalseProofs.Cat2b_SkipKernel 2>&1 || true)"
+          echo "$out"
+          echo "$out" | grep -q "declaration type mismatch, 'Cat2.viaSkippedKernel'"
