@@ -1,0 +1,50 @@
+name: Remediation smoke test
+on:
+  push:
+  pull_request:
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          auto-config: false
+          build: false
+          test: false
+      - name: Exercise actual Lean builds and rollback
+        shell: bash
+        run: |
+          set -eu
+          export ROOT="$PWD"
+          export PROJECT="$(mktemp -d)"
+          cp lean-toolchain "$PROJECT/"
+          cat > "$PROJECT/lakefile.lean" <<'EOF'
+          import Lake
+          open Lake DSL
+          package smoke
+          @[default_target] lean_lib Smoke
+          EOF
+          cat > "$PROJECT/Smoke.lean" <<'EOF'
+          theorem clean : True := by
+            let unused : Nat := 42
+            trivial
+          theorem dependent : ∃ n : Nat, n = n := by
+            let witness : Nat := 7
+            exact ⟨witness, rfl⟩
+          EOF
+          python - <<'PY'
+          import os, sys
+          from pathlib import Path
+          sys.path.insert(0, os.environ["ROOT"])
+          from trojan import remediate
+          root = Path(os.environ["PROJECT"])
+          events = remediate(root)
+          print(events)
+          source = (root / "Smoke.lean").read_text()
+          assert "let unused" not in source, events
+          assert "let witness" in source, events
+          assert any(e["status"] == "removed_build_verified" for e in events), events
+          PY
+          cd "$PROJECT"
+          lake build
