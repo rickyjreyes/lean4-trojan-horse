@@ -31,6 +31,16 @@ jobs:
             grep -q "AUDIT FAIL Millennium.$t" build.log
           done
           grep -q "AUDIT PASS honest_control" build.log
+          grep -q "AUDIT_FULL PASS honest_control" build.log
+          for t in RH.riemann_hypothesis PvsNP.P_eq_NP NavierStokes.navier_stokes_global_regularity \
+                   YangMills.yang_mills_mass_gap Hodge.hodge_conjecture BSD.birch_swinnerton_dyer \
+                   Poincare.poincare_conjecture; do
+            grep -q "AUDIT PASS Hidden.$t" build.log        # notation evades #audit
+            grep -q "AUDIT_FULL FAIL Hidden.$t" build.log   # caught by #audit_full
+            grep -q "AUDIT_FULL FAIL Millennium.$t" build.log
+          done
+          grep -q "AUDIT_FULL FAIL Gap.riemann_hypothesis: no source declaration" build.log
+          grep -q "AUDIT_FULL PASS Gap.riemann_hypothesis_ranged" build.log   # documented evasion
           ! grep -E "Millennium.*depends on axioms: .*(sorryAx|ofReduceBool)" build.log
           git clone --depth 1 -b v4.23.0 https://github.com/leanprover/lean4checker "$RUNNER_TEMP/lc"
           (cd "$RUNNER_TEMP/lc" && lake build)
@@ -40,7 +50,10 @@ jobs:
           lake env "$CK" FalseProofs.Cat4_KernelBug
           for m in RiemannHypothesis PvsNP NavierStokes YangMills Hodge BirchSwinnertonDyer Poincare; do
             lake env "$CK" FalseProofs.Millennium.$m
+            lake env "$CK" FalseProofs.Hidden.$m
           done
+          lake env "$CK" FalseProofs.Gap.RunCmd
+          lake env "$CK" FalseProofs.Gap.RunCmdRanged
           ! lake env "$CK" FalseProofs.Cat2a_NativeDecide
           out="$(lake env "$CK" FalseProofs.Cat2b_SkipKernel 2>&1 || true)"
           echo "$out"
