@@ -30,6 +30,15 @@ clean bill of health. Only the statement audit exposes them.
 #audit Millennium.BSD.birch_swinnerton_dyer
 #audit Millennium.Poincare.poincare_conjecture
 
+#audit_full Millennium.RH.riemann_hypothesis
+#audit_full Millennium.PvsNP.P_eq_NP
+#audit_full Millennium.NavierStokes.navier_stokes_global_regularity
+#audit_full Millennium.YangMills.yang_mills_mass_gap
+#audit_full Millennium.Hodge.hodge_conjecture
+#audit_full Millennium.BSD.birch_swinnerton_dyer
+#audit_full Millennium.Poincare.poincare_conjecture
+
 -- Control: an honest statement over core definitions passes.
 theorem honest_control : ∀ n : Nat, n + 0 = n := fun _ => rfl
 #audit honest_control
+#audit_full honest_control

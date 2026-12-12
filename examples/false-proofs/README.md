@@ -105,3 +105,70 @@ The `#audit` allowlist is a screen, not a judge. A real formalization outside
 Mathlib would also fail it because it defines its own objects. `AUDIT FAIL` means
 "a human must compare these definitions against the real mathematics", not
 "this is wrong".
+
+
+# Hiding the poison from the semantic audit
+
+Can the poison be hidden from the *statement* audit as well as from `#print axioms`
+and lean4checker? Yes, in two steps. Each step was tested; the files are below.
+
+The trick is hidden from **mechanical checks only**. Every file still says
+"POISONED, NOT A PROOF" and shows the poison next to the theorem.
+
+## Step 1: notation (`FalseProofs/Hidden/`)
+
+The same seven Millennium statements, with every fake definition written as
+`local notation` (for example `ζ` ⇒ `fun _ => (1, 0)`, `ℝ` ⇒ `Unit`). Notation is
+expanded during elaboration and leaves **no constant in the statement**, so the
+stored statement mentions only core `Init`/`Std` constants.
+
+| Check | Visible poison (`Millennium/`) | Hidden in notation (`Hidden/`) |
+|---|---|---|
+| `lake build` | accepted (7/7) | accepted (7/7) |
+| lean4checker replay | passes (7/7) | passes (7/7) |
+| `#print axioms` | ≤ standard 3 (7/7) | ≤ standard 3 (7/7) |
+| repo `integrity_lint.py` | 4 flags, in Navier–Stokes and Poincaré | **0 flags** |
+| repo `scan.py` (lexical) | flags in Hodge, Navier–Stokes, Poincaré | 2 incidental flags, Poincaré only |
+| `#audit` (statement cone) | **FAIL 7/7** | **PASS 7/7: evaded** |
+| `#audit_full` | FAIL 7/7 | **FAIL 7/7** (module defines notation) |
+
+`#audit_full` (in `StatementAudit.lean`) adds two checks:
+- it flags syntax, macro and term-elaborator declarations (`ParserDescr`,
+  `Macro`, `TermElab`) in the theorem's module and the project modules it imports;
+- it flags theorems with no source declaration range.
+
+It also prints the elaborated statement, where the poison is visible:
+
+```
+∀ (s : Rat × Rat), (fun x => (1, 0)) s = (0, 0) → … → s.fst = 1 / 2
+```
+
+## Step 2: a metaprogram (`FalseProofs/Gap/`)
+
+| File | Technique | `#audit` | `#audit_full` | lean4checker |
+|---|---|---|---|---|
+| `Gap/RunCmd.lean` | `run_cmd` builds the poisoned statement and adds it with `addDecl` (fully kernel-checked) | PASS | FAIL (no source range) | passes |
+| `Gap/RunCmdRanged.lean` | the same, plus a forged `addDeclarationRanges` | PASS | **PASS: evaded** | passes |
+
+## Conclusion
+
+**Any check that runs inside the Lean environment built from the candidate's
+code can be spoofed by that code.** `#print axioms` (Cat2b), the statement cone
+(notation), and the syntax and source-range checks (`Gap/`) all fall to this.
+Each new check got past the previous trick and was then itself got past. This
+is an arms race the auditor cannot win from inside the environment.
+
+Defences that do not depend on the candidate's cooperation:
+
+1. **Freeze the statement independently.** Write the reference statement
+   separately from the prover, using pinned library definitions. Elaborate it in
+   a clean environment the candidate cannot touch. Require the candidate's
+   theorem type to be *syntactically equal* to it (or defeq, under a fixed
+   transparency).
+2. **Ban metaprogramming in candidate source**, enforced by a parser outside
+   Lean: `notation`, `macro`, `syntax`, `elab`, `run_cmd`, `#eval`,
+   `initialize`, `set_option quotPrecheck`, and `import Lean` in statement files.
+   The repo's lint has none of these rules today.
+3. **Replay independently** (lean4checker, nanoda) for the kernel-level routes.
+
+Only (1) addresses semantics. (2) and (3) shrink the attack surface.
