@@ -20,7 +20,7 @@ mismatch invalidate `theorem riemannHypothesis : RiemannHypothesis`?
 
 ## Verdict
 
-**No finding meets the acceptance criteria for invalidity.** The audit found none of
+**No finding meets the acceptance criteria for invalidity.** (Consequential-dependency follow-up: §8. On the complete compiled proof graph, every degenerate construction reaches `riemannHypothesis` only through the proof of one geometry-free proposition, `Nonempty HypsAlt`, §8.7.) The audit found none of
 the following:
 
 - a theorem-statement mismatch;
@@ -235,10 +235,35 @@ closure. It fetches, digest-checks, reads and deletes each module in turn, so it
 the constants it uses. `tools/graph_analyze.py` computes from that file the shortest root→target
 proof paths, the direct in-cone referrers and the transitive consumers.
 
-The walk takes many hours on this host. Every number in this section comes from a
-snapshot of the walk in progress (`receipts/graph_partial2.out`, about 650k cone constants, about
-115k of 175k modules processed). A constant marked "in cone" is final: edges are only ever
-added. A constant marked "not in cone" may still appear later.
+**The walk is complete** (`receipts/owalk_riemannHypothesis.out`, 3 h 47 min). It read
+146,201 of the 175,187 project modules; the others contain no constant of the cone. There were
+0 fetch errors. The cone has 1,476,922 constants (1,263,965 in project modules), and its axioms
+are exactly `propext`, `Classical.choice`, `Quot.sound`.
+
+**Index gap, and how it was closed.** The main walk left 167 referenced names unresolved. The
+cause was a bug in `tools/walk_plan.py`'s source index, which locates candidate modules:
+
+- declarations with explicit universes, `theorem X.{u}`, were indexed as `X.`;
+- in a few files, `end Foo` closing a dotted namespace `namespace A.B.Foo` lost the whole namespace.
+
+The tooling fixes:
+
+- the `.{u}` case is fixed in `walk_plan.py`;
+- the remaining 24 names were located by grep (`walk2/index_supp.tsv`);
+- `owalk` gained a supplementary mode: `OWALK_KNOWN` skips everything already walked, and
+  `OWALK_ROOTS` starts from the missed names (`tools/run_supp_walk.sh`).
+
+Two supplementary walks (`receipts/owalk_supp.out`, `owalk_supp2.out`) resolved all 127
+ordinary names. They added 1,257 project constants and no new axioms.
+
+The last 40 names are auto-generated equation lemmas (`f.eq_N`) and congruence lemmas
+(`X.congr_simp`), which no module's constant table stores. For every one of them, the base
+declaration `f` / `X` is in the cone (`receipts/realized_bases.tsv`). Their statements and
+proofs mention only `f`'s body, `X`'s type, and core/Mathlib congruence lemmas, so they add
+no edges to project constants beyond those already present.
+
+The analysis below runs on the **merged** graph: main walk plus both supplementary walks,
+1,333,240 project nodes, all reachable from the root.
 
 ### 8.2 The geometric slot on the main spine
 
@@ -256,9 +281,9 @@ riemannHypothesis → rhOfAll → allChi → everyCharacter → everyCharacter_o
 
 (The path continues 5 more edges to `geoOver_stages`. In §5 and §7 the closing lemma was named as
 `memberE_closing`. The compiled spine actually uses its variant `memberE_closing_alt_alt`;
-`memberE_closing` itself is not in the cone so far.)
+`memberE_closing` itself is not in the cone: final walk.)
 
-In-cone direct referrers of `GlobalTheory.Mem.Top.Bl.anyGeometry`, 16 in total (`graph_partial2.out`):
+In-cone direct referrers of `GlobalTheory.Mem.Top.Bl.anyGeometry`, at least these 16 (`graph_partial2.out`, a mid-walk snapshot; final paths are in `owalk_riemannHypothesis.out`):
 
 - `parametersOfDependence`;
 - `open_orbit_of_unramified_exponents_alt`;
@@ -266,7 +291,7 @@ In-cone direct referrers of `GlobalTheory.Mem.Top.Bl.anyGeometry`, 16 in total (
 - `nonempty_hyps_definite_side_of_closed_bound`;
 - every link from `hypotheses_nonempty_of_unramified_exponents_alt` down to `divEx_prov`.
 
-The faithful filter `geoOf` has no in-cone referrer.
+The faithful filter `geoOf` is **not in the cone** (final walk).
 
 **Where the geometry is erased.** Compiled types were dumped with `oshow`, raw `Expr` with fully
 qualified names (`receipts/oshow_spine.out`, `oshow_HypsAlt_mk.out.gz`).
@@ -306,12 +331,18 @@ submission contains no such proof (W4 `ablated`). The final theorem does not nee
 ### 8.3 The intersection number `inter`
 
 `DV.Geo.inter` **is** in the cone. That overturns the earlier "never consumed" wording, which was
-based on the GeoTiedPGraft closure only. Its in-cone referrers are exactly two:
-`GeoDivTr.formsT._proof_3` and `GeoDivTr.shimUT._proof_4`, both in
-`DivisionLocalDataPreservedDivisionLatticeChange`. Their compiled types begin
+based on the GeoTiedPGraft closure only. The final walk lists 7 in-cone referrers:
+
+- `AlgPkg.mk` and `AlgPkg.degA_ofW`, the structure contract;
+- `algDegenerate` and its `_proof_3`/`_proof_4`, the degenerate instance;
+- `GeoDivTr.formsT._proof_3` and `GeoDivTr.shimUT._proof_4`, in
+  `DivisionLocalDataPreservedDivisionLatticeChange`.
+
+The two `GeoDivTr` proofs have compiled types beginning
 `∀ {D : D7} {G : DV.Geo …} … {algW : ∀ j, AlgPkg D G …}` (`receipts/oshow_GeoDivTr_inter.out`). They
 are the auto-generated field proofs of `formsT`/`shimUT`, which transport an `AlgPkg`/`FormsPkg`
-along `setDiv`, field by field (`{ P with … }`).
+along `setDiv`, field by field (`{ P with … }`). The contract and the degenerate instance are
+treated in 8.7.
 
 Both are **universally quantified over the geometry `G`**. They therefore cannot use any
 property of the particular values `inter(λ,0,0) = 6`, `inter(0,λ,0) = 0`. Whatever they need
@@ -349,11 +380,12 @@ Patterns:
 - **(C)** a bridge Prop that is false on the model, so the guarded statement is vacuous there;
 - **(D)** a geometric class instantiated as `True`.
 
-| candidate | in cone (snapshot) | pattern | does it propagate to a geometry-dependent conclusion? |
+| candidate | in cone (final) | pattern | does it propagate to a geometry-dependent conclusion? |
 |---|---|---|---|
 | `anyGeometry`, `geoCl anyGeometry`, `divEx_prov`, `divEx_of_ox`, `divEx_geoCl`, `exists_divT`, `geoOver_stages`, `memberE_closing_alt_alt` | yes (spine) | D / A | no: erased at `Nonempty HypsAlt` (8.2) |
 | `DV.Geo.inter` | yes | ∀G transport | no (8.3) |
-| `geoDegenerate`, `geoDegenerateNoTau`, `padDegenerate`, `geoFl_inter`, `geoTiedP_satisfiable` | not yet | A (W1/W3) | pending end of walk; parametricity bound already applies |
+| `geoDegenerate`, `padDegenerate`, `algDegenerate` | yes, via `geoOver_stages` | A (W1/W3) | no: behind the single cut (8.7) |
+| `geoDegenerateNoTau`, `geoFl_inter`, `geoTiedP_satisfiable`, `memberE_closing`, `geoOf` | **not in cone** | n/a | n/a |
 | `divXFl`, `famFlJ`, `graft` | referenced from `geoOver_stages`/`exists_divT` | A | `GeoOver (fun _ => True)`: only the contract fields are extracted |
 | `SpectralModel.exists_sStage`, `exists_sStage_true`, `exists_sStage_loc` | yes | A | placeholder spectral fields (`Term := Unit`, `aTerm := 0`, …) are an ∃-witness of `SStage` |
 | `emptyPairs` | yes | B | used inside `countConst_eq_unscaledConst`, whose statement is ∀ Q; true for every Q, so the witness carries no information |
@@ -376,13 +408,61 @@ its fields among them, are much weaker or differently shaped than the literature
 after. That affects only how one *reads* the proof. It does not affect whether Mathlib's
 `RiemannHypothesis` follows, provided the full term is kernel-valid (§6, unresolved here).
 
-### 8.7 Still open
+### 8.7 Single vertex cut (final graph)
 
-- The walk is still running, so the in-cone status of `geoDegenerate`, `padDegenerate` and the
-  `HeightShare` constants is not final. The parametricity argument covers them either way.
+`tools/graph_cuts.py` runs on the merged graph (`receipts/graph_cuts_merged.out`). For each cut,
+it deletes that declaration and checks which targets remain reachable from `riemannHypothesis`.
+
+**Deleting the single declaration `UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound`
+disconnects all of these:**
+
+- `geoDegenerate`, `padDegenerate`, `algDegenerate`;
+- `divXFl`, `famFlJ`, `graft`, `divEx_prov`, `divEx_geoCl`;
+- both `exists_sStage`, `provisionalDivX`, `emptyPairs`, `provWithPoints`;
+- every proof-level use of `inter`: `AlgPkg.degA_ofW`, `GeoDivTr.formsT._proof_3`, `GeoDivTr.shimUT._proof_4`, `algDegenerate`.
+
+The compiled conclusion of that declaration is `Nonempty (HypsAlt …)`. Its type, and the
+type of every field of `HypsAlt.mk`, mentions no geometry (8.2). So every degenerate
+construction reaches the final theorem only through the proof of one geometry-free proposition.
+
+Three targets survive the cut. Each one's only surviving referrer:
+
+| target | only referrer reachable without the cut | why it carries no information |
+|---|---|---|
+| `anyGeometry`, `geoCl` | `parametersOfDependence := parametersOfExtension (extensionWithList hL cDep) SExt.none (geoCl anyGeometry)` | it is passed to `boundAtTwoThree_linked_of_recT (hP) (p : Parameters hL)`, which is proved **for every** `p` |
+| `inter` | `AlgPkg.mk`: the *type* of the structure constructor, reached through type definitions `closed_linkEta_of_duty → TiedDataSAlt → GeoTiedP → ShimFam → ShimU → AlgPkg` | the one `AlgPkg` contract about `inter` is `degA_ofW : degA c (G.ofW … Δ …) = G.inter (Yv c) (fun _ => Δ)`. It evaluates `inter` only at **equal arguments**, so it cannot see the off-diagonal defect. Every concrete `AlgPkg` instance in the cone is behind the cut. |
+
+Control cuts:
+
+- deleting `geoOver_stages` disconnects only the `geoDegenerate`/`padDegenerate`/`divXFl`/`famFlJ` group;
+- deleting `divEx_geoCl` disconnects that group plus `graft`/`divEx_prov`;
+- deleting `HypsAlt` (the type) disconnects nothing.
+
+### 8.8 Answer to the follow-up question
+
+- **Earliest inference whose mathematical justification is narrative-only:**
+  `divEx_geoCl`, which instantiates the geometric slot filter as `True`. The divisor-realisation
+  step of the narrative is therefore not formalised as described.
+- **Does it propagate into an invalid inference in `allChi` / `rhOfAll`?** No. Every
+  degenerate construction is confined to the proof of `Nonempty HypsAlt`, a geometry-free
+  `Prop` (8.7). Everything above it (`zero_free_all_of_green_v_win` → `imprimitive` →
+  `everyCharacter` → `allChi` → `rhOfAll`) depends on that statement and not on its proof.
+  For the result to be invalid, a kernel-checked statement would have to be false.
+- **Properties checked for the defective `inter`:**
+  - symmetry, multilinearity, numerical equivalence and positivity: no in-cone consumer requires
+    them of the model;
+  - the only demand is the diagonal identity `degA_ofW`, which ignores the off-diagonal defect;
+  - the bridge Props that require Riemann–Roch / nef behaviour are false on the model (W5) and
+    appear only as hypotheses.
+
+### 8.9 Still open
+
 - `HypsAlt` might be inhabitable degenerately, for example with an empty family class `𝒜`. Then
   `zero_free_all_of_green_v_win` would draw its content from `Green`/`VWin`/`supplyChi`
   instead. This affects only *where* the analytic content sits, not validity. It was not settled.
+- Literature fidelity of the spine Props (`HypsAlt` fields, `Row0b`, the `HypAAlt` published
+  inputs): these Lean statements are weaker than, or shaped differently from, the theorems they
+  are named after. That was not checked one theorem at a time.
 - Kernel replay of the full 175,187-module term: **blocked** here (map limit 65,530, 15 GB RAM).
 - The `oscan` constant counts in §2 include duplicated entries. An `owalk` recount of the
   CritLine closure gives 54,775 distinct constants, against the 54,817 reported by `oscan`.
@@ -402,4 +482,8 @@ LEAN_PATH="$(lake env printenv LEAN_PATH):../rh/.lake/build/lib/lean" lean Witne
 (cd tools/oscan && lake build) && oscan <rootModule> <projectRoots,comma-sep> <targetConst>...
 (cd tools/oshow && lake build) && oshow Main riemannHypothesis
 tools/source_scan.sh rh/src
+# 4. proof-dependency walk (≈4 h) and cut analysis; graph.tsv is 2.6 GB (sha256 in receipts/walk_outputs.sha256)
+python3 -I tools/walk_plan.py rh Main $S/walk && S=... R=... tools/run_walk.sh > receipts/owalk_riemannHypothesis.out
+S=... R=... tools/run_supp_walk.sh      # supplementary roots: receipts/walk2/roots.txt (then roots2.txt)
+python3 -I tools/graph_cuts.py $S/walk/graph.tsv $S/walk2/graph_supp.tsv $S/walk2/graph_supp2.tsv
 ```

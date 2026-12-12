@@ -5,7 +5,7 @@ For each cut set C (a set of declarations), BFS from the root with C removed and
 which targets are still reachable. A target that becomes unreachable when C is removed
 depends on the root *only through* C (C is a vertex cut / dominator set for it).
 
-usage: python3 -I graph_cuts.py graph.tsv
+usage: python3 -I graph_cuts.py graph.tsv [more graph files: supplementary walks]
 """
 import sys, array, collections
 ROOT = "riemannHypothesis"
@@ -28,8 +28,12 @@ def iid(n):
     if i is None:
         i = ids[n] = len(names); names.append(n); adj.append(None)
     return i
-with open(sys.argv[1], encoding="utf-8") as f:
-    for line in f:
+import itertools
+def lines():
+    for path in sys.argv[1:]:
+        with open(path, encoding="utf-8") as f: yield from f
+if True:
+    for line in lines():
         p = line.rstrip("\n").split("\t")
         if p[0] != "N": continue
         a = iid(p[1])

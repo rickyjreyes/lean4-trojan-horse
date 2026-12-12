@@ -1,0 +1,92 @@
+Sat Dec 12 07:01:39 UTC 2026
+root: riemannHypothesis
+project modules: 175187; loaded 373 (fetched on demand 304); fetch errors 0 []
+cone: 1478167 constants (1239 in project modules)
+names without source candidate (expected: external): 5
+unresolved names (referenced, never found): 41
+  GlobalTheory.ZJ.Core.exists_coord  <- (root)
+  UpperTheory.V.Hi.HSet.genW.eq_1  <- (root)
+  Formalism.IncomingBounds.Fnum.congr_simp  <- (root)
+  GlobalTheory.LocM.InvFun.evalZ.eq_1  <- (root)
+  GlobalTheory.HeightCounting.RatSide.SbD.eq_1  <- (root)
+  Formalism.L2.Host.sqQ.eq_1  <- (root)
+  GlobalTheory.HodgeDomain.tanAct.eq_1  <- (root)
+  GlobalTheory.HeightCounting.FormsStep.phiKop.eq_1  <- (root)
+  GlobalTheory.HeightCounting.FormsStep.evPol.eq_1  <- (root)
+  GlobalTheory.IndefiniteRowSideFullHecke.PlusPolynomialRoots.PhiReal.eq_1  <- (root)
+  GlobalTheory.SeriesSupportTest.dualFun.eq_1  <- (root)
+  ReciprocityTheory.ChartRestriction.G.AI.tsgPoly.eq_1  <- (root)
+  UpperTheory.V.Z.Sym.W.psPol.eq_1  <- (root)
+  UpperTheory.V.Sd.IsAlgChar.congr_simp  <- (root)
+  GlobalTheory.CentralOps.polyFun.eq_1  <- (root)
+  GroundTheory.Heights₂.Heights.LowerBoundFree.PlueckerData.ofΩ.eq_1  <- (root)
+  GroundTheory.Heights₂.Heights.LowerBoundFree.muMetric.eq_1  <- (root)
+  UpperTheory.V.Z.Sym.W.NoLk.congr_simp  <- (root)
+  GlobalTheory.ChowHt.linSubst.eq_1  <- (root)
+  Formalism.IndefR.Links.RealDat.ptY.eq_1  <- (root)
+  UpperTheory.V.W.UniversalOrdinaryDeterminantRing.DD.eq_1  <- (root)
+  GlobalTheory.FunObj.GridChoice.Classes.eq_1  <- (root)
+  GlobalTheory.ratDeg.eq_1  <- (root)
+  UpperTheory.V.Hi.DRat.congr_simp  <- (root)
+  GlobalTheory.DegCmp.IsIntDeg.eq_1  <- (root)
+  GlobalTheory.ClassCount.hBd.eq_1  <- (root)
+  GlobalTheory.TopForm.dOn.eq_1  <- (root)
+  GroundTheory.Heights₂.Heights.LowerBoundFree.meanU.eq_1  <- (root)
+  UpperTheory.V.GradeZeroInterpolatingElement.Irr.eq_1  <- (root)
+  GlobalTheory.Mem.An.zsum.eq_1  <- (root)
+  Formalism.DegreeFormula.hQ.eq_1  <- (root)
+  UpperTheory.V.Sd.chiI.eq_1  <- (root)
+  Formalism.FourierDecayAlt.LE.Sys.OnBoxes.eq_1  <- (root)
+  UpperTheory.V.Hi.HSet.MK.congr_simp  <- (root)
+  ReciprocityTheory.ChartRestriction.G.AI.volPoly.eq_1  <- (root)
+  UpperTheory.NonzeroTypeTheory.Cond.eq_1  <- (root)
+  Formalism.UG.UPts.eq_1  <- (root)
+  UpperTheory.V.Loc.Dat3.Icr.eq_1  <- (root)
+  GlobalTheory.RowClaim.defTot.eq_1  <- (root)
+  GlobalTheory.RowSatakeBound.IsUnitarySatakeAt.congr_simp  <- (root)
+  GlobalTheory.LFun.IsSysParam.congr_simp  <- (root)
+axioms in cone: #[]
+
+== Formalism.L2.Geo.geoDegenerate
+   in cone (module Formalism.LocalToGlobal.LatticeGeometry.Inhabited); dependency path from riemannHypothesis:
+     (known)   [?]
+     Formalism.L2.Geo.geoDegenerate   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+   direct referrers inside the cone: 0
+
+== Formalism.L2.Geo.padDegenerate
+   in cone (module Formalism.LocalToGlobal.LatticeGeometry.Inhabited); dependency path from riemannHypothesis:
+     (known)   [?]
+     Formalism.L2.Geo.padDegenerate   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+   direct referrers inside the cone: 0
+
+== Formalism.L2.Geo.algDegenerate
+   in cone (module Formalism.LocalToGlobal.LatticeGeometry.Inhabited); dependency path from riemannHypothesis:
+     (known)   [?]
+     Formalism.L2.Geo.algDegenerate   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+   direct referrers inside the cone: 0
+
+== Formalism.BasicNotions.DV.Geo.inter
+   in cone (module Formalism.LocalRingCardinality.DataDIV); dependency path from riemannHypothesis:
+     (known)   [?]
+     Formalism.BasicNotions.DV.Geo.inter   [Formalism.LocalRingCardinality.DataDIV]
+   direct referrers inside the cone: 0
+
+== GlobalTheory.Mem.Top.Bl.anyGeometry
+   in cone (module Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.OverIx); dependency path from riemannHypothesis:
+     (known)   [?]
+     GlobalTheory.Mem.Top.Bl.anyGeometry   [Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.OverIx]
+   direct referrers inside the cone: 0
+
+== UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound
+   in cone (module Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses); dependency path from riemannHypothesis:
+     (known)   [?]
+     UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+   direct referrers inside the cone: 0
+
+== GlobalTheory.Mem.Top.DivRec.geoOver_stages
+   in cone (module Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW); dependency path from riemannHypothesis:
+     (known)   [?]
+     GlobalTheory.Mem.Top.DivRec.geoOver_stages   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+   direct referrers inside the cone: 0
+exit=0
+Sat Dec 12 07:02:44 UTC 2026

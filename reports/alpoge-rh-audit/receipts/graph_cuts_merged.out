@@ -1,0 +1,135 @@
+nodes 1333240; reachable from riemannHypothesis: 1333240
+
+== cut ['UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound']  (cut nodes present: 1); reachable without cut: 880466
+   Formalism.L2.Geo.geoDegenerate: cut off (depends on root only through the cut)
+   Formalism.L2.Geo.padDegenerate: cut off (depends on root only through the cut)
+   Formalism.L2.Geo.divXFl: cut off (depends on root only through the cut)
+   Formalism.L2.Geo.famFlJ: cut off (depends on root only through the cut)
+   GlobalTheory.GeoGraft.graft: cut off (depends on root only through the cut)
+   GlobalTheory.Mem.Top.Bl.anyGeometry: STILL REACHABLE
+   GlobalTheory.Mem.Top.Bl.geoCl: STILL REACHABLE
+   GlobalTheory.Mem.Top.Closing.divEx_geoCl: cut off (depends on root only through the cut)
+   GlobalTheory.Mem.Top.DivRec.divEx_prov: cut off (depends on root only through the cut)
+   Formalism.BasicNotions.DV.Geo.inter: STILL REACHABLE
+   GlobalTheory.Mem.SStageInhab.exists_sStage: cut off (depends on root only through the cut)
+   GlobalTheory.Mem.SpectralModel.exists_sStage: cut off (depends on root only through the cut)
+   GlobalTheory.provisionalDivX: cut off (depends on root only through the cut)
+   GlobalTheory.CountConst.emptyPairs: cut off (depends on root only through the cut)
+   GlobalTheory.PrescribedPoints.provWithPoints: cut off (depends on root only through the cut)
+   Formalism.L2.Geo.algDegenerate: cut off (depends on root only through the cut)
+   Formalism.L2.Geo.AlgPkg.degA_ofW: cut off (depends on root only through the cut)
+   GlobalTheory.Mem.Top.Bl.WitTr.GeoDivTr.formsT._proof_3: cut off (depends on root only through the cut)
+   GlobalTheory.Mem.Top.Bl.WitTr.GeoDivTr.shimUT._proof_4: cut off (depends on root only through the cut)
+
+== cut ['GlobalTheory.Mem.Top.DivRec.geoOver_stages']  (cut nodes present: 1); reachable without cut: 1332922
+   Formalism.L2.Geo.geoDegenerate: cut off (depends on root only through the cut)
+   Formalism.L2.Geo.padDegenerate: cut off (depends on root only through the cut)
+   Formalism.L2.Geo.divXFl: cut off (depends on root only through the cut)
+   Formalism.L2.Geo.famFlJ: cut off (depends on root only through the cut)
+   GlobalTheory.GeoGraft.graft: STILL REACHABLE
+   GlobalTheory.Mem.Top.Bl.anyGeometry: STILL REACHABLE
+   GlobalTheory.Mem.Top.Bl.geoCl: STILL REACHABLE
+   GlobalTheory.Mem.Top.Closing.divEx_geoCl: STILL REACHABLE
+   GlobalTheory.Mem.Top.DivRec.divEx_prov: STILL REACHABLE
+   Formalism.BasicNotions.DV.Geo.inter: STILL REACHABLE
+   GlobalTheory.Mem.SStageInhab.exists_sStage: STILL REACHABLE
+   GlobalTheory.Mem.SpectralModel.exists_sStage: STILL REACHABLE
+   GlobalTheory.provisionalDivX: STILL REACHABLE
+   GlobalTheory.CountConst.emptyPairs: STILL REACHABLE
+   GlobalTheory.PrescribedPoints.provWithPoints: STILL REACHABLE
+   Formalism.L2.Geo.algDegenerate: cut off (depends on root only through the cut)
+   Formalism.L2.Geo.AlgPkg.degA_ofW: STILL REACHABLE
+   GlobalTheory.Mem.Top.Bl.WitTr.GeoDivTr.formsT._proof_3: STILL REACHABLE
+   GlobalTheory.Mem.Top.Bl.WitTr.GeoDivTr.shimUT._proof_4: STILL REACHABLE
+
+== cut ['GlobalTheory.Mem.Top.Closing.divEx_geoCl']  (cut nodes present: 1); reachable without cut: 1332599
+   Formalism.L2.Geo.geoDegenerate: cut off (depends on root only through the cut)
+   Formalism.L2.Geo.padDegenerate: cut off (depends on root only through the cut)
+   Formalism.L2.Geo.divXFl: cut off (depends on root only through the cut)
+   Formalism.L2.Geo.famFlJ: cut off (depends on root only through the cut)
+   GlobalTheory.GeoGraft.graft: cut off (depends on root only through the cut)
+   GlobalTheory.Mem.Top.Bl.anyGeometry: STILL REACHABLE
+   GlobalTheory.Mem.Top.Bl.geoCl: STILL REACHABLE
+   GlobalTheory.Mem.Top.Closing.divEx_geoCl: cut off (depends on root only through the cut)
+   GlobalTheory.Mem.Top.DivRec.divEx_prov: cut off (depends on root only through the cut)
+   Formalism.BasicNotions.DV.Geo.inter: STILL REACHABLE
+   GlobalTheory.Mem.SStageInhab.exists_sStage: STILL REACHABLE
+   GlobalTheory.Mem.SpectralModel.exists_sStage: STILL REACHABLE
+   GlobalTheory.provisionalDivX: STILL REACHABLE
+   GlobalTheory.CountConst.emptyPairs: STILL REACHABLE
+   GlobalTheory.PrescribedPoints.provWithPoints: STILL REACHABLE
+   Formalism.L2.Geo.algDegenerate: cut off (depends on root only through the cut)
+   Formalism.L2.Geo.AlgPkg.degA_ofW: STILL REACHABLE
+   GlobalTheory.Mem.Top.Bl.WitTr.GeoDivTr.formsT._proof_3: STILL REACHABLE
+   GlobalTheory.Mem.Top.Bl.WitTr.GeoDivTr.shimUT._proof_4: STILL REACHABLE
+
+== cut ['GlobalTheory.Fc.HypsAlt']  (cut nodes present: 1); reachable without cut: 1333239
+   Formalism.L2.Geo.geoDegenerate: STILL REACHABLE
+   Formalism.L2.Geo.padDegenerate: STILL REACHABLE
+   Formalism.L2.Geo.divXFl: STILL REACHABLE
+   Formalism.L2.Geo.famFlJ: STILL REACHABLE
+   GlobalTheory.GeoGraft.graft: STILL REACHABLE
+   GlobalTheory.Mem.Top.Bl.anyGeometry: STILL REACHABLE
+   GlobalTheory.Mem.Top.Bl.geoCl: STILL REACHABLE
+   GlobalTheory.Mem.Top.Closing.divEx_geoCl: STILL REACHABLE
+   GlobalTheory.Mem.Top.DivRec.divEx_prov: STILL REACHABLE
+   Formalism.BasicNotions.DV.Geo.inter: STILL REACHABLE
+   GlobalTheory.Mem.SStageInhab.exists_sStage: STILL REACHABLE
+   GlobalTheory.Mem.SpectralModel.exists_sStage: STILL REACHABLE
+   GlobalTheory.provisionalDivX: STILL REACHABLE
+   GlobalTheory.CountConst.emptyPairs: STILL REACHABLE
+   GlobalTheory.PrescribedPoints.provWithPoints: STILL REACHABLE
+   Formalism.L2.Geo.algDegenerate: STILL REACHABLE
+   Formalism.L2.Geo.AlgPkg.degA_ofW: STILL REACHABLE
+   GlobalTheory.Mem.Top.Bl.WitTr.GeoDivTr.formsT._proof_3: STILL REACHABLE
+   GlobalTheory.Mem.Top.Bl.WitTr.GeoDivTr.shimUT._proof_4: STILL REACHABLE
+
+== shortest path to GlobalTheory.Mem.Top.Bl.anyGeometry avoiding UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound (8 edges):
+    riemannHypothesis
+    rhOfAll
+    allChi
+    UpperTheory.FinalTheorems.everyCharacter
+    UpperTheory.FinalTheorems.everyCharacter_of_row
+    UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin
+    UpperTheory.Lit.every_character_of_theta_integrals_local_matching
+    GlobalTheory.Mem.Top.Bl.parametersOfDependence
+    GlobalTheory.Mem.Top.Bl.anyGeometry
+   referrers reachable without the cut (1):
+      GlobalTheory.Mem.Top.Bl.parametersOfDependence
+
+== shortest path to GlobalTheory.Mem.Top.Bl.geoCl avoiding UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound (8 edges):
+    riemannHypothesis
+    rhOfAll
+    allChi
+    UpperTheory.FinalTheorems.everyCharacter
+    UpperTheory.FinalTheorems.everyCharacter_of_row
+    UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin
+    UpperTheory.Lit.every_character_of_theta_integrals_local_matching
+    GlobalTheory.Mem.Top.Bl.parametersOfDependence
+    GlobalTheory.Mem.Top.Bl.geoCl
+   referrers reachable without the cut (1):
+      GlobalTheory.Mem.Top.Bl.parametersOfDependence
+
+== shortest path to Formalism.BasicNotions.DV.Geo.inter avoiding UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound (19 edges):
+    riemannHypothesis
+    rhOfAll
+    allChi
+    UpperTheory.FinalTheorems.everyCharacter
+    UpperTheory.FinalTheorems.everyCharacter_of_row
+    UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin
+    UpperTheory.Lit.every_character_of_theta_integrals_local_matching
+    UpperTheory.Top.every_character_of_green_v_win
+    UpperTheory.Top.zero_free_all_of_green_v_win
+    UpperTheory.Top.shape_closed_link_n_of_green
+    GlobalTheory.Top.closed_linkEta_of_duty
+    Formalism.L2.TiedDataSAlt
+    Formalism.L2.TiedDataSAlt.mk
+    Formalism.L2.Geo.GeoTiedP
+    Formalism.L2.Geo.ShimFam.U
+    Formalism.L2.Geo.ShimU
+    Formalism.L2.Geo.ShimU.mk
+    Formalism.L2.Geo.AlgPkg
+    Formalism.L2.Geo.AlgPkg.mk
+    Formalism.BasicNotions.DV.Geo.inter
+   referrers reachable without the cut (1):
+      Formalism.L2.Geo.AlgPkg.mk
