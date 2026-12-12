@@ -63,7 +63,7 @@ on its own and frees it before the next, so it is not limited by the map count.
 
 | Closure | Modules (project) | Constants (project) | Project `axiom` | `unsafe` | `opaque` | `implemented_by` / `extern` / `export` / `init` / `csimp` entries | Non-standard axiom refs |
 |---|---|---|---|---|---|---|---|
-| `GeoTiedPGraft` | 11,109 (611) | 793,895 (21,769) | 0 | 0 | 0 | 0 | only `Lean.reduceBool/reduceNat → trustCompiler` in `Init.Core` (core definitions, never used) |
+| `GeoTiedPGraft` (fresh kernel replay: pass) | 11,109 (611) | 793,895 (21,769) | 0 | 0 | 0 | 0 | only `Lean.reduceBool/reduceNat → trustCompiler` in `Init.Core` (core definitions, never used) |
 | `TupPinsOfMuIsW` | 25,020 (14,007) | 1,143,185 (346,977) | 0 | 0 | 0 | 0 | same |
 | `CritLine` | 24,799 (14,301) | 1,149,229 (377,103) | 0 | 0 | 0 | 0 | same |
 
@@ -178,7 +178,7 @@ logic itself is inconsistent. That would be a foundation violation, and this aud
 | Check | Scope | Result |
 |---|---|---|
 | In-Lean elaboration of W1/W3/W4 against the compiled constants | final reduction; lattice construction | pass (`receipts/W1.out`, `W3.out`, `W4.out`) |
-| `leanchecker --fresh Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.GeoTiedPGraft` (rebuilds every constant of the 11,109-module closure, Mathlib included, in an empty environment) | geoDegenerate / divXFl / famFlJ / graft cone | see `receipts/leanchecker_fresh_GeoTiedPGraft.out` |
+| `leanchecker --fresh Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.GeoTiedPGraft` (rebuilds every constant of the 11,109-module closure, Mathlib included, in an empty environment) | geoDegenerate / divXFl / famFlJ / graft cone | **pass** (exit 0, 37 m 59 s, 793,895 constants re-added to an empty environment; `receipts/leanchecker_fresh_GeoTiedPGraft.out`) |
 | Full replay of `Main` (175,187 modules) | entire proof | **not performed.** The closure exceeds this host's map limit, which only an administrator can raise. Its compiled artifacts (~130 GB extrapolated) also exceed disk. The submission reports comparator, leanchecker, nanoda, lean4lean and other passes (`verification/RESULTS.md` upstream). Those results are **third-party and unverified by this audit**. |
 
 Cache provenance: the module manifest's sha256 is `292caa38…25f04`. Each of the 21,713

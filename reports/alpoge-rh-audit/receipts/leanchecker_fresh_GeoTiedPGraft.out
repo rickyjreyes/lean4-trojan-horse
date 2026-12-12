@@ -1,0 +1,10 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+84bc3e7cd6efa5bfecd1e7c37571fed9428fb2b3e16da0ddf62f2163573486d0  /tmp/claude-0/s/507182017692/scratchpad/lean-4.33.1-linux/bin/leanchecker
+Sat Dec 12 02:21:12 UTC 2026
+replaying Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.GeoTiedPGraft with --fresh
+
+real	37m59.758s
+user	36m31.908s
+sys	0m41.695s
+exit=0
+Sat Dec 12 02:59:12 UTC 2026
