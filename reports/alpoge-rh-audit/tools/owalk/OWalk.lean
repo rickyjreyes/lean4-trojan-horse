@@ -105,6 +105,7 @@ unsafe def mainImpl (args : List String) : IO UInt32 := do
   let wanted ← IO.mkRef (order.map fun _ => false)
   let mut fetchedN := 0; let mut loadedN := 0; let mut fetchErr : Array String := #[]
   -- one module: extend the cone with every needed constant it declares
+  let graph? ← (← IO.getEnv "OWALK_GRAPH").mapM fun f => IO.FS.Handle.mk f .write
   let process (m : String) (i : Option Nat) (parts : Array ModuleData) : IO Unit := do
     let tbl := finalConsts parts
     let mut s ← st.get
@@ -121,6 +122,13 @@ unsafe def mainImpl (args : List String) : IO UInt32 := do
       if i.isSome then s := { s with projCount := s.projCount + 1 }
       let c := tbl[k]!
       if c matches .axiomInfo .. then s := { s with axioms := s.axioms.insert kc }
+      if let some g := graph? then
+        if i.isSome then
+          let kind := match c with
+            | .axiomInfo _ => "axiom" | .defnInfo _ => "def" | .thmInfo _ => "thm" | .opaqueInfo _ => "opaque"
+            | .quotInfo _ => "quot" | .inductInfo _ => "ind" | .ctorInfo _ => "ctor" | .recInfo _ => "rec"
+          let us := (usedOf c).map nm |>.toList.eraseDups
+          g.putStrLn s!"N\t{kc}\t{kind}\t{m}\t{"\t".intercalate us}"
       for u in usedOf c do
         let us := nm u
         if watched.contains us then s := { s with refs := s.refs.insert us ((s.refs.getD us #[]).push kc) }

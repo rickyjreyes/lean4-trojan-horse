@@ -1,0 +1,5 @@
+name = "orefs"
+defaultTargets = ["orefs"]
+[[lean_exe]]
+name = "orefs"
+root = "ORefs"

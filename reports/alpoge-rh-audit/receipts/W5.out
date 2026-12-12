@@ -1,0 +1,5 @@
+'W5.not_asymptoticRiemannRoch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W5.not_globallyGeneratedNef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W5.kawamataViehweg_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W5.arithmeticHilbertSamuel_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W5.not_admG' depends on axioms: [propext, Classical.choice, Quot.sound]
