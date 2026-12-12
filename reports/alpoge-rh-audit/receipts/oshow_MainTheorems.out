@@ -1,0 +1,13 @@
+module Supplements.Kernels.MainTheorems  file /tmp/claude-0/s/507182017692/scratchpad/rh-original/.lake/build/lib/lean/Supplements/Kernels/MainTheorems.olean  constants 4
+
+== allChi [theorem] unsafe=false
+-- type:
+UpperTheory.EveryCharacter
+-- value (40 chars):
+UpperTheory.FinalTheorems.everyCharacter
+
+== rhOfAll [theorem] unsafe=false
+-- type:
+RiemannHypothesis
+-- value (31 chars):
+Formalism.VW.rh_of_every allChi

@@ -1,0 +1,5 @@
+Witness/W2_CritLine.lean:1:0: error: failed to read file '/tmp/claude-0/s/507182017692/scratchpad/rh-original/.lake/build/lib/lean/Development/AbelianVarietyTheory/Proofs/AdelicLatticeProofs/AddNsmulResidueAssoc.olean'
+
+real	0m3.284s
+user	0m1.336s
+sys	0m1.915s

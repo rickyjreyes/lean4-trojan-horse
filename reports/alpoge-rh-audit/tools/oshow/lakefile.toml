@@ -1,0 +1,5 @@
+name = "oshow"
+defaultTargets = ["oshow"]
+[[lean_exe]]
+name = "oshow"
+root = "OShow"

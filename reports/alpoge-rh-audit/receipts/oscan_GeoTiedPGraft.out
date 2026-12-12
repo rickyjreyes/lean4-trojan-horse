@@ -1,0 +1,72 @@
+root: Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.GeoTiedPGraft
+modules in closure: 11109 (project: 611); constants: 793895 (project: 21769)
+axiom declarations in project modules: 0 #[]
+axiom declarations in dependency modules: #[Classical.choice, Lean.ofReduceBool, Lean.ofReduceNat, Lean.trustCompiler, Quot.lcInv, Quot.sound, isScalarObj, lcAny, lcCast, lcErased, lcProof, lcUnreachable, lcVoid, propext, sorryAx]
+unsafe project constants: 0 #[]
+partial project constants: 26 #[Formalism.ThetaLiftIndependence.downChain._unsafe_rec, Formalism.ThetaLiftIndependence.chainOp._unsafe_rec, Formalism.ThetaLiftIndependence.chainOpM._unsafe_rec, Formalism.REAL.volU._unsafe_rec, Formalism.HadamardInequality.qbinom._unsafe_rec, Formalism.BasicNotions.Rows.Data.downTo._unsafe_rec, Formalism.MainNotions.S.Loc.ptEntryL._unsafe_rec, Formalism.MainNotions.S.Loc.sameBlock._unsafe_rec, Formalism.MainNotions.S.ptEntry._unsafe_rec, Formalism.GradedWeylDivisibility.lhwline_elim._unsafe_rec, Formalism.G0.gaussBinom._unsafe_rec, Formalism.FN.WDiv.QR._unsafe_rec, Formalism.FN.WDiv.iterF._unsafe_rec, Formalism.MainNotions.S.ptWeightFrom._unsafe_rec, Formalism.MainNotions.S.capW._unsafe_rec, Formalism.MainNotions.S.dsigW._unsafe_rec, Formalism.MainNotions.S.ldWord._unsafe_rec, Formalism.MainNotions.S.rdWord._unsafe_rec, Formalism.REAL.epow._unsafe_rec, Formalism.REAL.EwordV._unsafe_rec, Formalism.REAL.Eword._unsafe_rec, Formalism.REAL.wordWeightShift._unsafe_rec, Formalism.REAL.ew._unsafe_rec, Formalism.REAL.TrPow_m._unsafe_rec, Formalism.MainNotions.G.Chain.chainK._unsafe_rec, Formalism.BasicNotions.RowSide.downTo._unsafe_rec]
+opaque project constants: 0 #[]
+direct refs to sorryAx/ofReduceBool/ofReduceNat/trustCompiler (whole closure): 2
+  Init.Core:Lean.reduceNat -> Lean.trustCompiler
+  Init.Core:Lean.reduceBool -> Lean.trustCompiler
+env-extension entry counts in project modules:
+  Lean.Compiler.LCNF.UnreachableBranches.functionSummariesExt: 3516
+  Lean.Compiler.LCNF.baseExt: 1902
+  Lean.Compiler.LCNF.impureSigExt: 8419
+  Lean.Compiler.LCNF.monoExt: 6285
+  Lean.Compiler.LCNF.monoTypeExt: 379
+  Lean.Compiler.LCNF.specExtension: 571
+  Lean.Compiler.inlineAttrs: 617
+  Lean.Elab.Structural.eqnInfoExt: 26
+  Lean.Elab.Term.elabAsElim: 9
+  Lean.Elab.macroAttribute: 2
+  Lean.IR.declMapExt: 8419
+  Lean.Linter.deprecatedAttr: 2
+  Lean.Linter.lintLogExt: 2618
+  Lean.Meta.Ext.extExtension: 1
+  Lean.Meta.Grind.grindExt: 163
+  Lean.Meta.Match.Extension.extension: 81
+  Lean.Meta.completionBlackListExt: 325
+  Lean.Meta.congrKindsExt: 153
+  Lean.Meta.instanceExtension: 690
+  Lean.Meta.simpExtension: 442
+  Lean.Parser.parserExtension: 65
+  Lean.auxRecExt: 362
+  Lean.backwardDefeqAttr: 738
+  Lean.classExtension: 1
+  Lean.declRangeExt: 13369
+  Lean.defeqAttr: 175
+  Lean.deprecatedModuleExt: 611
+  Lean.docStringExt: 1
+  Lean.noConfusionExt: 310
+  Lean.noncomputableExt: 1511
+  Lean.projectionFnInfoExt: 3287
+  Lean.protectedExt: 655
+  Mathlib.Meta.Positivity.positivityExt: 1
+  _private.Lean.AuxRecursor.0.Lean.sparseCasesOnExt: 12
+  _private.Lean.Compiler.LCNF.MonoTypes.0.Lean.Compiler.LCNF.trivialStructureInfoExt: 175
+  _private.Lean.Compiler.LCNF.Specialize.0.Lean.Compiler.LCNF.Specialize.specCacheExt: 648
+  _private.Lean.Compiler.LCNF.ToImpureType.0.Lean.Compiler.LCNF.ctorLayoutExt: 186
+  _private.Lean.Compiler.LCNF.ToImpureType.0.Lean.Compiler.LCNF.impureTrivialStructureInfoExt: 175
+  _private.Lean.Compiler.LCNF.ToImpureType.0.Lean.Compiler.LCNF.impureTypeExt: 175
+  _private.Lean.Compiler.MetaAttr.0.Lean.metaExt: 167
+  _private.Lean.Compiler.ModPkgExt.0.Lean.modPkgExt: 611
+  _private.Lean.ExtraModUses.0.Lean.extraModUses: 30491
+  _private.Lean.ExtraModUses.0.Lean.isExtraRevModUseExt: 1
+  _private.Lean.Meta.Constructions.SparseCasesOn.0.Lean.Meta.sparseCasesOnInfoExt: 3
+  _private.Lean.Namespace.0.Lean.namespacesExt: 2485
+  _private.Lean.Structure.0.Lean.structureExt: 172
+  _private.Lean.Util.CollectAxioms.0.Lean.exportedAxiomsExt: 21769
+  recExt: 30
+  reducibilityCore: 3281
+  sineQueNon: 611
+  symbolFrequency: 611
+pass 2 (modules touched: 2444)
+  Formalism.L2.Geo.geoDegenerate: found=true cone=22315 (project 27) axioms=#[Classical.choice, Quot.sound, propext]
+  Formalism.L2.Geo.geoDegenerateNoTau: found=true cone=22380 (project 21) axioms=#[Classical.choice, Quot.sound, propext]
+  Formalism.L2.Geo.divXFl: found=true cone=74704 (project 2403) axioms=#[Classical.choice, Quot.sound, propext]
+  Formalism.L2.Geo.famFlJ: found=true cone=75041 (project 2304) axioms=#[Classical.choice, Quot.sound, propext]
+  GlobalTheory.GeoGraft.graft: found=true cone=67888 (project 1890) axioms=#[Classical.choice, Quot.sound, propext]
+
+real	0m50.730s
+user	0m48.089s
+sys	0m1.964s

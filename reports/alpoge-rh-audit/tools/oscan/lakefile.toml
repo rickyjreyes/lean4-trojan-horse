@@ -1,0 +1,5 @@
+defaultTargets = ["oscan"]
+name = "oscan"
+[[lean_exe]]
+name = "oscan"
+root = "OScan"

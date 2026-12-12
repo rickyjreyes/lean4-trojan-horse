@@ -1,0 +1,6 @@
+def RiemannHypothesis : Prop :=
+∀ (s : ℂ), riemannZeta s = 0 → (¬∃ n, s = -2 * (↑n + 1)) → s ≠ 1 → s.re = 1 / 2
+'Formalism.VW.rh_of_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Formalism.VW.rh_of_every' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Formalism.VW.critLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W1.rhOfAll_shape' depends on axioms: [propext, Classical.choice, Quot.sound]

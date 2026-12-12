@@ -1,0 +1,5 @@
+Witness/W2_TupPinsOfMuIsW.lean:1:0: error: failed to read file '/tmp/claude-0/s/507182017692/scratchpad/rh-original/.lake/build/lib/lean/Development/AbelianVarietyTheory/Proofs/ThetaFamilyOrigin/ThetaPtSupportMeetsEveryCoset.olean'
+
+real	0m5.901s
+user	0m1.696s
+sys	0m2.468s

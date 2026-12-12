@@ -1,0 +1,13 @@
+project modules loaded: 611; project constants: 21607
+axiom declarations: 0 []
+unsafe constants: 0 []
+partial constants: 26 [Formalism.REAL.epow._unsafe_rec, Formalism.FN.WDiv.iterF._unsafe_rec, Formalism.GradedWeylDivisibility.lhwline_elim._unsafe_rec, Formalism.MainNotions.G.Chain.chainK._unsafe_rec, Formalism.FN.WDiv.QR._unsafe_rec, Formalism.REAL.TrPow_m._unsafe_rec, Formalism.MainNotions.S.ldWord._unsafe_rec, Formalism.BasicNotions.Rows.Data.downTo._unsafe_rec, Formalism.REAL.ew._unsafe_rec, Formalism.REAL.EwordV._unsafe_rec]
+implemented_by: 0 []
+extern: 0 []
+direct uses of sorryAx/ofReduceBool/ofReduceNat/trustCompiler: 0 []
+theorems without a source declaration range: 590
+  sample: [Formalism.MainNotions.ModuliIntegralCharts.Prov.mk.injEq, Formalism.BasicNotions.LatCmp.mk.sizeOf_spec, Formalism.MainNotions.S.LocBessel.mk.sizeOf_spec, Formalism.BasicNotions.LocPrime.mk.injEq, Formalism.HermitianLatticesTheory.unimodUnramUnique_J.congr_simp, Formalism.WeaklyAdmissibleFiltrations.PotCrysData.mk.sizeOf_spec, Formalism.BasicNotions.SizeData₂.mk.injEq, Formalism.GradedWeylDivisibility.initMinor.congr_simp]
+
+real	7m20.437s
+user	7m15.912s
+sys	0m1.962s

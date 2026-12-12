@@ -1,0 +1,88 @@
+root: Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW
+modules in closure: 25020 (project: 14007); constants: 1143185 (project: 346977)
+axiom declarations in project modules: 0 #[]
+axiom declarations in dependency modules: #[Classical.choice, Lean.ofReduceBool, Lean.ofReduceNat, Lean.trustCompiler, Quot.lcInv, Quot.sound, isScalarObj, lcAny, lcCast, lcErased, lcProof, lcUnreachable, lcVoid, propext, sorryAx]
+unsafe project constants: 0 #[]
+partial project constants: 206 #[Formalism.ThetaLiftIndependence.downChain._unsafe_rec, Formalism.ThetaLiftIndependence.chainOp._unsafe_rec, Formalism.ThetaLiftIndependence.chainOpM._unsafe_rec, Formalism.REAL.volU._unsafe_rec, Formalism.HadamardInequality.qbinom._unsafe_rec, Formalism.BasicNotions.Rows.Data.downTo._unsafe_rec, Formalism.MainNotions.S.Loc.ptEntryL._unsafe_rec, Formalism.MainNotions.S.Loc.sameBlock._unsafe_rec, Formalism.MainNotions.S.ptEntry._unsafe_rec, Formalism.GradedWeylDivisibility.lhwline_elim._unsafe_rec, Formalism.G0.gaussBinom._unsafe_rec, Formalism.FN.WDiv.QR._unsafe_rec, Formalism.FN.WDiv.iterF._unsafe_rec, Formalism.MainNotions.S.ptWeightFrom._unsafe_rec, Formalism.MainNotions.S.capW._unsafe_rec, Formalism.MainNotions.S.dsigW._unsafe_rec, Formalism.MainNotions.S.ldWord._unsafe_rec, Formalism.MainNotions.S.rdWord._unsafe_rec, Formalism.REAL.epow._unsafe_rec, Formalism.REAL.EwordV._unsafe_rec, Formalism.REAL.Eword._unsafe_rec, Formalism.REAL.wordWeightShift._unsafe_rec, Formalism.REAL.ew._unsafe_rec, Formalism.REAL.TrPow_m._unsafe_rec, Formalism.MainNotions.G.Chain.chainK._unsafe_rec, Formalism.BasicNotions.RowSide.downTo._unsafe_rec, Formalism.L2.Col.gaussBin._unsafe_rec, Formalism.L2.Col.blkIdx._unsafe_rec, Formalism.HermitianLattices.LocalLatticeBases.chainUK._unsafe_rec, Formalism.HermitianLattices.LocalLatticeBases.chainK._unsafe_rec, Formalism.L2.Col.ndPowMod._unsafe_rec, Formalism.BranchingDeterminantCap.chainProd._unsafe_rec, Formalism.L2.Col.KerFam.colTo._unsafe_rec, Formalism.MainNotions.InnerProductFormulaField.upChainL._unsafe_rec, Formalism.MainNotions.InnerProductFormulaField.upChain._unsafe_rec, Formalism.DoubleCosetMeasures.revIn._unsafe_rec, Formalism.DoubleCosetMeasures.blk._unsafe_rec, Formalism.IndefR.Lift.dnFrom._unsafe_rec, ReciprocityTheory.ChartRestriction.G.Out.powObj._unsafe_rec, ReciprocityTheory.ChartRestriction.G.Out.powPr.isMonHom._unsafe_rec, ReciprocityTheory.ChartRestriction.G.Out.powObj.comm._unsafe_rec, ReciprocityTheory.ChartRestriction.G.Out.powObj.grp._unsafe_rec, ReciprocityTheory.ChartRestriction.G.Out.powIsLimit._unsafe_rec, ReciprocityTheory.ChartRestriction.G.Out.powPr._unsafe_rec, Formalism.MainNotions.G.KKstate._unsafe_rec, Formalism.MainNotions.G.Kcol._unsafe_rec, Formalism.MainNotions.Gaps.SizeBoundsAlt.wtIter._unsafe_rec, Formalism.IndefR.Mi.nfScal._unsafe_rec, _private.ReciprocityTheory.DualLattices.ExistsPrimitiveRoot.0.ReciprocityTheory.PGsh.rootSeq._unsafe_rec, ReciprocityTheory.PGsh.BX.nsmul1._unsafe_rec, ReciprocityTheory.PGsh.BX.nsmul2._unsafe_rec, Formalism.MainNotions.GL3Columns.lamTr._unsafe_rec, Formalism.G0.TopsWeightFunctionBounds.Wt._unsafe_rec, Formalism.InvariantFactorPaths.GelfandTsetlinBases.dGT._unsafe_rec, Formalism.InvariantFactorPaths.GelfandTsetlinBases.pathWord._unsafe_rec, Formalism.InvariantFactorPaths.GelfandTsetlinBases.liftWord._unsafe_rec, Formalism.InvariantFactorPaths.GelfandTsetlinBases.nomOrd._unsafe_rec, Formalism.InvariantFactorPaths.GelfandTsetlinBases.colTan._unsafe_rec, Formalism.InvariantFactorPaths.GelfandTsetlinBases.colPl._unsafe_rec, Formalism.InvariantFactorPaths.GelfandTsetlinBases.colWord._unsafe_rec, Formalism.InvariantFactorPaths.GelfandTsetlinBases.symWord._unsafe_rec, Formalism.InvariantFactorPaths.GelfandTsetlinBases.colDeg._unsafe_rec, Formalism.MainNotions.G.GLWeightTheory.cyclicLevelSubmodule._unsafe_rec, Formalism.MainNotions.G.GLWeightTheory.lagrangeOperator._unsafe_rec, Formalism.MainNotions.G.ColumnFamilies.projectorProduct._unsafe_rec, Formalism.MainNotions.LemmaBAlt.B2.KG._unsafe_rec, Formalism.MainNotions.LemmaBAlt.SgW._unsafe_rec, Formalism.MainNotions.LemmaBAlt.KKs._unsafe_rec, Formalism.MainNotions.LemmaBAlt.img._unsafe_rec, Formalism.InvariantFactorPaths.ColumnFamilies.Kcol._unsafe_rec, Formalism.InvariantFactorPaths.ColumnFamilies.ql_U._unsafe_rec, Formalism.InvariantFactorPaths.ColumnFamilies.ql_sW._unsafe_rec, Formalism.A.chain._unsafe_rec, Formalism.GM.DimensionMonotonicity.GlW.cprod._unsafe_rec, Formalism.CountingSumsFrames.GlX.act._unsafe_rec, Formalism.CountingSumsFrames.TO.GlX.act._unsafe_rec, Formalism.InvariantFactorPaths.PW.InvOp._unsafe_rec, Formalism.InvariantFactorPaths.PW.Om._unsafe_rec, Formalism.L2.Col.twSt._unsafe_rec, Formalism.L2.Th1.A.nSer._unsafe_rec, Formalism.ELL.PadicMultiplication.mulN._unsafe_rec, Formalism.ELL.WeierstrassSeriesLimit.seq._unsafe_rec, Formalism.ELL.WeierstrassChordSeries.it._unsafe_rec, Formalism.LT.LTL.seq._unsafe_rec, Formalism.MainNotions.flipTwoThree.chainL._unsafe_rec, Formalism.ResultantValuation.QBinomialResultantAdjugate.qb._unsafe_rec, Formalism.MainNotions.ExistsIdealDenominator.PtGeo.Cls._unsafe_rec, Formalism.CyclotomicNorms.AdaptiveSubstitution.pre._unsafe_rec, Formalism.NG.IdemLiftAlt.nP._unsafe_rec, ReciprocityTheory.ChartRestriction.G.TB.G2.splits._unsafe_rec, ReciprocityTheory.ChartRestriction.G.TB.mulN._unsafe_rec, Formalism.MainNotions.S.locBlocksFrom._unsafe_rec, Formalism.MainNotions.S.blockIdx._unsafe_rec, Formalism.FourierDecayAlt.TA.PT._unsafe_rec, Formalism.FourierDecayAlt.F7.Fw._unsafe_rec, Formalism.FourierDecayAlt.F7.qW._unsafe_rec, Formalism.FourierDecayAlt.F7.xW._unsafe_rec, Formalism.MainNotions.S.LocalSplitGroups.mapBlocks._unsafe_rec, Formalism.MainNotions.S.LocalSplitGroups.modBlocks._unsafe_rec, Formalism.MainNotions.S.ThB.blockEnds._unsafe_rec, Formalism.MainNotions.S.Pv.Frames.tB._unsafe_rec, Formalism.L2.SG.RealObj.nHead._unsafe_rec, Formalism.L2.SG.RealObj.blkOf._unsafe_rec, Formalism.FourierDecayAlt.C.nAux._unsafe_rec, Formalism.L2.SG.DataInst.signAux._unsafe_rec, Formalism.L2.SG.DataInst.blockWeightPhi._unsafe_rec, Formalism.FourierDecayAlt.D.ptEntry._unsafe_rec, Formalism.FourierDecayAlt.D.muN._unsafe_rec, Formalism.FourierDecayAlt.D.TTop._unsafe_rec, Formalism.FourierDecayAlt.D.RRop._unsafe_rec, Formalism.FourierDecayAlt.D.toStd._unsafe_rec, Formalism.FourierDecayAlt.D.uwG._unsafe_rec, Formalism.FourierDecayAlt.D.ptPartner._unsafe_rec, Formalism.FourierDecayAlt.D.ptScal._unsafe_rec, Formalism.FourierDecayAlt.Q.vAB._unsafe_rec, Formalism.FourierDecayAlt.Q.vABs._unsafe_rec, Formalism.FourierDecayAlt.Q.sandw._unsafe_rec, Formalism.FourierDecayAlt.Fr.cs._unsafe_rec, Formalism.FourierDecayAlt.Fr.AdmRec._unsafe_rec, Formalism.FourierDecayAlt.Fr.ofWord._unsafe_rec, Formalism.FourierDecayAlt.Fr.letterSum._unsafe_rec, Formalism.FourierDecayAlt.Fr.xs._unsafe_rec, Formalism.FourierDecayAlt.Wd.UUw._unsafe_rec, Formalism.FourierDecayAlt.Wd.ph._unsafe_rec, Formalism.FourierDecayAlt.Wd.Xm._unsafe_rec, Formalism.FourierDecayAlt.Wd.RRw._unsafe_rec, Formalism.FourierDecayAlt.Wd.Ps._unsafe_rec, Formalism.FourierDecayAlt.Wd.TTw._unsafe_rec, Formalism.FourierDecayAlt.Wd.kapF._unsafe_rec, Formalism.FourierDecayAlt.Wd.qw._unsafe_rec, Formalism.FourierDecayAlt.Wd.kap._unsafe_rec, Formalism.FourierDecayAlt.Wd.bT._unsafe_rec, Formalism.FourierDecayAlt.Wd.Xp._unsafe_rec, Formalism.FourierDecayAlt.Wd.JL._unsafe_rec, Formalism.FourierDecayAlt.Wd.UUiw._unsafe_rec, Formalism.FourierDecayAlt.Wd.DualOK._unsafe_rec, Formalism.FourierDecayAlt.LE.Sys.OnBoxes._unsafe_rec, Formalism.FourierDecayAlt.P5.tprod._unsafe_rec, Formalism.MainNotions.LocalBesselAndTopKernel.phiFrom._unsafe_rec, Formalism.MainNotions.S.LevR.Ctx.compL._unsafe_rec, Formalism.MainNotions.S.LevR.Ctx.xw._unsafe_rec, Formalism.MainNotions.S.LevR.vvV._unsafe_rec, Formalism.MainNotions.S.LevR.Ctx.ee._unsafe_rec, Formalism.MainNotions.S.LevR.Ctx.cw._unsafe_rec, Formalism.MainNotions.S.LevR.vv._unsafe_rec, Formalism.MainNotions.S.LevR.Ctx.F._unsafe_rec, Formalism.MainNotions.S.TopsChoicePartA.UUsInv._unsafe_rec, Formalism.MainNotions.S.TopsChoicePartA.capProd._unsafe_rec, Formalism.MainNotions.S.TopsChoicePartA.bTprod._unsafe_rec, Formalism.MainNotions.S.TopsChoicePartA.liftK._unsafe_rec, Formalism.MainNotions.S.TopsChoicePartA.wordMod._unsafe_rec, Formalism.MainNotions.S.TopsChoicePartA.bT._unsafe_rec, Formalism.MainNotions.S.TopsChoicePartA.TprodStar._unsafe_rec, Formalism.MainNotions.S.TopsChoicePartA.Tprod._unsafe_rec, Formalism.MainNotions.S.TopsChoicePartA.bTstar._unsafe_rec, Formalism.MainNotions.S.TopsChoicePartA.UUs._unsafe_rec, Formalism.MainNotions.S.LocalFrameAxioms.InProd._unsafe_rec, Formalism.MainNotions.S.UnitaryLevelOperators.JL._unsafe_rec, Formalism.MainNotions.S.UnitaryLevelOperators.modL._unsafe_rec, Formalism.MainNotions.OnePlaceEstimates.endsC._unsafe_rec, Formalism.MainNotions.OnePlaceEstimates.blockHeads._unsafe_rec, Formalism.MainNotions.OnePlaceEstimates.scaleBlocks._unsafe_rec, Formalism.FourierDecayAlt.P.B6.QL._unsafe_rec, Formalism.FourierDecayAlt.P.B6.QR._unsafe_rec, Formalism.FourierDecayAlt.P.OrbitalIntegralReduction.sg._unsafe_rec, Formalism.FourierDecayAlt.Q.VMonicMonicShiftEvaluation.PQ._unsafe_rec, Formalism.FourierDecayAlt.crystallineComparison.chainMat._unsafe_rec, Formalism.FourierDecayAlt.P.Qx6.Rp._unsafe_rec, Formalism.FourierDecayAlt.P.Qx6.Lp._unsafe_rec, Formalism.FourierDecayAlt.FormPairingAction.letters._unsafe_rec, Formalism.FourierDecayAlt.P.CapelliWordSumExpansion.expand._unsafe_rec, Formalism.FourierDecayAlt.P.JFxG.Phi._unsafe_rec, Formalism.FourierDecayAlt.P.ListSumInequalities.bw._unsafe_rec, Formalism.FourierDecayAlt.P.ListSumInequalities.expW._unsafe_rec, Formalism.FourierDecayAlt.MA.iotaFintype._unsafe_rec, Formalism.FourierDecayAlt.MA.ixOf._unsafe_rec, Formalism.FourierDecayAlt.MA.Iota._unsafe_rec, Formalism.FourierDecayAlt.MA.wordS._unsafe_rec, Formalism.FourierDecayAlt.MA.iotaOf._unsafe_rec, Formalism.FourierDecayAlt.MA.Xw._unsafe_rec, CCRuleCW.splits._unsafe_rec, Formalism.FourierDecayAlt.P.ListSumSplittings.splits._unsafe_rec, PI.LowUniSplit.xs._unsafe_rec, Formalism.FourierDecayAlt.P.NFx4.wd._unsafe_rec, Formalism.FourierDecayAlt.KB.pairJ._unsafe_rec, Formalism.FourierDecayAlt.KB.firstSt._unsafe_rec, Formalism.FourierDecayAlt.KB.onOld._unsafe_rec, Formalism.FourierDecayAlt.KB.uInv._unsafe_rec, Formalism.FourierDecayAlt.KB.minusW._unsafe_rec, Formalism.FourierDecayAlt.KB.plusW._unsafe_rec, Formalism.FourierDecayAlt.P.MAx3.NF.Bi._unsafe_rec, Formalism.FourierDecayAlt.P.MAx3.R.csR._unsafe_rec, Formalism.FourierDecayAlt.P.MAx3.NF.Bm._unsafe_rec, Formalism.FourierDecayAlt.P.MAx3.NF.monL._unsafe_rec, Formalism.FourierDecayAlt.P.MAx3.R.lsS._unsafe_rec, Formalism.MainNotions.PlaceDegreeData.rdCWord._unsafe_rec, Formalism.HermitianLatticeCounting.S8.alt._unsafe_rec, Formalism.HermitianLatticeCounting.S8.kCh._unsafe_rec, Formalism.L2.SG.LitS.dsigCW._unsafe_rec, Formalism.MainNotions.BesselShellMomentBounds.parAfter._unsafe_rec, Formalism.MainNotions.BridgeLemma.MinorModuliChain._unsafe_rec, Formalism.MainNotions.BridgeLemma.blockEndsFrom._unsafe_rec, PI.PhMeasCore.dsigW._unsafe_rec, Formalism.MainNotions.product_first_zeroth_parts.chL._unsafe_rec, Formalism.MainNotions.product_first_zeroth_parts.Ex._unsafe_rec, Formalism.MainNotions.product_first_zeroth_parts.chUK._unsafe_rec]
+opaque project constants: 0 #[]
+direct refs to sorryAx/ofReduceBool/ofReduceNat/trustCompiler (whole closure): 2
+  Init.Core:Lean.reduceNat -> Lean.trustCompiler
+  Init.Core:Lean.reduceBool -> Lean.trustCompiler
+env-extension entry counts in project modules:
+  Batteries.Tactic.Lint.nolintAttr: 2
+  Lean.Compiler.LCNF.UnreachableBranches.functionSummariesExt: 28374
+  Lean.Compiler.LCNF.baseExt: 13832
+  Lean.Compiler.LCNF.impureSigExt: 63154
+  Lean.Compiler.LCNF.monoExt: 47914
+  Lean.Compiler.LCNF.monoTypeExt: 5073
+  Lean.Compiler.LCNF.specExtension: 5430
+  Lean.Compiler.inlineAttrs: 7361
+  Lean.Elab.Structural.eqnInfoExt: 214
+  Lean.Elab.Tactic.tacticElabAttribute: 1
+  Lean.Elab.Term.elabAsElim: 55
+  Lean.Elab.WF.eqnInfoExt: 4
+  Lean.Elab.macroAttribute: 10
+  Lean.IR.declMapExt: 63154
+  Lean.Linter.deprecatedAttr: 6
+  Lean.Linter.lintLogExt: 51230
+  Lean.Meta.Ext.extExtension: 33
+  Lean.Meta.Grind.grindExt: 1421
+  Lean.Meta.Match.Extension.extension: 2183
+  Lean.Meta.Rfl.reflExt: 1
+  Lean.Meta.Symm.symmExt: 1
+  Lean.Meta.completionBlackListExt: 2892
+  Lean.Meta.congrKindsExt: 2505
+  Lean.Meta.eqnOptionsExt: 1
+  Lean.Meta.instanceExtension: 4276
+  Lean.Meta.simpExtension: 5022
+  Lean.Parser.parserExtension: 282
+  Lean.aliasExtension: 337
+  Lean.auxRecExt: 4538
+  Lean.backwardDefeqAttr: 15249
+  Lean.classExtension: 14
+  Lean.declRangeExt: 210651
+  Lean.defeqAttr: 3870
+  Lean.deprecatedModuleExt: 14007
+  Lean.docStringExt: 16
+  Lean.noConfusionExt: 2819
+  Lean.noncomputableExt: 18231
+  Lean.projectionFnInfoExt: 21506
+  Lean.protectedExt: 6575
+  Mathlib.Meta.FunProp.functionTheoremsExt: 19
+  Mathlib.Meta.Positivity.positivityExt: 1
+  Mathlib.Tactic.GCongr.gcongrExt: 3
+  Mathlib.Tactic.ToAdditive.translations: 56
+  Simps.structureExt: 1
+  _private.Lean.AuxRecursor.0.Lean.sparseCasesOnExt: 81
+  _private.Lean.Compiler.LCNF.MonoTypes.0.Lean.Compiler.LCNF.trivialStructureInfoExt: 2229
+  _private.Lean.Compiler.LCNF.Specialize.0.Lean.Compiler.LCNF.Specialize.specCacheExt: 2752
+  _private.Lean.Compiler.LCNF.ToImpureType.0.Lean.Compiler.LCNF.ctorLayoutExt: 2327
+  _private.Lean.Compiler.LCNF.ToImpureType.0.Lean.Compiler.LCNF.impureTrivialStructureInfoExt: 2229
+  _private.Lean.Compiler.LCNF.ToImpureType.0.Lean.Compiler.LCNF.impureTypeExt: 2229
+  _private.Lean.Compiler.MetaAttr.0.Lean.metaExt: 741
+  _private.Lean.Compiler.ModPkgExt.0.Lean.modPkgExt: 14007
+  _private.Lean.ExtraModUses.0.Lean.extraModUses: 688881
+  _private.Lean.ExtraModUses.0.Lean.isExtraRevModUseExt: 1
+  _private.Lean.Meta.Constructions.SparseCasesOn.0.Lean.Meta.sparseCasesOnInfoExt: 29
+  _private.Lean.Namespace.0.Lean.namespacesExt: 47353
+  _private.Lean.Structure.0.Lean.structureExt: 2198
+  _private.Lean.Util.CollectAxioms.0.Lean.exportedAxiomsExt: 346968
+  eqnsAttribute: 2
+  recExt: 513
+  reducibilityCore: 26325
+  simpsAttr: 34
+  sineQueNon: 14007
+  symbolFrequency: 14007
+pass 2 (modules touched: 3936)
+  Formalism.L2.Geo.divXFl: found=true cone=74704 (project 2403) axioms=#[Classical.choice, Quot.sound, propext]
+  Formalism.L2.Geo.famFlJ: found=true cone=75041 (project 2304) axioms=#[Classical.choice, Quot.sound, propext]
+  GlobalTheory.GeoGraft.graft: found=true cone=67888 (project 1890) axioms=#[Classical.choice, Quot.sound, propext]
+  GlobalTheory.Mem.Top.DivRec.geoOver_stages: found=true cone=80124 (project 3025) axioms=#[Classical.choice, Quot.sound, propext]
+  GlobalTheory.Mem.Top.DivRec.exists_divT: found=true cone=122442 (project 14054) axioms=#[Classical.choice, Quot.sound, propext]
+  GlobalTheory.Mem.Top.DivRec.divEx_prov: found=true cone=122724 (project 14279) axioms=#[Classical.choice, Quot.sound, propext]
+  GlobalTheory.Mem.Top.DivRec.divEx_of_ox: found=true cone=122731 (project 14286) axioms=#[Classical.choice, Quot.sound, propext]
+  GlobalTheory.Mem.Top.Bl.anyGeometry: found=true cone=79369 (project 2200) axioms=#[Classical.choice, Quot.sound, propext]
+
+real	3m2.791s
+user	2m11.131s
+sys	0m15.675s

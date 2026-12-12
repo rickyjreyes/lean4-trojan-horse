@@ -1,0 +1,38 @@
+PATTERN                                                      LINES
+^[[:space:]]*(private |protected )?axiom                     0
+\bsorry\b|\badmit\b|sorryAx                                  0
+native_decide|ofReduceBool|ofReduceNat|trustCompiler|Lean\.reduceBool 0
+implemented_by|@\[extern|@\[export                           0
+^[[:space:]]*(private )?opaque                               0
+debug\.|skipKernelTC                                         0
+^[[:space:]]*(builtin_)?initialize                           0
+@\[csimp                                                     0
+\bunsafe\b                                                   0
+\bpartial def                                                2
+addDecl                                                      2
+WithoutChecking|addDeclCore                                  0
+setEnv|modifyEnv                                             5
+run_cmd|run_elab|run_meta                                    5
+^[[:space:]]*(scoped |local )?(elab|macro|syntax|macro_rules|elab_rules)\b 91
+Kernel\.isDefEq|Kernel\.whnf                                 1
+allowUnsafeReducibility                                      37
+quotPrecheck                                                 7
+hygiene                                                      31
+^import Lean                                                 12
+
+-- every addDecl / modifyEnv / unsafe / partial site:
+Formalism/LocalToGlobal/NumberFieldFamilies/OwnStruct.lean:18:partial def copyAt (probe : Bool) (e tgt : Expr) (path : String) (fuel : Nat) : StateT (Array String) MetaM Expr := do
+Formalism/HermitianCurvature/HermitianCurvatureProofs/CutCptCopy.lean:41:partial def go (env : Environment) (n : Name) (st : NameSet × NameSet × Array Name) : NameSet × NameSet × Array Name :=
+Formalism/HermitianCurvature/HermitianCurvatureProofs/CutCptCopy.lean:78:      addDecl (.defnDecl { d with name := n', type := subst tainted d.type, value := subst tainted d.value })
+Formalism/HermitianCurvature/HermitianCurvatureProofs/CutCptCopy.lean:82:      addDecl (.thmDecl { t with name := n', type := subst tainted t.type, value := subst tainted t.value })
+BuildAid/D4.lean:4:run_cmd Lean.modifyEnv fun env => Lean.LibrarySuggestions.nameDenyListExt.addEntry env "PositivityTheory"
+BuildAid/D1.lean:4:run_cmd Lean.modifyEnv fun env => Lean.LibrarySuggestions.nameDenyListExt.addEntry env "CompanionTheory"
+BuildAid/D2.lean:4:run_cmd Lean.modifyEnv fun env => Lean.LibrarySuggestions.nameDenyListExt.addEntry env "CrystallineSemistableComparison"
+BuildAid/D3.lean:4:run_cmd Lean.modifyEnv fun env => Lean.LibrarySuggestions.nameDenyListExt.addEntry env "GlobalTheory"
+BuildAid/D5.lean:4:run_cmd Lean.modifyEnv fun env => Lean.LibrarySuggestions.nameDenyListExt.addEntry env "UpperTheory"
+
+-- local definitions of the statement's head symbols (should be none):
+Formalism/CoboundaryTransfers/StatementAPI.lean:7:def Complex : Prop :=
+GroundTheory/GlobalFields/ComplexMultiplication/ExistsRingEquivExtendOfIsTranscendenceBasis.lean:53:theorem Complex.exists_ringEquiv_extend_of_trdeg_eq (F₁ F₂ : Subfield ℂ) (e : F₁ ≃+* F₂)
+GroundTheory/GlobalFields/ComplexMultiplication/AutCFixed.lean:118:theorem Complex.isAlgebraic_of_finite_conjugates {x : ℂ}
+(end)

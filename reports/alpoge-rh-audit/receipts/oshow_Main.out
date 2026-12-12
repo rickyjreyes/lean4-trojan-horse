@@ -1,0 +1,19 @@
+module Main  file /tmp/claude-0/s/507182017692/scratchpad/rh-original/.lake/build/lib/lean/Main.olean  constants 5
+
+== riemannHypothesis [theorem] unsafe=false
+-- type:
+RiemannHypothesis
+-- value (7 chars):
+rhOfAll
+
+== riemannZeta_eq_zero_re [theorem] unsafe=false
+-- type:
+RiemannZetaZerosOnLine
+-- value (7 chars):
+rhOfAll
+
+== LFunction_ne_zero_of_half_lt_re [theorem] unsafe=false
+-- type:
+DirichletLNonvanishingRightOfHalf
+-- value (6 chars):
+allChi
