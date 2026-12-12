@@ -1,0 +1,1040 @@
+project constants in cone of riemannHypothesis: 660036
+kinds: {'thm': 575444, 'def': 79501, 'ind': 2419, 'ctor': 2472, 'rec': 200}
+reachable from root via project edges: 660036; via non-project only: 0
+
+== targets ==
+
+[Formalism.BasicNotions.DV.Geo.inter] NOT IN CONE
+
+[Formalism.L2.Geo.geoDegenerate] NOT IN CONE
+
+[Formalism.L2.Geo.geoDegenerateNoTau] NOT IN CONE
+
+[Formalism.L2.Geo.geoFl_inter] NOT IN CONE
+
+[Formalism.L2.Geo.divXFl] NOT IN CONE
+
+[Formalism.L2.Geo.famFlJ] NOT IN CONE
+
+[Formalism.L2.Geo.padDegenerate] NOT IN CONE
+
+[Formalism.L2.Geo.geoTiedP_satisfiable] NOT IN CONE
+
+[GlobalTheory.GeoGraft.graft] NOT IN CONE
+
+[GlobalTheory.Mem.Top.DivRec.geoOver_stages] IN CONE  kind=thm module=Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW
+  shortest proof path (19 edges):
+    riemannHypothesis   [thm]
+    rhOfAll   [thm]
+    allChi   [thm]
+    UpperTheory.FinalTheorems.everyCharacter   [thm]
+    UpperTheory.FinalTheorems.everyCharacter_of_row   [thm]
+    UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [thm]
+    UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [thm]
+    UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [thm]
+    GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt   [thm]
+    GlobalTheory.T.large_unramified_exponent_bundles_exist_alt   [thm]
+    GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt   [thm]
+    GlobalTheory.T.member_exists_baseLattice_alt   [thm]
+    GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt   [thm]
+    GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt   [thm]
+    GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt   [thm]
+    GlobalTheory.Mem.Top.Closing.divEx_geoCl   [thm]
+    GlobalTheory.Mem.Top.DivRec.divEx_of_ox   [thm]
+    GlobalTheory.Mem.Top.DivRec.divEx_prov   [thm]
+    GlobalTheory.Mem.Top.DivRec.exists_divT   [thm]
+    GlobalTheory.Mem.Top.DivRec.geoOver_stages   [thm]
+  direct in-cone referrers (1):
+    GlobalTheory.Mem.Top.DivRec.exists_divT   [thm] Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW
+  transitive in-cone consumers: 19 (19 theorems)
+
+[GlobalTheory.Mem.Top.DivRec.exists_divT] IN CONE  kind=thm module=Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW
+  shortest proof path (18 edges):
+    riemannHypothesis   [thm]
+    rhOfAll   [thm]
+    allChi   [thm]
+    UpperTheory.FinalTheorems.everyCharacter   [thm]
+    UpperTheory.FinalTheorems.everyCharacter_of_row   [thm]
+    UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [thm]
+    UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [thm]
+    UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [thm]
+    GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt   [thm]
+    GlobalTheory.T.large_unramified_exponent_bundles_exist_alt   [thm]
+    GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt   [thm]
+    GlobalTheory.T.member_exists_baseLattice_alt   [thm]
+    GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt   [thm]
+    GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt   [thm]
+    GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt   [thm]
+    GlobalTheory.Mem.Top.Closing.divEx_geoCl   [thm]
+    GlobalTheory.Mem.Top.DivRec.divEx_of_ox   [thm]
+    GlobalTheory.Mem.Top.DivRec.divEx_prov   [thm]
+    GlobalTheory.Mem.Top.DivRec.exists_divT   [thm]
+  direct in-cone referrers (1):
+    GlobalTheory.Mem.Top.DivRec.divEx_prov   [thm] Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW
+  transitive in-cone consumers: 18 (18 theorems)
+
+[GlobalTheory.Mem.Top.DivRec.divEx_prov] IN CONE  kind=thm module=Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW
+  shortest proof path (17 edges):
+    riemannHypothesis   [thm]
+    rhOfAll   [thm]
+    allChi   [thm]
+    UpperTheory.FinalTheorems.everyCharacter   [thm]
+    UpperTheory.FinalTheorems.everyCharacter_of_row   [thm]
+    UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [thm]
+    UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [thm]
+    UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [thm]
+    GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt   [thm]
+    GlobalTheory.T.large_unramified_exponent_bundles_exist_alt   [thm]
+    GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt   [thm]
+    GlobalTheory.T.member_exists_baseLattice_alt   [thm]
+    GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt   [thm]
+    GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt   [thm]
+    GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt   [thm]
+    GlobalTheory.Mem.Top.Closing.divEx_geoCl   [thm]
+    GlobalTheory.Mem.Top.DivRec.divEx_of_ox   [thm]
+    GlobalTheory.Mem.Top.DivRec.divEx_prov   [thm]
+  direct in-cone referrers (1):
+    GlobalTheory.Mem.Top.DivRec.divEx_of_ox   [thm] Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW
+  transitive in-cone consumers: 17 (17 theorems)
+
+[GlobalTheory.Mem.Top.DivRec.divEx_of_ox] IN CONE  kind=thm module=Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW
+  shortest proof path (16 edges):
+    riemannHypothesis   [thm]
+    rhOfAll   [thm]
+    allChi   [thm]
+    UpperTheory.FinalTheorems.everyCharacter   [thm]
+    UpperTheory.FinalTheorems.everyCharacter_of_row   [thm]
+    UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [thm]
+    UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [thm]
+    UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [thm]
+    GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt   [thm]
+    GlobalTheory.T.large_unramified_exponent_bundles_exist_alt   [thm]
+    GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt   [thm]
+    GlobalTheory.T.member_exists_baseLattice_alt   [thm]
+    GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt   [thm]
+    GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt   [thm]
+    GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt   [thm]
+    GlobalTheory.Mem.Top.Closing.divEx_geoCl   [thm]
+    GlobalTheory.Mem.Top.DivRec.divEx_of_ox   [thm]
+  direct in-cone referrers (1):
+    GlobalTheory.Mem.Top.Closing.divEx_geoCl   [thm] Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PublishedInputsImplyConclusion
+  transitive in-cone consumers: 16 (16 theorems)
+
+[GlobalTheory.Mem.Top.Bl.anyGeometry] NOT IN CONE
+
+[GlobalTheory.Mem.Top.Bl.geoCl] NOT IN CONE
+
+[GlobalTheory.Mem.Top.Closing.divEx_geoCl] IN CONE  kind=thm module=Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PublishedInputsImplyConclusion
+  shortest proof path (15 edges):
+    riemannHypothesis   [thm]
+    rhOfAll   [thm]
+    allChi   [thm]
+    UpperTheory.FinalTheorems.everyCharacter   [thm]
+    UpperTheory.FinalTheorems.everyCharacter_of_row   [thm]
+    UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [thm]
+    UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [thm]
+    UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [thm]
+    GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt   [thm]
+    GlobalTheory.T.large_unramified_exponent_bundles_exist_alt   [thm]
+    GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt   [thm]
+    GlobalTheory.T.member_exists_baseLattice_alt   [thm]
+    GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt   [thm]
+    GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt   [thm]
+    GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt   [thm]
+    GlobalTheory.Mem.Top.Closing.divEx_geoCl   [thm]
+  direct in-cone referrers (1):
+    GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberEClosing
+  transitive in-cone consumers: 15 (15 theorems)
+
+[GlobalTheory.Mem.Top.Closing.memberE_closing] NOT IN CONE
+
+[GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt] IN CONE  kind=thm module=Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberEClosing
+  shortest proof path (14 edges):
+    riemannHypothesis   [thm]
+    rhOfAll   [thm]
+    allChi   [thm]
+    UpperTheory.FinalTheorems.everyCharacter   [thm]
+    UpperTheory.FinalTheorems.everyCharacter_of_row   [thm]
+    UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [thm]
+    UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [thm]
+    UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [thm]
+    GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt   [thm]
+    GlobalTheory.T.large_unramified_exponent_bundles_exist_alt   [thm]
+    GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt   [thm]
+    GlobalTheory.T.member_exists_baseLattice_alt   [thm]
+    GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt   [thm]
+    GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt   [thm]
+    GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt   [thm]
+  direct in-cone referrers (1):
+    GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime
+  transitive in-cone consumers: 14 (14 theorems)
+
+[GlobalTheory.Mem.SStageInhab.exists_sStage] NOT IN CONE
+
+[GlobalTheory.Mem.SpectralModel.exists_sStage] IN CONE  kind=thm module=Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.ExistsSStageUnconditional
+  shortest proof path (17 edges):
+    riemannHypothesis   [thm]
+    rhOfAll   [thm]
+    allChi   [thm]
+    UpperTheory.FinalTheorems.everyCharacter   [thm]
+    UpperTheory.FinalTheorems.everyCharacter_of_row   [thm]
+    UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [thm]
+    UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [thm]
+    UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [thm]
+    GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt   [thm]
+    GlobalTheory.T.large_unramified_exponent_bundles_exist_alt   [thm]
+    GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt   [thm]
+    GlobalTheory.T.compatibleSystem_weightOne_saturated   [thm]
+    GlobalTheory.HeightCounting.Up.weightOne_saturated_of_hypotheses   [thm]
+    GlobalTheory.T.exists_bare_form_of_saturation   [thm]
+    GlobalTheory.Mem.R3.Rw.Bare.bare_form_saturated   [thm]
+    GlobalTheory.Mem.SProv.exists_sStage_true   [thm]
+    GlobalTheory.Mem.SProv.exists_sStage_loc   [thm]
+    GlobalTheory.Mem.SpectralModel.exists_sStage   [thm]
+  direct in-cone referrers (1):
+    GlobalTheory.Mem.SProv.exists_sStage_loc   [thm] Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsSStageLoc
+  transitive in-cone consumers: 34 (34 theorems)
+
+[GlobalTheory.provisionalDivX] NOT IN CONE
+
+[GlobalTheory.CountConst.emptyPairs] IN CONE  kind=def module=Development.AbelianVarietyTheory.Proofs.FlagMeasures.MeanCountConstantEqUnscaledMainConstant
+  shortest proof path (17 edges):
+    riemannHypothesis   [thm]
+    rhOfAll   [thm]
+    allChi   [thm]
+    UpperTheory.FinalTheorems.everyCharacter   [thm]
+    UpperTheory.FinalTheorems.everyCharacter_of_row   [thm]
+    UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [thm]
+    UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [thm]
+    UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [thm]
+    GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt   [thm]
+    GlobalTheory.rowMainEqP_of_siegelWeil   [thm]
+    GlobalTheory.rowMainEqP_of_siegelWeil_of_stepChoice   [thm]
+    GlobalTheory.T.genericFamilyStep_of_siegelWeil   [thm]
+    GlobalTheory.SnFamTop.stepFamG_of_SWXS   [thm]
+    GlobalTheory.T.familyGenericMassPositiveBounded_proof   [thm]
+    GlobalTheory.WeightsFamPf.weightsFam_of   [thm]
+    GlobalTheory.T.meanCountConstant_eq_unscaledMainConstant   [thm]
+    GlobalTheory.CountConst.countConst_eq_unscaledConst   [thm]
+    GlobalTheory.CountConst.emptyPairs   [def]
+  direct in-cone referrers (1):
+    GlobalTheory.CountConst.countConst_eq_unscaledConst   [thm] Development.AbelianVarietyTheory.Proofs.FlagMeasures.MeanCountConstantEqUnscaledMainConstant
+  transitive in-cone consumers: 36 (36 theorems)
+
+[GlobalTheory.CountConst.countConst_eq_unscaledConst] IN CONE  kind=thm module=Development.AbelianVarietyTheory.Proofs.FlagMeasures.MeanCountConstantEqUnscaledMainConstant
+  shortest proof path (16 edges):
+    riemannHypothesis   [thm]
+    rhOfAll   [thm]
+    allChi   [thm]
+    UpperTheory.FinalTheorems.everyCharacter   [thm]
+    UpperTheory.FinalTheorems.everyCharacter_of_row   [thm]
+    UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [thm]
+    UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [thm]
+    UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [thm]
+    GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt   [thm]
+    GlobalTheory.rowMainEqP_of_siegelWeil   [thm]
+    GlobalTheory.rowMainEqP_of_siegelWeil_of_stepChoice   [thm]
+    GlobalTheory.T.genericFamilyStep_of_siegelWeil   [thm]
+    GlobalTheory.SnFamTop.stepFamG_of_SWXS   [thm]
+    GlobalTheory.T.familyGenericMassPositiveBounded_proof   [thm]
+    GlobalTheory.WeightsFamPf.weightsFam_of   [thm]
+    GlobalTheory.T.meanCountConstant_eq_unscaledMainConstant   [thm]
+    GlobalTheory.CountConst.countConst_eq_unscaledConst   [thm]
+  direct in-cone referrers (1):
+    GlobalTheory.T.meanCountConstant_eq_unscaledMainConstant   [thm] Development.AbelianVarietyTheory.Proofs.FlagMeasures.MeanCountConstantEqUnscaledMainConstantStatement
+  transitive in-cone consumers: 35 (35 theorems)
+
+[GlobalTheory.PrescribedPoints.provWithPoints] IN CONE  kind=def module=Development.AbelianVarietyTheory.Proofs.UnitaryExistence.ExistsLocalDataPrescribedPointsFlag
+  shortest proof path (22 edges):
+    riemannHypothesis   [thm]
+    rhOfAll   [thm]
+    allChi   [thm]
+    UpperTheory.FinalTheorems.everyCharacter   [thm]
+    UpperTheory.FinalTheorems.everyCharacter_of_row   [thm]
+    UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [thm]
+    UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [thm]
+    UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [thm]
+    GlobalTheory.Fc.S0.ontoX_and_lamLow_of_unitaryGroupHypotheses'   [thm]
+    GlobalTheory.BigOn.ontoX_of_hypotheses_alt_alt   [thm]
+    GlobalTheory.BigOn.ontoX_of_twist_shares_exp_alt   [thm]
+    GlobalTheory.T.runs_estimate_statement'   [thm]
+    GlobalTheory.BigOn.bigOn_runsSt   [thm]
+    GlobalTheory.BigOn.RunsExist.exists_runs_at_alt   [thm]
+    GlobalTheory.T.exists_parameterRun_with_laws_and_pins_at_special_prime   [thm]
+    GlobalTheory.RunOnto.exists_run_pins   [thm]
+    GlobalTheory.FinalJoin.exists_top_of_core   [thm]
+    GlobalTheory.Member.exists_completion_of_core_satisfying_laws   [thm]
+    GlobalTheory.T.localDataAtConcretePoints_exist   [thm]
+    GlobalTheory.LocalData.localData_exists   [thm]
+    GlobalTheory.T.exists_localData_prescribed_points_flag   [thm]
+    GlobalTheory.exists_prov_prescribed_points   [thm]
+    GlobalTheory.PrescribedPoints.provWithPoints   [def]
+  direct in-cone referrers (1):
+    GlobalTheory.exists_prov_prescribed_points   [thm] Development.AbelianVarietyTheory.Proofs.UnitaryExistence.ExistsLocalDataPrescribedPointsFlag
+  transitive in-cone consumers: 23 (23 theorems)
+
+[Formalism.MainNotions.HeightShare.AsymptoticRiemannRoch] NOT IN CONE
+
+[Formalism.MainNotions.HeightShare.GloballyGeneratedNef] NOT IN CONE
+
+[Formalism.MainNotions.HeightShare.KawamataViehwegVanishing] NOT IN CONE
+
+[Formalism.MainNotions.HeightShare.ArithmeticHilbertSamuel] NOT IN CONE
+
+[Formalism.MainNotions.HeightShare.OhsawaTakegoshiExtension] NOT IN CONE
+
+[Formalism.MainNotions.HeightShare.AdmG] NOT IN CONE
+
+[Formalism.MainNotions.HeightShare.ShareGeneral] NOT IN CONE
+
+[Formalism.MainNotions.HeightShare.LData.del] NOT IN CONE
+
+[Formalism.MainNotions.HeightShare.inter1] NOT IN CONE
+
+[Formalism.MainNotions.HeightShare.hilbert_samuel_of_hypotheses] NOT IN CONE
+
+[UpperTheory.FinalTheorems.everyCharacter] IN CONE  kind=thm module=Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion
+  shortest proof path (3 edges):
+    riemannHypothesis   [thm]
+    rhOfAll   [thm]
+    allChi   [thm]
+    UpperTheory.FinalTheorems.everyCharacter   [thm]
+  direct in-cone referrers (1):
+    allChi   [thm] Supplements.Kernels.MainTheorems
+  transitive in-cone consumers: 3 (3 theorems)
+
+[UpperTheory.GalStar.Row0b] IN CONE  kind=def module=Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.TypeConditions.WeightsConjBis
+  shortest proof path (5 edges):
+    riemannHypothesis   [thm]
+    rhOfAll   [thm]
+    allChi   [thm]
+    UpperTheory.FinalTheorems.everyCharacter   [thm]
+    UpperTheory.Gal.Int.galoisLocalGlobalStrong_recParameter   [thm]
+    UpperTheory.GalStar.Row0b   [def]
+  direct in-cone referrers (11):
+    UpperTheory.FinalTheorems.everyCharacter_of_row   [thm] Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion
+    UpperTheory.Gal.Int.galoisLocalGlobalStrong_of_geometry_lift   [thm] Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.IntegralStructures.Development
+    UpperTheory.Gal.Int.galoisLocalGlobalStrong_recParameter   [thm] Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.IntegralStructures.RowSrc
+    UpperTheory.Gal.Int.galoisRepresentations_of_thetaLift   [thm] Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.IntegralStructures.GaloisRepresentationsOfThetaLift
+    UpperTheory.Gal.SV.rowB   [thm] Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.RankTwoPatching.FrobOfProps
+    UpperTheory.GalS.carU_of_star_alt   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SOfStar
+    UpperTheory.GalS.pairU_of_star_alt   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SOfStar
+    UpperTheory.GalStar.Row0.row0b   [thm] Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.TypeConditions.WeightsConjBis
+    UpperTheory.One.M.Row   [def] Development.AutomorphicArithmetic.Foundations.UnitarySphericalFixing.SatakeParameters.RecT
+    UpperTheory.One.vwin_of_row   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ThresholdArguments.DenseThresholdCases.VwinOfRow
+    UpperTheory.V.Z.Win.RowT   [def] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.AutomorphyLifting.WeakOfAtt
+  transitive in-cone consumers: 1022 (926 theorems)
+
+[UpperTheory.Gal.Int.galoisLocalGlobalStrong_recParameter] IN CONE  kind=thm module=Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.IntegralStructures.RowSrc
+  shortest proof path (4 edges):
+    riemannHypothesis   [thm]
+    rhOfAll   [thm]
+    allChi   [thm]
+    UpperTheory.FinalTheorems.everyCharacter   [thm]
+    UpperTheory.Gal.Int.galoisLocalGlobalStrong_recParameter   [thm]
+  direct in-cone referrers (1):
+    UpperTheory.FinalTheorems.everyCharacter   [thm] Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion
+  transitive in-cone consumers: 4 (4 theorems)
+
+[UpperTheory.LiteratureTheorems.OpenLiteratureStatements] IN CONE  kind=ind module=Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+  shortest proof path (6 edges):
+    riemannHypothesis   [thm]
+    rhOfAll   [thm]
+    allChi   [thm]
+    UpperTheory.FinalTheorems.everyCharacter   [thm]
+    UpperTheory.FinalTheorems.everyCharacter_of_row   [thm]
+    UpperTheory.LiteratureTheorems.OpenLiteratureStatements.mk   [ctor]
+    UpperTheory.LiteratureTheorems.OpenLiteratureStatements   [ind]
+  direct in-cone referrers (199):
+    UpperTheory.LiteratureTheorems.OpenLiteratureStatements.caraianiLocalGlobalDual   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.OpenLiteratureStatements.galoisRepOfPolarizedPairLit   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.OpenLiteratureStatements.localLanglandsExists   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.OpenLiteratureStatements.mk   [ctor] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.ab_mul_n_st_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.abelian_de_rham_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.abelian_lifting_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.algebraic_character_wd_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.ar_calc_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.ar_degree_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.arith_hilbert_samuel_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.automorphic_forms_finite_gl_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.base_change_definite_unitary_group_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.base_change_isobaric   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.bernstein_unitary_product_irreducible_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.bernstein_zelevinsky_finiteness_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.bhatt_scholze_crystalline_lattices_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.bhatt_scholze_integral_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.bloch_kato_local_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.borel_casselman_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.brauer_degree_zero_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.carU_above_l_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.carU_local_global_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.casselman_wallach_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.cheb_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.chebotarev_degree_one_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.chevalley_units_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.chow_form_exists_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.clozel_cohomological_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.clozel_purity_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.cm_curve_good_outside_prime_st_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.complex_multiplication_j_st_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.cusp_bounded_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.cusp_decay_bound_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.cusp_decay_sobolev_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.cusp_forms_bounded_gl_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.cusp_rapid_decay_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.cusp_trace_class_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.cusp_u_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.cuspidal_mirabolic_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.cuspidal_multiplicity_one_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.cuspidal_spectrum_gl_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.cycle_heights_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.de_rham_pot_semistable_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.deligne_ribet_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.depth_zero_induction_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.depth_zero_jacquet_injective_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.depth_zero_support_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.discrete_series_classification_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.discrete_series_cover_exists_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.discrete_series_cover_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.discrete_series_exists_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.discrete_series_hermitian_unique_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.discrete_series_lowest_k_type_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.discrete_series_upq_exists_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.dixmier_malliavin_factorisation_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.doubling_method   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.dual_abelian_scheme_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.eis_bl_of_literature   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    UpperTheory.LiteratureTheorems.ellipticMainTheoremCM'   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin
+    ... 139 more
+  transitive in-cone consumers: 204 (203 theorems)
+
+== name-pattern discovery (in cone) ==
+627 hits
+  CompanionTheory.D.Inhab.IsDataInh.glev_last_eq   [thm] CompanionTheory.HarishChandraModules.NonemptyRepresentations.IsData  direct-referrers=1
+  CompanionTheory.D.Inhab.IsDataInh.haar_glev_last   [thm] CompanionTheory.HarishChandraModules.NonemptyRepresentations.IsData  direct-referrers=1
+  CompanionTheory.D.Inhab.IsDataInh.isData_of_place   [thm] CompanionTheory.HarishChandraModules.NonemptyRepresentations.IsData  direct-referrers=1
+  CompanionTheory.WaveGrid.Inhab.int_of_half   [thm] CompanionTheory.AutomorphicTheory.BesselWaveGrids.NqOfLamData  direct-referrers=1
+  CompanionTheory.WaveGrid.Inhab.ok_diff   [thm] CompanionTheory.AutomorphicTheory.BesselWaveGrids.NqOfLamData  direct-referrers=1
+  Formalism.CohomologicalDescent.LR.real_nondegenerate   [thm] Formalism.PieriBlockIdeals.PieriColumnMinors.HighestWeightMemWZero  direct-referrers=1
+  Formalism.FourierDecayAlt.P.PBM.vector_level_zero_degenerate   [thm] Formalism.HermitianCurvature.HermitianCurvatureProofs.CompactCoefficientAppend  direct-referrers=1
+  Formalism.L2.DIV.LevelP.triv.eq_1   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsGoodFixedVectorOfTypeOccurringInRows  direct-referrers=1
+  Formalism.L2.FormalSeriesBounds.RankMaximalSelfOfNondegenerate   [def] Formalism.LocalToGlobal.CharacterGerms.RowTieSelfCuts  direct-referrers=5
+  Formalism.L2.FormalSeriesBounds.rank_maximal_self_charts_of_nondegenerate   [thm] Formalism.LocalToGlobal.CharacterGerms.RowTieSelfCuts  direct-referrers=1
+  Formalism.L2.Ker.Cd.Inhab.Adm_std   [thm] Formalism.LocalToGlobal.KernelLattices.ColumnData.StdLat  direct-referrers=2
+  Formalism.L2.Ker.Cd.Inhab.mem_stdL   [thm] Formalism.LocalToGlobal.KernelLattices.ColumnData.StdLat  direct-referrers=4
+  Formalism.L2.Ker.Cd.Inhab.single_mem_stdL   [thm] Formalism.LocalToGlobal.KernelLattices.ColumnData.StdLat  direct-referrers=2
+  Formalism.L2.Ker.Cd.Inhab.star_mem_range   [thm] Formalism.LocalToGlobal.KernelLattices.ColumnData.StdLat  direct-referrers=1
+  Formalism.L2.Ker.Cd.Inhab.stdL_isSD   [thm] Formalism.LocalToGlobal.KernelLattices.ColumnData.StdLat  direct-referrers=5
+  Formalism.L2.LamCM.nondegenerate_base_change   [thm] Formalism.LocalToGlobal.CMDeterminantIdeals.CMIdealValuations.CountSpanSingletonAlgebraMapEqZero  direct-referrers=1
+  Formalism.L2.SG.Pf.Rescale.standard_gram_nondegenerate   [thm] Formalism.LocalToGlobal.SiegelLatticeTheory.FlagStabilizerTensors.RootLatticeThresholds.Rescale  direct-referrers=2
+  Formalism.MainNotions.G.KAat.localClassDataOfTrivialStabilizers   [def] Formalism.SharpRestriction.GrowthBounds.ChartedClasses.LocalClassDataOfTrivialStabilizers  direct-referrers=1
+  Formalism.MainNotions.N.K.QS.InertiaActsTrivially   [def] Formalism.AdmissibleDesigns.InertiaActsTrivially  direct-referrers=1
+  Formalism.MainNotions.N.K.TB.TrivialBoundAtRows   [def] Formalism.AdmissibleDesigns.RowTrivialBoundOfAdmitted  direct-referrers=8
+  FunctorialResolution.EmbeddedResolution.DivisorReduction.DivisorReductionHypotheses.degenerateTransversal   [thm] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.DivisorReduction.DivisorReductionHypotheses  direct-referrers=1
+  FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.DropTrivialBoundaryAdmissible   [def] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.FaithfullyFlatDescent  direct-referrers=6
+  FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.MarkedOfMarkedDropTrivialBoundary   [def] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.FaithfullyFlatDescent  direct-referrers=4
+  FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.OrderReductionHypotheses.dropTrivialBoundary   [thm] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.MaxContactResolution  direct-referrers=5
+  FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.OrderReductionHypotheses.of_dropTrivialBoundaryAdmissible   [thm] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.FaithfullyFlatDescent  direct-referrers=7
+  FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.TrivialOnEmptyOrderLocus   [def] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.RemoveUnitIdeals  direct-referrers=2
+  FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.dropTrivialBoundaryPullback   [def] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.RemoveUnitIdeals  direct-referrers=3
+  FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.exists_isStrictPullback_cover_dropTrivialBoundary   [thm] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.FaithfullyFlatDescent  direct-referrers=4
+  FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.mem_boundary_of_mem_boundary_dropTrivialBoundary   [thm] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.OrderCertificate  direct-referrers=1
+  FunctorialResolution.EmbeddedResolution.MaxContactReduction.dropTrivialBoundary   [def] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.MaxContactReduction  direct-referrers=43
+  FunctorialResolution.EmbeddedResolution.MaxContactReduction.dropTrivialBoundary_boundary   [thm] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.MaxContactReduction  direct-referrers=4
+  FunctorialResolution.EmbeddedResolution.MaxContactReduction.dropTrivialBoundary_def   [thm] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.MaxContactReduction  direct-referrers=2
+  FunctorialResolution.EmbeddedResolution.MaxContactReduction.dropTrivialBoundary_dim   [thm] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.MaxContactReduction  direct-referrers=2
+  FunctorialResolution.EmbeddedResolution.MaxContactReduction.dropTrivialBoundary_mult   [thm] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.MaxContactReduction  direct-referrers=1
+  FunctorialResolution.EmbeddedResolution.OrderReductionFieldBaseChange.dropTrivialBoundaryBaseFieldHom   [def] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.OrderReductionFieldBaseChange  direct-referrers=4
+  FunctorialResolution.EmbeddedResolution.OrderReductionFieldBaseChange.dropTrivialBoundary_withBoundary_baseChange   [thm] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.OrderReductionFieldBaseChange  direct-referrers=2
+  FunctorialResolution.EmbeddedResolution.OrderReductionProperties.forall_isAdmissible_dropTrivialBoundary   [thm] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.OrderReductionCompatibility  direct-referrers=4
+  FunctorialResolution.EmbeddedResolution.OrderReductionProperties.forall_isMarked_of_isMarked_dropTrivialBoundary   [thm] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.OrderReductionCompatibility  direct-referrers=4
+  FunctorialResolution.EmbeddedResolution.OrderReductionProperties.isMarked_of_isMarked_dropTrivialBoundary   [thm] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.OrderReductionCompatibility  direct-referrers=2
+  FunctorialResolution.EmbeddedResolution.TrivialDivisorContinuation.nonempty_pullback_appendLowerDimReduction_of_comap_eq_top   [thm] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.TrivialDivisorContinuation  direct-referrers=1
+  GlobalTheory.ActTrivialInj.eq_zero_of_act_pullback_eq_one   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.EqZeroOfActsTriviallyAbelianVarietyAlgClosure  direct-referrers=1
+  GlobalTheory.ActTrivialInj.exists_nat_eq_mul   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.EqZeroOfActsTriviallyAbelianVarietyAlgClosure  direct-referrers=1
+  GlobalTheory.AdForm.PinInhab.exists_vac   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.PinColTOfPinColL  direct-referrers=1
+  GlobalTheory.AdForm.PinInhab.gramAt_one   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.PinColTOfPinColL  direct-referrers=2
+  GlobalTheory.AdForm.PinInhab.gram_X   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.PinColTOfPinColL  direct-referrers=6
+  GlobalTheory.AdForm.PinInhab.lat_X   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.PinColTOfPinColL  direct-referrers=4
+  GlobalTheory.AdForm.PinInhab.stdSp   [def] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.PinColTOfPinColL  direct-referrers=2
+  GlobalTheory.AdForm.PinInhab.stdSp_is   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.PinColTOfPinColL  direct-referrers=1
+  GlobalTheory.AdForm.PinInhab.volLev_ne_zero   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.PinColTOfPinColL  direct-referrers=2
+  GlobalTheory.AlgEquivTrivialPowerCongruence.algEquiv_eq_one   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.SubMemPowSucc  direct-referrers=1
+  GlobalTheory.AlgEquivTrivialPowerCongruence.sub_mem_pow_succ   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.SubMemPowSucc  direct-referrers=1
+  GlobalTheory.AlphaPair.DegenDir.not_nonDeg_of_degenerate   [thm] Development.AbelianVarietyTheory.Proofs.UnramifiedDepth.NotNondegenerateOfDegenerateSeriesDirection  direct-referrers=1
+  GlobalTheory.AlphaPair.Reduce.degenerate_of_not_ndg   [thm] Development.AbelianVarietyTheory.Proofs.UnramifiedDepth.DegenerateDirectionOfNotNondegenerate  direct-referrers=1
+  GlobalTheory.AnPer.Charts.triv   [def] Development.AbelianVarietyTheory.Definitions.Divisors.EllFamNontrivial  direct-referrers=47
+  GlobalTheory.ArchSch.mixedTracePairing_nondegenerate   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.TracePairingNondegenerate  direct-referrers=1
+  GlobalTheory.ArchSch.mixedTracePairing_nondegenerate_left   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.TracePairingNondegenerate  direct-referrers=1
+  GlobalTheory.ArchSch.mixedTracePairing_nondegenerate_right   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.TracePairingNondegenerate  direct-referrers=1
+  GlobalTheory.AscFinInhab.FCh   [def] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=12
+  GlobalTheory.AscFinInhab.FCh_eq_zero_iff   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=3
+  GlobalTheory.AscFinInhab.RCh   [def] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=12
+  GlobalTheory.AscFinInhab.RCh_eq_zero_iff   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=3
+  GlobalTheory.AscFinInhab.XF   [def] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=18
+  GlobalTheory.AscFinInhab.XR   [def] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=18
+  GlobalTheory.AscFinInhab.bAE   [def] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=23
+  GlobalTheory.AscFinInhab.bAE.eq_1   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=2
+  GlobalTheory.AscFinInhab.bFin   [def] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=3
+  GlobalTheory.AscFinInhab.bFin.eq_1   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=1
+  GlobalTheory.AscFinInhab.bFin_repr_finPart   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=1
+  GlobalTheory.AscFinInhab.bInf   [def] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=3
+  GlobalTheory.AscFinInhab.bInf.eq_1   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=1
+  GlobalTheory.AscFinInhab.bInf_repr_infPart   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=1
+  GlobalTheory.AscFinInhab.bump_core   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=1
+  GlobalTheory.AscFinInhab.continuous_FCh   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=3
+  GlobalTheory.AscFinInhab.continuous_RCh   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=2
+  GlobalTheory.AscFinInhab.continuous_repr   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=2
+  GlobalTheory.AscFinInhab.continuous_repr_symm   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=1
+  GlobalTheory.AscFinInhab.coordH   [def] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=5
+  GlobalTheory.AscFinInhab.coordH_apply   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=4
+  GlobalTheory.AscFinInhab.coordH_symm_zero   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=1
+  GlobalTheory.AscFinInhab.coordInv   [def] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=5
+  GlobalTheory.AscFinInhab.coordInv.eq_1   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=1
+  GlobalTheory.AscFinInhab.dimE   [def] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=42
+  GlobalTheory.AscFinInhab.fc   [def] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=5
+  GlobalTheory.AscFinInhab.finPart_eq_zero_iff   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=1
+  GlobalTheory.AscFinInhab.finPart_tmul   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=1
+  GlobalTheory.AscFinInhab.hms_add   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=1
+  GlobalTheory.AscFinInhab.hms_zero   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=2
+  GlobalTheory.AscFinInhab.infPart_eq_zero_iff   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=1
+  GlobalTheory.AscFinInhab.infPart_tmul   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=1
+  GlobalTheory.AscFinInhab.mt_one_   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=2
+  GlobalTheory.AscFinInhab.mxAt_true_iff   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=3
+  GlobalTheory.AscFinInhab.pair_eq   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=1
+  GlobalTheory.AscFinInhab.rc   [def] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=5
+  GlobalTheory.AscFinInhab.upSum_add'   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=2
+  GlobalTheory.AscFinInhab.upSum_one'   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ContinuousReprSymm  direct-referrers=2
+  GlobalTheory.BiextInhab.bridge   [thm] Development.AbelianVarietyTheory.Proofs.SatakeParameters.NormPowDivFactorialLe  direct-referrers=4
+  GlobalTheory.BiextInhab.laK   [def] Development.AbelianVarietyTheory.Proofs.SatakeParameters.NormPowDivFactorialLe  direct-referrers=2
+  GlobalTheory.BiextInhab.laK_idMod2   [thm] Development.AbelianVarietyTheory.Proofs.SatakeParameters.NormPowDivFactorialLe  direct-referrers=1
+  GlobalTheory.BiextInhab.mem_serW   [thm] Development.AbelianVarietyTheory.Proofs.SatakeParameters.NormPowDivFactorialLe  direct-referrers=1
+  GlobalTheory.BiextInhab.serW   [def] Development.AbelianVarietyTheory.Proofs.SatakeParameters.NormPowDivFactorialLe  direct-referrers=2
+  GlobalTheory.BigOn.Exp.TwConj.TwistTrivialCondition   [def] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ConjTwOfOne  direct-referrers=2
+  GlobalTheory.BigOn.Inhab.isConjPl_iff_conjPl   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.IsTwistPlacesAboveK  direct-referrers=1
+  GlobalTheory.BigOn.Inhab.mem_aboveK   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.IsTwistPlacesAboveK  direct-referrers=5
+  GlobalTheory.BigOn.Inhab.overP_iff   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.IsTwistPlacesAboveK  direct-referrers=4
+  GlobalTheory.BigOn.Inhab.overP_of_under   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.IsTwistPlacesAboveK  direct-referrers=1
+  GlobalTheory.BlockThInhab.not_isBlockProd_zero   [thm] Development.AbelianVarietyTheory.Proofs.CuspFormEvaluations.NotIsBlockProdZero  direct-referrers=1
+  GlobalTheory.BlockThInhab.poly_ne_zero   [thm] Development.AbelianVarietyTheory.Proofs.CuspFormEvaluations.NotIsBlockProdZero  direct-referrers=2
+  GlobalTheory.CompanionTheory.Ar.Crv.Inhab.deg_eq   [thm] Development.AutomorphicSpectrum.Definitions.CommutativeAlgebra.IsSplitGaussChars  direct-referrers=3
+  GlobalTheory.CompanionTheory.Ar.Crv.Inhab.isBun_of_basis   [thm] Development.AutomorphicSpectrum.Definitions.CommutativeAlgebra.IsSplitGaussChars  direct-referrers=1
+  GlobalTheory.CompanionTheory.Ar.Crv.Inhab.isLatOf_latOf   [thm] Development.AutomorphicSpectrum.Definitions.CommutativeAlgebra.IsSplitGaussChars  direct-referrers=1
+  GlobalTheory.CompanionTheory.Ar.Crv.Inhab.latOf   [def] Development.AutomorphicSpectrum.Definitions.CommutativeAlgebra.IsSplitGaussChars  direct-referrers=4
+  GlobalTheory.CompanionTheory.Ar.Crv.Inhab.mem_trivLat   [thm] Development.AutomorphicSpectrum.Definitions.CommutativeAlgebra.IsSplitGaussChars  direct-referrers=2
+  GlobalTheory.CompanionTheory.Ar.Crv.Inhab.mulVec_mem_trivLat   [thm] Development.AutomorphicSpectrum.Definitions.CommutativeAlgebra.IsSplitGaussChars  direct-referrers=5
+  GlobalTheory.CompanionTheory.Ar.Crv.Inhab.trivLat   [def] Development.AutomorphicSpectrum.Definitions.CommutativeAlgebra.IsSplitGaussChars  direct-referrers=23
+  GlobalTheory.CompanionTheory.Ar.Crv.Inhab.v_det   [thm] Development.AutomorphicSpectrum.Definitions.CommutativeAlgebra.IsSplitGaussChars  direct-referrers=4
+  GlobalTheory.CompanionTheory.Ar.Flat.FibreCurve.triv   [thm] Development.AutomorphicSpectrum.Definitions.GlobalGeometry.GenericCentreSpecializes  direct-referrers=1
+  GlobalTheory.CompanionTheory.Ar.TrivialModel.exists_model_of_rank_zero   [thm] Development.AutomorphicSpectrum.Proofs.GeometryProofs.PrincipalGoodReductionExtends  direct-referrers=1
+  GlobalTheory.CompanionTheory.DegenSeries.isAdmissible_degenerate   [thm] Development.AutomorphicSpectrum.Proofs.BlockDecomposition.IsAdmissibleDegenerate  direct-referrers=1
+  GlobalTheory.CompanionTheory.DegenerateSeries.isUnitarisable_degenerateSeries   [thm] Development.AutomorphicSpectrum.Proofs.BlockDecomposition.IsUnitarisableDegenerateSeries  direct-referrers=1
+  GlobalTheory.CompanionTheory.FourierMatrix.traceForm_nondegenerate   [thm] Development.AutomorphicSpectrum.Proofs.BlockDecomposition.SchwartzFourierTransformMatrix  direct-referrers=1
+  GlobalTheory.CompanionTheory.HopfC.pr_eq_zero_of_degenerate   [thm] Development.AutomorphicSpectrum.Proofs.BlockDecomposition.DegenerateFaceOfOneCocycleEqZero  direct-referrers=1
+  GlobalTheory.CompanionTheory.MPDict.Inhab.blockUnit_mul   [thm] Development.AutomorphicSpectrum.Proofs.BlockDecomposition.HermitianO1PullbackFubiniStudyMetric  direct-referrers=1
+  GlobalTheory.CompanionTheory.MPDict.Inhab.prod_blockUnit_single   [thm] Development.AutomorphicSpectrum.Proofs.BlockDecomposition.HermitianO1PullbackFubiniStudyMetric  direct-referrers=1
+  GlobalTheory.CompanionTheory.MPDict.Inhab.val_blockUnit   [thm] Development.AutomorphicSpectrum.Proofs.BlockDecomposition.HermitianO1PullbackFubiniStudyMetric  direct-referrers=3
+  GlobalTheory.CompanionTheory.NerveNorm.zero_of_degenerate   [thm] Development.AutomorphicSpectrum.Proofs.BlockDecomposition.ChainHomotopyFiniteProjector  direct-referrers=1
+  GlobalTheory.ConjTwist.BaseInhab.chrEq_pow   [thm] Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsGoodBase  direct-referrers=1
+  GlobalTheory.Core.Deg.degenerate_and_collisions_uncond   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.DegenerateTermsAndCollisionBoundsUniformWidths  direct-referrers=1
+  GlobalTheory.CountConst.emptyPairs   [def] Development.AbelianVarietyTheory.Proofs.FlagMeasures.MeanCountConstantEqUnscaledMainConstant  direct-referrers=1
+  GlobalTheory.DegenerateTest.exists_padic_embedding   [thm] Development.AbelianVarietyTheory.Proofs.DegenerationProofs.ExistsUTestNontrivial  direct-referrers=1
+  GlobalTheory.DualFrameSpan.pairing_nondegenerate   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsDualFrameSpanUnitaryRepresentation  direct-referrers=1
+  GlobalTheory.Fam.FamInhab.cp_iff   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NotLevGEmpty  direct-referrers=3
+  GlobalTheory.Fam.FamInhab.cp_le   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NotLevGEmpty  direct-referrers=2
+  GlobalTheory.Fam.FamInhab.cxp_iff   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NotLevGEmpty  direct-referrers=3
+  GlobalTheory.Fam.FamInhab.cxp_le   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NotLevGEmpty  direct-referrers=3
+  GlobalTheory.Fam.FamInhab.even_idx   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NotLevGEmpty  direct-referrers=1
+  GlobalTheory.Fam.FamInhab.exists_core   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NotLevGEmpty  direct-referrers=2
+  GlobalTheory.Fam.FamInhab.finite_H   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NotLevGEmpty  direct-referrers=1
+  GlobalTheory.Fam.FamInhab.ioX_mem   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NotLevGEmpty  direct-referrers=1
+  GlobalTheory.Fam.FamInhab.ioY_mem   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NotLevGEmpty  direct-referrers=2
+  GlobalTheory.Fam.FamInhab.itXT   [def] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NotLevGEmpty  direct-referrers=2
+  GlobalTheory.Fam.FamInhab.lifts_top   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NotLevGEmpty  direct-referrers=2
+  GlobalTheory.Fam.FamInhab.mkStep   [def] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NotLevGEmpty  direct-referrers=2
+  GlobalTheory.Fam.FamInhab.pred_lt   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NotLevGEmpty  direct-referrers=1
+  GlobalTheory.Fam.FamInhab.rankY   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NotLevGEmpty  direct-referrers=1
+  GlobalTheory.Fam.FamInhab.rank_top   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NotLevGEmpty  direct-referrers=1
+  GlobalTheory.Fam.FamInhab.rec_tie_mult_h_pk_z   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.TopMult  direct-referrers=1
+  GlobalTheory.Fam.FamInhab.restr   [def] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NotLevGEmpty  direct-referrers=3
+  GlobalTheory.Fam.FamInhab.restr_coe   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NotLevGEmpty  direct-referrers=1
+  GlobalTheory.Fam.FamInhab.rowOf   [def] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NotLevGEmpty  direct-referrers=3
+  GlobalTheory.Fam.FamInhab.rowOf_is   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NotLevGEmpty  direct-referrers=1
+  GlobalTheory.Fam.FamInhab.rowOf_same   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NotLevGEmpty  direct-referrers=1
+  GlobalTheory.Fam.FamInhab.sd   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NotLevGEmpty  direct-referrers=2
+  GlobalTheory.Fam.FamInhab.top_io   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NotLevGEmpty  direct-referrers=1
+  GlobalTheory.Fam.FamInhab.top_mem   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NotLevGEmpty  direct-referrers=3
+  GlobalTheory.Fam.FamInhab.top_vec   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NotLevGEmpty  direct-referrers=3
+  GlobalTheory.Fam.FamInhab.top_weil   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NotLevGEmpty  direct-referrers=1
+  GlobalTheory.Fam.FamInhab.vXT   [def] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NotLevGEmpty  direct-referrers=5
+  GlobalTheory.Fam.FamInhab.vec_lev   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NotLevGEmpty  direct-referrers=3
+  GlobalTheory.Fam.Inhab.blockOrd   [def] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.TopReadOfTrueQ  direct-referrers=3
+  GlobalTheory.Fam.Inhab.isOrd_xPos   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.TopReadOfTrueQ  direct-referrers=1
+  GlobalTheory.Fam.Inhab.isOrd_zPos   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.TopReadOfTrueQ  direct-referrers=1
+  GlobalTheory.Fam.Inhab.isStdFr_stdFr   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.TopReadOfTrueQ  direct-referrers=1
+  GlobalTheory.Fam.Inhab.levChi_lift   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.LevChiLift  direct-referrers=1
+  GlobalTheory.Fam.Inhab.lift_sum   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.LevChiLift  direct-referrers=1
+  GlobalTheory.Fam.Inhab.pt_om   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.LevChiLift  direct-referrers=1
+  GlobalTheory.Fam.Inhab.pt_sum   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.LevChiLift  direct-referrers=1
+  GlobalTheory.Fam.Inhab.realPackageOfInput   [def] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.PackOfTup  direct-referrers=2
+  GlobalTheory.Fam.Inhab.stdFr   [def] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.TopReadOfTrueQ  direct-referrers=7
+  GlobalTheory.Fam.Inhab.step_eigen   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.LevChiLift  direct-referrers=2
+  GlobalTheory.Fam.Inhab.tupleAtIndex   [def] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.PackOfTup  direct-referrers=2
+  GlobalTheory.Fam.Inhab.used0_tupP_packOf_and_tupT_eq   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.PackOfTup  direct-referrers=1
+  GlobalTheory.FinPl.LastInhab.eventually_charUnramAt   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.EmbZeroTrivialWittDecomposition  direct-referrers=1
+  GlobalTheory.FinsetKernelTrivial.exists_finset_ker_eq_bot   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsFinsetKerEqBot  direct-referrers=1
+  GlobalTheory.FinsetKernelTrivial.main   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsFinsetKerEqBot  direct-referrers=1
+  GlobalTheory.FinsetKernelTrivial.restr   [def] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsFinsetKerEqBot  direct-referrers=2
+  GlobalTheory.GLFin.Inhab.contDiffOn_invL   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsIsDirac  direct-referrers=1
+  GlobalTheory.HL.Inhab.cj_int   [thm] Development.AbelianVarietyTheory.Proofs.FlagMeasures.HermitianFourInverseMul  direct-referrers=4
+  GlobalTheory.HL.Inhab.hf_sum_right   [thm] Development.AbelianVarietyTheory.Proofs.FlagMeasures.HermitianFourInverseMul  direct-referrers=1
+  GlobalTheory.HL.Inhab.isSD_stdLat   [thm] Development.AbelianVarietyTheory.Proofs.FlagMeasures.HermitianFourInverseMul  direct-referrers=1
+  GlobalTheory.HL.Inhab.mem_stdLat   [thm] Development.AbelianVarietyTheory.Proofs.FlagMeasures.HermitianFourInverseMul  direct-referrers=2
+  GlobalTheory.HermImNondeg.im_hermForm_alternating_nondegenerate   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.ImHermFormAlternatingNondegenerateOnLattice  direct-referrers=1
+  GlobalTheory.Hk3.FamModel.inertJunk_col   [thm] Development.AbelianVarietyTheory.Definitions.GaloisGeometry.NotGoodGenericSign  direct-referrers=1
+  GlobalTheory.Hk3.InertJunk   [ind] Development.AbelianVarietyTheory.Definitions.GaloisGeometry.GoodGeneric  direct-referrers=43
+  GlobalTheory.Hk3.InertJunk.L   [thm] Development.AbelianVarietyTheory.Definitions.GaloisGeometry.GoodGeneric  direct-referrers=5
+  GlobalTheory.Hk3.InertJunk.R   [thm] Development.AbelianVarietyTheory.Definitions.GaloisGeometry.GoodGeneric  direct-referrers=5
+  GlobalTheory.Hk3.InertJunk.mk   [ctor] Development.AbelianVarietyTheory.Definitions.GaloisGeometry.GoodGeneric  direct-referrers=4
+  GlobalTheory.Hk3.inertJunk_colIn3   [thm] Development.AbelianVarietyTheory.Proofs.SatakeParameters.InertJunkColIn3  direct-referrers=2
+  GlobalTheory.Hk3.inertJunk_iff   [thm] Development.AbelianVarietyTheory.Proofs.SatakeParameters.InertJunkColIn3  direct-referrers=6
+  GlobalTheory.IndefiniteRowSideFullHecke.ColumnStabiliser.ColStabTrivial   [def] Development.AbelianVarietyTheory.BlockTheory.GlobalSignature.ColumnStabiliser  direct-referrers=3
+  GlobalTheory.IndefiniteRowSideFullHecke.ColumnStabiliser.ColStabTrivialAt   [def] Development.AbelianVarietyTheory.BlockTheory.GlobalSignature.ColumnStabiliser  direct-referrers=3
+  GlobalTheory.IndefiniteRowSideFullHecke.PartialLFunctionCharacter.TrivialOnF   [def] Development.AbelianVarietyTheory.BlockTheory.TwistedDiscreteSeries.PartialLFunctionCharacter  direct-referrers=4
+  GlobalTheory.IndefiniteRowSideFullHecke.TrivialColumnStabiliser.ColumnStabilisersTrivial   [def] Development.AbelianVarietyTheory.BlockTheory.GlobalSignature.TrivialColumnStabiliser  direct-referrers=3
+  GlobalTheory.IndefiniteRowSideFullHecke.TrivialColumnStabiliser.GAf   [def] Development.AbelianVarietyTheory.BlockTheory.GlobalSignature.TrivialColumnStabiliser  direct-referrers=6
+  GlobalTheory.IndefiniteRowSideFullHecke.TrivialColumnStabiliser.GRat   [def] Development.AbelianVarietyTheory.BlockTheory.GlobalSignature.TrivialColumnStabiliser  direct-referrers=3
+  GlobalTheory.IndefiniteRowSideFullHecke.TrivialColumnStabiliser.colU   [def] Development.AbelianVarietyTheory.BlockTheory.GlobalSignature.TrivialColumnStabiliser  direct-referrers=3
+  GlobalTheory.IndefiniteRowSideFullHecke.TrivialColumnStabiliser.mem_stabGroup   [thm] Development.AbelianVarietyTheory.BlockTheory.GlobalSignature.TrivialColumnStabiliser  direct-referrers=1
+  GlobalTheory.IndefiniteRowSideFullHecke.TrivialColumnStabiliser.stabGroup   [def] Development.AbelianVarietyTheory.BlockTheory.GlobalSignature.TrivialColumnStabiliser  direct-referrers=7
+  GlobalTheory.LocAcyc.TorsorsTrivial   [def] Development.AbelianVarietyTheory.Proofs.DivisorProofs.TorsorsTrivial  direct-referrers=10
+  GlobalTheory.LocAcyc.torsorsTrivial_iff   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.TorsorsTrivialIff  direct-referrers=2
+  GlobalTheory.LocAcyc.torsorsTrivial_of_ringEquiv   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.TorsorTrivialGenericFibreOfStrictHenselClosedFib  direct-referrers=1
+  GlobalTheory.LocMod.PinInhab.e_mul_add   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.ExistsGAtAllPlacesMul  direct-referrers=2
+  GlobalTheory.LocMod.PinInhab.idem_unique   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.ExistsGAtAllPlacesMul  direct-referrers=3
+  GlobalTheory.LocMod.PinInhab.map_mt_eq_one_of_off   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.ExistsGAtAllPlacesMul  direct-referrers=7
+  GlobalTheory.LocMod.PinInhab.mem_congGrp   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.ExistsGAtAllPlacesMul  direct-referrers=1
+  GlobalTheory.LocMod.PinInhab.mem_idAt_of_supp   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.ExistsGAtAllPlacesMul  direct-referrers=2
+  GlobalTheory.LocMod.PinInhab.pr_eq_zero_of_off   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.ExistsGAtAllPlacesMul  direct-referrers=1
+  GlobalTheory.LocMod.PinInhab.v_eq_under   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.ExistsGAtAllPlacesMul  direct-referrers=3
+  GlobalTheory.Mass.MaxFormula.nondegenerate_of_pos   [thm] Development.AbelianVarietyTheory.Proofs.FlagMeasures.MaximalHermitianLatticeMassRatio  direct-referrers=2
+  GlobalTheory.Mem.Col2.QChi.NearLev.triv   [def] Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PenultimateChartLocalGroupMemNearLevelSet  direct-referrers=2
+  GlobalTheory.Mem.R3.Rw.Ties.io_junk   [thm] Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ProvisionalRowsFurtherCompatibilitiesAtState  direct-referrers=1
+  GlobalTheory.Mem.TrueRecord.memberPeriodAtTrivialPosition_spec   [thm] Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.MemberPeriodAtTrivialPositionSpec  direct-referrers=1
+  GlobalTheory.Models.InhabZOn.exists_dim_triple   [thm] Development.AbelianVarietyTheory.Proofs.ModuliProofs.IsQProjOverOfRelAmpleRing  direct-referrers=1
+  GlobalTheory.NL.WachLatticeTrivialModUniformizer.wachLattice_galois_trivial_mod_uniformizer   [thm] Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.WachLatticeGaloisTrivialModUniformizer  direct-referrers=3
+  GlobalTheory.NonDegPair.nonDegenerate_and_rowConditionTwo_pairsOfPlaces   [thm] Development.AbelianVarietyTheory.Proofs.JetHarmonics.NonDegenerateAndRowConditionTwoPairsOfPlaces  direct-referrers=1
+  GlobalTheory.NondegenerateFinrank.finrank_eq_of_nondegenerate   [thm] Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.FinrankEqOfNondegenerate  direct-referrers=1
+  GlobalTheory.NondegenerateFinrank.main   [thm] Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.FinrankEqOfNondegenerate  direct-referrers=1
+  GlobalTheory.OnCmp.KerDat.triv   [thm] Development.AbelianVarietyTheory.Definitions.Divisors.KerDatTuple  direct-referrers=5
+  GlobalTheory.Per.Inhab.IsRatInv   [ind] Development.AbelianVarietyTheory.Proofs.FlagMeasures.ExistsAllTiedPerTied  direct-referrers=7
+  GlobalTheory.Per.Inhab.IsRatInv.conj   [thm] Development.AbelianVarietyTheory.Proofs.FlagMeasures.ExistsAllTiedPerTied  direct-referrers=1
+  GlobalTheory.Per.Inhab.IsRatInv.left   [thm] Development.AbelianVarietyTheory.Proofs.FlagMeasures.ExistsAllTiedPerTied  direct-referrers=1
+  GlobalTheory.Per.Inhab.IsRatInv.mk   [ctor] Development.AbelianVarietyTheory.Proofs.FlagMeasures.ExistsAllTiedPerTied  direct-referrers=3
+  GlobalTheory.Per.Inhab.IsRatInv.norm   [thm] Development.AbelianVarietyTheory.Proofs.FlagMeasures.ExistsAllTiedPerTied  direct-referrers=1
+  GlobalTheory.Per.Inhab.bes_inv   [thm] Development.AbelianVarietyTheory.Proofs.FlagMeasures.ExistsAllTiedPerTied  direct-referrers=1
+  GlobalTheory.Per.Inhab.conj_arg   [thm] Development.AbelianVarietyTheory.Proofs.FlagMeasures.ExistsAllTiedPerTied  direct-referrers=1
+  GlobalTheory.Per.Inhab.emb_continuous   [thm] Development.AbelianVarietyTheory.Proofs.FlagMeasures.ExistsAllTiedPerTied  direct-referrers=2
+  GlobalTheory.Per.Inhab.flag_topology   [thm] Development.AbelianVarietyTheory.Proofs.FlagMeasures.ExistsAllTiedPerTied  direct-referrers=2
+  GlobalTheory.Per.Inhab.iterated_add   [thm] Development.AbelianVarietyTheory.Proofs.FlagMeasures.ExistsAllTiedPerTied  direct-referrers=1
+  GlobalTheory.PhaseRationalDegenerate.IsRat   [def] Development.AbelianVarietyTheory.Counterexamples.RotationExamples.OfBeforeProjector  direct-referrers=12
+  GlobalTheory.PhaseRationalDegenerate.IsRat.act   [thm] Development.AbelianVarietyTheory.Counterexamples.RotationExamples.OfBeforeProjector  direct-referrers=1
+  GlobalTheory.PhaseRationalDegenerate.IsRat.add   [thm] Development.AbelianVarietyTheory.Counterexamples.RotationExamples.OfBeforeProjector  direct-referrers=2
+  GlobalTheory.PhaseRationalDegenerate.IsRat.mul   [thm] Development.AbelianVarietyTheory.Counterexamples.RotationExamples.OfBeforeProjector  direct-referrers=2
+  GlobalTheory.PhaseRationalDegenerate.IsRat.zero   [thm] Development.AbelianVarietyTheory.Counterexamples.RotationExamples.OfBeforeProjector  direct-referrers=4
+  GlobalTheory.PhaseRationalDegenerate.levChi_flag   [thm] Development.AbelianVarietyTheory.Counterexamples.RotationExamples.OfBeforeProjector  direct-referrers=2
+  GlobalTheory.PhaseRationalDegenerate.of_before_projector   [thm] Development.AbelianVarietyTheory.Counterexamples.RotationExamples.OfBeforeProjector  direct-referrers=4
+  GlobalTheory.PrescribedPoints.provWithPoints   [def] Development.AbelianVarietyTheory.Proofs.UnitaryExistence.ExistsLocalDataPrescribedPointsFlag  direct-referrers=1
+  GlobalTheory.PrimIn.TiesB.junk   [thm] Development.AbelianVarietyTheory.Definitions.Divisors.Params  direct-referrers=5
+  GlobalTheory.Proof.ColumnStabilizerTrivialLocal.gBig_of_large   [thm] Development.AbelianVarietyTheory.Proofs.SatakeParameters.ColumnStabilizerTrivialLocal  direct-referrers=1
+  GlobalTheory.Proof.ColumnStabilizerTrivialLocal.typePrimesLarge_iff   [thm] Development.AbelianVarietyTheory.Proofs.SatakeParameters.ColumnStabilizerTrivialLocal  direct-referrers=1
+  GlobalTheory.Proof.EqOneOfMembership.columnStabilisersTrivial   [thm] Development.AbelianVarietyTheory.Proofs.GlobalInterpolation.EqOneOfMembership  direct-referrers=1
+  GlobalTheory.Proof.StabilizerGroupMap.columnStabilisersTrivial_iff   [thm] Development.AbelianVarietyTheory.Proofs.GlobalInterpolation.StabilizerGroupMap  direct-referrers=1
+  GlobalTheory.PurityDisc.traceForm_pi_nondegenerate   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.EtaleOfEtaleAtHeightOnePrimes  direct-referrers=1
+  GlobalTheory.QTw.GeoInhab.exists_char   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.EventuallyIntIn  direct-referrers=1
+  GlobalTheory.QTw.GeoInhab.int_dense   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.EventuallyIntIn  direct-referrers=1
+  GlobalTheory.QTw.GeoInhab.xi_unit   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.EventuallyIntIn  direct-referrers=2
+  GlobalTheory.RegSch.Inhab.exists_good   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.IsSelfDualAtSumLattice  direct-referrers=1
+  GlobalTheory.RowAtSelf.rowCondition_two_selfConjugate_of_nonDegenerate   [thm] Development.AbelianVarietyTheory.Proofs.JetHarmonics.RowConditionTwoSelfConjugateOfNonDegenerate  direct-referrers=1
+  GlobalTheory.RowNGClosed.hermitian_tuple_nondegenerate_gram_step   [thm] Development.AbelianVarietyTheory.Proofs.FlagMeasures.HermitianTupleNondegenerateGramStep  direct-referrers=1
+  GlobalTheory.SUVol.Degenerate.fromFrame_eq_zero   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.RiemannianHaarLeOneOfDimZero  direct-referrers=1
+  GlobalTheory.SUVol.Degenerate.realLie_eq_zero   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.RiemannianHaarLeOneOfDimZero  direct-referrers=1
+  GlobalTheory.SUVol.Degenerate.realSU_subsingleton   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.RiemannianHaarLeOneOfDimZero  direct-referrers=1
+  GlobalTheory.SUVol.Degenerate.riemHaar_le_one   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.RiemannianHaarLeOneOfDimZero  direct-referrers=1
+  GlobalTheory.SeeSaw.LocPlInhab.exists_latInd   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.ExistsLocPlOff  direct-referrers=2
+  GlobalTheory.Sl2Ad.form_nondegenerate   [thm] Development.AbelianVarietyTheory.Proofs.FoundationProofs.ExistsAugmentationCombinationEqIdTracelessIrredu  direct-referrers=1
+  GlobalTheory.SpanInhab.exists_imag_neg   [thm] Development.AbelianVarietyTheory.Proofs.SiegelThetaTransformation.ExistsSpanningHypotheses  direct-referrers=1
+  GlobalTheory.SphEis.Inhabitant.existsUnique_isLv   [thm] Development.AbelianVarietyTheory.Definitions.Divisors.ExistsUniqueIsLv  direct-referrers=1
+  GlobalTheory.St.G.LevelConj.pairing_nondegenerate   [thm] Development.AbelianVarietyTheory.Proofs.FlagMeasures.ExistsLocalUnitaryLatticesOfLevel  direct-referrers=1
+  GlobalTheory.T.amplification_degenerate_side_piece_bound   [thm] Development.AbelianVarietyTheory.Proofs.FlagMeasures.AmplificationDegenerateSidePieceBoundStatement  direct-referrers=2
+  GlobalTheory.T.amplitude_degenerate_operatorNorm_le_realPlace   [thm] Development.AbelianVarietyTheory.Proofs.FlagMeasures.AmplitudeDegenerateOperatorNormLeRealPlaceStatement  direct-referrers=1
+  GlobalTheory.T.biextension_nondegenerate_mod_maximalIdeal_integral_chart   [thm] Development.AbelianVarietyTheory.Proofs.UnramifiedDepth.BiextensionNondegenerateModMaximalIdealIntegralCStatement  direct-referrers=3
+  GlobalTheory.T.characterTrivialMatrixLattice_open_compact_basis   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.CharacterTrivialMatrixLatticeOpenCompactBasisStatement  direct-referrers=1
+  GlobalTheory.T.chartLevel_twistTrivial_localMove   [thm] Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ChartLevelTwistTrivialLocalMoveStatement  direct-referrers=1
+  GlobalTheory.T.concrete_gram_hermitian_nondegenerate_lattice_selfDual   [thm] Development.AbelianVarietyTheory.Proofs.FlagMeasures.ConcreteGramHermitianNondegenerateLatticeSelfDuaStatement  direct-referrers=2
+  GlobalTheory.T.degenerateCollision_rowBound_at_sizeData   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.DegenerateCollisionRowBoundAtParametersStatement  direct-referrers=1
+  GlobalTheory.T.degenerateTerms_and_collisionBounds_uniform_widths   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.DegenerateTermsAndCollisionBoundsUniformWidthsStatement  direct-referrers=1
+  GlobalTheory.T.degenerate_direction_of_not_nondegenerate   [thm] Development.AbelianVarietyTheory.Proofs.UnramifiedDepth.DegenerateDirectionOfNotNondegenerateStatement  direct-referrers=1
+  GlobalTheory.T.degenerate_face_of_one_cocycle_eq_zero   [thm] Development.AutomorphicSpectrum.Proofs.BlockDecomposition.DegenerateFaceOfOneCocycleEqZeroStatement  direct-referrers=2
+  GlobalTheory.T.det_ne_zero_of_gram_nondegenerate   [thm] Development.AutomorphicSpectrum.Proofs.BlockDecomposition.DetNeZeroOfGramNondegenerateStatement  direct-referrers=1
+  GlobalTheory.T.double_complex_degenerate_column_iso   [thm] Development.AutomorphicSpectrum.Proofs.BlockDecomposition.DoubleComplexDegenerateColumnIsoStatement  direct-referrers=2
+  GlobalTheory.T.exists_gaussVacuum_nondegenerate_gaussian_dualPair   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsGaussVacuumNondegenerateGaussianDualPairStatement  direct-referrers=1
+  GlobalTheory.T.exists_nondegenerate_tuple_complement_fixer   [thm] Development.AbelianVarietyTheory.Proofs.FlagMeasures.ExistsNondegenerateTupleComplementFixerStatement  direct-referrers=1
+  GlobalTheory.T.exists_realTrivial_point_finiteAdelicHom_eq   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsRealTrivialPointFiniteAdelicHomEqStatement  direct-referrers=1
+  GlobalTheory.T.exists_separability_element_of_trace_nondegenerate'   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsSeparabilityElementOfTraceNondegenerateStatement  direct-referrers=1
+  GlobalTheory.T.finiteType_eq_iSup_splitTrivial_translates_local   [thm] Development.AbelianVarietyTheory.Proofs.FlagMeasures.FiniteTypeEqISupSplitTrivialTranslatesLocalStatement  direct-referrers=1
+  GlobalTheory.T.harrisTaylorOrder_traceForm_nondegenerate   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.HarrisTaylorOrderTraceFormNondegenerateStatement  direct-referrers=1
+  GlobalTheory.T.harrisTaylor_polarisation_pairing_nondegenerate   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.HarrisTaylorPolarisationPairingNondegenerateStatement  direct-referrers=2
+  GlobalTheory.T.hermitianTripleTrivializations_differ_by_group_point   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.HermitianTripleTrivializationsDifferByGroupPointStatement  direct-referrers=1
+  GlobalTheory.T.im_hermForm_alternating_nondegenerate_on_lattice   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.ImHermFormAlternatingNondegenerateOnLatticeStatement  direct-referrers=1
+  GlobalTheory.T.instanceIota_readout_realTrivial_stabilizer_unitary   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.InstanceIotaReadoutRealTrivialStabilizerUnitaryStatement  direct-referrers=1
+  GlobalTheory.T.isOpen_flag_domain_nondegenerate_minors   [thm] Development.AutomorphicSpectrum.Proofs.MetricProofs.GramLogUnitaryTriangularInvarianceStatement  direct-referrers=2
+  GlobalTheory.T.isSSRep_of_trace_nondegenerate'   [thm] Development.AbelianVarietyTheory.Proofs.FoundationProofs.IsSSRepOfTraceNondegenerateStatement  direct-referrers=1
+  GlobalTheory.T.isTauCanonicalTrivialisation_iff_normalised_arc   [thm] Development.AbelianVarietyTheory.Proofs.ThetaShiftProofs.IsTauCanonicalTrivialisationIffNormalisedArcStatement  direct-referrers=1
+  GlobalTheory.T.isTrivialOnUnitsModConductor_unitCharacterValue_props   [thm] Development.AbelianVarietyTheory.Proofs.FoundationProofs.IsTrivialOnUnitsModConductorUnitCharacterValuePrStatement  direct-referrers=4
+  GlobalTheory.T.latticePairingTrivialMatrices_sub_mem   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.LatticePairingTrivialMatricesSubMemStatement  direct-referrers=1
+  GlobalTheory.T.lineBundleTrivialOnPullbackSquares_of_local   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.LineBundleTrivialOnPullbackSquaresOfLocalStatement  direct-referrers=1
+  GlobalTheory.T.localArcIntegrality_of_cmNormalisedTrivialisation   [thm] Development.AbelianVarietyTheory.Proofs.ThetaShiftProofs.LocalArcIntegralityOfCmNormalisedTrivialisationStatement  direct-referrers=1
+  GlobalTheory.T.nonDegenerate_formalBiextension_square   [thm] Development.AbelianVarietyTheory.Proofs.JetHarmonics.NonDegenerateFormalBiextensionSquareStatement  direct-referrers=1
+  GlobalTheory.T.nondegenerateCollision_rowBound_at_parameters   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.NondegenerateCollisionRowBoundAtParametersStatement  direct-referrers=1
+  GlobalTheory.T.nondegenerate_centre_character_cell   [thm] Development.AutomorphicSpectrum.Proofs.BlockDecomposition.NondegenerateCentreCharacterCellStatement  direct-referrers=1
+  GlobalTheory.T.normalisedTrivialisation_normOne_complexReading   [thm] Development.AbelianVarietyTheory.Proofs.ThetaShiftProofs.NormalisedTrivialisationNormOneComplexReadingStatement  direct-referrers=1
+  GlobalTheory.T.not_nondegenerate_of_degenerate_series_direction   [thm] Development.AbelianVarietyTheory.Proofs.UnramifiedDepth.NotNondegenerateOfDegenerateSeriesDirectionStatement  direct-referrers=1
+  GlobalTheory.T.okH_inertRationalAdjoint_of_weakCharacterisation_inertJunk   [thm] Development.AbelianVarietyTheory.Proofs.SatakeParameters.HeckeOperatorsRowsLiftsRationalAdjointClosedStatement  direct-referrers=1
+  GlobalTheory.T.ordDualGeneratorPairing_modPow_nondegenerate   [thm] Development.AbelianVarietyTheory.Proofs.FoundationProofs.OrdDualGeneratorPairingModPowNondegenerateStatement  direct-referrers=2
+  GlobalTheory.T.orthogonal_decomposition_local_nondegenerate   [thm] Development.AbelianVarietyTheory.Proofs.FlagMeasures.OrthogonalDecompositionLocalNondegenerateStatement  direct-referrers=1
+  GlobalTheory.T.periodRowLatticesIntegral_provisionalRows   [thm] Development.AbelianVarietyTheory.Proofs.GlobalInterpolation.PeriodRowLatticesIntegralProvisionalRowsStatement  direct-referrers=1
+  GlobalTheory.T.provisionalRows_furtherCompatibilities_at_state   [thm] Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ProvisionalRowsFurtherCompatibilitiesAtStateStatement  direct-referrers=1
+  GlobalTheory.T.rawChart_tangent_maximalIdeal_of_nonDegenerate   [thm] Development.AbelianVarietyTheory.Proofs.JetHarmonics.RawChartTangentMaximalIdealOfNonDegenerateStatement  direct-referrers=2
+  GlobalTheory.T.realTrace_archimedeanEmbeddings_nondegenerate   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.RealTraceArchimedeanEmbeddingsNondegenerateStatement  direct-referrers=1
+  GlobalTheory.T.reductionTrivial_of_conjugatePlace_selfDual   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ReductionTrivialOfConjugatePlaceSelfDualStatement  direct-referrers=1
+  GlobalTheory.T.splitPlaceFrameGL_mem_compactRealTrivial   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.SplitPlaceFrameGLMemCompactRealTrivialStatement  direct-referrers=1
+  GlobalTheory.T.splitTrivialTranslate_localComponent_disjoint_or_le   [thm] Development.AbelianVarietyTheory.Proofs.FlagMeasures.SplitTrivialTranslateLocalComponentDisjointOrLeStatement  direct-referrers=1
+  GlobalTheory.T.symmetricPositionCharMultiplicity_eq_sum_degenerateWhittaker   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.SymmetricPositionCharMultiplicityEqSumDegenerateStatement  direct-referrers=1
+  GlobalTheory.T.thetaSeries_eval_levelTrivial_mul_real   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ThetaSeriesEvalLevelTrivialMulRealStatement  direct-referrers=1
+  GlobalTheory.T.torsorTrivialClosedPoints_of_origin_closedFibre   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.TorsorTrivialClosedPointsOfOriginClosedFibreStatement  direct-referrers=1
+  GlobalTheory.T.torsorTrivialGenericFibre_of_strictHenselClosedFibre   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.TorsorTrivialGenericFibreOfStrictHenselClosedFibStatement  direct-referrers=1
+  GlobalTheory.T.traceFormGramPowerBasis_hermitian_nondegenerate   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.TraceFormGramPowerBasisHermitianNondegenerateStatement  direct-referrers=1
+  GlobalTheory.T.traceForm_nondegenerate_span_mapRep_iff   [thm] Development.AbelianVarietyTheory.Proofs.FoundationProofs.TraceFormSpanRepNondegenerateMapRepIffStatement  direct-referrers=1
+  GlobalTheory.T.tracePairingArchimedeanVars_nondegenerate_right   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.TracePairingArchimedeanVarsNondegenerateRightStatement  direct-referrers=1
+  GlobalTheory.T.unitaryAdelicTrivialAtPlacesSubgroup_antitone   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.UnitaryAdelicTrivialAtPlacesSubgroupAntitoneStatement  direct-referrers=2
+  GlobalTheory.T.unramifiedTrivialH1f_of_decl   [thm] Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.BlochKatoFiniteTrivialRepUnramifiedColumnPlacesAStatement  direct-referrers=3
+  GlobalTheory.T.weilPair_levelTrivial_maps_levelVector   [thm] Development.AbelianVarietyTheory.Proofs.SiegelThetaTransformation.WeilPairLevelTrivialMapsLevelVectorStatement  direct-referrers=1
+  GlobalTheory.TestLat.Inhabitant.colLat_one_eq   [thm] Development.AbelianVarietyTheory.Proofs.FoundationProofs.IsSelfDualEColLatOne  direct-referrers=1
+  GlobalTheory.TestLat.Inhabitant.mem_colLat_one   [thm] Development.AbelianVarietyTheory.Proofs.FoundationProofs.IsSelfDualEColLatOne  direct-referrers=2
+  GlobalTheory.ThBe0.Inhab.cc_lg   [thm] Development.AbelianVarietyTheory.Proofs.SatakeParameters.HasSubstPairPadicComplexOfConstantCoeffZero  direct-referrers=1
+  GlobalTheory.ThBe0.Inhab.cc_logF   [thm] Development.AbelianVarietyTheory.Proofs.SatakeParameters.HasSubstPairPadicComplexOfConstantCoeffZero  direct-referrers=1
+  GlobalTheory.ThBe0.Inhab.coeff_logF_cases   [thm] Development.AbelianVarietyTheory.Proofs.SatakeParameters.HasSubstPairPadicComplexOfConstantCoeffZero  direct-referrers=1
+  GlobalTheory.ThBe0.Inhab.coeff_zero_logF   [thm] Development.AbelianVarietyTheory.Proofs.SatakeParameters.HasSubstPairPadicComplexOfConstantCoeffZero  direct-referrers=1
+  GlobalTheory.ThBe0.Inhab.hasSubst_pair_padicComplex_of_constantCoeff_zero   [thm] Development.AbelianVarietyTheory.Proofs.SatakeParameters.HasSubstPairPadicComplexOfConstantCoeffZero  direct-referrers=1
+  GlobalTheory.ThBe0.Inhab.subst_powerSeriesEvalTwoGroups   [thm] Development.AbelianVarietyTheory.Proofs.SatakeParameters.HasSubstPairPadicComplexOfConstantCoeffZero  direct-referrers=1
+  GlobalTheory.ThBe0.Inhab.subst_psubst   [thm] Development.AbelianVarietyTheory.Proofs.SatakeParameters.HasSubstPairPadicComplexOfConstantCoeffZero  direct-referrers=1
+  GlobalTheory.ThK.Dbl.Inert.triv   [thm] Development.WeilBound.ThetaLifts.LatticeBasics.LocUnrInertN  direct-referrers=1
+  GlobalTheory.ThK.Inhab.pairV   [thm] Development.AbelianVarietyTheory.Definitions.Divisors.PairsOfSquareTriple  direct-referrers=6
+  GlobalTheory.ThK.Inhab.pairV'   [thm] Development.AbelianVarietyTheory.Definitions.Divisors.PairsOfSquareTriple  direct-referrers=4
+  GlobalTheory.TripInhab.isInv_twGL_iff   [thm] Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.SideEigenExport  direct-referrers=1
+  GlobalTheory.TripInhab.isRepOf_twGL_of_isGal   [thm] Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.TypeConditions.GalRead  direct-referrers=1
+  GlobalTheory.TripInhab.isSSRep_twGL   [thm] Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.SideEigenExport  direct-referrers=1
+  GlobalTheory.TripInhab.isTriple_of_sideB_alt   [thm] Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.IsTripleOfSideB  direct-referrers=1
+  GlobalTheory.TrivialValuationTest.powerSeriesCDVR   [def] Development.AbelianVarietyTheory.Counterexamples.HeightSurvey.RegularityFirstClauseBot  direct-referrers=1
+  GlobalTheory.TwBridgeInhab.delta   [def] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.ExistsCompletionTwistDataChainColumns  direct-referrers=3
+  GlobalTheory.TwBridgeInhab.delta_tame   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.ExistsCompletionTwistDataChainColumns  direct-referrers=1
+  GlobalTheory.TwBridgeInhab.delta_unit   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.ExistsCompletionTwistDataChainColumns  direct-referrers=2
+  GlobalTheory.TwBridgeInhab.eta   [def] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.ExistsCompletionTwistDataChainColumns  direct-referrers=4
+  GlobalTheory.TwBridgeInhab.eta.eq_1   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.ExistsCompletionTwistDataChainColumns  direct-referrers=1
+  GlobalTheory.TwBridgeInhab.eta_mul   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.ExistsCompletionTwistDataChainColumns  direct-referrers=1
+  GlobalTheory.TwBridgeInhab.eta_unram   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.ExistsCompletionTwistDataChainColumns  direct-referrers=1
+  GlobalTheory.TwBridgeInhab.exists_near   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.ExistsCompletionTwistDataChainColumns  direct-referrers=1
+  GlobalTheory.TwBridgeInhab.exists_twData   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.ExistsCompletionTwistDataChainColumns  direct-referrers=1
+  GlobalTheory.TwBridgeInhab.locChar_q   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.ExistsCompletionTwistDataChainColumns  direct-referrers=1
+  GlobalTheory.TwBridgeInhab.muAt_q   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.ExistsCompletionTwistDataChainColumns  direct-referrers=1
+  GlobalTheory.TwBridgeInhab.muAt_unit   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.ExistsCompletionTwistDataChainColumns  direct-referrers=1
+  GlobalTheory.TwBridgeInhab.tame_near   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.ExistsCompletionTwistDataChainColumns  direct-referrers=1
+  GlobalTheory.TwBridgeInhab.unitV_inv   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.ExistsCompletionTwistDataChainColumns  direct-referrers=1
+  GlobalTheory.TwBridgeInhab.val_eq_one_of_sub_one   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.ExistsCompletionTwistDataChainColumns  direct-referrers=1
+  GlobalTheory.TwBridgeInhab.valuation_self   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.ExistsCompletionTwistDataChainColumns  direct-referrers=1
+  GlobalTheory.Unf.transvTrivial_of_descent   [thm] Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.TransvectionLemmaOfWittCoreDescent  direct-referrers=1
+  GlobalTheory.UnramifiedTrivial.Z1ur_ne_bot   [thm] Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.UnramifiedTrivialLocal  direct-referrers=1
+  GlobalTheory.UnramifiedTrivial.finrank_Z1f_trivial   [thm] Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.UnramifiedTrivialLocal  direct-referrers=1
+  GlobalTheory.UnramifiedTrivial.unrTriv   [thm] Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.UnramifiedTrivialLocal  direct-referrers=1
+  GlobalTheory.UnramifiedTrivial.unrTriv_of_finrank   [thm] Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.UnramifiedTrivialLocal  direct-referrers=1
+  GlobalTheory.UnramifiedTrivial.unramifiedCocycles_le_blochKatoFinite_trivial   [thm] Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.UnramifiedTrivialLocal  direct-referrers=1
+  GlobalTheory.exists_separability_element_of_trace_nondegenerate   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsSeparabilityElementOfTraceNondegenerate  direct-referrers=1
+  GlobalTheory.isSSRep_trace_nondegenerate   [thm] Development.AbelianVarietyTheory.Proofs.FoundationProofs.IsSSRepTraceNondegenerate  direct-referrers=3
+  GlobalTheory.ringOfIntegers_trace_mulLeft_nondegenerate   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.RingOfIntegersTraceMulLeftNondegenerate  direct-referrers=1
+  GlobalTheory.traceForm_span_nondegenerate_map_iff   [thm] Development.AbelianVarietyTheory.Proofs.FoundationProofs.TraceFormSpanRepNondegenerateMapRepIff  direct-referrers=1
+  GlobalTheory.traceForm_span_rep_nondegenerate_mapRep_iff   [thm] Development.AbelianVarietyTheory.Proofs.FoundationProofs.TraceFormSpanRepNondegenerateMapRepIff  direct-referrers=1
+  GroundTheory.GroupCoh.topBackTrivialHom   [def] GroundTheory.ProfiniteCohomology.ClassFormations.HighFinite  direct-referrers=2
+  GroundTheory.Heights₂.Heights.ChartFracSeparableInhabited.chartLocDomain   [thm] GroundTheory.HeightsAndTheta.Heights.ArithmeticBezout.InhabitedChartFracSeparable  direct-referrers=1
+  GroundTheory.ProfCoh.BaseDualityHypotheses.triv   [thm] GroundTheory.ProfiniteCohomology.RestrictedRamification.BaseFormal  direct-referrers=4
+  GroundTheory.ProfCoh.GsPairingNondegenerate   [def] GroundTheory.ProfiniteCohomology.RestrictedRamification.BijectiveGsLocalInvRootsOfPlaces  direct-referrers=2
+  GroundTheory.ProfCoh.trivRepToTrivial   [def] GroundTheory.ProfiniteCohomology.RestrictedRamification.BrauerFrob  direct-referrers=6
+  LateralTheory.DivDb.UnipotentPartTrivial.Unip_of   [thm] Development.EtaleCohomology.DivisorCycles.UnipotentPartTrivial  direct-referrers=1
+  LateralTheory.DivDb.UnipotentPartTrivial.pow_vanish   [thm] Development.EtaleCohomology.DivisorCycles.UnipotentPartTrivial  direct-referrers=1
+  LateralTheory.DivDb.UnipotentPartTrivial.series_eq   [thm] Development.EtaleCohomology.DivisorCycles.UnipotentPartTrivial  direct-referrers=1
+  LateralTheory.E.TwistTrivial.Mul   [def] Development.EtaleCohomology.EtaleSheaves.TwTrivPf  direct-referrers=3
+  LateralTheory.E.TwistTrivial.TwTriv_of   [thm] Development.EtaleCohomology.EtaleSheaves.TwTrivPf  direct-referrers=1
+  LateralTheory.E.TwistTrivial.genRes   [thm] Development.EtaleCohomology.EtaleSheaves.TwTrivPf  direct-referrers=3
+  LateralTheory.E.TwistTrivial.prim_map_comp   [thm] Development.EtaleCohomology.EtaleSheaves.TwTrivPf  direct-referrers=2
+  PI.DegenerateSiegelWeil.FibUniq.fib_eq   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.FibMeas0Holds  direct-referrers=1
+  PI.DegenerateSiegelWeil.FibUniq.fin_cpt   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.FibMeas0Holds  direct-referrers=1
+  PI.DegenerateSiegelWeil.FibUniq.integral_eq   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.FibMeas0Holds  direct-referrers=1
+  PI.DegenerateSiegelWeil.FibUniq.open_eq   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.FibMeas0Holds  direct-referrers=1
+  PI.DegenerateSiegelWeil.Scale.GramMulTup   [def] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.MulTupApplyEqSum  direct-referrers=4
+  PI.DegenerateSiegelWeil.Scale.cHerm   [def] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.AddEquivAddHaarCharEqOne  direct-referrers=5
+  PI.DegenerateSiegelWeil.Scale.cHerm.eq_1   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.ValuationLocalVolumes.MulTupDiagonal  direct-referrers=1
+  PI.DegenerateSiegelWeil.Scale.cTup   [def] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.AddEquivAddHaarCharEqOne  direct-referrers=5
+  PI.DegenerateSiegelWeil.Scale.cTup.eq_1   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.ValuationLocalVolumes.MulTupDiagonal  direct-referrers=1
+  PI.DegenerateSiegelWeil.Scale.conjT   [def] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.MulTupApplyEqSum  direct-referrers=18
+  PI.DegenerateSiegelWeil.Scale.conjT_conjT   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.MulTupApplyEqSum  direct-referrers=1
+  PI.DegenerateSiegelWeil.Scale.conjT_mul   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.MulTupApplyEqSum  direct-referrers=2
+  PI.DegenerateSiegelWeil.Scale.conjT_one   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.MulTupApplyEqSum  direct-referrers=1
+  PI.DegenerateSiegelWeil.Scale.continuous_hermMap   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.AddEquivAddHaarCharEqOne  direct-referrers=2
+  PI.DegenerateSiegelWeil.Scale.continuous_mulTup   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.AddEquivAddHaarCharEqOne  direct-referrers=2
+  PI.DegenerateSiegelWeil.Scale.fib_image_mulTup   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.AddEquivAddHaarCharEqOne  direct-referrers=1
+  PI.DegenerateSiegelWeil.Scale.fib_map_fixed   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.IsFibreFamilyReindex  direct-referrers=1
+  PI.DegenerateSiegelWeil.Scale.fib_map_mulTup   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.AddEquivAddHaarCharEqOne  direct-referrers=1
+  PI.DegenerateSiegelWeil.Scale.fib_reindex_eq   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.IsFibreFamilyReindex  direct-referrers=1
+  PI.DegenerateSiegelWeil.Scale.gramH_mulTup_of   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.MulTupApplyEqSum  direct-referrers=1
+  PI.DegenerateSiegelWeil.Scale.hermEquiv   [def] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.AddEquivAddHaarCharEqOne  direct-referrers=4
+  PI.DegenerateSiegelWeil.Scale.hermMap   [def] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.MulTupApplyEqSum  direct-referrers=14
+  PI.DegenerateSiegelWeil.Scale.hermMap_coe   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.MulTupApplyEqSum  direct-referrers=2
+  PI.DegenerateSiegelWeil.Scale.hermMap_mul   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.MulTupApplyEqSum  direct-referrers=2
+  PI.DegenerateSiegelWeil.Scale.hermMap_one   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.MulTupApplyEqSum  direct-referrers=2
+  PI.DegenerateSiegelWeil.Scale.isFibreFamily_reindex   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.IsFibreFamilyReindex  direct-referrers=1
+  PI.DegenerateSiegelWeil.Scale.isFibreFamily_smul   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.IsFibreFamilyReindex  direct-referrers=1
+  PI.DegenerateSiegelWeil.Scale.linIndep_mulTup   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.MulTupApplyEqSum  direct-referrers=1
+  PI.DegenerateSiegelWeil.Scale.map_eq_smul   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.AddEquivAddHaarCharEqOne  direct-referrers=1
+  PI.DegenerateSiegelWeil.Scale.mem_herm_iff   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.MulTupApplyEqSum  direct-referrers=1
+  PI.DegenerateSiegelWeil.Scale.mulTup   [def] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.MulTupApplyEqSum  direct-referrers=25
+  PI.DegenerateSiegelWeil.Scale.mulTup_add   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.MulTupApplyEqSum  direct-referrers=1
+  PI.DegenerateSiegelWeil.Scale.mulTup_apply_eq_sum   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.MulTupApplyEqSum  direct-referrers=1
+  PI.DegenerateSiegelWeil.Scale.mulTup_mul   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.MulTupApplyEqSum  direct-referrers=3
+  PI.DegenerateSiegelWeil.Scale.mulTup_one   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.MulTupApplyEqSum  direct-referrers=3
+  PI.DegenerateSiegelWeil.Scale.preimage_linIndep   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.MulTupApplyEqSum  direct-referrers=1
+  PI.DegenerateSiegelWeil.Scale.sigR_sigR   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.MulTupApplyEqSum  direct-referrers=1
+  PI.DegenerateSiegelWeil.Scale.tupEquiv   [def] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SiegelWeilVolume.AddEquivAddHaarCharEqOne  direct-referrers=5
+  PI.SSAscent.UnitaryGroupMassFormula.semisimpleOfTraceFormNondegenerate   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SemisimpleTraceForm.SemisimpleOfTraceFormNondegenerate  direct-referrers=1
+  PI.SSAscent.UnitaryGroupMassFormula.traceFormNondegenerate_baseChange   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SemisimpleTraceForm.TraceFormNondegenerateBaseChange  direct-referrers=1
+  PositivityTheory.PfBern.Frob.triv   [def] Development.WeilBound.CoreStatements.AutomorphicKernels.BernsteinUnitaryProducts.BernsteinTheoremA.FrobeniusReciprocity.TrivSymmApply  direct-referrers=7
+  PositivityTheory.ThKEst.CS.Dual.triv   [thm] Development.WeilBound.ThetaLifts.FrameEstimates.CoefSumA  direct-referrers=2
+  PositivityTheory.ThKG.Std.IsPsi.triv   [thm] Development.WeilBound.ThetaLifts.LocalTheory.StandardValuations.ContinuousCut  direct-referrers=3
+  PositivityTheory.Xgn.TrivialTypeGoodReduction.dim_eq_zero   [thm] Development.WeilBound.CoreStatements.TorusUniformisation.ChowMahlerFamilies.TrivialTypeGoodReduction  direct-referrers=1
+  PositivityTheory.Xgn.TrivialTypeGoodReduction.fibPol   [def] Development.WeilBound.CoreStatements.TorusUniformisation.ChowMahlerFamilies.TrivialTypeGoodReduction  direct-referrers=1
+  PositivityTheory.Xgn.TrivialTypeGoodReduction.isIso_of_dim_zero   [thm] Development.WeilBound.CoreStatements.TorusUniformisation.ChowMahlerFamilies.TrivialTypeGoodReduction  direct-referrers=1
+  UpperTheory.ConvolutionTheory.L1.Ty.triv   [thm] Development.AutomorphicArithmetic.Foundations.Convolution.IntegrableConvolution.TensFactor  direct-referrers=14
+  UpperTheory.ConvolutionTheory.R2.ThetaLiftTrivialOrbitTermsVanish   [def] Development.AutomorphicArithmetic.Foundations.Convolution.RealGroupAnalysis.ThetaLiftTrivialOrbitTermsVanish  direct-referrers=14
+  UpperTheory.Gal.Int.Geo.Pl.All.triv   [thm] Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.IntegralStructures.GeometricFlagBases.PrimeLevelLocalization.SameKTrans  direct-referrers=1
+  UpperTheory.One.M.TrivialCondition   [def] Development.AutomorphicArithmetic.Foundations.UnitarySphericalFixing.SatakeParameters.SwOn  direct-referrers=14
+  UpperTheory.Pbf.triv   [def] Development.AutomorphicArithmetic.CupPullbacks.ConstCompSingle  direct-referrers=41
+  UpperTheory.Reformulated.B.LocallyTrivialClassesAddEquiv.main   [thm] Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.FirstStatementD  direct-referrers=1
+  UpperTheory.V.Fr.Space.Loc.Sharp.triv   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.FrobeniusSmoothVectors.Integral  direct-referrers=1
+  UpperTheory.V.Hi.HSet.IsSpec.triv   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.HeckeAlgebras.CoefficientRepTrivialOnUnramified  direct-referrers=7
+  UpperTheory.V.ML.Dat.triv   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.PrimitiveFrobeniusFixed.IsAdmissiblePrimeListNil  direct-referrers=2
+  UpperTheory.V.Z.Desc.V0.NormK.triv   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.CuspidalDescent.GLDenseRanges.EigBoxE  direct-referrers=1
+  UpperTheory.Zero.LLC.JunkEx   [def] Development.AutomorphicArithmetic.Foundations.LocalLanglands.RecTTransport  direct-referrers=1
+  UpperTheory.Zero.LLC.junkEx   [thm] Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.JunkEx  direct-referrers=1
+  UpperTheory.exists_invariant_nondegenerate_pairing_weightRep_nablaT   [thm] Development.AutomorphicArithmetic.DivisorFrames.ExistsInvariantNondegeneratePairingWeightRepNabl  direct-referrers=1
+  UpperTheory.exists_invertibleModule_of_locallyTrivial_cocycle   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsInvertibleModuleOfLocallyTrivialCocycle  direct-referrers=1
+  UpperTheory.exists_nondegenerate_right_invariant_form_of_compact_quotient   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.BuildingsResidueChars.ExistsNondegenerateRightInvariantFormOfCompactQu  direct-referrers=3
+  UpperTheory.firstChernClass_eq_zero_of_isTrivialized   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=2
+  UpperTheory.spansCot_of_linear_terms_nondegenerate   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.UnitaryThreeDeformations.SpansCotOfLinearTermsNondegenerate  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Counterexamples.DegenerateExamples.PremisesModel.0.GlobalTheory.IwahoriNewtonTest.card_filter_sub_le_eq   [thm] Development.AbelianVarietyTheory.Counterexamples.DegenerateExamples.PremisesModel  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Counterexamples.DegenerateExamples.PremisesModel.0.GlobalTheory.IwahoriNewtonTest.isUnit_add_mul_of_mem_maximalIdeal   [thm] Development.AbelianVarietyTheory.Counterexamples.DegenerateExamples.PremisesModel  direct-referrers=2
+  _private.Development.AbelianVarietyTheory.Counterexamples.DegenerateExamples.PremisesModel.0.GlobalTheory.IwahoriNewtonTest.isUnit_det_of_isUnit_diag_of_dvd_lower   [thm] Development.AbelianVarietyTheory.Counterexamples.DegenerateExamples.PremisesModel  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Counterexamples.DegenerateExamples.PremisesModel.0.GlobalTheory.IwahoriNewtonTest.isUnit_diag_dvd_lower_mul   [thm] Development.AbelianVarietyTheory.Counterexamples.DegenerateExamples.PremisesModel  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Counterexamples.DegenerateExamples.PremisesModel.0.GlobalTheory.IwahoriNewtonTest.sum_filter_lt_sum_of_strictAnti   [thm] Development.AbelianVarietyTheory.Counterexamples.DegenerateExamples.PremisesModel  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Definitions.Divisors.DiagHermitianTrivialOfSumFourSquares.0.GlobalTheory.LKDef.DPair.lkMid_sh_mul_eq_sh_mul_sh_rev   [thm] Development.AbelianVarietyTheory.Definitions.Divisors.DiagHermitianTrivialOfSumFourSquares  direct-referrers=2
+  _private.Development.AbelianVarietyTheory.Definitions.Divisors.DiagHermitianTrivialOfSumFourSquares.0.GlobalTheory.LKDef.DPair.lkMid_sh_mul_sh_units_inv_eq_one   [thm] Development.AbelianVarietyTheory.Definitions.Divisors.DiagHermitianTrivialOfSumFourSquares  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.DivisorProofs.LevelCharacterTrivialOnSubgroup.0.GlobalTheory.HolRead.PrincLevelSub.ext1_bot_one_apply   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.LevelCharacterTrivialOnSubgroup  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.DivisorProofs.PowerSumsVanishOfTrivialFlags.0.GlobalTheory.CoordArch.mem_span_infinitePlace_embedding   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.PowerSumsVanishOfTrivialFlags  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.DivisorProofs.PowerSumsVanishOfTrivialFlags.0.GlobalTheory.CoordArch.mem_span_range_psi   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.PowerSumsVanishOfTrivialFlags  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.FlagMeasures.CardHermitianLatticesGluedSubspaceComplement.0.GlobalTheory.Mass.Glue.nondegenerate_of_PD   [thm] Development.AbelianVarietyTheory.Proofs.FlagMeasures.CardHermitianLatticesGluedSubspaceComplement  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.FlagMeasures.ConcreteGramHermitianNondegenerateLatticeSelfDua.0.GlobalTheory.CovDom.sig_eq_star'   [thm] Development.AbelianVarietyTheory.Proofs.FlagMeasures.ConcreteGramHermitianNondegenerateLatticeSelfDua  direct-referrers=2
+  _private.Development.AbelianVarietyTheory.Proofs.FoundationProofs.IsSSRepTraceNondegenerate.0.GlobalTheory.eq_zero_of_mulVec_eq_self_of_trace_mul_eq_zero   [thm] Development.AbelianVarietyTheory.Proofs.FoundationProofs.IsSSRepTraceNondegenerate  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsExtendCharacterTrivialOnNormal.0.GlobalTheory.char_eq_of_same_coset   [thm] Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.ExistsExtendCharacterTrivialOnNormal  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.IsCrysLatOfTrivial.0.GlobalTheory.TrivCrys.eq_sum_basis_tmul_coord   [thm] Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.IsCrysLatOfTrivial  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.IsCrysLatOfTrivial.0.GlobalTheory.TrivCrys.lid_rTensor_map_id_eq   [thm] Development.AbelianVarietyTheory.Proofs.InertiaEigenvalues.IsCrysLatOfTrivial  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.RingsOfIntegers.LatticeTrivialAtPrimeIndicesAndUnits.0.GlobalTheory.TrivLattice.isAddTorsion_quotient_of_nsmul_mem   [thm] Development.AbelianVarietyTheory.Proofs.RingsOfIntegers.LatticeTrivialAtPrimeIndicesAndUnits  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.RingsOfIntegers.LatticeTrivialAtPrimeIndicesAndUnits.0.GlobalTheory.TrivLattice.valuation_beta_of_lattice_commensurable   [thm] Development.AbelianVarietyTheory.Proofs.RingsOfIntegers.LatticeTrivialAtPrimeIndicesAndUnits  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.SatakeParameters.NormPowDivFactorialLe.0.GlobalTheory.BiextInhab.coeff_mapDomain_rename_of_injective   [thm] Development.AbelianVarietyTheory.Proofs.SatakeParameters.NormPowDivFactorialLe  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.SiegelThetaTransformation.RowsCongrOfTrivialAtLevel.0.GlobalTheory.Ker.LevCong.algebraMap_ringOfIntegers_mem_intAf   [thm] Development.AbelianVarietyTheory.Proofs.SiegelThetaTransformation.RowsCongrOfTrivialAtLevel  direct-referrers=2
+  _private.Development.AbelianVarietyTheory.Proofs.SiegelThetaTransformation.RowsCongrOfTrivialAtLevel.0.GlobalTheory.Ker.LevCong.exists_pos_nat_smul_mem_of_span_eq_top'   [thm] Development.AbelianVarietyTheory.Proofs.SiegelThetaTransformation.RowsCongrOfTrivialAtLevel  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.SiegelThetaTransformation.RowsCongrOfTrivialAtLevel.0.GlobalTheory.Ker.LevCong.exists_pow_evalV_mul_mem_adicCompletionIntegers   [thm] Development.AbelianVarietyTheory.Proofs.SiegelThetaTransformation.RowsCongrOfTrivialAtLevel  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.SiegelThetaTransformation.RowsCongrOfTrivialAtLevel.0.GlobalTheory.Ker.LevCong.finG_pairA_zero_tmul   [thm] Development.AbelianVarietyTheory.Proofs.SiegelThetaTransformation.RowsCongrOfTrivialAtLevel  direct-referrers=3
+  _private.Development.AbelianVarietyTheory.Proofs.SiegelThetaTransformation.RowsCongrOfTrivialAtLevel.0.GlobalTheory.Ker.LevCong.mul_mem_intAf'   [thm] Development.AbelianVarietyTheory.Proofs.SiegelThetaTransformation.RowsCongrOfTrivialAtLevel  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.SiegelThetaTransformation.RowsCongrOfTrivialAtLevel.0.GlobalTheory.Ker.LevCong.one_mem_intAf_siegel_theta_transformation   [thm] Development.AbelianVarietyTheory.Proofs.SiegelThetaTransformation.RowsCongrOfTrivialAtLevel  direct-referrers=2
+  _private.Development.AbelianVarietyTheory.Proofs.SiegelThetaTransformation.RowsCongrOfTrivialAtLevel.0.GlobalTheory.Ker.LevCong.row_zero_mem_of_mem_tens_stdL   [thm] Development.AbelianVarietyTheory.Proofs.SiegelThetaTransformation.RowsCongrOfTrivialAtLevel  direct-referrers=2
+  _private.Development.AbelianVarietyTheory.Proofs.SiegelThetaTransformation.RowsCongrOfTrivialAtLevel.0.GlobalTheory.Ker.LevCong.span_stdL_eq_top   [thm] Development.AbelianVarietyTheory.Proofs.SiegelThetaTransformation.RowsCongrOfTrivialAtLevel  direct-referrers=2
+  _private.Development.AbelianVarietyTheory.Proofs.SiegelThetaTransformation.RowsCongrOfTrivialAtLevel.0.GlobalTheory.Ker.LevCong.stdL_fg'   [thm] Development.AbelianVarietyTheory.Proofs.SiegelThetaTransformation.RowsCongrOfTrivialAtLevel  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsRepresentativesHalfQuotientPairingTrivialD.0.GlobalTheory.CoreOnto.Reps.finLat_of_nsmul   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsRepresentativesHalfQuotientPairingTrivialD  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsRepresentativesHalfQuotientPairingTrivialD.0.GlobalTheory.CoreOnto.Reps.isHalf_add   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsRepresentativesHalfQuotientPairingTrivialD  direct-referrers=2
+  _private.Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsRepresentativesHalfQuotientPairingTrivialD.0.GlobalTheory.CoreOnto.Reps.isHalf_neg   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsRepresentativesHalfQuotientPairingTrivialD  direct-referrers=2
+  _private.Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsRepresentativesHalfQuotientPairingTrivialD.0.GlobalTheory.CoreOnto.Reps.isHalf_zero   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsRepresentativesHalfQuotientPairingTrivialD  direct-referrers=2
+  _private.Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsRepresentativesHalfQuotientPairingTrivialD.0.GlobalTheory.CoreOnto.Reps.nsmul_inj   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsRepresentativesHalfQuotientPairingTrivialD  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsRepresentativesHalfQuotientPairingTrivialD.0.GlobalTheory.CoreOnto.Reps.psi_ne_zero   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsRepresentativesHalfQuotientPairingTrivialD  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsRepresentativesHalfQuotientPairingTrivialD.0.GlobalTheory.CoreOnto.Reps.selfDual_core   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsRepresentativesHalfQuotientPairingTrivialD  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsRepresentativesHalfQuotientPairingTrivialD.0.GlobalTheory.CoreOnto.Reps.symplO_neg_right   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsRepresentativesHalfQuotientPairingTrivialD  direct-referrers=2
+  _private.Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsRepresentativesHalfQuotientPairingTrivialD.0.GlobalTheory.CoreOnto.Reps.symplO_zero_right   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.ExistsRepresentativesHalfQuotientPairingTrivialD  direct-referrers=3
+  _private.Development.AbelianVarietyTheory.Proofs.TwistedOperators.GenericCharacterTrivialBesselStepUnitriangular.0.GlobalTheory.AscFin.UniBF.psiE_add_mul   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.GenericCharacterTrivialBesselStepUnitriangular  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.TwistedOperators.GenericCharacterTrivialBesselStepUnitriangular.0.GlobalTheory.AscFin.UniBF.psiE_zero_one   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.GenericCharacterTrivialBesselStepUnitriangular  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.TwistedOperators.HoweDualityRealPlacesTrivialCharFockLiftSmallPai.0.GlobalTheory.HoweRealSmall.actsD_zero   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.HoweDualityRealPlacesTrivialCharFockLiftSmallPai  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.TwistedOperators.HoweDualityRealPlacesTrivialCharFockLiftSmallPai.0.GlobalTheory.HoweRealSmall.acts_zero   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.HoweDualityRealPlacesTrivialCharFockLiftSmallPai  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.TwistedOperators.HoweDualityRealPlacesTrivialCharFockLiftSmallPai.0.GlobalTheory.HoweRealSmall.det_ne_hasSig   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.HoweDualityRealPlacesTrivialCharFockLiftSmallPai  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.TwistedOperators.HoweDualityRealPlacesTrivialCharFockLiftSmallPai.0.GlobalTheory.HoweRealSmall.det_ne_sig_map   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.HoweDualityRealPlacesTrivialCharFockLiftSmallPai  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.TwistedOperators.HoweDualityRealPlacesTrivialCharFockLiftSmallPai.0.GlobalTheory.HoweRealSmall.hecke_div   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.HoweDualityRealPlacesTrivialCharFockLiftSmallPai  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.TwistedOperators.HoweDualityRealPlacesTrivialCharFockLiftSmallPai.0.GlobalTheory.HoweRealSmall.resEta_div   [thm] Development.AbelianVarietyTheory.Proofs.TwistedOperators.HoweDualityRealPlacesTrivialCharFockLiftSmallPai  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AdelicQuotients.BaseChangeTrivialExtension.0.galOf_one'   [thm] Development.AutomorphicArithmetic.AdelicQuotients.BaseChangeTrivialExtension  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AdelicQuotients.BaseChangeTrivialExtension.0.incFin_bij   [thm] Development.AutomorphicArithmetic.AdelicQuotients.BaseChangeTrivialExtension  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AdelicQuotients.BaseChangeTrivialExtension.0.infMap_self   [thm] Development.AutomorphicArithmetic.AdelicQuotients.BaseChangeTrivialExtension  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.BuildingsResidueChars.CyclotomicCharPowNTrivial.0.cls_one   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.BuildingsResidueChars.CyclotomicCharPowNTrivial  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.BuildingsResidueChars.DetCharacterKerOpenTrivialRationalArchimedean.0.exists_root   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.BuildingsResidueChars.DetCharacterKerOpenTrivialRationalArchimedean  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.BuildingsResidueChars.InertiaActsTriviallyOnRootsOfUnity.0.no_tors   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.BuildingsResidueChars.InertiaActsTriviallyOnRootsOfUnity  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.CommutativeAlgebra.ExistsLocallyConstantDOneEqCocycleOfTameInertia.0.cocycleTrivializationOnPowers   [def] Development.AutomorphicArithmetic.AutomorphicVarieties.CommutativeAlgebra.ExistsLocallyConstantDOneEqCocycleOfTameInertia  direct-referrers=5
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.CurveDVRSpecialization.ExistsFrameFactorizationOfTrivialOnInertia.0.fac_conj   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.CurveDVRSpecialization.ExistsFrameFactorizationOfTrivialOnInertia  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.FrobeniusSmoothVectors.FrobeniusCornerMiddleTrivial.0.exists_prime_power_pow_eq_one   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.FrobeniusSmoothVectors.FrobeniusCornerMiddleTrivial  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ClassCounting.SChain.0.UpperTheory.V.ZK.SimplicialChains.triv   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.ClassCounting.SChain  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne.0.D_loU   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne.0.D_of_ne   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne.0.D_upU   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne.0.det_diagonal_two   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne.0.det_in_H   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne.0.dg_comm   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne.0.hom_trivial_on_det_one   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne.0.loU   [def] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne  direct-referrers=3
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne.0.sc1   [def] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne.0.sc2   [def] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne.0.two_ne   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne.0.upU   [def] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.PadicHodgeTheory.MatrixExtendByZeroApply.0.UpperTheory.V.Loc.CrExt.triv   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.PadicHodgeTheory.MatrixExtendByZeroApply  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.PadicHodgeTheory.TiltFrobeniusActionPowAndInertiaTrivialOfPowEqSe.0.UpperTheory.V.Loc.tf_act   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.PadicHodgeTheory.TiltFrobeniusActionPowAndInertiaTrivialOfPowEqSe  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.PadicHodgeTheory.TiltFrobeniusActionPowAndInertiaTrivialOfPowEqSe.0.UpperTheory.V.Loc.tf_lift   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.PadicHodgeTheory.TiltFrobeniusActionPowAndInertiaTrivialOfPowEqSe  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.PadicHodgeTheory.TiltFrobeniusActionPowAndInertiaTrivialOfPowEqSe.0.UpperTheory.V.Loc.tf_root   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.PadicHodgeTheory.TiltFrobeniusActionPowAndInertiaTrivialOfPowEqSe  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.UnitaryThreeDeformations.SpansCotOfLinearTermsNondegenerate.0.span_of_ann   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.UnitaryThreeDeformations.SpansCotOfLinearTermsNondegenerate  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.UnitaryThreeDeformations.SpansCotOfLinearTermsNondegenerate.0.weight_single_one   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.UnitaryThreeDeformations.SpansCotOfLinearTermsNondegenerate  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.UnitaryThreeGroups.ExistsGaloisCyclotomicNegOneTrivialOnEtaPsi.0.cycMod_cc   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.UnitaryThreeGroups.ExistsGaloisCyclotomicNegOneTrivialOnEtaPsi  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.WeakShimuraTheory.EigenbasisLifts.InertiaTrivialOfCharpolyRootsNearCharacter.0.vb_coeff   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.WeakShimuraTheory.EigenbasisLifts.InertiaTrivialOfCharpolyRootsNearCharacter  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.WeilGroupCharacters.ResidualDatumInertiaCharactersTrivial.0.mu_pow   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.WeilGroupCharacters.ResidualDatumInertiaCharactersTrivial  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.WeilGroupCharacters.ResidualDatumInertiaCharactersTrivial.0.unit_eq_one_of_pow   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.WeilGroupCharacters.ResidualDatumInertiaCharactersTrivial  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq.0.UpperTheory.LineUnitTrivialization.arr   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq  direct-referrers=4
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq.0.UpperTheory.LineUnitTrivialization.chiM   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq.0.UpperTheory.LineUnitTrivialization.det_scalar   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq.0.UpperTheory.LineUnitTrivialization.isUnit_um_join_of_span_castSucc_eq_whole   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq.0.UpperTheory.LineUnitTrivialization.lineUnit_line   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq.0.UpperTheory.LineUnitTrivialization.lineUnit_map   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq.0.UpperTheory.LineUnitTrivialization.sU   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq.0.UpperTheory.LineUnitTrivialization.triv   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq.0.UpperTheory.LineUnitTrivialization.wS   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial.0.UpperTheory.TwoTorsionInclusion.Two   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial  direct-referrers=7
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial.0.UpperTheory.TwoTorsionInclusion.cd   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial  direct-referrers=3
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial.0.UpperTheory.TwoTorsionInclusion.core   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial.0.UpperTheory.TwoTorsionInclusion.inc   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial  direct-referrers=5
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial.0.UpperTheory.TwoTorsionInclusion.isClosed_one   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial.0.UpperTheory.TwoTorsionInclusion.isIso_fst   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial.0.UpperTheory.TwoTorsionInclusion.mem_zero_iff   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial.0.UpperTheory.TwoTorsionInclusion.restrict_eq   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsEtaleTrivializationOfTwoInvertibleModuleTo.0.UpperTheory.PicD.Data.Triv.mapAlg   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsEtaleTrivializationOfTwoInvertibleModuleTo  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsInvertibleModuleOfLocallyTrivialCocycle.0.UpperTheory.PicD.act_eq   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsInvertibleModuleOfLocallyTrivialCocycle  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsInvertibleModuleOfLocallyTrivialCocycle.0.UpperTheory.PicD.isDescentDatum_theta   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsInvertibleModuleOfLocallyTrivialCocycle  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsInvertibleModuleOfLocallyTrivialCocycle.0.UpperTheory.PicD.lTensor_mk   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsInvertibleModuleOfLocallyTrivialCocycle  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsInvertibleModuleOfLocallyTrivialCocycle.0.UpperTheory.PicD.lTensor_theta   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsInvertibleModuleOfLocallyTrivialCocycle  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsInvertibleModuleOfLocallyTrivialCocycle.0.UpperTheory.PicD.smul_eq_left_inclusion   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsInvertibleModuleOfLocallyTrivialCocycle  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.Dd   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=5
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.Dd_closed   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.Dd_nat   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.Dd_root   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.Dd_spec   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=3
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.II   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=24
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.K_nat   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=4
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.K_pow   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.Ph   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=4
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.Ph_nat   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.Ph_root   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.Ph_spec   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.dK_eq   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.dd   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=13
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.dd_dd   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.face_face   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.face_res   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.fam   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.fam_nat   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.ff   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=7
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.ff_eq   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.ff_nat   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.glDet_map   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.glMat_face   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.glue   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=3
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.kumT_ur_comp_mul_eq_add_res   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.lineUnit_res   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.line_face   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.loc_bind   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=3
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.loc_mono   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=11
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.main   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.map_res   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=3
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.prim_pow   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.res_add   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=3
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.res_comp   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=6
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.res_id   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.res_neg'   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.res_sub   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.res_zero   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=3
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.root_ratio   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.roots   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=5
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.roots2   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=4
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.roots3   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.sep   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=9
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.smap_add   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.smap_neg   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.smap_nsmul   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.smap_sub   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.sub0   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.sub1   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.tau_exists   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.tau_loc   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.unit_res   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=8
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.ur   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=29
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.ur_comp   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=8
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.ur_id   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.TowerSeparatedOfTrivialPowerCartesian.0.gen_mono   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.TowerSeparatedOfTrivialPowerCartesian  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.TowerSeparatedOfTrivialPowerCartesian.0.kn_conj   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.TowerSeparatedOfTrivialPowerCartesian  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.TowerTrivialOfQuotientTracePowerCartesian.0.powMap_congr   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.TowerTrivialOfQuotientTracePowerCartesian  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.TowerTrivialOfQuotientTracePowerCartesian.0.pullback_lift_clopen_immersion   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.TowerTrivialOfQuotientTracePowerCartesian  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.DivisorFrames.ExistsInvariantNondegeneratePairingWeightRepNabl.0.exists_Q   [thm] Development.AutomorphicArithmetic.DivisorFrames.ExistsInvariantNondegeneratePairingWeightRepNabl  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.Convolution.RealGroupAnalysis.WeilRepresentation.ThetaLiftTrivialOrbitTermsVanish.0.ev_below   [thm] Development.AutomorphicArithmetic.Foundations.Convolution.RealGroupAnalysis.WeilRepresentation.ThetaLiftTrivialOrbitTermsVanish  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.EtaleClopenDescent.ExistsFiniteEtaleTrivializingTorsionAbelianSchem.0.UpperTheory.SubRep.core   [thm] Development.AutomorphicArithmetic.Foundations.EtaleClopenDescent.ExistsFiniteEtaleTrivializingTorsionAbelianSchem  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.EtaleClopenDescent.ExistsFiniteEtaleTrivializingTorsionAbelianSchem.0.UpperTheory.SubRep.opens_ext   [thm] Development.AutomorphicArithmetic.Foundations.EtaleClopenDescent.ExistsFiniteEtaleTrivializingTorsionAbelianSchem  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.EtaleClopenDescent.ExistsFiniteEtaleTrivializingTorsionAbelianSchem.0.UpperTheory.SubRep.opens_le   [thm] Development.AutomorphicArithmetic.Foundations.EtaleClopenDescent.ExistsFiniteEtaleTrivializingTorsionAbelianSchem  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.EtaleClopenDescent.ExistsFiniteEtaleTrivializingTorsionAbelianSchem.0.UpperTheory.SubRep.range_pre   [thm] Development.AutomorphicArithmetic.Foundations.EtaleClopenDescent.ExistsFiniteEtaleTrivializingTorsionAbelianSchem  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.LocalMaximality.DeRhamRegulatorTrivialCase.0.UpperTheory.Gal.productCup_of_system.X_mul_mem   [thm] Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.LocalMaximality.DeRhamRegulatorTrivialCase  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.LocalMaximality.DeRhamRegulatorTrivialCase.0.UpperTheory.Gal.productCup_of_system.exists_phi   [thm] Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.LocalMaximality.DeRhamRegulatorTrivialCase  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.LocalMaximality.DeRhamRegulatorTrivialCase.0.UpperTheory.Gal.productCup_of_system.mem_sm_iff   [thm] Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.LocalMaximality.DeRhamRegulatorTrivialCase  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.LocalMaximality.DeRhamRegulatorTrivialCase.0.UpperTheory.Gal.productCup_of_system.mem_span_image_iff'   [thm] Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.LocalMaximality.DeRhamRegulatorTrivialCase  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.LocalMaximality.DeRhamRegulatorTrivialCase.0.UpperTheory.Gal.productCup_of_system.poly_reg   [thm] Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.LocalMaximality.DeRhamRegulatorTrivialCase  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.LocalMaximality.DeRhamRegulatorTrivialCase.0.UpperTheory.Gal.productCup_of_system.reg_abs   [thm] Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.LocalMaximality.DeRhamRegulatorTrivialCase  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ProjectiveAutomorphicHecke.PLocAdj.0.UpperTheory.Gal.CertificateRingHomMap.LocalAdjunction.Lvl.triv   [thm] Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ProjectiveAutomorphicHecke.PLocAdj  direct-referrers=3
+  _private.Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.JunkEx.0.UpperTheory.Zero.LLC.exists_frobAut   [thm] Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.JunkEx  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.JunkEx.0.UpperTheory.Zero.LLC.exp_neg_one_le   [thm] Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.JunkEx  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.JunkEx.0.UpperTheory.Zero.LLC.junkData   [thm] Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.JunkEx  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.JunkEx.0.UpperTheory.Zero.LLC.le_exp_neg_one   [thm] Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.JunkEx  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.JunkEx.0.UpperTheory.Zero.LLC.le_val_of_not_mem_sq   [thm] Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.JunkEx  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.CyclicTrivialInductionRing.0.UpperTheory.cyclic_trivial_induction_ring   [thm] Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.CyclicTrivialInductionRing  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.FiniteCohomologyOfTrivialOfCyclic.0.isDiscreteRep_of_forall_eq   [thm] Development.AutomorphicArithmetic.IntegralCasts.CapelliIdentities.FiniteCohomologyOfTrivialOfCyclic  direct-referrers=1
+  _private.Development.AutomorphicSpectrum.Proofs.BlockDecomposition.IntegralOfCharacterTrivialOnLattice.0.GlobalTheory.CompanionTheory.Jp.DualInt.trace_single_one_mul   [thm] Development.AutomorphicSpectrum.Proofs.BlockDecomposition.IntegralOfCharacterTrivialOnLattice  direct-referrers=1
+  _private.Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.MarkedOrderReduction.OrderReductionTrivialCases.0.FunctorialResolution.EmbeddedResolution.orderAtLeastLocus_append_eq_empty   [thm] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.MarkedOrderReduction.OrderReductionTrivialCases  direct-referrers=1
+  _private.Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.RemoveUnitIdeals.0.FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.dropTrivialBoundary_boundary_eq_removeUnitIdeals   [thm] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.RemoveUnitIdeals  direct-referrers=1
+  _private.Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.RemoveUnitIdeals.0.FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.dropTrivialBoundary_eq_withBoundary_removeUnitIdeals   [thm] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.RemoveUnitIdeals  direct-referrers=2
+  _private.Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.RemoveUnitIdeals.0.FunctorialResolution.EmbeddedResolution.MaxContactFunctoriality.smoothPullbackTriple_eq_dropTrivialBoundary   [thm] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.RemoveUnitIdeals  direct-referrers=1
+  _private.Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.SmoothDivisorReduction.0.FunctorialResolution.EmbeddedResolution.boundary_dropTrivialBoundary_of_eq_nil   [thm] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.SmoothDivisorReduction  direct-referrers=1
+  _private.Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.TrivialDivisorContinuation.0.FunctorialResolution.EmbeddedResolution.TrivialDivisorContinuation.false_of_mem_support_comp   [thm] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.TrivialDivisorContinuation  direct-referrers=1
+  _private.Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.TrivialDivisorContinuation.0.FunctorialResolution.EmbeddedResolution.TrivialDivisorContinuation.false_of_mem_support_comp_comp   [thm] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.TrivialDivisorContinuation  direct-referrers=1
+  _private.Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.TrivialDivisorContinuation.0.FunctorialResolution.EmbeddedResolution.TrivialDivisorContinuation.hom_apply_congr   [thm] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.TrivialDivisorContinuation  direct-referrers=2
+  _private.Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.TrivialDivisorContinuation.0.FunctorialResolution.EmbeddedResolution.TrivialDivisorContinuation.mem_support_of_eq   [thm] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.TrivialDivisorContinuation  direct-referrers=1
+  _private.Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.TrivialDivisorContinuation.0.FunctorialResolution.EmbeddedResolution.TrivialDivisorContinuation.notMem_support_of_eq_top   [thm] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.TrivialDivisorContinuation  direct-referrers=1
+  _private.Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.TrivialDivisorContinuation.0.FunctorialResolution.EmbeddedResolution.TrivialDivisorContinuation.projectionToBase_zero_isoObjZero_inv_apply   [thm] Development.ResolutionOfSingularities.EmbeddedResolution.IdealPrincipalization.OrderReduction.TrivialDivisorContinuation  direct-referrers=1
+  _private.Formalism.AdmissibleDesigns.TrivialBoundTargetOfDict.0.Formalism.MainNotions.N.K.TB.lenMap_Qcore   [thm] Formalism.AdmissibleDesigns.TrivialBoundTargetOfDict  direct-referrers=1
+  _private.Formalism.PeriodIntegrals.UnitaryGroupMassFormula.ArchimedeanOrbitMeasures.DensGen.0.PI.AprimeInfW.GenericDensity.false_of_degenerate_of_fourier_inversion   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.ArchimedeanOrbitMeasures.DensGen  direct-referrers=1
+  _private.Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SemisimpleTraceForm.SemisimpleOfTraceFormNondegenerate.0.PI.SSAscent.UnitaryGroupMassFormula.eq_zero_of_trace_mul_eq_zero'   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SemisimpleTraceForm.SemisimpleOfTraceFormNondegenerate  direct-referrers=1
+  _private.Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SemisimpleTraceForm.SemisimpleOfTraceFormNondegenerate.0.PI.SSAscent.UnitaryGroupMassFormula.isNilpotent_of_mem_jacobson_of_artinian   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SemisimpleTraceForm.SemisimpleOfTraceFormNondegenerate  direct-referrers=1
+  _private.Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SemisimpleTraceForm.SemisimpleOfTraceFormNondegenerate.0.PI.SSAscent.UnitaryGroupMassFormula.isSemisimpleModule_self_of_vectors   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SemisimpleTraceForm.SemisimpleOfTraceFormNondegenerate  direct-referrers=1
+  _private.Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SemisimpleTraceForm.SemisimpleOfTraceFormNondegenerate.0.PI.SSAscent.UnitaryGroupMassFormula.isSemisimpleRing_of_trNondeg   [thm] Formalism.PeriodIntegrals.UnitaryGroupMassFormula.SemisimpleTraceForm.SemisimpleOfTraceFormNondegenerate  direct-referrers=1

@@ -191,7 +191,7 @@ fetched `.ltar` artifacts was checked against its manifest digest before unpacki
 |---|---|
 | Statement = Mathlib `RiemannHypothesis`, no shadowing, Mathlib-only interface `EveryCharacter` | **Benign** |
 | Axiom inventory and trust boundary (`addDecl` copier, `kexactB`/`kcopy`, BuildAid `modifyEnv`, macros) | **Benign** |
-| C1–C6 `geoDegenerate`/`geoDegenerateNoTau` fail every algebro-geometric contract | **Narrative or semantic mismatch** (a valid model of the under-axiomatised `DV.Geo`); the off-diagonal `inter` (C6) is a **confirmed local mathematical defect** that is never consumed |
+| C1–C6 `geoDegenerate`/`geoDegenerateNoTau` fail every algebro-geometric contract | **Narrative or semantic mismatch** (a valid model of the under-axiomatised `DV.Geo`); the off-diagonal `inter` (C6) is a **confirmed local mathematical defect**; its only in-cone consumers are ∀G transports (§8.3) |
 | C7–C8 `divXFl`, `famFlJ` | **Narrative or semantic mismatch** |
 | C9 `graft` | **Benign** |
 | C10–C11 `GeoOver (fun _ => True)`, `anyGeometry` | **Redundant** (vacuous geometric layer on the RH path) |
@@ -219,6 +219,175 @@ c5fd1ea6 src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/
 1668baee src/Formalism/LocalRingCardinality/DataDIV.lean
 9b24933f src/Formalism/HermitianCurvature/HermitianCurvatureProofs/CutCptCopy.lean
 ```
+
+## 8. Consequential dependency (follow-up audit)
+
+This section answers the follow-up question: do the confirmed local defects feed an inference
+on the path `allChi` → `rhOfAll`? All edges below are **compiled proof-term edges**. They are
+constants occurring in the stored type or value of a declaration, read by `tools/owalk` from
+the submitted `.olean` files one module at a time. Imports and source text are not used.
+
+### 8.1 The backward walk
+
+`tools/run_walk.sh` runs `owalk` from `riemannHypothesis` over the whole 175,187-module `Main`
+closure. It fetches, digest-checks, reads and deletes each module in turn, so it never hits the map limit. It writes
+`graph.tsv`, one line per project constant in the backward cone, with its kind, its module and
+the constants it uses. `tools/graph_analyze.py` computes from that file the shortest root→target
+proof paths, the direct in-cone referrers and the transitive consumers.
+
+The walk takes many hours on this host. Every number in this section comes from a
+snapshot of the walk in progress (`receipts/graph_partial2.out`, about 650k cone constants, about
+115k of 175k modules processed). A constant marked "in cone" is final: edges are only ever
+added. A constant marked "not in cone" may still appear later.
+
+### 8.2 The geometric slot on the main spine
+
+The `anyGeometry` chain is **on the main proof spine**. The shortest compiled proof path
+has 15 edges:
+
+```
+riemannHypothesis → rhOfAll → allChi → everyCharacter → everyCharacter_of_row
+→ every_character_of_literature_of_vWin → every_character_of_theta_integrals_local_matching
+→ nonempty_hyps_definite_side_of_closed_bound → hypotheses_nonempty_of_unramified_exponents_alt
+→ large_unramified_exponent_bundles_exist_alt → member_bundles_large_unramified_exponents_alt
+→ member_exists_baseLattice_alt → exists_baseLattice_of_prime_alt → exists_baseLattice_of_pair_alt
+→ memberE_closing_alt_alt → divEx_geoCl → divEx_of_ox → divEx_prov → exists_divT → geoOver_stages
+```
+
+(The path continues 5 more edges to `geoOver_stages`. In §5 and §7 the closing lemma was named as
+`memberE_closing`. The compiled spine actually uses its variant `memberE_closing_alt_alt`;
+`memberE_closing` itself is not in the cone so far.)
+
+In-cone direct referrers of `GlobalTheory.Mem.Top.Bl.anyGeometry`, 16 in total (`graph_partial2.out`):
+
+- `parametersOfDependence`;
+- `open_orbit_of_unramified_exponents_alt`;
+- `UpperTheory.GalC.final_of_alt`;
+- `nonempty_hyps_definite_side_of_closed_bound`;
+- every link from `hypotheses_nonempty_of_unramified_exponents_alt` down to `divEx_prov`.
+
+The faithful filter `geoOf` has no in-cone referrer.
+
+**Where the geometry is erased.** Compiled types were dumped with `oshow`, raw `Expr` with fully
+qualified names (`receipts/oshow_spine.out`, `oshow_HypsAlt_mk.out.gz`).
+
+| declaration (on spine, top-down) | type mentions `anyGeometry` / `geoCl` |
+|---|---|
+| `every_character_of_green_v_win`, `zero_free_all_of_green_v_win` | no |
+| `every_character_of_theta_integrals_local_matching` | no |
+| `nonempty_hyps_definite_side_of_closed_bound` | **no**: its conclusion is `Nonempty (HypsAlt …)` |
+| `GlobalTheory.Fc.HypsAlt`, and every field type of `HypsAlt.mk` (8.3 MB dump) | no; also no `GeoP`, `DivX` or `DV.Geo` |
+| `hypotheses_nonempty_of_unramified_exponents_alt` | **yes**, in its hypotheses |
+| `exists_baseLattice_of_prime_alt`, `exists_baseLattice_of_pair_alt`, `memberE_closing_alt_alt`, `divEx_geoCl` | yes |
+
+So the degenerate geometric layer is internal to the proof of the single proposition
+`Nonempty (HypsAlt (fun 𝒞 => Closed 𝒞 fun Fm _ => LinkN Fm) DefiniteSideCondition)`. Its type is
+geometry-free. Inside that proof, `geoCl anyGeometry` is passed as the slot-filter argument
+`Γ : GeoP` to Γ-polymorphic lemmas:
+
+- `open_and_linked_of_stronger_extension_alt`;
+- `linked_bundles_l3_of_open_alt`;
+- the `rowFun_at_gridA_alt` output `hCF0`.
+
+These are stated ∀ Γ (source lines 63–71 of `SiegelEisensteinSecondTermHypotheses.lean`).
+Only one lemma uses the instance: `divEx_geoCl`, which supplies `DivEx` for the trivial
+filter (`OAt.geo := trivial`, §5 C11).
+
+**Consequence.** Everything above `nonempty_hyps_definite_side_of_closed_bound` sees only
+the inhabitant of a geometry-free `Prop`. Its value is irrelevant (proof irrelevance), and so is
+the route by which it was obtained. The narrative step "the slots are realised by geometric
+divisors (`geoOf`: true surfaces)" is **not** what the proof establishes. The proof establishes
+the weaker statement with the filter `True`, and it then needs nothing more. This confirms C11
+as a **narrative mismatch that is legitimately bypassed**, not as an invalid inference. A
+faithful replacement Γ = `geoCl (geoOf Q)` would require a new proof of `DivEx` for true surfaces. The
+submission contains no such proof (W4 `ablated`). The final theorem does not need one, because
+`HypsAlt` never mentions Γ.
+
+### 8.3 The intersection number `inter`
+
+`DV.Geo.inter` **is** in the cone. That overturns the earlier "never consumed" wording, which was
+based on the GeoTiedPGraft closure only. Its in-cone referrers are exactly two:
+`GeoDivTr.formsT._proof_3` and `GeoDivTr.shimUT._proof_4`, both in
+`DivisionLocalDataPreservedDivisionLatticeChange`. Their compiled types begin
+`∀ {D : D7} {G : DV.Geo …} … {algW : ∀ j, AlgPkg D G …}` (`receipts/oshow_GeoDivTr_inter.out`). They
+are the auto-generated field proofs of `formsT`/`shimUT`, which transport an `AlgPkg`/`FormsPkg`
+along `setDiv`, field by field (`{ P with … }`).
+
+Both are **universally quantified over the geometry `G`**. They therefore cannot use any
+property of the particular values `inter(λ,0,0) = 6`, `inter(0,λ,0) = 0`. Whatever they need
+about `inter` arrives through the `AlgPkg` argument, and every constructed instance of that
+argument is itself kernel-checked. No consumer of `inter` needs symmetry, multilinearity,
+numerical equivalence or positivity *as a property of the degenerate model*.
+
+The bridge Props that do demand such properties are false on the model:
+
+- `AsymptoticRiemannRoch`, `GloballyGeneratedNef`, `AdmG` are false on the model (W5, below);
+- `KawamataViehweg`, `ArithmeticHilbertSamuel` are trivially true (`rfl`).
+
+Their only consumer is `HeightShare`. `HeightShare` uses them as *hypotheses* (`ShareGeneral G C :
+AdmG G → …`). So on the model, `ShareGeneral` is vacuous, and W5 proves it outright with an empty
+argument.
+
+### 8.4 W5: kernel-checked bridge counterexamples (`witness/Witness/W5_Bridges.lean`)
+
+| theorem (against the unmodified `geoDegenerate`, `HeightShare` bridges) | result |
+|---|---|
+| `inter_lam : G.inter 3 (fun _ => lam) = 6`, `inter_zero : G.inter 3 (fun _ => 0) = 0` | proved |
+| `not_asymptoticRiemannRoch : ¬ AsymptoticRiemannRoch G` (`h⁰ = 1` against `inter·τ³/3!`, take τ = ⌈\|C\|⌉+2) | proved |
+| `not_globallyGeneratedNef : ¬ GloballyGeneratedNef G` (`big ↔ 0 < inter` fails at `N = 0`) | proved |
+| `kawamataViehweg_holds`, `arithmeticHilbertSamuel_holds` (`hdim = 0`, `arVol = arTop = 0`) | proved by `rfl` |
+| `not_admG : ¬ AdmG G`, hence `shareGeneral_vacuous : ShareGeneral G C` | proved |
+
+`receipts/W5.out`: every theorem depends only on `[propext, Classical.choice, Quot.sound]`.
+
+### 8.5 Classification of each candidate
+
+Patterns:
+
+- **(A)** an ∃/`Nonempty` supply whose placeholder fields are not consumed beyond the structure's contract;
+- **(B)** a degenerate witness inside the proof of a ∀-statement;
+- **(C)** a bridge Prop that is false on the model, so the guarded statement is vacuous there;
+- **(D)** a geometric class instantiated as `True`.
+
+| candidate | in cone (snapshot) | pattern | does it propagate to a geometry-dependent conclusion? |
+|---|---|---|---|
+| `anyGeometry`, `geoCl anyGeometry`, `divEx_prov`, `divEx_of_ox`, `divEx_geoCl`, `exists_divT`, `geoOver_stages`, `memberE_closing_alt_alt` | yes (spine) | D / A | no: erased at `Nonempty HypsAlt` (8.2) |
+| `DV.Geo.inter` | yes | ∀G transport | no (8.3) |
+| `geoDegenerate`, `geoDegenerateNoTau`, `padDegenerate`, `geoFl_inter`, `geoTiedP_satisfiable` | not yet | A (W1/W3) | pending end of walk; parametricity bound already applies |
+| `divXFl`, `famFlJ`, `graft` | referenced from `geoOver_stages`/`exists_divT` | A | `GeoOver (fun _ => True)`: only the contract fields are extracted |
+| `SpectralModel.exists_sStage`, `exists_sStage_true`, `exists_sStage_loc` | yes | A | placeholder spectral fields (`Term := Unit`, `aTerm := 0`, …) are an ∃-witness of `SStage` |
+| `emptyPairs` | yes | B | used inside `countConst_eq_unscaledConst`, whose statement is ∀ Q; true for every Q, so the witness carries no information |
+| `provWithPoints`, `provisionalDivX` | yes / referenced | A | ∃-witnesses with placeholder `Lev`/`shv` |
+| `HeightShare` bridges (`AdmG`, ARR, GGN, KV, AHS) | 98 name hits | C | vacuous on the model (W5); its only outside user is `FlipOneTwo` |
+
+### 8.6 Why no defect can propagate past a `Prop` boundary
+
+In each case the degenerate object's last appearance is inside the proof of a proposition whose
+type does not mention it: `Nonempty HypsAlt`, `∀ Q, …`, `∃ s : SStage, …`. Lean's `Prop` is
+proof-irrelevant. A consumer of such a proposition receives only its statement, so it can use
+only what the statement asserts. For the result to be invalid, one of these geometry-free
+statements would itself have to be false, and that would contradict its kernel check.
+The trust boundary already covers that case (§2: standard axioms only, no `sorry`/`unsafe`/opaque
+constants, no `implemented_by`, and an independent `leanchecker --fresh` pass on the
+GeoTiedPGraft closure).
+
+What the audit **cannot** certify is narrative fidelity. The Lean statements on the spine, `HypsAlt` and
+its fields among them, are much weaker or differently shaped than the literature theorems they are named
+after. That affects only how one *reads* the proof. It does not affect whether Mathlib's
+`RiemannHypothesis` follows, provided the full term is kernel-valid (§6, unresolved here).
+
+### 8.7 Still open
+
+- The walk is still running, so the in-cone status of `geoDegenerate`, `padDegenerate` and the
+  `HeightShare` constants is not final. The parametricity argument covers them either way.
+- `HypsAlt` might be inhabitable degenerately, for example with an empty family class `𝒜`. Then
+  `zero_free_all_of_green_v_win` would draw its content from `Green`/`VWin`/`supplyChi`
+  instead. This affects only *where* the analytic content sits, not validity. It was not settled.
+- Kernel replay of the full 175,187-module term: **blocked** here (map limit 65,530, 15 GB RAM).
+- The `oscan` constant counts in §2 include duplicated entries. An `owalk` recount of the
+  CritLine closure gives 54,775 distinct constants, against the 54,817 reported by `oscan`.
+  None of the duplicates is an axiom, opaque or unsafe constant, so the trust-boundary
+  result is unchanged.
 
 ## Reproducing
 
