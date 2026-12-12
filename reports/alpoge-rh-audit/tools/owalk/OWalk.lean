@@ -102,6 +102,20 @@ unsafe def mainImpl (args : List String) : IO UInt32 := do
   let send (s : String) : IO Unit := do child.stdin.putStrLn s; child.stdin.flush
   let st ← IO.mkRef ({ need := ({} : Std.HashMap String String).insert rootConst "" } : St)
   let pending ← IO.mkRef (order.map fun _ => (0 : Nat))
+  -- Supplementary mode. OWALK_KNOWN: a cone.tsv of an earlier walk; those constants count as
+  -- already walked and are not re-entered. OWALK_ROOTS: further root constants, one per line;
+  -- their candidate modules are scheduled up front.
+  if let some f ← IO.getEnv "OWALK_KNOWN" then
+    let mut s ← st.get
+    for line in (← IO.FS.readFile f).splitOn "\n" do
+      match line.splitOn "\t" with
+      | k :: m :: _ => s := { s with need := s.need.insert k "(known)", modOf := s.modOf.insert k m }
+      | _ => pure ()
+    st.set s
+  if let some f ← IO.getEnv "OWALK_ROOTS" then
+    for r in ((← IO.FS.readFile f).splitOn "\n").filter (· != "") do
+      st.modify fun s => { s with need := s.need.insert r "(root)" }
+      for j in cands r do pending.modify (·.modify j (· + 1))
   let wanted ← IO.mkRef (order.map fun _ => false)
   let mut fetchedN := 0; let mut loadedN := 0; let mut fetchErr : Array String := #[]
   -- one module: extend the cone with every needed constant it declares

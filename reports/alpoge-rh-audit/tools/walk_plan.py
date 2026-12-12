@@ -80,7 +80,7 @@ with open(out / "index.tsv", "w", encoding="utf-8") as f:
             if k == 'instance' and (tok is None or tok.group(1) in (':=', 'where')):
                 inst_ns.add('.'.join(ns)); continue
             if tok is None: continue
-            name = tok.group(1)
+            name = tok.group(1).rstrip('.')  # `foo.{u}`: the token stops at `{`, leaving a trailing dot
             if name.startswith('_root_.'):
                 full = name[len('_root_.'):]
             else:

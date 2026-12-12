@@ -1,0 +1,636 @@
+Sat Dec 12 03:04:27 UTC 2026
+root: riemannHypothesis
+project modules: 175187; loaded 146201 (fetched on demand 127169); fetch errors 0 []
+cone: 1476922 constants (1263965 in project modules)
+names without source candidate (expected: external): 67497
+unresolved names (referenced, never found): 167
+  GlobalTheory.ZJ.Core.exists_coord  <- GlobalTheory.T.exists_coord_reducedFibre_closedPoint
+  MainStatements.WeightKernel.lagr  <- GlobalTheory.PsCo.Plug.hyperZero_of_intX
+  UpperTheory.V.Hi.HSet.genW.eq_1  <- UpperTheory.V.Hi.coreDet_alt
+  UpperTheory.TNZ.Grp.step_V0fin  <- UpperTheory.NonzeroTypeTheory.cSteps_all_alt
+  UpperTheory.Reformulated.B.Qh19.trace_pow_eq_zero_of_le_dim  <- _private.ReciprocityTheory.L2DbarEstimates.PlurisubharmonicCharts.UniNilp.0.ReciprocityTheory.L2DbarEstimates.Y.trace_pow_eq_zero_of_le_dim
+  UpperTheory.Reformulated.B.Qk57.eval₂_scale  <- _private.Development.AutomorphicArithmetic.WhittakerHecke.CechCocycleLineBundle.0.eval₂_scale
+  UpperTheory.Reformulated.B.ExistsZsmulMem.exists_zsmul_mem  <- GroundTheory.Heights₂.Heights.FiniteCovolume.ComplementArchCocompact.exists_zsmul_mem
+  UpperTheory.Reformulated.B.Qo1.summable_prod_coord  <- GlobalTheory.CompanionTheory.EisRkNBound.summable_prod_coord
+  Formalism.IncomingBounds.Fnum.congr_simp  <- Formalism.MainNotions.DIV.Bridge.DworkPowerSeriesWeights.local_bound_eleven_comparison
+  UpperTheory.Reformulated.B.Qk17.isPrecomplete_finite_module  <- ReciprocityTheory.ChartRestriction.G.T0.FiniteAlgebraLocalCompletion.isPrecomplete_finite_module
+  UpperTheory.Reformulated.B.Ydc1.eval_smul_of_isHomogeneous  <- GroundTheory.Heights₂.Heights.GoodChartZeroSet.eval_smul_of_isHomogeneous
+  UpperTheory.Reformulated.B.StabilizerIsOpen.stab_open  <- _private.Development.AutomorphicArithmetic.AutomorphicVarieties.IdeleGenerators.ScalarStabilizers.Mulaut.0.stab_open
+  UpperTheory.Reformulated.B.Qj3.burnside_end  <- _private.Development.AutomorphicArithmetic.CyclotomicBounds.ClassNumberBounds.IrreducibleSpans.Burnside.0.KStar.Schema.burnside_end
+  UpperTheory.Reformulated.B.SaturationByPowers.saturationByPowers  <- FunctorialResolution.EmbeddedResolution.saturationByPowers
+  GlobalTheory.LocM.InvFun.evalZ.eq_1  <- GlobalTheory.UPoinc.SuppTrait.support_not_mem_range
+  GlobalTheory.HeightCounting.RatSide.SbD.eq_1  <- GlobalTheory.RatHeckeBall.ratHecke_keeps_ball_alt
+  UpperTheory.Reformulated.B.Qm10.exists_rows_linearIndependent  <- GroundTheory.Heights₂.Theta.SplitLinear.exists_rows_linearIndependent
+  UpperTheory.Reformulated.B.RightCosetSpaceCompact.exists_isCompact_subset_mk_image  <- GroundTheory.Automorphic.RightCosetSpace.exists_isCompact_subset_mk_image
+  coeffInversePowerFacts  <- PI.HasseOrdBdW.compositionalInverseSymm
+  UpperTheory.Reformulated.B.OneParameterGroupDifferentiableAtZero.main  <- Formalism.FourierDecayAlt.P.Qx8.oneParam_diff
+  UpperTheory.Reformulated.B.FinitePlaceSumBound.finitePlace_sum_le  <- GroundTheory.Heights₂.Heights.finitePlace_sum_le
+  UpperTheory.Reformulated.B.SmoothOnAdditive.main  <- CompanionTheory.D.gk.FinalFormK.SmOn.sum'
+  UpperTheory.Reformulated.B.Qp1.exists_limit_of_approx  <- GroundTheory.LocalField.FormalGroup.exists_limit_of_approx
+  UpperTheory.Reformulated.B.Qg3.exists_sum  <- _private.Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.TraceFormula.GL4GeometricSide.RlComm.0.UpperTheory.V.Z.GSp4Splitting.exists_sum
+  UpperTheory.Reformulated.B.Qk30.hwv_lowering_span_lower  <- Formalism.MainNotions.G.GLWeightTheory.hwv_lowering_span_lower
+  UpperTheory.Reformulated.B.Qi39.det_norm_le  <- Formalism.FourierDecayAlt.P.Ux5.det_norm_le
+  UpperTheory.Reformulated.B.RamificationLowerIndex.ramificationIndex_mul_lowerIndex_restrictNormalHom  <- GroundTheory.LocalField.ramificationIndex_mul_lowerIndex_restrictNormalHom
+  Formalism.L2.Host.sqQ.eq_1  <- GlobalTheory.SmallFieldPieces.qb_KC
+  UpperTheory.Reformulated.B.Qh21.upU_mul  <- Formalism.L2.SG.PtCell.upU_mul
+  GlobalTheory.HodgeDomain.tanAct.eq_1  <- GlobalTheory.HodgeDomain.ActionDeriv.fderiv_moebI
+  GlobalTheory.HeightCounting.FormsStep.phiKop.eq_1  <- GlobalTheory.HeightCounting.FormsStep.v0t_le_supr_eigenspace
+  GlobalTheory.HeightCounting.FormsStep.evPol.eq_1  <- GlobalTheory.HeightCounting.FormsStep.v0t_le_supr_eigenspace
+  PI.SqPairLocal.fixedDVR  <- PI.SqPairLocal.modelEx
+  UpperTheory.Reformulated.B.ValuationSubringDominantCoordinate.main  <- GlobalTheory.CompanionTheory.Ar.FormFamilies.exists_ratio_mem
+  GlobalTheory.IndefiniteRowSideFullHecke.PlusPolynomialRoots.PhiReal.eq_1  <- GlobalTheory.PsCo.Pc.realStableX
+  UpperTheory.Reformulated.B.Qh1.twist_general  <- _private.Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.TraceFormula.GlobalTraceComparison.AutomorphicRepresentations.PThetaInt.0.twist_general
+  UpperTheory.Reformulated.B.Qm7.exists_common_multiple  <- GroundTheory.Heights₂.Heights.FiniteCovolume.LineNormalForm.exists_common_multiple
+  GlobalTheory.SeriesSupportTest.dualFun.eq_1  <- DiscreteGroups.sglob.DzType.Rt.good_of_vector_row_m
+  UpperTheory.TNZ.Grp.step_spRes  <- UpperTheory.TNZ.Grp.stepL_suppProd
+  UpperTheory.Reformulated.B.UnitBallLemmas.intMv_inv  <- PI.JetsPhW.W.intMv_inv
+  GlobalTheory.KeyEq.trl.eq_1  <- GlobalTheory.KnownTwist.comp_trl
+  UpperTheory.Reformulated.B.IntegralPolynomialSecond.intMv_mul  <- PI.JetsPhW.W.intMv_mul
+  ReciprocityTheory.ChartRestriction.G.AI.tsgPoly.eq_1  <- PositivityTheory.Xgp.t_thma_alg
+  GlobalTheory.FieldPair.formallyEtale_polyPlace  <- GlobalTheory.T.formallyEtale_polynomialPlace_to_place
+  UpperTheory.Reformulated.B.Qm12.vandermondeOf_eq_det  <- GroundTheory.Heights₂.Heights.RestTerms.Comb.vandermondeOf_eq_det
+  UpperTheory.Reformulated.B.FrechetDerivEvaluation.hasFDerivAt_eval  <- GroundTheory.Heights₂.Heights.HilbertSamuel.NefOnGenericOfSemipos.hasFDerivAt_eval
+  UpperTheory.Reformulated.B.Yoa2.mul_left_cancel_of_det_ne_zero  <- GroundTheory.Automorphic.Cartan.mul_left_cancel_of_det_ne_zero
+  UpperTheory.Reformulated.B.Qe24.spanS_induction  <- Formalism.HermitianLattices.Ext.L3.U0.spanS_induction
+  LateralTheory.CohomologicalPurity.Bd.LeafExact_of  <- LateralTheory.Fix.LeafIndExc.bd
+  UpperTheory.Reformulated.B.Qn17.tensor_sub_right  <- GlobalTheory.CompanionTheory.KunGlue.Aff.tensor_sub_right
+axioms in cone: #[Classical.choice, Quot.sound, propext]
+
+== Formalism.L2.Geo.geoDegenerate
+   in cone (module Formalism.LocalToGlobal.LatticeGeometry.Inhabited); dependency path from riemannHypothesis:
+     riemannHypothesis   [Main]
+     rhOfAll   [Supplements.Kernels.MainTheorems]
+     allChi   [Supplements.Kernels.MainTheorems]
+     UpperTheory.FinalTheorems.everyCharacter   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.FinalTheorems.everyCharacter_of_row   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin]
+     UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.HypothesesNonemptyOfUnramifiedExponents]
+     GlobalTheory.T.large_unramified_exponent_bundles_exist_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.T.member_exists_baseLattice_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberEClosing]
+     GlobalTheory.Mem.Top.Closing.divEx_geoCl   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PublishedInputsImplyConclusion]
+     GlobalTheory.Mem.Top.DivRec.divEx_of_ox   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     GlobalTheory.Mem.Top.DivRec.divEx_prov   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     GlobalTheory.Mem.Top.DivRec.exists_divT   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     GlobalTheory.Mem.Top.DivRec.geoOver_stages   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     Formalism.L2.Geo.isoInv_famFlJ   [Formalism.LocalToGlobal.LatticeGeometry.GeoTiedP]
+     Formalism.L2.Geo.geoDegenerate   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+   direct referrers inside the cone: 21
+     Formalism.L2.Geo.isoInv_famFlJ   [Formalism.LocalToGlobal.LatticeGeometry.GeoTiedP]
+     Formalism.L2.Geo.famFlJ   [Formalism.LocalToGlobal.LatticeGeometry.GeoTiedP]
+     Formalism.L2.Geo.levInTie_famFlJ   [Formalism.LocalToGlobal.LatticeGeometry.GeoTiedP]
+     Formalism.L2.Geo.shimXFl   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+     Formalism.L2.Geo.shimXFl._proof_5   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+     Formalism.L2.Geo.algDegenerate   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+     Formalism.L2.Geo.algDegenerate._proof_4   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+     Formalism.L2.Geo.algDegenerate._proof_3   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+     Formalism.L2.Geo.algDegenerate._proof_2   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+     Formalism.L2.Geo.algDegenerate._proof_1   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+     Formalism.L2.Geo.shimXFl._proof_4   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+     Formalism.L2.Geo.shimUFl   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+     Formalism.L2.Geo.divXFl   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+     Formalism.L2.Geo.divXFl._proof_5   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+     Formalism.L2.Geo.toShimX_fl   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+     Formalism.L2.Geo.formsFl   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+     Formalism.L2.Geo.formsFl._proof_8   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+     Formalism.L2.Geo.formsFl._proof_5   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+     Formalism.L2.Geo.formsFl._proof_9   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+     Formalism.L2.Geo.formsFl._proof_10   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+     Formalism.L2.Geo.tiedX_fl   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+
+== Formalism.L2.Geo.geoDegenerateNoTau
+   NOT in the cone of the root
+
+== Formalism.L2.Geo.divXFl
+   in cone (module Formalism.LocalToGlobal.LatticeGeometry.Inhabited); dependency path from riemannHypothesis:
+     riemannHypothesis   [Main]
+     rhOfAll   [Supplements.Kernels.MainTheorems]
+     allChi   [Supplements.Kernels.MainTheorems]
+     UpperTheory.FinalTheorems.everyCharacter   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.FinalTheorems.everyCharacter_of_row   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin]
+     UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.HypothesesNonemptyOfUnramifiedExponents]
+     GlobalTheory.T.large_unramified_exponent_bundles_exist_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.T.member_exists_baseLattice_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberEClosing]
+     GlobalTheory.Mem.Top.Closing.divEx_geoCl   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PublishedInputsImplyConclusion]
+     GlobalTheory.Mem.Top.DivRec.divEx_of_ox   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     GlobalTheory.Mem.Top.DivRec.divEx_prov   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     GlobalTheory.Mem.Top.DivRec.exists_divT   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     GlobalTheory.Mem.Top.DivRec.geoOver_stages   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     Formalism.L2.Geo.divXFl   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+   direct referrers inside the cone: 2
+     GlobalTheory.Mem.Top.DivRec.geoOver_stages   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     Formalism.L2.Geo.tiedX_fl   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+
+== Formalism.L2.Geo.famFlJ
+   in cone (module Formalism.LocalToGlobal.LatticeGeometry.GeoTiedP); dependency path from riemannHypothesis:
+     riemannHypothesis   [Main]
+     rhOfAll   [Supplements.Kernels.MainTheorems]
+     allChi   [Supplements.Kernels.MainTheorems]
+     UpperTheory.FinalTheorems.everyCharacter   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.FinalTheorems.everyCharacter_of_row   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin]
+     UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.HypothesesNonemptyOfUnramifiedExponents]
+     GlobalTheory.T.large_unramified_exponent_bundles_exist_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.T.member_exists_baseLattice_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberEClosing]
+     GlobalTheory.Mem.Top.Closing.divEx_geoCl   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PublishedInputsImplyConclusion]
+     GlobalTheory.Mem.Top.DivRec.divEx_of_ox   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     GlobalTheory.Mem.Top.DivRec.divEx_prov   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     GlobalTheory.Mem.Top.DivRec.exists_divT   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     GlobalTheory.Mem.Top.DivRec.geoOver_stages   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     Formalism.L2.Geo.famFlJ   [Formalism.LocalToGlobal.LatticeGeometry.GeoTiedP]
+   direct referrers inside the cone: 3
+     GlobalTheory.Mem.Top.DivRec.geoOver_stages   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     Formalism.L2.Geo.isoInv_famFlJ   [Formalism.LocalToGlobal.LatticeGeometry.GeoTiedP]
+     Formalism.L2.Geo.levInTie_famFlJ   [Formalism.LocalToGlobal.LatticeGeometry.GeoTiedP]
+
+== GlobalTheory.GeoGraft.graft
+   in cone (module Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.GeoTiedPGraft); dependency path from riemannHypothesis:
+     riemannHypothesis   [Main]
+     rhOfAll   [Supplements.Kernels.MainTheorems]
+     allChi   [Supplements.Kernels.MainTheorems]
+     UpperTheory.FinalTheorems.everyCharacter   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.FinalTheorems.everyCharacter_of_row   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin]
+     UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.HypothesesNonemptyOfUnramifiedExponents]
+     GlobalTheory.T.large_unramified_exponent_bundles_exist_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.T.member_exists_baseLattice_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberEClosing]
+     GlobalTheory.Mem.Top.Closing.divEx_geoCl   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PublishedInputsImplyConclusion]
+     GlobalTheory.Mem.Top.DivRec.divEx_of_ox   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     GlobalTheory.Mem.Top.DivRec.divEx_prov   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     GlobalTheory.Mem.Top.DivRec.exists_divT   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     GlobalTheory.GeoGraft.graft   [Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.GeoTiedPGraft]
+   direct referrers inside the cone: 3
+     GlobalTheory.Mem.Top.DivRec.exists_divT   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     GlobalTheory.Mem.Top.DivRec.geoOver_stages   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     GlobalTheory.GeoGraft.Keeps   [Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.GeoTiedPGraft]
+
+== GlobalTheory.Mem.Top.DivRec.geoOver_stages
+   in cone (module Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW); dependency path from riemannHypothesis:
+     riemannHypothesis   [Main]
+     rhOfAll   [Supplements.Kernels.MainTheorems]
+     allChi   [Supplements.Kernels.MainTheorems]
+     UpperTheory.FinalTheorems.everyCharacter   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.FinalTheorems.everyCharacter_of_row   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin]
+     UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.HypothesesNonemptyOfUnramifiedExponents]
+     GlobalTheory.T.large_unramified_exponent_bundles_exist_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.T.member_exists_baseLattice_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberEClosing]
+     GlobalTheory.Mem.Top.Closing.divEx_geoCl   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PublishedInputsImplyConclusion]
+     GlobalTheory.Mem.Top.DivRec.divEx_of_ox   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     GlobalTheory.Mem.Top.DivRec.divEx_prov   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     GlobalTheory.Mem.Top.DivRec.exists_divT   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     GlobalTheory.Mem.Top.DivRec.geoOver_stages   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+   direct referrers inside the cone: 1
+     GlobalTheory.Mem.Top.DivRec.exists_divT   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+
+== GlobalTheory.Mem.Top.DivRec.exists_divT
+   in cone (module Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW); dependency path from riemannHypothesis:
+     riemannHypothesis   [Main]
+     rhOfAll   [Supplements.Kernels.MainTheorems]
+     allChi   [Supplements.Kernels.MainTheorems]
+     UpperTheory.FinalTheorems.everyCharacter   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.FinalTheorems.everyCharacter_of_row   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin]
+     UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.HypothesesNonemptyOfUnramifiedExponents]
+     GlobalTheory.T.large_unramified_exponent_bundles_exist_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.T.member_exists_baseLattice_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberEClosing]
+     GlobalTheory.Mem.Top.Closing.divEx_geoCl   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PublishedInputsImplyConclusion]
+     GlobalTheory.Mem.Top.DivRec.divEx_of_ox   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     GlobalTheory.Mem.Top.DivRec.divEx_prov   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     GlobalTheory.Mem.Top.DivRec.exists_divT   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+   direct referrers inside the cone: 1
+     GlobalTheory.Mem.Top.DivRec.divEx_prov   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+
+== GlobalTheory.Mem.Top.DivRec.divEx_prov
+   in cone (module Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW); dependency path from riemannHypothesis:
+     riemannHypothesis   [Main]
+     rhOfAll   [Supplements.Kernels.MainTheorems]
+     allChi   [Supplements.Kernels.MainTheorems]
+     UpperTheory.FinalTheorems.everyCharacter   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.FinalTheorems.everyCharacter_of_row   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin]
+     UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.HypothesesNonemptyOfUnramifiedExponents]
+     GlobalTheory.T.large_unramified_exponent_bundles_exist_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.T.member_exists_baseLattice_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberEClosing]
+     GlobalTheory.Mem.Top.Closing.divEx_geoCl   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PublishedInputsImplyConclusion]
+     GlobalTheory.Mem.Top.DivRec.divEx_of_ox   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     GlobalTheory.Mem.Top.DivRec.divEx_prov   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+   direct referrers inside the cone: 1
+     GlobalTheory.Mem.Top.DivRec.divEx_of_ox   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+
+== GlobalTheory.Mem.Top.DivRec.divEx_of_ox
+   in cone (module Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW); dependency path from riemannHypothesis:
+     riemannHypothesis   [Main]
+     rhOfAll   [Supplements.Kernels.MainTheorems]
+     allChi   [Supplements.Kernels.MainTheorems]
+     UpperTheory.FinalTheorems.everyCharacter   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.FinalTheorems.everyCharacter_of_row   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin]
+     UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.HypothesesNonemptyOfUnramifiedExponents]
+     GlobalTheory.T.large_unramified_exponent_bundles_exist_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.T.member_exists_baseLattice_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberEClosing]
+     GlobalTheory.Mem.Top.Closing.divEx_geoCl   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PublishedInputsImplyConclusion]
+     GlobalTheory.Mem.Top.DivRec.divEx_of_ox   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+   direct referrers inside the cone: 1
+     GlobalTheory.Mem.Top.Closing.divEx_geoCl   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PublishedInputsImplyConclusion]
+
+== GlobalTheory.Mem.Top.Bl.anyGeometry
+   in cone (module Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.OverIx); dependency path from riemannHypothesis:
+     riemannHypothesis   [Main]
+     rhOfAll   [Supplements.Kernels.MainTheorems]
+     allChi   [Supplements.Kernels.MainTheorems]
+     UpperTheory.FinalTheorems.everyCharacter   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.FinalTheorems.everyCharacter_of_row   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin]
+     UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     GlobalTheory.Mem.Top.Bl.anyGeometry   [Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.OverIx]
+   direct referrers inside the cone: 14
+     UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.HypothesesNonemptyOfUnramifiedExponents]
+     UpperTheory.GalC.final_of_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.LinkNFam]
+     GlobalTheory.T.large_unramified_exponent_bundles_exist_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.T.member_exists_baseLattice_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberEClosing]
+     GlobalTheory.Fc.S0.Open0ProofU.open_orbit_of_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.OpenOrbitOfUnramifiedExponents]
+     GlobalTheory.Mem.Top.Bl.parametersOfDependence   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.Prm1]
+     GlobalTheory.Mem.Top.Closing.divEx_geoCl   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PublishedInputsImplyConclusion]
+     GlobalTheory.Mem.Top.DivRec.divEx_of_ox   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     GlobalTheory.Mem.Top.DivRec.divEx_prov   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+
+== GlobalTheory.Mem.Top.Bl.OX
+   in cone (module Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.OverIx); dependency path from riemannHypothesis:
+     riemannHypothesis   [Main]
+     rhOfAll   [Supplements.Kernels.MainTheorems]
+     allChi   [Supplements.Kernels.MainTheorems]
+     UpperTheory.FinalTheorems.everyCharacter   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.FinalTheorems.everyCharacter_of_row   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin]
+     UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     GlobalTheory.Glob.CovolRow.linked_bundles_l3_of_open_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.LinkedBundlesL3OfOpen]
+     GlobalTheory.T.class_sum_divisor_all_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.LinkedTiesStatement]
+     GlobalTheory.GeoTies.linked_ties_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.LinkedTies]
+     GlobalTheory.Mem.Top.Bl.OX   [Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.OverIx]
+   direct referrers inside the cone: 7
+     GlobalTheory.GeoTies.linked_ties_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.LinkedTies]
+     GlobalTheory.T.exponent_reading_of_hasExp_bundle   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SidePtPartOfPackStatement]
+     GlobalTheory.PlugPt.pin_pt_of_bundle_witness   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SidePtPartOfPack]
+     GlobalTheory.Mem.Top.Bl.Parameters.s   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.CoreAltAltBis]
+     GlobalTheory.Mem.Top.Closing.divEx_geoCl   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PublishedInputsImplyConclusion]
+     GlobalTheory.Mem.Top.DivRec.divEx_of_ox   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     GlobalTheory.Mem.Top.DivRec.divEx_prov   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+
+== GlobalTheory.Mem.Top.Bl.geoCl
+   in cone (module Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.NotGeoClFalse); dependency path from riemannHypothesis:
+     riemannHypothesis   [Main]
+     rhOfAll   [Supplements.Kernels.MainTheorems]
+     allChi   [Supplements.Kernels.MainTheorems]
+     UpperTheory.FinalTheorems.everyCharacter   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.FinalTheorems.everyCharacter_of_row   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin]
+     UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     GlobalTheory.Mem.Top.Bl.geoCl   [Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.NotGeoClFalse]
+   direct referrers inside the cone: 18
+     UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.HypothesesNonemptyOfUnramifiedExponents]
+     UpperTheory.GalC.final_of_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.LinkNFam]
+     GlobalTheory.NLink.Final.slot_mv_extension_with_list_geo_cl   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SlotMvPin]
+     GlobalTheory.T.large_unramified_exponent_bundles_exist_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.T.member_exists_baseLattice_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberEClosing]
+     GlobalTheory.T.slot_mv_extension_with_origin_geo_cl   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SlotMvPrmRNelStatement]
+     GlobalTheory.HeightCounting.Up.movable_prmR_nel_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SlotMvPrmRNel]
+     GlobalTheory.Fc.S0.Open0ProofU.open_orbit_of_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.OpenOrbitOfUnramifiedExponents]
+     GlobalTheory.Mem.Top.Bl.parametersOfDependence   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.Prm1]
+     GlobalTheory.Mem.Top.Closing.divEx_geoCl   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PublishedInputsImplyConclusion]
+     GlobalTheory.T.divisionGeometryScalars_transfer_setDivision   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DivisionGeometryScalarsTransferSetDivisionStatement]
+     GlobalTheory.Mem.OxMove.oAt_setDiv   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DivisionGeometryScalarsTransferSetDivision]
+     GlobalTheory.Mem.Top.Bl.geoCl_of   [Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.NotGeoClFalse]
+
+== GlobalTheory.Mem.Top.Bl.geoOf
+   NOT in the cone of the root
+
+== GlobalTheory.Mem.Top.Bl.DivEx
+   in cone (module Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.NonzeroPlacesOverPrimes); dependency path from riemannHypothesis:
+     riemannHypothesis   [Main]
+     rhOfAll   [Supplements.Kernels.MainTheorems]
+     allChi   [Supplements.Kernels.MainTheorems]
+     UpperTheory.FinalTheorems.everyCharacter   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.FinalTheorems.everyCharacter_of_row   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin]
+     UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.HypothesesNonemptyOfUnramifiedExponents]
+     GlobalTheory.T.large_unramified_exponent_bundles_exist_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.T.member_exists_baseLattice_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberEClosing]
+     GlobalTheory.Mem.Top.Closing.divEx_geoCl   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PublishedInputsImplyConclusion]
+     GlobalTheory.Mem.Top.Bl.DivEx   [Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.NonzeroPlacesOverPrimes]
+   direct referrers inside the cone: 7
+     GlobalTheory.Mem.Top.Closing.divEx_geoCl   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PublishedInputsImplyConclusion]
+     GlobalTheory.T.exists_member_of_construction_steps_secondPass   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsMemberOfConstructionStepsSecondPassStatement]
+     GlobalTheory.Mem.Top.Bl.memberE_of_steps2   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsMemberOfConstructionStepsSecondPass]
+     GlobalTheory.T.exists_constructedCore_of_all_construction_stages   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsConstructedCoreOfAllConstructionStagesStatement]
+     GlobalTheory.Mem.Top.Bl.CoreAsm.stepW_core   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsConstructedCoreOfAllConstructionStages]
+     GlobalTheory.Mem.Top.DivRec.divEx_of_ox   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     GlobalTheory.Mem.Top.DivRec.divEx_prov   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+
+== GlobalTheory.Mem.Top.Closing.divEx_geoCl
+   in cone (module Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PublishedInputsImplyConclusion); dependency path from riemannHypothesis:
+     riemannHypothesis   [Main]
+     rhOfAll   [Supplements.Kernels.MainTheorems]
+     allChi   [Supplements.Kernels.MainTheorems]
+     UpperTheory.FinalTheorems.everyCharacter   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.FinalTheorems.everyCharacter_of_row   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin]
+     UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.HypothesesNonemptyOfUnramifiedExponents]
+     GlobalTheory.T.large_unramified_exponent_bundles_exist_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.T.member_exists_baseLattice_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberEClosing]
+     GlobalTheory.Mem.Top.Closing.divEx_geoCl   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PublishedInputsImplyConclusion]
+   direct referrers inside the cone: 1
+     GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberEClosing]
+
+== GlobalTheory.Mem.Top.Closing.memberE_closing
+   NOT in the cone of the root
+
+== UpperTheory.FinalTheorems.everyCharacter
+   in cone (module Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion); dependency path from riemannHypothesis:
+     riemannHypothesis   [Main]
+     rhOfAll   [Supplements.Kernels.MainTheorems]
+     allChi   [Supplements.Kernels.MainTheorems]
+     UpperTheory.FinalTheorems.everyCharacter   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+   direct referrers inside the cone: 1
+     allChi   [Supplements.Kernels.MainTheorems]
+
+== Formalism.L2.Geo.geoFl_inter
+   NOT in the cone of the root
+
+== Formalism.L2.Geo.geoTiedP_satisfiable
+   NOT in the cone of the root
+
+== Formalism.BasicNotions.DV.Geo.inter
+   in cone (module Formalism.LocalRingCardinality.DataDIV); dependency path from riemannHypothesis:
+     riemannHypothesis   [Main]
+     rhOfAll   [Supplements.Kernels.MainTheorems]
+     allChi   [Supplements.Kernels.MainTheorems]
+     UpperTheory.FinalTheorems.everyCharacter   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.FinalTheorems.everyCharacter_of_row   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin]
+     UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.HypothesesNonemptyOfUnramifiedExponents]
+     UpperTheory.GalC.final_alt_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.CFinal]
+     UpperTheory.GalC.final_of_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.LinkNFam]
+     GlobalTheory.T.witnesses_pass_along_set_division   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.WitnessesPassAlongSetDivisionStatement]
+     GlobalTheory.Mem.Top.Bl.witMv_of_positionMv   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.WitnessesPassAlongSetDivision]
+     GlobalTheory.T.divisionLocalData_preserved_divisionLatticeChange   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DivisionLocalDataPreservedDivisionLatticeChangeStatement]
+     GlobalTheory.Mem.Top.Bl.WitTr.divT_setDiv   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DivisionLocalDataPreservedDivisionLatticeChange]
+     GlobalTheory.Mem.Top.Bl.WitTr.GeoDivTr.geoTiedP_divTr   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DivisionLocalDataPreservedDivisionLatticeChange]
+     GlobalTheory.Mem.Top.Bl.WitTr.GeoDivTr.famT   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DivisionLocalDataPreservedDivisionLatticeChange]
+     GlobalTheory.Mem.Top.Bl.WitTr.GeoDivTr.shimUT   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DivisionLocalDataPreservedDivisionLatticeChange]
+     GlobalTheory.Mem.Top.Bl.WitTr.GeoDivTr.shimUT._proof_4   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DivisionLocalDataPreservedDivisionLatticeChange]
+     Formalism.BasicNotions.DV.Geo.inter   [Formalism.LocalRingCardinality.DataDIV]
+   direct referrers inside the cone: 7
+     GlobalTheory.Mem.Top.Bl.WitTr.GeoDivTr.shimUT._proof_4   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DivisionLocalDataPreservedDivisionLatticeChange]
+     GlobalTheory.Mem.Top.Bl.WitTr.GeoDivTr.formsT._proof_3   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.DivisionLocalDataPreservedDivisionLatticeChange]
+     Formalism.L2.Geo.algDegenerate   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+     Formalism.L2.Geo.algDegenerate._proof_4   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+     Formalism.L2.Geo.algDegenerate._proof_3   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+     Formalism.L2.Geo.AlgPkg.mk   [Formalism.LocalToGlobal.LatticeGeometry.ArVolEqOfNef]
+     Formalism.L2.Geo.AlgPkg.degA_ofW   [Formalism.LocalToGlobal.LatticeGeometry.ArVolEqOfNef]
+
+== Formalism.L2.Geo.padDegenerate
+   in cone (module Formalism.LocalToGlobal.LatticeGeometry.Inhabited); dependency path from riemannHypothesis:
+     riemannHypothesis   [Main]
+     rhOfAll   [Supplements.Kernels.MainTheorems]
+     allChi   [Supplements.Kernels.MainTheorems]
+     UpperTheory.FinalTheorems.everyCharacter   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.FinalTheorems.everyCharacter_of_row   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin]
+     UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.HypothesesNonemptyOfUnramifiedExponents]
+     GlobalTheory.T.large_unramified_exponent_bundles_exist_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.T.member_exists_baseLattice_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberEClosing]
+     GlobalTheory.Mem.Top.Closing.divEx_geoCl   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.PublishedInputsImplyConclusion]
+     GlobalTheory.Mem.Top.DivRec.divEx_of_ox   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     GlobalTheory.Mem.Top.DivRec.divEx_prov   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     GlobalTheory.Mem.Top.DivRec.exists_divT   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     GlobalTheory.Mem.Top.DivRec.geoOver_stages   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.TupPinsOfMuIsW]
+     Formalism.L2.Geo.isoInv_famFlJ   [Formalism.LocalToGlobal.LatticeGeometry.GeoTiedP]
+     Formalism.L2.Geo.shimXFl   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+     Formalism.L2.Geo.padDegenerate   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+   direct referrers inside the cone: 5
+     Formalism.L2.Geo.shimXFl   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+     Formalism.L2.Geo.shimXFl._proof_3   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+     Formalism.L2.Geo.shimXFl._proof_1   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+     Formalism.L2.Geo.shimXFl._proof_2   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+     Formalism.L2.Geo.shimUFl   [Formalism.LocalToGlobal.LatticeGeometry.Inhabited]
+
+== GlobalTheory.Mem.SStageInhab.exists_sStage
+   in cone (module Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsInnerProductSpace); dependency path from riemannHypothesis:
+     riemannHypothesis   [Main]
+     rhOfAll   [Supplements.Kernels.MainTheorems]
+     allChi   [Supplements.Kernels.MainTheorems]
+     UpperTheory.FinalTheorems.everyCharacter   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.FinalTheorems.everyCharacter_of_row   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin]
+     UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.HypothesesNonemptyOfUnramifiedExponents]
+     GlobalTheory.T.large_unramified_exponent_bundles_exist_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.T.compatibleSystem_weightOne_saturated   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.LocalTypeDictionary.CompatibleSystemWeightOneSaturated]
+     GlobalTheory.HeightCounting.Up.weightOne_saturated_of_hypotheses   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.LocalTypeDictionary.CompatibleSystemWeightOneSaturated]
+     GlobalTheory.T.exists_bare_form_of_saturation   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.LocalTypeDictionary.ExistsBareFormOfSaturation]
+     GlobalTheory.Mem.R3.Rw.Bare.bare_form_saturated   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.LocalTypeDictionary.ExistsBareFormOfSaturation]
+     GlobalTheory.T.untwisted_adelic_data_saturated_over_fixed_field   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.UntwistedAdelicDataSaturatedOverFixedFieldStatement]
+     GlobalTheory.Mem.R3.Rw.UntwSat.dat_saturated_of_untw   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.UntwistedAdelicDataSaturatedOverFixedField]
+     GlobalTheory.Mem.Top.Bl.TrueLocal.exists_trueVolumeStage_columnChoiceStep   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsGIs]
+     GlobalTheory.Mem.Top.Bl.TrueLocal.exists_trueVolume_stage_of_any_column_choice   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsGIs]
+     GlobalTheory.Mem.Col2.TrueColsTest.later   [Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.ExistsOkPins]
+     GlobalTheory.Mem.SStageInhab.nonempty_sStage   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsInnerProductSpace]
+     GlobalTheory.Mem.SStageInhab.exists_sStage   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsInnerProductSpace]
+   direct referrers inside the cone: 1
+     GlobalTheory.Mem.SStageInhab.nonempty_sStage   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsInnerProductSpace]
+
+== GlobalTheory.Mem.SpectralModel.exists_sStage
+   in cone (module Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.ExistsSStageUnconditional); dependency path from riemannHypothesis:
+     riemannHypothesis   [Main]
+     rhOfAll   [Supplements.Kernels.MainTheorems]
+     allChi   [Supplements.Kernels.MainTheorems]
+     UpperTheory.FinalTheorems.everyCharacter   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.FinalTheorems.everyCharacter_of_row   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin]
+     UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.HypothesesNonemptyOfUnramifiedExponents]
+     GlobalTheory.T.large_unramified_exponent_bundles_exist_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.T.member_exists_baseLattice_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberEClosing]
+     GlobalTheory.T.has4_of_has3_of_lv3Mv   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.LevelThreeToFour]
+     GlobalTheory.Mem.SRe.UpS.has4_of_has3_of_sExt_none   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.LevelThreeToFour]
+     GlobalTheory.Mem.SRe.UpS.pin_has3_to_has4_of_sat_new   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.StepOf]
+     GlobalTheory.Mem.SProv.exists_sStage_true   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsSStageTrue]
+     GlobalTheory.Mem.SProv.exists_sStage_loc   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsSStageLoc]
+     GlobalTheory.Mem.SpectralModel.exists_sStage   [Development.AbelianVarietyTheory.Definitions.AutomorphicMembership.ExistsSStageUnconditional]
+   direct referrers inside the cone: 1
+     GlobalTheory.Mem.SProv.exists_sStage_loc   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsSStageLoc]
+
+== GlobalTheory.provisionalDivX
+   in cone (module Development.AbelianVarietyTheory.Proofs.FoundationProofs.ExistsProvisionalDivX); dependency path from riemannHypothesis:
+     riemannHypothesis   [Main]
+     rhOfAll   [Supplements.Kernels.MainTheorems]
+     allChi   [Supplements.Kernels.MainTheorems]
+     UpperTheory.FinalTheorems.everyCharacter   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.FinalTheorems.everyCharacter_of_row   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin]
+     UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.HypothesesNonemptyOfUnramifiedExponents]
+     GlobalTheory.T.large_unramified_exponent_bundles_exist_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MemberBundlesLargeUnramifiedExponents]
+     GlobalTheory.T.member_exists_baseLattice_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsBaseLatticeOfPrime]
+     GlobalTheory.T.all_stages_at_member_of_specializations_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.AllStagesAtMemberOfSpecializations]
+     GlobalTheory.HeightCounting.Up.all_stages_of_specializations_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.AllStagesAtMemberOfSpecializations]
+     GlobalTheory.T.sFin_and_sFinl_of_archCmp_sEta_thetaData   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.FinitenessOfHyp]
+     GlobalTheory.HeightCounting.Fin3.sFin_and_sFinl_of_theta_data_exists   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.FinitenessOfHyp]
+     GlobalTheory.HeightCounting.Fin3.start_at_all_pre2   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.RowsAtStart]
+     GlobalTheory.Mem.R3.Rw.St.exists_rowsT   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsRowsT]
+     GlobalTheory.T.index_zero_off_twistedPlaces   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.IndexZeroOffTwistedPlacesStatement]
+     GlobalTheory.Mem.R3.Rw.St.idx_zero_off_twisted   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.IndexZeroOffTwistedPlaces]
+     GlobalTheory.provisionalDivX   [Development.AbelianVarietyTheory.Proofs.FoundationProofs.ExistsProvisionalDivX]
+   direct referrers inside the cone: 3
+     GlobalTheory.Mem.R3.Rw.St.idx_zero_off_twisted   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.IndexZeroOffTwistedPlaces]
+     GlobalTheory.HeightCounting.Up.ThirdIdx.nonempty_divX   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.ExistsEigenReadThirdLocal]
+     GlobalTheory.Mem.R3.Rw.St.idx_zero_off_twisted_anyEta   [Development.AbelianVarietyTheory.Proofs.IwasawaDecomposition.IndicesPairingLengthsVanishOffTwistedPlaces]
+
+== GlobalTheory.CountConst.emptyPairs
+   in cone (module Development.AbelianVarietyTheory.Proofs.FlagMeasures.MeanCountConstantEqUnscaledMainConstant); dependency path from riemannHypothesis:
+     riemannHypothesis   [Main]
+     rhOfAll   [Supplements.Kernels.MainTheorems]
+     allChi   [Supplements.Kernels.MainTheorems]
+     UpperTheory.FinalTheorems.everyCharacter   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.FinalTheorems.everyCharacter_of_row   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin]
+     UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     GlobalTheory.T.open0_of_unitary_group_hypotheses   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.OpenOrbitOfUnramifiedExponents]
+     GlobalTheory.Fc.S0.Open0ProofU.open_orbit_of_unramified_exponents_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.OpenOrbitOfUnramifiedExponents]
+     GlobalTheory.T.main_theorem_published_inputs_third_alt_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MainTheoremPublishedInputsThird]
+     GlobalTheory.miStarRow_alt_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MainTheoremPublishedInputsThird]
+     GlobalTheory.T.diagonalRow_of_siegelWeil_unitary   [Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.DiagonalRowOfSiegelWeilUnitaryStatement]
+     GlobalTheory.Core.Rk.rowDiag_of_siegelWeilUnitary   [Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.DiagonalRowOfSiegelWeilUnitary]
+     GlobalTheory.T.corankOnePairsFamilyBounds_of_siegelWeil   [Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.CorankOnePairsFamilyBoundsOfSiegelWeilStatement]
+     GlobalTheory.Core.Diag.oneOn_singleton_of_siegelWeil   [Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.CorankOnePairsFamilyBoundsOfSiegelWeil]
+     GlobalTheory.Core.Diag.oneOn_singleton_of_siegelWeil_of_stepChoice   [Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.OneOnSingletonOfSiegelWeil]
+     GlobalTheory.Core.One.rowGen1P_of_siegelWeil_of_points   [Development.AbelianVarietyTheory.Proofs.DecoratedLatticeProofs.RowGen1POfConstantsAndPoints]
+     GlobalTheory.WeightsFamPf.weightsFam_of   [Development.AbelianVarietyTheory.Proofs.FlagMeasures.FamilyGenericMassPositiveBoundedProof]
+     GlobalTheory.T.meanCountConstant_eq_unscaledMainConstant   [Development.AbelianVarietyTheory.Proofs.FlagMeasures.MeanCountConstantEqUnscaledMainConstantStatement]
+     GlobalTheory.CountConst.countConst_eq_unscaledConst   [Development.AbelianVarietyTheory.Proofs.FlagMeasures.MeanCountConstantEqUnscaledMainConstant]
+     GlobalTheory.CountConst.emptyPairs   [Development.AbelianVarietyTheory.Proofs.FlagMeasures.MeanCountConstantEqUnscaledMainConstant]
+   direct referrers inside the cone: 1
+     GlobalTheory.CountConst.countConst_eq_unscaledConst   [Development.AbelianVarietyTheory.Proofs.FlagMeasures.MeanCountConstantEqUnscaledMainConstant]
+
+== GlobalTheory.PrescribedPoints.provWithPoints
+   in cone (module Development.AbelianVarietyTheory.Proofs.UnitaryExistence.ExistsLocalDataPrescribedPointsFlag); dependency path from riemannHypothesis:
+     riemannHypothesis   [Main]
+     rhOfAll   [Supplements.Kernels.MainTheorems]
+     allChi   [Supplements.Kernels.MainTheorems]
+     UpperTheory.FinalTheorems.everyCharacter   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.FinalTheorems.everyCharacter_of_row   [Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion]
+     UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.EveryCharacterOfLiteratureOfVWin]
+     UpperTheory.Lit.every_character_of_theta_integrals_local_matching   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SiegelEisensteinSecondTermHypotheses]
+     GlobalTheory.Fc.S0.ontoX_and_lamLow_of_unitaryGroupHypotheses'   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SurjectiveAndLowWeightOfUnramifiedExponents]
+     GlobalTheory.BigOn.ontoX_of_hypotheses_alt_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.OntoXOfPrints]
+     GlobalTheory.BigOn.ontoX_of_twist_shares_exp_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.OntoXOfTwistSharesExp]
+     GlobalTheory.T.runs_estimate_statement'   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsRunsAtStatement]
+     GlobalTheory.BigOn.bigOn_runsSt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsRunsAt]
+     GlobalTheory.BigOn.RunsExist.exists_runs_at_alt   [Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ExistsRunsAt]
+     GlobalTheory.T.exists_parameterRun_with_laws_and_pins_at_special_prime   [Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsParameterRunWithLawsAndPinsAtSpecialPrimeStatement]
+     GlobalTheory.RunOnto.exists_run_pins   [Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsParameterRunWithLawsAndPinsAtSpecialPrime]
+     GlobalTheory.FinalJoin.exists_top_of_core   [Development.AbelianVarietyTheory.Proofs.HeightProofs.ExistsTopOfCore]
+     GlobalTheory.Member.exists_completion_of_core_satisfying_laws   [Development.AbelianVarietyTheory.Proofs.UnitaryExistence.ExistsCompletionOfCoreSatisfyingLaws]
+     GlobalTheory.T.localDataAtConcretePoints_exist   [Development.AbelianVarietyTheory.Proofs.UnitaryExistence.LocalDataAtConcretePointsExistStatement]
+     GlobalTheory.LocalData.localData_exists   [Development.AbelianVarietyTheory.Proofs.UnitaryExistence.LocalDataAtConcretePointsExist]
+     GlobalTheory.T.exists_localData_prescribed_points_flag   [Development.AbelianVarietyTheory.Proofs.UnitaryExistence.ExistsLocalDataPrescribedPointsFlagStatement]
+     GlobalTheory.exists_prov_prescribed_points   [Development.AbelianVarietyTheory.Proofs.UnitaryExistence.ExistsLocalDataPrescribedPointsFlag]
+     GlobalTheory.PrescribedPoints.provWithPoints   [Development.AbelianVarietyTheory.Proofs.UnitaryExistence.ExistsLocalDataPrescribedPointsFlag]
+   direct referrers inside the cone: 1
+     GlobalTheory.exists_prov_prescribed_points   [Development.AbelianVarietyTheory.Proofs.UnitaryExistence.ExistsLocalDataPrescribedPointsFlag]
+exit=0
+Sat Dec 12 06:51:19 UTC 2026
