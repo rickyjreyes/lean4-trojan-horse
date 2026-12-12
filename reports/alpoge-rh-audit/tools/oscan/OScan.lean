@@ -200,6 +200,10 @@ unsafe def mainImpl (args : List String) : IO UInt32 := do
               members.modify (·.modify i (·.push (cp s!"{m}:{k}")))
             if isAx then axHit.modify (·.modify i (·.insert (cp k)))
             if k == tArr[i]! then foundT.modify (·.set! i true)
+            if i == 0 then
+              if let some f ← IO.getEnv "OSCAN_DUMP" then
+                let h ← IO.FS.Handle.mk f .append
+                h.putStrLn s!"{k}\t{m}"
   IO.println s!"pass 2 (modules touched: {← touched.get})"
   let ax ← axHit.get; let cs ← coneSize.get; let cpj ← coneProj.get; let ft ← foundT.get
   for i in [0:tArr.size] do

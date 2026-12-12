@@ -1,0 +1,5 @@
+name = "owalk"
+defaultTargets = ["owalk"]
+[[lean_exe]]
+name = "owalk"
+root = "OWalk"
