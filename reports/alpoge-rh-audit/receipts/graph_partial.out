@@ -1,0 +1,248 @@
+project constants in cone of riemannHypothesis: 126914
+kinds: {'thm': 106273, 'def': 19330, 'ind': 625, 'ctor': 638, 'rec': 48}
+reachable from root via project edges: 126914; via non-project only: 0
+
+== targets ==
+
+[Formalism.BasicNotions.DV.Geo.inter] NOT IN CONE
+
+[Formalism.L2.Geo.geoDegenerate] NOT IN CONE
+
+[Formalism.L2.Geo.geoDegenerateNoTau] NOT IN CONE
+
+[Formalism.L2.Geo.geoFl_inter] NOT IN CONE
+
+[Formalism.L2.Geo.divXFl] NOT IN CONE
+
+[Formalism.L2.Geo.famFlJ] NOT IN CONE
+
+[Formalism.L2.Geo.padDegenerate] NOT IN CONE
+
+[Formalism.L2.Geo.geoTiedP_satisfiable] NOT IN CONE
+
+[GlobalTheory.GeoGraft.graft] NOT IN CONE
+
+[GlobalTheory.Mem.Top.DivRec.geoOver_stages] NOT IN CONE
+
+[GlobalTheory.Mem.Top.DivRec.exists_divT] NOT IN CONE
+
+[GlobalTheory.Mem.Top.DivRec.divEx_prov] NOT IN CONE
+
+[GlobalTheory.Mem.Top.DivRec.divEx_of_ox] NOT IN CONE
+
+[GlobalTheory.Mem.Top.Bl.anyGeometry] NOT IN CONE
+
+[GlobalTheory.Mem.Top.Bl.geoCl] NOT IN CONE
+
+[GlobalTheory.Mem.Top.Closing.divEx_geoCl] NOT IN CONE
+
+[GlobalTheory.Mem.Top.Closing.memberE_closing] NOT IN CONE
+
+[GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt] NOT IN CONE
+
+[GlobalTheory.Mem.SStageInhab.exists_sStage] NOT IN CONE
+
+[GlobalTheory.Mem.SpectralModel.exists_sStage] NOT IN CONE
+
+[GlobalTheory.provisionalDivX] NOT IN CONE
+
+[GlobalTheory.CountConst.emptyPairs] NOT IN CONE
+
+[GlobalTheory.CountConst.countConst_eq_unscaledConst] NOT IN CONE
+
+[GlobalTheory.PrescribedPoints.provWithPoints] NOT IN CONE
+
+[Formalism.MainNotions.HeightShare.AsymptoticRiemannRoch] NOT IN CONE
+
+[Formalism.MainNotions.HeightShare.GloballyGeneratedNef] NOT IN CONE
+
+[Formalism.MainNotions.HeightShare.KawamataViehwegVanishing] NOT IN CONE
+
+[Formalism.MainNotions.HeightShare.ArithmeticHilbertSamuel] NOT IN CONE
+
+[Formalism.MainNotions.HeightShare.OhsawaTakegoshiExtension] NOT IN CONE
+
+[Formalism.MainNotions.HeightShare.AdmG] NOT IN CONE
+
+[Formalism.MainNotions.HeightShare.ShareGeneral] NOT IN CONE
+
+[Formalism.MainNotions.HeightShare.LData.del] NOT IN CONE
+
+[Formalism.MainNotions.HeightShare.inter1] NOT IN CONE
+
+[Formalism.MainNotions.HeightShare.hilbert_samuel_of_hypotheses] NOT IN CONE
+
+[UpperTheory.FinalTheorems.everyCharacter] IN CONE  kind=thm module=Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion
+  shortest proof path (3 edges):
+    riemannHypothesis   [thm]
+    rhOfAll   [thm]
+    allChi   [thm]
+    UpperTheory.FinalTheorems.everyCharacter   [thm]
+  direct in-cone referrers (1):
+    allChi   [thm] Supplements.Kernels.MainTheorems
+  transitive in-cone consumers: 3 (3 theorems)
+
+[UpperTheory.GalStar.Row0b] NOT IN CONE
+
+[UpperTheory.Gal.Int.galoisLocalGlobalStrong_recParameter] IN CONE  kind=thm module=Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.IntegralStructures.RowSrc
+  shortest proof path (4 edges):
+    riemannHypothesis   [thm]
+    rhOfAll   [thm]
+    allChi   [thm]
+    UpperTheory.FinalTheorems.everyCharacter   [thm]
+    UpperTheory.Gal.Int.galoisLocalGlobalStrong_recParameter   [thm]
+  direct in-cone referrers (1):
+    UpperTheory.FinalTheorems.everyCharacter   [thm] Development.AutomorphicArithmetic.CharacterBoxes.MainConclusion
+  transitive in-cone consumers: 4 (4 theorems)
+
+[UpperTheory.LiteratureTheorems.OpenLiteratureStatements] NOT IN CONE
+
+== name-pattern discovery (in cone) ==
+147 hits
+  GlobalTheory.GLFin.Inhab.contDiffOn_invL   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsIsDirac  direct-referrers=1
+  GlobalTheory.HermImNondeg.im_hermForm_alternating_nondegenerate   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.ImHermFormAlternatingNondegenerateOnLattice  direct-referrers=1
+  GlobalTheory.LocAcyc.TorsorsTrivial   [def] Development.AbelianVarietyTheory.Proofs.DivisorProofs.TorsorsTrivial  direct-referrers=10
+  GlobalTheory.LocAcyc.torsorsTrivial_iff   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.TorsorsTrivialIff  direct-referrers=2
+  GlobalTheory.LocAcyc.torsorsTrivial_of_ringEquiv   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.TorsorTrivialGenericFibreOfStrictHenselClosedFib  direct-referrers=1
+  GlobalTheory.PurityDisc.traceForm_pi_nondegenerate   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.EtaleOfEtaleAtHeightOnePrimes  direct-referrers=1
+  GlobalTheory.T.double_complex_degenerate_column_iso   [thm] Development.AutomorphicSpectrum.Proofs.BlockDecomposition.DoubleComplexDegenerateColumnIsoStatement  direct-referrers=2
+  GlobalTheory.T.exists_separability_element_of_trace_nondegenerate'   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsSeparabilityElementOfTraceNondegenerateStatement  direct-referrers=1
+  GlobalTheory.T.harrisTaylorOrder_traceForm_nondegenerate   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.HarrisTaylorOrderTraceFormNondegenerateStatement  direct-referrers=1
+  GlobalTheory.T.harrisTaylor_polarisation_pairing_nondegenerate   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.HarrisTaylorPolarisationPairingNondegenerateStatement  direct-referrers=2
+  GlobalTheory.T.hermitianTripleTrivializations_differ_by_group_point   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.HermitianTripleTrivializationsDifferByGroupPointStatement  direct-referrers=1
+  GlobalTheory.T.im_hermForm_alternating_nondegenerate_on_lattice   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.ImHermFormAlternatingNondegenerateOnLatticeStatement  direct-referrers=1
+  GlobalTheory.T.lineBundleTrivialOnPullbackSquares_of_local   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.LineBundleTrivialOnPullbackSquaresOfLocalStatement  direct-referrers=1
+  GlobalTheory.T.torsorTrivialClosedPoints_of_origin_closedFibre   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.TorsorTrivialClosedPointsOfOriginClosedFibreStatement  direct-referrers=1
+  GlobalTheory.T.torsorTrivialGenericFibre_of_strictHenselClosedFibre   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.TorsorTrivialGenericFibreOfStrictHenselClosedFibStatement  direct-referrers=1
+  GlobalTheory.exists_separability_element_of_trace_nondegenerate   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.ExistsSeparabilityElementOfTraceNondegenerate  direct-referrers=1
+  GlobalTheory.ringOfIntegers_trace_mulLeft_nondegenerate   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.RingOfIntegersTraceMulLeftNondegenerate  direct-referrers=1
+  LateralTheory.DivDb.UnipotentPartTrivial.Unip_of   [thm] Development.EtaleCohomology.DivisorCycles.UnipotentPartTrivial  direct-referrers=1
+  LateralTheory.DivDb.UnipotentPartTrivial.pow_vanish   [thm] Development.EtaleCohomology.DivisorCycles.UnipotentPartTrivial  direct-referrers=1
+  LateralTheory.DivDb.UnipotentPartTrivial.series_eq   [thm] Development.EtaleCohomology.DivisorCycles.UnipotentPartTrivial  direct-referrers=1
+  LateralTheory.E.TwistTrivial.Mul   [def] Development.EtaleCohomology.EtaleSheaves.TwTrivPf  direct-referrers=3
+  LateralTheory.E.TwistTrivial.TwTriv_of   [thm] Development.EtaleCohomology.EtaleSheaves.TwTrivPf  direct-referrers=1
+  LateralTheory.E.TwistTrivial.genRes   [thm] Development.EtaleCohomology.EtaleSheaves.TwTrivPf  direct-referrers=3
+  LateralTheory.E.TwistTrivial.prim_map_comp   [thm] Development.EtaleCohomology.EtaleSheaves.TwTrivPf  direct-referrers=2
+  UpperTheory.ConvolutionTheory.R2.ThetaLiftTrivialOrbitTermsVanish   [def] Development.AutomorphicArithmetic.Foundations.Convolution.RealGroupAnalysis.ThetaLiftTrivialOrbitTermsVanish  direct-referrers=14
+  UpperTheory.Gal.Int.Geo.Pl.All.triv   [thm] Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.IntegralStructures.GeometricFlagBases.PrimeLevelLocalization.SameKTrans  direct-referrers=1
+  UpperTheory.Pbf.triv   [def] Development.AutomorphicArithmetic.CupPullbacks.ConstCompSingle  direct-referrers=41
+  UpperTheory.V.Z.Desc.V0.NormK.triv   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.CuspidalDescent.GLDenseRanges.EigBoxE  direct-referrers=1
+  UpperTheory.Zero.LLC.junkEx   [thm] Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.JunkEx  direct-referrers=1
+  UpperTheory.exists_invertibleModule_of_locallyTrivial_cocycle   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsInvertibleModuleOfLocallyTrivialCocycle  direct-referrers=1
+  UpperTheory.firstChernClass_eq_zero_of_isTrivialized   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=2
+  _private.Development.AbelianVarietyTheory.Definitions.Divisors.DiagHermitianTrivialOfSumFourSquares.0.GlobalTheory.LKDef.DPair.lkMid_sh_mul_eq_sh_mul_sh_rev   [thm] Development.AbelianVarietyTheory.Definitions.Divisors.DiagHermitianTrivialOfSumFourSquares  direct-referrers=2
+  _private.Development.AbelianVarietyTheory.Definitions.Divisors.DiagHermitianTrivialOfSumFourSquares.0.GlobalTheory.LKDef.DPair.lkMid_sh_mul_sh_units_inv_eq_one   [thm] Development.AbelianVarietyTheory.Definitions.Divisors.DiagHermitianTrivialOfSumFourSquares  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.DivisorProofs.PowerSumsVanishOfTrivialFlags.0.GlobalTheory.CoordArch.mem_span_infinitePlace_embedding   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.PowerSumsVanishOfTrivialFlags  direct-referrers=1
+  _private.Development.AbelianVarietyTheory.Proofs.DivisorProofs.PowerSumsVanishOfTrivialFlags.0.GlobalTheory.CoordArch.mem_span_range_psi   [thm] Development.AbelianVarietyTheory.Proofs.DivisorProofs.PowerSumsVanishOfTrivialFlags  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne.0.D_loU   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne.0.D_of_ne   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne.0.D_upU   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne.0.det_diagonal_two   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne.0.det_in_H   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne.0.dg_comm   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne.0.hom_trivial_on_det_one   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne.0.loU   [def] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne  direct-referrers=3
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne.0.sc1   [def] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne.0.sc2   [def] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne.0.two_ne   [thm] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne.0.upU   [def] Development.AutomorphicArithmetic.AutomorphicVarieties.ModularityArgument.SymmetricPowerTransfer.GeneralizedEigenspaces.CharacterShapes.FiniteOrbits.HomTrivialOnDetOne  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq.0.UpperTheory.LineUnitTrivialization.arr   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq  direct-referrers=4
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq.0.UpperTheory.LineUnitTrivialization.chiM   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq.0.UpperTheory.LineUnitTrivialization.det_scalar   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq.0.UpperTheory.LineUnitTrivialization.isUnit_um_join_of_span_castSucc_eq_whole   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq.0.UpperTheory.LineUnitTrivialization.lineUnit_line   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq.0.UpperTheory.LineUnitTrivialization.lineUnit_map   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq.0.UpperTheory.LineUnitTrivialization.sU   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq.0.UpperTheory.LineUnitTrivialization.triv   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq.0.UpperTheory.LineUnitTrivialization.wS   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.ChernClassPullbackBlowupSecondLocusEq  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial.0.UpperTheory.TwoTorsionInclusion.Two   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial  direct-referrers=7
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial.0.UpperTheory.TwoTorsionInclusion.cd   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial  direct-referrers=3
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial.0.UpperTheory.TwoTorsionInclusion.core   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial.0.UpperTheory.TwoTorsionInclusion.inc   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial  direct-referrers=5
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial.0.UpperTheory.TwoTorsionInclusion.isClosed_one   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial.0.UpperTheory.TwoTorsionInclusion.isIso_fst   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial.0.UpperTheory.TwoTorsionInclusion.mem_zero_iff   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial.0.UpperTheory.TwoTorsionInclusion.restrict_eq   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsClopRepTrivial  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsEtaleTrivializationOfTwoInvertibleModuleTo.0.UpperTheory.PicD.Data.Triv.mapAlg   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsEtaleTrivializationOfTwoInvertibleModuleTo  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsInvertibleModuleOfLocallyTrivialCocycle.0.UpperTheory.PicD.act_eq   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsInvertibleModuleOfLocallyTrivialCocycle  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsInvertibleModuleOfLocallyTrivialCocycle.0.UpperTheory.PicD.isDescentDatum_theta   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsInvertibleModuleOfLocallyTrivialCocycle  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsInvertibleModuleOfLocallyTrivialCocycle.0.UpperTheory.PicD.lTensor_mk   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsInvertibleModuleOfLocallyTrivialCocycle  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsInvertibleModuleOfLocallyTrivialCocycle.0.UpperTheory.PicD.lTensor_theta   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsInvertibleModuleOfLocallyTrivialCocycle  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsInvertibleModuleOfLocallyTrivialCocycle.0.UpperTheory.PicD.smul_eq_left_inclusion   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.ExistsInvertibleModuleOfLocallyTrivialCocycle  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.Dd   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=5
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.Dd_closed   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.Dd_nat   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.Dd_root   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.Dd_spec   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=3
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.II   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=24
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.K_nat   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=4
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.K_pow   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.Ph   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=4
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.Ph_nat   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.Ph_root   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.Ph_spec   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.dK_eq   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.dd   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=13
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.dd_dd   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.face_face   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.face_res   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.fam   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.fam_nat   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.ff   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=7
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.ff_eq   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.ff_nat   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.glDet_map   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.glMat_face   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.glue   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=3
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.kumT_ur_comp_mul_eq_add_res   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.lineUnit_res   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.line_face   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.loc_bind   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=3
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.loc_mono   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=11
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.main   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.map_res   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=3
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.prim_pow   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.res_add   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=3
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.res_comp   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=6
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.res_id   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.res_neg'   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.res_sub   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.res_zero   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=3
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.root_ratio   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.roots   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=5
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.roots2   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=4
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.roots3   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.sep   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=9
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.smap_add   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.smap_neg   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.smap_nsmul   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.smap_sub   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.sub0   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.sub1   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.tau_exists   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.tau_loc   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.unit_res   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=8
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.ur   [def] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=29
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.ur_comp   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=8
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized.0.UpperTheory.ChernClassOfTrivializedBundle.ur_id   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.FirstChernClassEqZeroOfIsTrivialized  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.TowerSeparatedOfTrivialPowerCartesian.0.gen_mono   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.TowerSeparatedOfTrivialPowerCartesian  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.TowerSeparatedOfTrivialPowerCartesian.0.kn_conj   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.TowerSeparatedOfTrivialPowerCartesian  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.TowerTrivialOfQuotientTracePowerCartesian.0.powMap_congr   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.TowerTrivialOfQuotientTracePowerCartesian  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.CommutativeAlgebra.TowerTrivialOfQuotientTracePowerCartesian.0.pullback_lift_clopen_immersion   [thm] Development.AutomorphicArithmetic.CommutativeAlgebra.TowerTrivialOfQuotientTracePowerCartesian  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.Convolution.RealGroupAnalysis.WeilRepresentation.ThetaLiftTrivialOrbitTermsVanish.0.ev_below   [thm] Development.AutomorphicArithmetic.Foundations.Convolution.RealGroupAnalysis.WeilRepresentation.ThetaLiftTrivialOrbitTermsVanish  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.EtaleClopenDescent.ExistsFiniteEtaleTrivializingTorsionAbelianSchem.0.UpperTheory.SubRep.core   [thm] Development.AutomorphicArithmetic.Foundations.EtaleClopenDescent.ExistsFiniteEtaleTrivializingTorsionAbelianSchem  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.EtaleClopenDescent.ExistsFiniteEtaleTrivializingTorsionAbelianSchem.0.UpperTheory.SubRep.opens_ext   [thm] Development.AutomorphicArithmetic.Foundations.EtaleClopenDescent.ExistsFiniteEtaleTrivializingTorsionAbelianSchem  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.EtaleClopenDescent.ExistsFiniteEtaleTrivializingTorsionAbelianSchem.0.UpperTheory.SubRep.opens_le   [thm] Development.AutomorphicArithmetic.Foundations.EtaleClopenDescent.ExistsFiniteEtaleTrivializingTorsionAbelianSchem  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.EtaleClopenDescent.ExistsFiniteEtaleTrivializingTorsionAbelianSchem.0.UpperTheory.SubRep.range_pre   [thm] Development.AutomorphicArithmetic.Foundations.EtaleClopenDescent.ExistsFiniteEtaleTrivializingTorsionAbelianSchem  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.LocalMaximality.DeRhamRegulatorTrivialCase.0.UpperTheory.Gal.productCup_of_system.X_mul_mem   [thm] Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.LocalMaximality.DeRhamRegulatorTrivialCase  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.LocalMaximality.DeRhamRegulatorTrivialCase.0.UpperTheory.Gal.productCup_of_system.exists_phi   [thm] Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.LocalMaximality.DeRhamRegulatorTrivialCase  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.LocalMaximality.DeRhamRegulatorTrivialCase.0.UpperTheory.Gal.productCup_of_system.mem_sm_iff   [thm] Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.LocalMaximality.DeRhamRegulatorTrivialCase  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.LocalMaximality.DeRhamRegulatorTrivialCase.0.UpperTheory.Gal.productCup_of_system.mem_span_image_iff'   [thm] Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.LocalMaximality.DeRhamRegulatorTrivialCase  direct-referrers=2
+  _private.Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.LocalMaximality.DeRhamRegulatorTrivialCase.0.UpperTheory.Gal.productCup_of_system.poly_reg   [thm] Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.LocalMaximality.DeRhamRegulatorTrivialCase  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.LocalMaximality.DeRhamRegulatorTrivialCase.0.UpperTheory.Gal.productCup_of_system.reg_abs   [thm] Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.LocalMaximality.DeRhamRegulatorTrivialCase  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ProjectiveAutomorphicHecke.PLocAdj.0.UpperTheory.Gal.CertificateRingHomMap.LocalAdjunction.Lvl.triv   [thm] Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.ProjectiveAutomorphicHecke.PLocAdj  direct-referrers=3
+  _private.Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.JunkEx.0.UpperTheory.Zero.LLC.exists_frobAut   [thm] Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.JunkEx  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.JunkEx.0.UpperTheory.Zero.LLC.exp_neg_one_le   [thm] Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.JunkEx  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.JunkEx.0.UpperTheory.Zero.LLC.junkData   [thm] Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.JunkEx  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.JunkEx.0.UpperTheory.Zero.LLC.le_exp_neg_one   [thm] Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.JunkEx  direct-referrers=1
+  _private.Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.JunkEx.0.UpperTheory.Zero.LLC.le_val_of_not_mem_sq   [thm] Development.AutomorphicArithmetic.Foundations.LocalLanglands.LocalCentralUnits.JunkEx  direct-referrers=1
