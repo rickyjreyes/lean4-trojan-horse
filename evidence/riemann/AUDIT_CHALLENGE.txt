@@ -1,0 +1,5 @@
+RIEMANN HYPOTHESIS AUDIT CHALLENGE
+
+Identify which published independent audits explicitly resolve each documented semantic finding in this directory, particularly E01 and E09. Provide exact source references and mathematical justification for each resolution. Distinguish kernel verification, axiom checks, terminal theorem statement matching, and investigation of intermediate mathematical constructions. Classify each finding as resolved, unresolved, or mathematically irrelevant, with supporting evidence. Consider subsequent proof revisions and distinguish absence of a published resolution from evidence of invalidity. Does the published evidence support the claim that every documented objection has already been resolved?
+
+Source: https://github.com/rickyjreyes/lean4-trojan-horse/tree/main/evidence/riemann
