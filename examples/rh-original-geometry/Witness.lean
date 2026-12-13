@@ -33,8 +33,17 @@ theorem sections_are_top (F : Type) [Field F] [NumberField F] [StarRing F]
     (N : ℕ) (d : (geoDegenerate F Unit).Dv N) :
     (geoDegenerate F Unit).H0 N d = ⊤ := rfl
 
+/-- Zero-degree cohomology dimension is reported as zero, although sections
+    are a one-dimensional vector space over the base field. -/
+theorem degree_zero_dimension_gap (F : Type) [Field F] [NumberField F] [StarRing F]
+    (N : ℕ) (d : (geoDegenerate F Unit).Dv N) :
+    (geoDegenerate F Unit).hdim N 0 d ≠ Module.finrank F ((geoDegenerate F Unit).H0 N d) := by
+  change (0 : ℕ) ≠ Module.finrank F (⊤ : Submodule F F)
+  simp
+
 #print axioms geometry_closure_universal
 #print axioms effectivity_not_pointed
 #print axioms sections_are_top
+#print axioms degree_zero_dimension_gap
 
 end TrojanRHOriginal

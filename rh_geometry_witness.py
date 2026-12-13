@@ -66,9 +66,10 @@ def check_manifest(manifest, read_file):
     # Verify the relevant field expressions, rather than evaluate an arbitrary
     # Lean parser subset or accept a manifest-supplied verdict.
     model = content[PREFIX]
-    expected = {247: 'Dv := fun N => Tau → Fin N → ℤ',
+    expected = {244: 'Fn := fun _ => F', 247: 'Dv := fun N => Tau → Fin N → ℤ',
                 249: 'Eff := fun _ _ => True', 252: 'H0 := fun _ _ => ⊤',
                 267: 'vanishOn := fun _ _ _ _ => True',
+                268: 'hdim := fun _ _ _ => 0',
                 854: 'Comp := fun _ => PUnit',
                 860: 'iMj := fun j _ => (0 : (X0.MjH j).V →ₗ[D.what₂.LL] D.what₂.LL)',
                 861: 'iMj_mem := fun _ _ _ => Submodule.mem_top }'}
@@ -95,6 +96,11 @@ def check_manifest(manifest, read_file):
             'ordinary_effective_d': effective(d), 'ordinary_effective_minus_d': effective(neg),
             'pointed_effectivity_contract': 'fails_in_exact_source_model',
             'scope': 'ordinary Weil divisor effectivity; not an axiom of upstream DV.Geo'},
+        'degree_zero_dimension_witness': {
+            'section_space': 'top submodule of F over itself',
+            'actual_section_finrank': 1, 'declared_hdim_at_zero': 0,
+            'cohomology_dimension_consistency_contract': 'fails_in_exact_source_model',
+            'scope': 'H0/hdim degree-zero consistency; not required by upstream DV.Geo'},
         'additional_collapses': {
             'geoCl_anyGeometry': 'universally inhabited by GeoCl.base of True',
             'H0': 'top for every divisor', 'vanishOn': 'True for every input',

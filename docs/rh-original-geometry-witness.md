@@ -4,7 +4,7 @@
 
 The [pinned manifest](../evidence/verification/rh-original-geometry.json) and
 [generated receipt](../evidence/verification/rh-original-geometry-receipt.json)
-record 17 verified Git source blobs, 21 explicit source-body references and 23
+record 17 verified Git source blobs, 21 explicit source-body references and 26
 field/declaration anchors, at commit
 `dfb571ff830b527224f1af09b00c7cccfc3b7ab3` of the preserved original proof.
 These references are not merely file imports. They include named calls in
@@ -41,6 +41,19 @@ not pointedness. This witness establishes a failure of the stronger *faithful
 ordinary-divisor interpretation*, not a violation of the explicitly weak
 Lean structure's axioms. It does not alone show that the numerical inequality
 uses pointedness or that a kernel accepted a false proposition.
+
+## Independent cross-field dimension contract
+
+The same source sets `Fn Y = F`, `H0 Y d = ⊤`, and `hdim Y i d = 0` for
+all inputs. Therefore the section space at degree zero is the whole field
+as a vector space over itself, of dimension exactly 1, whereas the reported
+zero-degree cohomological dimension is 0. If `hdim` is meant to compute
+cohomology dimensions, the necessary identity `hdim Y 0 d = finrank F (H0 Y d)`
+fails for every divisor. This uses the actual field type and actual projection
+values rather than interpreting a weight vector as a geometric divisor. The
+weak `DV.Geo` axioms do not require that identity, and use of degree-zero
+`hdim` in the terminal proof has not been established. It is a second local
+contract mismatch, not a formal contradiction.
 
 ## Other verified source observations
 

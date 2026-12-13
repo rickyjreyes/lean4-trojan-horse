@@ -38,13 +38,15 @@ class RHGeometryWitnessTests(unittest.TestCase):
         w = receipt['effectivity_witness']
         self.assertTrue(w['d_nonzero'] and w['model_Eff_d'] and w['model_Eff_minus_d'])
         self.assertFalse(w['ordinary_effective_minus_d'])
+        d = receipt['degree_zero_dimension_witness']
+        self.assertEqual((d['actual_section_finrank'], d['declared_hdim_at_zero']), (1, 0))
 
     @unittest.skipUnless(os.getenv('RH_SOURCE_SNAPSHOT'), 'requires independently obtained pinned snapshots')
     def test_actual_pinned_source_and_mutation(self):
         root = Path(os.environ['RH_SOURCE_SNAPSHOT'])
         report = check_manifest(self.manifest, lambda p: (root/p).read_bytes())
         self.assertEqual(report['explicit_source_body_edges'], 21)
-        self.assertEqual(report['verified_field_anchors'], 23)
+        self.assertEqual(report['verified_field_anchors'], 26)
         mutated = copy.deepcopy(self.manifest)
         mutated['steps'][6]['reference_line'] -= 1
         with self.assertRaises(ValueError):

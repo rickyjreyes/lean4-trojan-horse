@@ -30,7 +30,9 @@ disprove the theorem.
 The [original archive geometry witness](docs/rh-original-geometry-witness.md)
 reproduces 21 explicit source-body references from `riemannHypothesis` to
 `geoDegenerate` and a distinguishing failure of ordinary divisor effectivity.
-All 17 source blobs and 23 field anchors are pinned. This is a local fidelity
+All 17 source blobs and 26 field anchors are pinned. A second local contract
+compares the model's actual one-dimensional section space with its reported
+zero-degree dimension of zero. This is a local fidelity
 witness and source reference chain, not a confirmed invalid terminal proof.
 
 ## Empirical results

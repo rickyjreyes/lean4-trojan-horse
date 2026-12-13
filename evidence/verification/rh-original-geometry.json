@@ -286,6 +286,21 @@
       "path": "src/Formalism/LocalRingCardinality/DataDIV.lean",
       "line": 528,
       "fragment": "iMj_mem :"
+    },
+    {
+      "path": "src/Formalism/LocalToGlobal/LatticeGeometry/Inhabited.lean",
+      "line": 244,
+      "fragment": "Fn := fun _ => F"
+    },
+    {
+      "path": "src/Formalism/LocalToGlobal/LatticeGeometry/Inhabited.lean",
+      "line": 268,
+      "fragment": "hdim := fun _ _ _ => 0"
+    },
+    {
+      "path": "src/Formalism/LocalRingCardinality/DataDIV.lean",
+      "line": 31,
+      "fragment": "degreeZeroCohomology_finiteDimensional"
     }
   ]
 }
