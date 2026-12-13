@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "repository": "homeowmorphism/riemann-hypothesis-original",
+  "commit": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+  "sources": {
+    "src/Formalism/DegreeFormula/FlagDegFormula.lean": "589a8de476ccb21e411b5df52e1a78789aa24fe6",
+    "src/Formalism/LocalToGlobal/LatticeGeometry/ShimuraSheafOfIndefiniteSubspace.lean": "83851ded7b395e702977187f11a764ccbfaf8309",
+    "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TiedDataSAssemble.lean": "b2cea8f494bd4f8ce98a03c8798f8c96ee6b0ced",
+    "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/LinkedFamiliesFixedValues.lean": "65d4793a1085d6d7dd1970b747da816ded4e3d7d",
+    "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TiedSKAtWitnesses.lean": "d00ebdc6dd6e72b67337a7b90465e79bc0f04784",
+    "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/GTiedFOfC2S.lean": "3861097d62f864e493ef18dafdf9612ea14c7be3",
+    "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ClosedRankTiesFC2S.lean": "e2b020925dc4450f2c43e04ddde48a2443fe20c7",
+    "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/CoreAltAltBis.lean": "c8770a671c0dd48922ab0a609d4e6df5faba2261",
+    "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean": "19abdefe9fb382f11d1f9fd3f9e62ad595ff8d05",
+    "src/Formalism/LocalToGlobal/LatticeGeometry/Inhabited.lean": "297e0d3b87abc3aa8ef86f8a9e39b108db2ac26d",
+    "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/GeoTiedPGraft.lean": "52b6cdd0bc9d340afbe8f40ce159efe53b24f999",
+    "src/Formalism/LocalRingCardinality/DataDIV.lean": "1668baeeab6e90eea8b98fac6aa94cc83273e295"
+  }
+}

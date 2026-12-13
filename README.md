@@ -108,3 +108,13 @@ explicit source disclosures, individually reviewed benign patterns, and
 unresolved flags. `k3_counterexample.py` independently checks the exact Atlas
 K3 field against the documented nondegenerate intersection form. A local
 counterexample is not automatically a headline refutation or a novel finding.
+
+### Exact original-RH intersection counterexamples
+
+[Source-pinned numerical witness](docs/rh-original-intersection-witness.md):
+the geometry surrogate fails ordinary mixed-intersection symmetry,
+multilinearity, the zero-slot law, and nef-degree nonnegativity. The exact
+integer calculation and selected consumer trace are reproducible with
+`python rh_intersection_witness.py --git /path/to/original.git`.
+These are geometric interface contract failures; the terminal RH theorem
+has not been shown invalid.

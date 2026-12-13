@@ -27,6 +27,9 @@ jobs:
       - name: Reproduce the root-to-geometry source witness
         run: |
           python rh_geometry_witness.py --git original.git --output results/rh-original-geometry-receipt.json
+      - name: Reproduce mixed-intersection and nef-degree counterexamples
+        run: |
+          python rh_intersection_witness.py --git original.git --output results/rh-original-intersection-receipt.json
       - name: Scan the complete pinned original project
         run: |
           python corpus_scan.py original.git dfb571ff830b527224f1af09b00c7cccfc3b7ab3 results --repository homeowmorphism/riemann-hypothesis-original
