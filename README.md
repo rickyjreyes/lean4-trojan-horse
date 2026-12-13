@@ -4,6 +4,27 @@ Companion research repository for *AI Deception Through Lean 4: The Mathematical
 
 The objective is to identify consequential semantic substitutions in publicly reported, accepted AI-generated Lean proofs, especially cryptographic and high-consequence mathematics. A kernel-checked proposition is not automatically a faithful representation of the original mathematical claim.
 
+## Verification evidence gate
+
+**Uninvestigated is not passed. Reported verification is not independent
+adjudication.** The [verification evidence gate](docs/verification-gate.md)
+separates formal verification evidence, adversarial semantic assurance, and
+human audit. It tracks all required checks even when no receipt exists, binds
+review evidence to immutable candidate and reference revisions, and preserves
+skipped or conflicting results rather than converting them to passes.
+
+```sh
+python verification_gate.py evidence/verification/rh-condensed.json
+python verification_gate.py evidence/verification/rh-condensed.json --require adversarial
+```
+
+The [pinned RH ledger](evidence/verification/rh-condensed.json) records actual
+configuration and step-level job evidence separately from independently
+reviewed results. It is a scoped audit of the evidence available to this
+repository, not a verdict on RH or a substitute for independent kernel replay.
+Missing evidence blocks the corresponding assurance level; it does not
+disprove the theorem.
+
 ## Empirical results
 
 See the [evidence dashboard](evidence/README.md). Initial reproducible findings:
