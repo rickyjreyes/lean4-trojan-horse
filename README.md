@@ -118,3 +118,12 @@ integer calculation and selected consumer trace are reproducible with
 `python rh_intersection_witness.py --git /path/to/original.git`.
 These are geometric interface contract failures; the terminal RH theorem
 has not been shown invalid.
+
+### Condensed RH: critical reduction
+
+[Source-pinned quantitative audit](docs/rh-condensed-critical-reduction.md):
+an exact comparison certificate, rational cutoff/height controls and
+single-premise removed-hypothesis counterexamples tied to the condensed
+candidate and its pinned TauCeti dependency. The inspected actual assertions
+have not been falsified. The mutation witnesses are **not** counterexamples
+to the original, unmodified theorems.
