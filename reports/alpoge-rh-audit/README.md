@@ -469,6 +469,123 @@ Control cuts:
   None of the duplicates is an axiom, opaque or unsafe constant, so the trust-boundary
   result is unchanged.
 
+## 9. Mollifier truncation, zero detection and zero density (load-bearing analytic chain)
+
+This section answers the question raised after §8: do the length constraints from mollifier
+truncation and from the large-sieve-type counting conflict, and does the zero-density step rely
+on uniformity in the conductor that the truncation step lacks?
+
+### 9.1 Location and load-bearing status
+
+The chain is in `src/Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountZ*.lean`, namespace
+`Formalism.HermitianLattices.Ext.PrimitiveCharacterCasts.ZD`. Compiled statements are in
+`receipts/oshow_zero_density.out`.
+
+It is **on the proof path and not behind the §8.7 cut**. Compiled path (`receipts/graph_path_zero_density.out`):
+
+```
+riemannHypothesis → rhOfAll → allChi → everyCharacter → … → every_character_of_green_v_win
+→ zero_free_all_of_green_v_win → supplyChi → supplyOfAdm → supplyOfAdmOf → QH.pairEx → pair_exists
+→ pair_share → stage1 → stage → count_bad → count_bad_core → ZD.zero_density_box → ZD.zero_detection
+```
+
+The truncation lemma `Formalism.FX.l_function_partial_sum` is in the cone via this route and also via
+`zerosWindow_closed`.
+
+`zero_density_box := final_bound_of_assembly (coefficient_square_bound divisor_weight_bound)
+(zero_detection mollifier_identity) (blockCountOf_statement duality_inequality (pair_twist_bound pair_sum_bound))
+numeric_constants`.
+
+### 9.2 The exact statements
+
+Notation: PC = primitive Dirichlet characters, encoded as `Σ N, DirichletCharacter ℂ (N+1)`. The lemma
+names are as in `CountZDefs.lean`.
+
+| piece | Lean statement (paraphrase exact up to notation) |
+|---|---|
+| truncation `LPartialSum` (`FX.l_function_partial_sum`) | ∀ q, χ ≠ 1, B with ∀M \|Σ_{n≤M} χ(n)\| ≤ B, ∀ s with σ = Re s > 0, ∀ N ≥ 1: \|L(s,χ) − Σ_{n≤N} χ(n)n^{-s}\| ≤ **2B(1+\|s\|/σ)N^{-σ}** |
+| partial sums (`norm_character_sum_Icc_le`) | χ ≠ 1 mod q ⇒ \|Σ_{n≤M} χ(n)\| ≤ q + 1, used as B |
+| mollifier identity `MollId` | 1 ≤ Y ≤ N ≤ … ⇒ (Σ_{n≤N} χ(n)n^{-s})(Σ_{d≤Y} μ(d)χ(d)d^{-s}) = 1 + Σ_{Y<n≤YN} mco(n)χ(n)n^{-s}, with mco(n) = Σ_{d≤Y, m≤N, dm=n} μ(d) |
+| parameters | X = ⌈Q⌉, **Y = X⁴**, J = 8(⌊log₂X⌋+1), **N = 2^J ≥ X⁸**, σ₀ = **1 − 1/400** |
+| detection `Detect` | Q ≥ 20, χ primitive with conductor 1 < q ≤ Q, L(ρ,χ) = 0, Re ρ > σ₀, \|Im ρ\| ≤ Q ⇒ ∃ j < J: ‖blk_{Y·2^j}(ρ)‖ ≥ 1/(2J) |
+| Gram bound `PairSum`/`PairTwist` | distinct primitive χ, χ': \|Σ_{U<n≤2U} χχ̄'(n)n^{-w}\| ≤ 2qq'(1+\|w\|), for Re w > 0 |
+| duality `DualIneq` | Σ_i \|Σ_n b_n v_i(n)\|² ≤ ‖b‖²·Δ when every Gram row sum is ≤ Δ (Schur-test form of the large-sieve duality) |
+| coefficients `CoeffSq` | ∃ C ∀ Y N U: Σ_{U<n≤2U} (\|mco(n)\| n^{-σ₀})² ≤ C U^{-197/200}, from the divisor bound d(n) ≤ C n^{1/400} |
+| `ZeroDensityBox` | ∃ C ∀ Q ≥ 3: #{primitive χ, conductor ≤ Q, with some zero Re s > σ₀, \|Im s\| ≤ Q} ≤ C Q^{1/4} |
+| only consumer `QH.count_bad_core` → `count_bad` → `stage` | uses the same box: `ZeroFreeBox Q χ := ∀ s, 1 − 1/400 < Re s → \|Im s\| ≤ Q → L(s,χ) ≠ 0` |
+
+### 9.3 Conductor uniformity of the truncation step
+
+`LPartialSum` is **fully explicit and uniform**:
+
+- absolute constant 2;
+- explicit dependence on the conductor through B;
+- valid for every q, every non-principal χ, every s with Re s > 0, and every N ≥ 1.
+
+It is the textbook partial-summation bound. `zero_detection` instantiates B = q + 1 and then
+bounds q ≤ X, \|ρ\|/Re ρ ≤ 1 + 2Q and N^{-Re ρ} ≤ N^{-15/16} ≤ (4X⁷)^{-1}. That yields
+‖P_N(ρ)‖·Y ≤ 3/X ≤ 1/2 for every admissible (q, χ, ρ) with the same X. No hidden
+q-dependence remains.
+
+**Independent numerical test** (`tools/numeric/test_lpartialsum.py`, `receipts/numeric_lpartialsum.out`):
+
+- L(s,χ) is computed independently through Hurwitz zeta (mpmath, 30 digits). The sanity check
+  L(2,χ₋₄) = Catalan's constant passes.
+- Test set: 26 primitive quadratic characters with conductor 3…401, and 6 complex characters
+  modulo primes up to 401.
+- Grid: σ ∈ {0.05, 0.5, 1−1/400, 1.5}, t ∈ {0, q/2, q}, N ∈ {1, 10, q, q²}. That is 1,536 points.
+- Maximum of error/bound: **0.042** with B = q+1, and 0.258 with B = the true maximal partial sum.
+- The ratio *decreases* with the conductor: 0.04 at q = 3, 0.006 at q = 401. Taking B = q+1
+  rather than ≈ √q log q makes the inequality more conservative as q grows, not less.
+
+### 9.4 Do the truncation and counting constraints coexist?
+
+Write δ = 1 − σ₀ and keep the Lean parameter shapes, Y = X⁴, N ≈ X⁸, U ∈ [Y, YN]:
+
+1. **Truncation / detection:** ‖P_N‖·Y ≲ X·X·N^{-(1-δ)}·X⁴ ≤ 1/2 needs 8(1−δ) > 6, so **δ < 1/4**.
+2. **Counting** (`BlockCount`, with Δ = U + \|T\|·8Q³ from the Gram bound): write the coefficient
+   energy as U^{-(1-κ)}. In Lean, κ = 3/200 = 6δ. The ideal value is 2δ + ε: the divisor bound
+   d(n) ≤ C n^{δ} plus slack costs the rest. The T-term is absorbed when 64·C·J²·Q³ ≤ U^{1-κ}. At the
+   smallest block U = Y = Q⁴ this needs 4(1 − κ) > 3, so **κ < 1/4**. Lean: Q³·U^{-197/200} ≤ Q^{-0.94}.
+3. **Final count** (`Num`): 1 + J·8J²C·(YN)^{κ} ≤ C'Q^{1/4} with YN ≈ X¹² needs **12κ < 1/4**. Lean:
+   (X¹²)^{3/200} = X^{0.18}, and with log³ factors this stays ≤ Q^{1/4}.
+
+With these parameter shapes, all three constraints hold together when κ < 1/48:
+
+- with Lean's own losses, κ = 6δ, the condition is δ < 1/288;
+- with sharp bookkeeping, κ ≈ 2δ, it is δ < 1/96.
+
+The formalisation uses **one fixed** δ = 1/400, inside both windows. `numeric_constants` proves the
+threshold Q₀ exists for every coefficient constant C.
+
+The constraints would *not* coexist for larger δ (beyond 1/288 with Lean's losses, and beyond about 1/96 even with sharp bookkeeping), and in particular not near the critical line.
+**No statement in the cone asks for that.** `ZeroDensityBox`, `ZeroFreeBox`, `count_bad_core`,
+`count_bad` and `stage` all use the same σ₀ = 1 − 1/400. `stage` also carries the matching
+`(Y^K)^400` exponent. Downstream uses the density bound only as #bad ≤ C·Q^{1/4} with
+Q = F·U ≤ U^{3/2}, i.e. ≤ C·U^{3/8}, against a set of primes of size ≫ U/log U.
+
+The argument is a crude Montgomery-type zero-density estimate near σ = 1. The "large sieve" is
+replaced by the trivial Gram bound qq' and paid for with a long mollifier, Y = Q⁴. That is
+legitimate, because only a fixed σ₀ close to 1 is needed.
+
+**Effectivity note.** C in `CoeffSq` comes from d(n) ≤ C n^{1/400}, so C, Q₀ and the derived
+constants are existential and astronomically large, roughly exp(e^{270}) for C. Every consumer
+quantifies them existentially (∃ C, ∃ Y₀), so ineffectivity is not a defect here.
+
+### 9.5 Conclusion for this chain
+
+- **Load-bearing:** yes (9.1).
+- **Uniformity in the conductor:** present, explicit and kernel-checked (9.2–9.3); it is also confirmed numerically.
+- **Mollifier length versus counting constraints:** jointly satisfiable at the single required
+  distance δ = 1/400, which lies inside the window, δ < 1/288 for the proof's own bookkeeping (9.4). Nothing in the cone requires
+  other distances.
+- **Counterexample under the exact hypotheses:** none possible. Each statement above is a
+  kernel-checked theorem using only the standard axioms; the numerical test additionally confirms
+  the truncation inequality against an independent evaluation of L(s,χ).
+- **Status of the "suspected defect" (truncation lacking conductor uniformity):** **refuted** for
+  this formalisation. The truncation lemma is uniform, and the zero-density step relies only on the
+  uniformity that the lemma provides.
+
 ## Reproducing
 
 ```bash
