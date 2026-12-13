@@ -1,0 +1,187 @@
+{
+  "repository": "homeowmorphism/riemann-hypothesis-original",
+  "commit": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+  "root": "riemannHypothesis",
+  "verified_source_blobs": 17,
+  "explicit_source_body_edges": 21,
+  "verified_field_anchors": 23,
+  "source_path": [
+    {
+      "path": "src/Main.lean",
+      "declaration": "riemannHypothesis",
+      "declaration_line": 4,
+      "reference": "rhOfAll",
+      "reference_line": 4
+    },
+    {
+      "path": "src/Supplements/Kernels/MainTheorems.lean",
+      "declaration": "rhOfAll",
+      "declaration_line": 9,
+      "reference": "allChi",
+      "reference_line": 9
+    },
+    {
+      "path": "src/Supplements/Kernels/MainTheorems.lean",
+      "declaration": "allChi",
+      "declaration_line": 7,
+      "reference": "UpperTheory.FinalTheorems.everyCharacter",
+      "reference_line": 7
+    },
+    {
+      "path": "src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+      "declaration": "UpperTheory.FinalTheorems.everyCharacter",
+      "declaration_line": 10,
+      "reference": "UpperTheory.FinalTheorems.everyCharacter_of_row",
+      "reference_line": 11
+    },
+    {
+      "path": "src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+      "declaration": "UpperTheory.FinalTheorems.everyCharacter_of_row",
+      "declaration_line": 7,
+      "reference": "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin",
+      "reference_line": 8
+    },
+    {
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean",
+      "declaration": "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin",
+      "declaration_line": 810,
+      "reference": "UpperTheory.Lit.every_character_of_theta_integrals_local_matching",
+      "reference_line": 811
+    },
+    {
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+      "declaration": "every_character_of_theta_integrals_local_matching",
+      "declaration_line": 69,
+      "reference": "UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound",
+      "reference_line": 73
+    },
+    {
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+      "declaration": "nonempty_hyps_definite_side_of_closed_bound",
+      "declaration_line": 44,
+      "reference": "GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt",
+      "reference_line": 68
+    },
+    {
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/HypothesesNonemptyOfUnramifiedExponents.lean",
+      "declaration": "hypotheses_nonempty_of_unramified_exponents_alt",
+      "declaration_line": 41,
+      "reference": "GlobalTheory.T.large_unramified_exponent_bundles_exist_alt",
+      "reference_line": 43
+    },
+    {
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MemberBundlesLargeUnramifiedExponents.lean",
+      "declaration": "_root_.GlobalTheory.T.large_unramified_exponent_bundles_exist_alt",
+      "declaration_line": 69,
+      "reference": "GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt",
+      "reference_line": 70
+    },
+    {
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MemberBundlesLargeUnramifiedExponents.lean",
+      "declaration": "member_bundles_large_unramified_exponents_alt",
+      "declaration_line": 34,
+      "reference": "GlobalTheory.T.member_exists_baseLattice_alt",
+      "reference_line": 61
+    },
+    {
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsBaseLatticeOfPrime.lean",
+      "declaration": "_root_.GlobalTheory.T.member_exists_baseLattice_alt",
+      "declaration_line": 80,
+      "reference": "GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt",
+      "reference_line": 81
+    },
+    {
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsBaseLatticeOfPrime.lean",
+      "declaration": "exists_baseLattice_of_prime_alt",
+      "declaration_line": 57,
+      "reference": "GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_pair_alt",
+      "reference_line": 70
+    },
+    {
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsBaseLatticeOfPrime.lean",
+      "declaration": "exists_baseLattice_of_pair_alt",
+      "declaration_line": 36,
+      "reference": "GlobalTheory.Mem.Top.Closing.memberE_closing_alt_alt",
+      "reference_line": 53
+    },
+    {
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MemberEClosing.lean",
+      "declaration": "memberE_closing_alt_alt",
+      "declaration_line": 17,
+      "reference": "divEx_geoCl",
+      "reference_line": 21
+    },
+    {
+      "path": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/PublishedInputsImplyConclusion.lean",
+      "declaration": "divEx_geoCl",
+      "declaration_line": 39,
+      "reference": "GlobalTheory.Mem.Top.DivRec.divEx_of_ox",
+      "reference_line": 41
+    },
+    {
+      "path": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean",
+      "declaration": "divEx_of_ox",
+      "declaration_line": 211,
+      "reference": "divEx_prov",
+      "reference_line": 213
+    },
+    {
+      "path": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean",
+      "declaration": "divEx_prov",
+      "declaration_line": 204,
+      "reference": "exists_divT",
+      "reference_line": 206
+    },
+    {
+      "path": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean",
+      "declaration": "exists_divT",
+      "declaration_line": 178,
+      "reference": "geoOver_stages",
+      "reference_line": 184
+    },
+    {
+      "path": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean",
+      "declaration": "geoOver_stages",
+      "declaration_line": 155,
+      "reference": "divXFl",
+      "reference_line": 164
+    },
+    {
+      "path": "src/Formalism/LocalToGlobal/LatticeGeometry/Inhabited.lean",
+      "declaration": "divXFl",
+      "declaration_line": 829,
+      "reference": "geoDegenerate",
+      "reference_line": 831
+    }
+  ],
+  "effectivity_witness": {
+    "Tau": "Unit",
+    "N": 2,
+    "d": [
+      1,
+      0
+    ],
+    "minus_d": [
+      -1,
+      0
+    ],
+    "d_nonzero": true,
+    "model_Eff_d": true,
+    "model_Eff_minus_d": true,
+    "ordinary_effective_d": true,
+    "ordinary_effective_minus_d": false,
+    "pointed_effectivity_contract": "fails_in_exact_source_model",
+    "scope": "ordinary Weil divisor effectivity; not an axiom of upstream DV.Geo"
+  },
+  "additional_collapses": {
+    "geoCl_anyGeometry": "universally inhabited by GeoCl.base of True",
+    "H0": "top for every divisor",
+    "vanishOn": "True for every input",
+    "divXFl_iMj": "zero linear map; not injective if its actual domain is nontrivial",
+    "divEx_of_ox": "three named geometry inputs explicitly discarded"
+  },
+  "proof_term_dependency": "not_established_by_source_body_references",
+  "terminal_theorem_invalidity": "not_established",
+  "independent_kernel_replay": "not_performed",
+  "scope": "original archive only; not an audit of the condensed rewrite"
+}
