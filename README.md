@@ -127,3 +127,17 @@ single-premise removed-hypothesis counterexamples tied to the condensed
 candidate and its pinned TauCeti dependency. The inspected actual assertions
 have not been falsified. The mutation witnesses are **not** counterexamples
 to the original, unmodified theorems.
+
+### Original RH: empty comparison obligations
+
+[Source-pinned comparison audit](docs/rh-original-placeholders.md):
+two comparison certificates are provably fieldless and inhabited regardless
+of the comparison inputs. Their producer and first consumers discard the
+relevant hypotheses. Reproduce with
+`python rh_placeholder_witness.py --git /path/to/original.git`.
+This establishes local vacuity, not invalidity of the terminal theorem.
+
+### Condensed RH: elaborated dependency graph
+
+[Root graph audit](docs/rh-root-graph.md) distinguishes type, body and
+metadata references and fails closed on incomplete dependency evidence.

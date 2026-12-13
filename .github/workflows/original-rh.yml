@@ -30,6 +30,9 @@ jobs:
       - name: Reproduce mixed-intersection and nef-degree counterexamples
         run: |
           python rh_intersection_witness.py --git original.git --output results/rh-original-intersection-receipt.json
+      - name: Reproduce the vacuous comparison certificates
+        run: |
+          python rh_placeholder_witness.py --git original.git --output results/rh-original-placeholders-receipt.json
       - name: Scan the complete pinned original project
         run: |
           python corpus_scan.py original.git dfb571ff830b527224f1af09b00c7cccfc3b7ab3 results --repository homeowmorphism/riemann-hypothesis-original
