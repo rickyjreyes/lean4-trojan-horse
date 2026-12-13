@@ -33,6 +33,39 @@ statements. They narrow the search but do not certify the premises.
   the actual crystalline conditions, and the attachment construction
   remain active falsification targets.
 
+### Specific weakened contract: local annihilator versus characteristic polynomial
+
+At a place off ℓ, the first conjunct of
+[`PolyKillsAt`](https://github.com/leanprover-community/riemann-hypothesis/blob/f9db1db38bef7363accb37c41074459f41900a96/src/Lib/GaloisRep/Main/LocalConditions.lean)
+requires P(A)=0, not P=det(XI−A).
+For A=I₂ and P=(X−1)(X−2), the first is true and the second false:
+P(A)=0 but det(XI−A)=(X−1)². This distinguishes the matrix
+contracts, not the complete Galois representation hypotheses. The upstream
+file itself explicitly documents the distinction.
+
+The consequential consumers were checked rather than assuming the two
+contracts are interchangeable:
+
+- [`ellVal_det_sub_one_le_card_mul`](https://github.com/leanprover-community/riemann-hypothesis/blob/f9db1db38bef7363accb37c41074459f41900a96/src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean#L92-L134)
+  needs only that each characteristic root is an annihilator root, using
+  `isRoot_of_isRoot_charpoly`. The determinant bound sums over actual
+  characteristic roots with multiplicity.
+- [`IsRepOfType.exists_inertia_isRoot_charpoly`](https://github.com/leanprover-community/riemann-hypothesis/blob/f9db1db38bef7363accb37c41074459f41900a96/src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean#L521-L559)
+  obtains one genuine characteristic root using the positive rank; it does
+  not assert all label roots are characteristic roots.
+- [`IsRepOfType.isMainSummandLike`](https://github.com/leanprover-community/riemann-hypothesis/blob/f9db1db38bef7363accb37c41074459f41900a96/src/New/Congruences/GaloisRepresentations/RowsAndColumnsFromLabels.lean#L607-L660)
+  obtains full residual rank from one eigenvalue, tame Frobenius conjugation
+  and the separately supplied distinct-orbit hypothesis. The scalar power
+  comes from an annihilating polynomial and finite-type inertia.
+- [`HasLiftTrace`](https://github.com/leanprover-community/riemann-hypothesis/blob/f9db1db38bef7363accb37c41074459f41900a96/src/New/Congruences/GaloisRepresentations/SelmerHypotheses.lean)
+  asserts an actual trace identity at every Galois element. Its use in
+  `DenominatorBound` is not inferred from equality to an annihilator.
+
+The finite type, distinct orbit, attachment and trace identities remain
+substantive obligations. The displayed elementary matrix does not satisfy
+all their hypotheses, and therefore cannot be cited as a falsification of
+the terminal proof.
+
 No actual contradiction has been established in this slice.
 
 ## New executable audit
