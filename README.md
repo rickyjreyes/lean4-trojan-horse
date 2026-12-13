@@ -141,3 +141,9 @@ This establishes local vacuity, not invalidity of the terminal theorem.
 
 [Root graph audit](docs/rh-root-graph.md) distinguishes type, body and
 metadata references and fails closed on incomplete dependency evidence.
+
+[Condensed RH analytic frontier](docs/rh-condensed-analytic-frontier.md):
+independent prime-remainder transform algebra, residue-sign derivation,
+modulus class and exponent checks against pinned source. The explicit
+negative-residue counterexample applies only if an actual hypothesis is
+removed; no refutation of the unmodified bridge is claimed.

@@ -1,0 +1,19 @@
+{
+  "verified_source_blobs": 8,
+  "exact_controls": {
+    "transform_algebra": 225,
+    "real_residue_sign": 7425,
+    "modulus_class": 10000,
+    "exponent_transfer": 1000
+  },
+  "removed_premise_witness": {
+    "E": "-exp((3/4-1)*v)",
+    "beta": "2/3",
+    "pole": "3/4",
+    "residue": -1,
+    "violates_original_residue_sign_premise": true
+  },
+  "actual_analytic_bridge_counterexample": "not_found",
+  "scope": "finite exact algebra checks; analytic theorems not independently kernel-replayed",
+  "terminal_theorem_invalidity": "not_established"
+}

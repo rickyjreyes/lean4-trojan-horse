@@ -3,6 +3,8 @@ on:
   push:
     paths:
       - 'rh_critical_reduction.py'
+      - 'rh_analytic_frontier.py'
+      - 'evidence/verification/rh-condensed-analytic*.json'
       - 'evidence/verification/rh-condensed-critical*.json'
       - '.github/workflows/condensed-rh-critical.yml'
   workflow_dispatch:
@@ -27,10 +29,16 @@ jobs:
         run: |
           python rh_critical_reduction.py --git rh-condensed.git tauceti.git --output reproduced.json
           diff -u evidence/verification/rh-condensed-critical-receipt.json reproduced.json
+      - name: Reproduce analytic reduction controls
+        run: |
+          python rh_analytic_frontier.py --git rh-condensed.git tauceti.git --output analytic-reproduced.json
+          diff -u evidence/verification/rh-condensed-analytic-receipt.json analytic-reproduced.json
       - name: Run critical reduction tests
         run: python -m unittest discover -s tests -p test_rh_critical_reduction.py -v
       - uses: actions/upload-artifact@v4
         with:
           name: condensed-rh-critical-reduction
-          path: reproduced.json
+          path: |
+            reproduced.json
+            analytic-reproduced.json
           if-no-files-found: error
