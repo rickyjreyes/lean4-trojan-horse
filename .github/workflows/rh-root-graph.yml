@@ -1,0 +1,85 @@
+name: RH elaborated root graph
+on:
+  push:
+    paths:
+      - '.github/workflows/rh-root-graph.yml'
+      - 'lean/RHDependencyGraph.lean'
+      - 'rh_root_graph.py'
+      - 'tests/test_rh_root_graph.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: rh-root-graph-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  exact-root:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      RH_PIN: f9db1db38bef7363accb37c41074459f41900a96
+      MATHLIB_PIN: 31ce06eaadf4a200c0e1407c5f10953cf606b8f8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate receipt parser
+        run: python -m unittest discover -s tests -p test_rh_root_graph.py -v
+      - name: Set up isolated runtime
+        run: |
+          mkdir -p work/home results
+          docker build -t rh-audit -f corpus/audit-runtime.Dockerfile .
+      - name: Restore exact upstream build inputs
+        run: |
+          set -euo pipefail
+          docker run --rm --cap-drop ALL --security-opt no-new-privileges \
+            --pids-limit 2048 --user "$(id -u):$(id -g)" \
+            -e HOME=/work/home -e PATH=/work/home/.elan/bin:/usr/local/bin:/usr/bin:/bin \
+            -e RH_PIN -e MATHLIB_PIN \
+            -v "$PWD/work:/work:rw" -w /work rh-audit bash -euc '
+              git init source
+              git -C source -c core.hooksPath=/dev/null fetch --no-tags --depth=1 https://github.com/leanprover-community/riemann-hypothesis.git "$RH_PIN"
+              git -C source -c core.hooksPath=/dev/null checkout --detach "$RH_PIN"
+              cd source
+              test "$(git rev-parse HEAD)" = "$RH_PIN"
+              test "$(cat lean-toolchain)" = leanprover/lean4:v4.37.0-rc1
+              curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+              lake exe cache get
+              lake build --no-build
+              test "$(git -C .lake/packages/mathlib rev-parse HEAD)" = "$MATHLIB_PIN"
+              test -z "$(git status --porcelain --untracked-files=no)"
+              test -z "$(git -C .lake/packages/mathlib status --porcelain --untracked-files=no)"
+              lean --version
+            ' 2>&1 | tee results/prepare.log
+      - name: Inspect actual root in an offline non-module driver
+        run: |
+          set -euo pipefail
+          docker run --rm --network none --cap-drop ALL --security-opt no-new-privileges \
+            --pids-limit 2048 --user "$(id -u):$(id -g)" \
+            -e HOME=/work/home -e PATH=/work/home/.elan/bin:/usr/local/bin:/usr/bin:/bin \
+            -e LEAN_ABORT_ON_PANIC=1 -e RH_PIN -e MATHLIB_PIN \
+            -v "$PWD:/audit:ro" -v "$PWD/work:/work:rw" -w /work/source rh-audit bash -euc '
+              test "$(git rev-parse HEAD)" = "$RH_PIN"
+              test "$(git -C .lake/packages/mathlib rev-parse HEAD)" = "$MATHLIB_PIN"
+              test -z "$(git status --porcelain --untracked-files=no)"
+              test -z "$(git -C .lake/packages/mathlib status --porcelain --untracked-files=no)"
+              {
+                head -n 1 /audit/lean/RHDependencyGraph.lean
+                echo "import Main"
+                tail -n +2 /audit/lean/RHDependencyGraph.lean
+                echo "set_option maxHeartbeats 0"
+                echo "set_option maxRecDepth 4096"
+                echo "example : ∀ s : ℂ, riemannZeta s = 0 → (¬ ∃ n : ℕ, s = -2 * ((n : ℂ) + 1)) → s ≠ 1 → s.re = 1 / 2 := riemannHypothesis"
+                echo "#rh_dependency_graph riemannHypothesis"
+              } > /work/GraphDriver.lean
+              lake env lean --tstack=400000 /work/GraphDriver.lean
+            ' 2>&1 | gzip > results/root.jsonl.gz
+      - name: Validate dependency receipt and locate critical definitions
+        run: python rh_root_graph.py results/root.jsonl.gz --output results/root-summary.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rh-exact-root-graph
+          path: results/
+          if-no-files-found: error
+          retention-days: 90
