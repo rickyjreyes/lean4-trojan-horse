@@ -147,3 +147,8 @@ independent prime-remainder transform algebra, residue-sign derivation,
 modulus class and exponent checks against pinned source. The explicit
 negative-residue counterexample applies only if an actual hypothesis is
 removed; no refutation of the unmodified bridge is claimed.
+
+[Condensed RH mixed-Gram frontier](docs/rh-condensed-gram-frontier.md):
+exact algebraic number arithmetic exposes the false commuting-conjugation
+shortcut, then verifies that the pinned source uses a valid mixed Gram
+identity instead. This is a targeted negative result, not a refutation.

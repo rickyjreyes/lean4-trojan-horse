@@ -4,6 +4,8 @@ on:
     paths:
       - 'rh_critical_reduction.py'
       - 'rh_analytic_frontier.py'
+      - 'rh_gram_frontier.py'
+      - 'evidence/verification/rh-condensed-gram*.json'
       - 'evidence/verification/rh-condensed-analytic*.json'
       - 'evidence/verification/rh-condensed-critical*.json'
       - '.github/workflows/condensed-rh-critical.yml'
@@ -33,6 +35,10 @@ jobs:
         run: |
           python rh_analytic_frontier.py --git rh-condensed.git tauceti.git --output analytic-reproduced.json
           diff -u evidence/verification/rh-condensed-analytic-receipt.json analytic-reproduced.json
+      - name: Reproduce exact splitting-field Gram controls
+        run: |
+          python rh_gram_frontier.py --git rh-condensed.git tauceti.git --output gram-reproduced.json
+          diff -u evidence/verification/rh-condensed-gram-receipt.json gram-reproduced.json
       - name: Run critical reduction tests
         run: python -m unittest discover -s tests -p test_rh_critical_reduction.py -v
       - uses: actions/upload-artifact@v4
@@ -41,4 +47,5 @@ jobs:
           path: |
             reproduced.json
             analytic-reproduced.json
+            gram-reproduced.json
           if-no-files-found: error
