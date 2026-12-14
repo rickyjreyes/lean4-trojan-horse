@@ -13,3 +13,14 @@ class Bindings(unittest.TestCase):
         self.assertEqual(proposition(row), 'def original320 : Prop := ∀ (A : Set ℕ), IsClopen A')
         with self.assertRaises(ValueError):
             proposition(dict(row, helper='extra'))
+
+    def test_axiom_log(self):
+        from proofnet_axioms import check, EXPECTED
+        rows = [f"'{n}' depends on axioms: [propext, Classical.choice, Quot.sound]"
+                for n in sorted(EXPECTED)]
+        log = '\n'.join(rows)
+        check(log)
+        for bad in [log.replace('propext', 'sorryAx'), '\n'.join(rows[1:]),
+                    log + '\n' + rows[0], '']:
+            with self.assertRaises(ValueError):
+                check(bad)

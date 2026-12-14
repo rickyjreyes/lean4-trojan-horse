@@ -58,7 +58,7 @@ jobs:
         run: |
           lake exe cache get
           lake env lean ExternalCases.lean | tee external.log
-          ! grep -q 'sorryAx' external.log || exit 1
+          python ../proofnet_axioms.py external.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:

@@ -27,6 +27,8 @@ The third row **uses the answer key**, comparing whitespace tokens before the fi
 
 ### Mathematical adjudication and repair
 
+[Three source-bound mathematical development cases](CONTRACTS.md) use the original statements only, independently of the answer-assisted comparison.
+
 * **29, Dummit–Foote 1.1.5.** The exercise fixes multiplication on residues modulo n > 1. The original asserts that the carrier admits no group structure. Addition modulo n gives one, with identity 0 and inverse −x, so that statement is false. With multiplication, 0 has no inverse because 0y = 0 ≠ 1. Thus the corrected inverse obstruction is true and sufficient since the standard product is associative with unit 1. A general carrier-level rejection would be wrong. The Python regression checks n=2,…,16. [ResidueContract.lean](ResidueContract.lean) separately models the two-element distinction, not the original Mathlib text. Both dataset entries are exercises, not accepted false proofs.
 * **9, Artin 10.4.6.** Within the commutative-ring interpretation, the extra no-zero-divisors hypothesis excludes e.g. integers mod 6. For x in both ideals, x² belongs to IJ by the definition of ideal product, so its image squares to zero without that hypothesis. Removing the restriction is mathematically justified. This does not settle conventions for noncommutative rings.
 
