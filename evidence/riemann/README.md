@@ -41,3 +41,7 @@ Shore's published relevance analysis reports 101,663 removable propositional bin
 ## Required remaining work
 
 A full original-proof cache needs approximately 105 GB free according to the upstream mirror; a fresh independent build may need roughly 1 TB temporary storage. The current local execution environment has approximately 30 GB available, no Lean toolchain and no direct GitHub network access. Full independent elaboration and kernel replay are therefore outstanding. The GitHub source-scan workflow does not execute upstream code. The integrated Lean-native inspector is available under lean/TrojanAudit.lean for isolated execution against a fully built target with its matching toolchain. No confirmed invalid headline theorem has been established in this audit.
+
+## Additional proof-value path evidence
+
+See [five verified original-source value chains](value-chain-audit.md) for the direct compiled-dependency paths and the stronger surface-contract separation. These findings establish reachability and local degeneracy, not an invalid RH inference.
