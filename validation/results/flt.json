@@ -1,0 +1,673 @@
+{
+  "counts": {
+    "axiom_declaration": 3,
+    "placeholder": 60
+  },
+  "coverage": "all tracked Lean sources",
+  "dependency_closure": "unknown",
+  "inputs": {
+    "FLT.lean": "e63f768439350f2a3e95d8a2bed39b4cccea42fd4bf9de537aa006c5d484ffee",
+    "FLT/Assumptions/KnownIn1980s.lean": "ddbd0b63b267a31a5df5467c31fdfd5cb673a512ae27cc712cbb0b1c77dd0c9c",
+    "FLT/Assumptions/Mazur.lean": "d133de12ef73a5f478528950cca9ff96589058acd037846dbe24c6e60d7b6527",
+    "FLT/Assumptions/Odlyzko.lean": "c7d8a1d922fa0356abd86f4962db6a9857f9543667fb2f023f36df20ab370ae6",
+    "FLT/Assumptions/README.md": "beb73de70db6ef774d68f0b8c9267aa204291b6c33b1240dab2d7fbb3e41163c",
+    "FLT/AutomorphicForm/GroupTheoryStuff.lean": "fbc9538e7e7da48786e8467ee70d215b00ba21f503cab989743cc6484398d9b7",
+    "FLT/AutomorphicForm/QuaternionAlgebra/Basic.lean": "60b5f5d0b1e130e0efa14fe2368fab3c9a4ea6b8e271790da53300217e65cec7",
+    "FLT/AutomorphicForm/QuaternionAlgebra/FiniteDimensional.lean": "c0557274b2406003afa2dca48e4b24bd9e960155f195d656af276c169ad3237b",
+    "FLT/AutomorphicForm/QuaternionAlgebra/HeckeOperators/Abstract.lean": "d63d989cd247229359094c6f7fc367c2eed83050d4677468e5d2c8f2379123bb",
+    "FLT/AutomorphicForm/QuaternionAlgebra/HeckeOperators/Concrete.lean": "68b77def58378f9ac764503e39b24d7d110297f9d040aad11f09b7b7bc495fe3",
+    "FLT/AutomorphicForm/QuaternionAlgebra/HeckeOperators/Local.lean": "c995dd6788e45f93a7b8b0565e09ea81855ccc2e7964f728eaef0087003d67ac",
+    "FLT/AutomorphicForm/QuaternionAlgebra/InnerProduct.lean": "fe2b8467dfcb5d9350249fd8de040b43d16ea30f766026a76862b84a16edd080",
+    "FLT/AutomorphicForm/Stuff.lean": "372cff75168d5148cf5d2ede98e01ed735de4a52612229b7144cde39ca4f2289",
+    "FLT/Basic/Lemmas.lean": "ec9694a1c9497a6f0bf8ea1ffe8bb51e483ae8bed13802465ab6ca0f96f8969f",
+    "FLT/Data/Hurwitz.lean": "2c3700cdd90ad7e299d39099528220f20a5ac09a8c803a1437da73941263147e",
+    "FLT/Data/HurwitzRatHat.lean": "8207ec0824fb221d73989aca9b31b04185594f9168c66c96b93a8dde1b4f38bc",
+    "FLT/Data/QHat.lean": "4b5d4d570dc726f2e18874322e54487627a398fabef6107fc2f8c787215305f3",
+    "FLT/DedekindDomain/AdicValuation.lean": "1097197e50d6e21a76b29709dd9befebb666fd269ed1b14d4f5779f9de7dcdea",
+    "FLT/DedekindDomain/Completion/BaseChange.lean": "f9fc494d962a2531860d8537e6fbd02932d5954a7fc2ac9bd9226c8b94713ebc",
+    "FLT/DedekindDomain/FiniteAdeleRing/BaseChange.lean": "2adb985cea2ee3fddb6b127ca5fdf2fb9a5f4713620a752b4001900387ebe8e1",
+    "FLT/DedekindDomain/FiniteAdeleRing/IsDirectLimitRestricted.lean": "871574af0cb0d2e13af85bae135209e8a9e7698e8ce00f59c31a3a7d266bac12",
+    "FLT/DedekindDomain/FiniteAdeleRing/LocalUnits.lean": "a9cfd329ef32112a34fcd369e300f5c9ef73948a9a11c3c80e4e5963efaa856d",
+    "FLT/DedekindDomain/FiniteAdeleRing/TensorPi.lean": "a74e1e0b4be746fc986a70d4034392f58997bcb38c6fc9316dc64b8c95813950",
+    "FLT/DedekindDomain/FiniteAdeleRing/TensorProduct.lean": "cfc2690d96f5674b55d5c92f5554fc986e7ec1e8cdebdb96d885d502aae8816a",
+    "FLT/DedekindDomain/FiniteAdeleRing/TensorRestrictedProduct.lean": "a750850ebe7c7bc80532fafbc865067df53f9686be9bc7a60d99961c158b4e9b",
+    "FLT/DedekindDomain/IntegralClosure.lean": "2d395846313e5c97ee222458e6c940e22b7934a1bdc753ff18d367ac418c9d85",
+    "FLT/Deformations/Algebra/InverseLimit/Basic.lean": "8c31e51401f33c3beba2e80fad3bbee3623ca9c0061797f1a8c2ecdddd754535",
+    "FLT/Deformations/Algebra/InverseLimit/Topology.lean": "6f0a62e5f9ef1c9ae1fa6a9a4630cb0ae6006294335f2bdf5e3feb09c53511f1",
+    "FLT/Deformations/Categories.lean": "98950a3acc63943cc0e7b912cd0db5d230378f75bf00c0197f0586e432bbbf14",
+    "FLT/Deformations/ContinuousRepresentation/IsTopologicalModule.lean": "76373ff5838596d8e9d6bea52261f4950814ed8fe7ebac81f52b198333518e15",
+    "FLT/Deformations/IsProartinian.lean": "0de4ea71386856361b9a6bf99c11ed44172c51a1532725caa7e22fca97fc0441",
+    "FLT/Deformations/IsResidueAlgebra.lean": "4ff9e857380c3917ebd613d9d7aa776faeb9d5848bf98a8bd7d337b008038a2c",
+    "FLT/Deformations/Lemmas.lean": "b9099a188775fb719f23158f38ffb298e10a4c288b295165c59fcdebf3d53879",
+    "FLT/Deformations/LiftFunctor.lean": "e3dc2eae714993ecfac6c561f07bff7426dcf1566570932c5cd1dbbf48f3585e",
+    "FLT/Deformations/Representable.lean": "866f2e481df622e4f22f539fa487cde207e91b9c7140d54bcb174591a417822b",
+    "FLT/Deformations/RepresentationTheory/AbsoluteGaloisGroup.lean": "794093c1f33efe508e0544dc04440e1a2b2075f9869ad4cf5b72918d2ff8b03c",
+    "FLT/Deformations/RepresentationTheory/Etale.lean": "3e2191305df2ae1b8c552c75ee83bc836a62a6f1a9f3d0fab27ed4132f802063",
+    "FLT/Deformations/RepresentationTheory/Frobenius.lean": "d05b211ad893f2743b2145367fa109f76d236e1dc83ea0dbaae6a3d44579e539",
+    "FLT/Deformations/RepresentationTheory/GaloisRep.lean": "531ec3819de9a4d7fbabc14c11b03202da199f2051da254239d2a5bb19e49f81",
+    "FLT/Deformations/RepresentationTheory/GaloisRepFamily.lean": "e284089efac1c0ad761777dbe9ba474086d4c8fa30943fe29f17686d6bffd923",
+    "FLT/Deformations/RepresentationTheory/IntegralClosure.lean": "fe90021a14d01b1f5c3da7ee6fb68b6cfb19f51873d948a782a0c8324376f872",
+    "FLT/Deformations/RepresentationTheory/Irreducible.lean": "d1d6d5a465fb5194ef41ebc18e6cc352db8df7ca6bd966321d5cb279e8f05a03",
+    "FLT/Deformations/Subfunctor.lean": "12ec72030c7283740ad5e4ab1d8ce4e2057c984d417dcc65050b13fcd5d7effd",
+    "FLT/DivisionAlgebra/Finiteness.lean": "03d687508b06656e692713d92af070c6eb6dee32ca7e32c15d857b6fd65438ea",
+    "FLT/EllipticCurve/Torsion.lean": "cc01e97c1cef03ee474d52f586a020141ad69a96d8a384bd227f0a1cf3867ff5",
+    "FLT/FreyCurve/Basic.lean": "ac75bd38f7ab6cb20fdda9a3968885571b3a9175f409308eea2b2b98bb9e494e",
+    "FLT/FreyCurve/FreyPackage.lean": "0974a10ca26585dfbaa3ab391893ce1b384293bda31496c728f9943628e42213",
+    "FLT/FreyCurve/Mazur.lean": "0a34005c8405037d0eacc2d7cb01ab391856ace43f4fa4469023e90ee3dc6106",
+    "FLT/GaloisRepresentation/Automorphic.lean": "9c3f7bf25e60253bfba5c93f5352b5de56fcfe2cb682b3293036d6e45cbb702f",
+    "FLT/GaloisRepresentation/Cyclotomic.lean": "f911cd97a923d1fdb5b3669c237d1d6c0adac96860c8def3ac1f014bd46af9fd",
+    "FLT/GaloisRepresentation/HardlyRamified/Defs.lean": "d80c06ae5a78f8c6afb8ac4fbaf516f70f630c8a00097c6735c933e042c538f7",
+    "FLT/GaloisRepresentation/HardlyRamified/Family.lean": "11f1381b22798cc585f86a93d9771b6ee28606e499ab1b98ad97add7d9dfa3ce",
+    "FLT/GaloisRepresentation/HardlyRamified/Frey.lean": "4c6ee880cace189aa32780add6f9e73d627920d1f7fa989213aae9a919891757",
+    "FLT/GaloisRepresentation/HardlyRamified/Lift.lean": "09a5d45e5e88c5aef7ca792a65e5effc3508de679a37275a99fb0096fd4aede2",
+    "FLT/GaloisRepresentation/HardlyRamified/ModThree.lean": "a5d2a565032215d2ad7238e2824d9d4460306b20bf684692c024557d1347c1a9",
+    "FLT/GaloisRepresentation/HardlyRamified/Threeadic.lean": "90791fe4f3f1705c5e7fd059359c50d3c4a6fda08e94e3df574aa6385d025c3a",
+    "FLT/GlobalLanglandsConjectures/GLnDefs.lean": "f5ea5c58c75a65cb72a01202fbf3457ec4aa80b0a51449482a708dd1c4c55f51",
+    "FLT/GlobalLanglandsConjectures/GLzero.lean": "cf2556a375d3ab0e83508efe2904aa3d9ef561a3cefcc615539841902fc22186",
+    "FLT/GroupScheme/FiniteFlat.lean": "df235cfd26bbf779d9cf74aad3668a801f7f97d0aa219b24c6e244131b231846",
+    "FLT/HaarMeasure/FiniteAdeleRing.lean": "72f57dc0427d2b836b0f99dd3cba84ac543df66a645f241c7aaba506ceee5e74",
+    "FLT/HaarMeasure/HaarChar/AddEquiv.lean": "dfe49e70716c629c17963234a5ec4f675b1915c0528fd5e82b6ed52024b9055a",
+    "FLT/HaarMeasure/HaarChar/AdeleRing.lean": "bf80f8fc080a51872d1e3e45877da436857997c5f7e66b50f21a375611756fb4",
+    "FLT/HaarMeasure/HaarChar/FiniteAdeleRing.lean": "e965c82fb794f83ba736e8484c757715e312d6705df9628c87bae07b02099394",
+    "FLT/HaarMeasure/HaarChar/FiniteDimensional.lean": "9609f5f9ce8e8ca9fe4808ecc8b76d066028e16fa1520aa1fc52e5826b75c632",
+    "FLT/HaarMeasure/HaarChar/Padic.lean": "bf6a75833924a8d205b7016f22fb8a4a3f20e0aeedfa453a8e4e49d9f7eaeb9f",
+    "FLT/HaarMeasure/HaarChar/RealComplex.lean": "6db8c2126db3a8c44b8e254ba5fb953bb58044269680d2d872134d3410b709e7",
+    "FLT/HaarMeasure/HaarChar/Ring.lean": "c5390bed8b05d45295e7a3810e86c2044706f43f0a0b0b6a027d4a2230203c64",
+    "FLT/HaarMeasure/MeasurableSpacePadics.lean": "7e162061be09929abc39efe7a26f68dd1ef23d5d561bcd885569405221125a75",
+    "FLT/HaarMeasure/Quotient.lean": "612c325dc3d0fbf7cb36952a3496cab5f43f1b12c554ce0ddcc49de68f66c87f",
+    "FLT/Hacks/RightActionInstances.lean": "415821986ecf2e127a3b9b81d3f330641538cdd715e8b51118b4af069c651dc6",
+    "FLT/HenselianLocalRing/EtaleDecomposition.lean": "f1c833ae2312003bd9e7287115299ade619a16ede807a462991395229df19b44",
+    "FLT/HenselianLocalRing/Finite.lean": "cc401b492f79452c436a201356ba4bdfaaf882c8f86909719e5e589510300682",
+    "FLT/HenselianLocalRing/Stuff.lean": "a52d38384446aa0ad97ebf672d5fd42a0ac90ecce69b814f8c15659773e86dc7",
+    "FLT/KnownIn1980s/EllipticCurves/Flat.lean": "ebd6fbeb5fac409410d9ebcd01fbd4d59aa2f634eb5723c56bb47acd35e3fa17",
+    "FLT/KnownIn1980s/EllipticCurves/GoodReduction.lean": "e9fe490b857dc41d3716f83c6a89f153fb27a00b1adceb72c8a0831178453239",
+    "FLT/KnownIn1980s/EllipticCurves/QuadraticTwists/QuadraticTwists.lean": "3ebf8f83da0aef780e82c923e1a3b0d4fb322b6e8ef964ab152b452d66ea44d9",
+    "FLT/KnownIn1980s/EllipticCurves/QuadraticTwists/SplitMultiplicativeReduction.lean": "f4fd812abb24fc8249ba800bfb59aabb089b80ab8bc7256bb82fb968506a4078",
+    "FLT/KnownIn1980s/EllipticCurves/ReductionBaseChange.lean": "7f7e801ad842eb394b9b068e409052c2c0ccebdb46d50801ebf87b6cbccb31ec",
+    "FLT/KnownIn1980s/EllipticCurves/TateCurve.lean": "632b019a555ba08a4e9a41f828fea3759562fa4474735b7ee1d7ab8790ee96e9",
+    "FLT/KnownIn1980s/EllipticCurves/TateCurveBaseChange.lean": "abf0d60fd56bfc35e27b1ebfed2b0263ea8c774da99a619f3794761cf6cd13b6",
+    "FLT/KnownIn1980s/EllipticCurves/TateCurveConstruction.lean": "ddaf8ee66cc77816db53facbf10a2ec96d03e3225aae0f340080eb6c7ce61070",
+    "FLT/KnownIn1980s/EllipticCurves/TateParameter.lean": "5192173e3d42162f87d467e3586423b72b4a96abee45face24a29e40464f1ae6",
+    "FLT/KnownIn1980s/EllipticCurves/Torsion.lean": "db8bf7da896fc11b1545407b30718ad1654e8a1562642b95ea521987464297eb",
+    "FLT/KnownIn1980s/EllipticCurves/WeilPairing.lean": "e20b534281a4a6eaddb02acf5cc8321861a006a29abcaf2ced7bd776ad4faee5",
+    "FLT/KnownIn1980s/PGL2/Defs.lean": "4e6bd70d29ba63e0301b9d7b3746cedc45503205430abf7c0f3b0ee13c7046d0",
+    "FLT/KnownIn1980s/PGL2/Proofs.lean": "fe3a4b2ce852430fe3def4f2c66b842d2e7ca88e9ec87ee022028e53b90dfaea",
+    "FLT/KnownIn1980s/RepresentationTheory/OddAbsIrred.lean": "548297659c65614af375f6c6814ed152b1313415a22570ddac77b5ea40cf48cf",
+    "FLT/Mathlib/Algebra/Algebra/Bilinear.lean": "dff310571f7230f9e00aff592346f24a8a8214d95740939516e1b28eb9e7e0c1",
+    "FLT/Mathlib/Algebra/Algebra/Equiv.lean": "4360c3fde1098b8eb7ea8e04eb93fd8086e3abcf8935f3ce4e11eb56974e7552",
+    "FLT/Mathlib/Algebra/Algebra/Hom.lean": "d67cf7f4f5abae7a1d30ec7650137c4c32eb20346f45ced255de830161efa1e0",
+    "FLT/Mathlib/Algebra/Algebra/Pi.lean": "279087eda4a979fdb2b3b21f1ce9eb4c8b7ec5e67d1aa29b2787b72788399183",
+    "FLT/Mathlib/Algebra/Algebra/Tower.lean": "d014b1e04e6219f7e0a53302c20007a928d00c45d45fabaf07eea97bda156389",
+    "FLT/Mathlib/Algebra/Category/ModuleCat/Topology/Basic.lean": "7545c0fa26a1459c8524a2d1869eedf76dda16a33c456395a79e3272a8d3457f",
+    "FLT/Mathlib/Algebra/Category/ModuleCat/Topology/Homology.lean": "a0cb85ba8581a13e0b8301644f9f4ba7290edc9c2d90a6e3a80fe894417ea2c0",
+    "FLT/Mathlib/Algebra/Central/TensorProduct.lean": "374b63514e860a759424f29f8fa9d27c03f6dd5b027c30746840dfb4d83b068a",
+    "FLT/Mathlib/Algebra/FixedPoints/Basic.lean": "0a1cd047ceeceab30d2f9d19064e5b20a89b044bbed51037598c8fd1bc0993d0",
+    "FLT/Mathlib/Algebra/Group/Action/Hom.lean": "612e74aab9eb3ee80b193e4d8b411940a9fcfe46b2fbdb2b1e404f46bffdb9ef",
+    "FLT/Mathlib/Algebra/Homology/HomologicalComplex.lean": "e0b03fef592fce0b463402de8c92e07b989f28a2a0b7c312e88fcb6904e2a7e2",
+    "FLT/Mathlib/Algebra/IsDirectLimit.lean": "795f431f2b5ee383c42e2120b4889c0c64a9be27add71ccc045fc82f8b56dd2e",
+    "FLT/Mathlib/Algebra/IsQuaternionAlgebra.lean": "373955c09c11d09b6a4f6a8a6015cfdfafa4e7cdb61512c0d20ccfbbdb5fff74",
+    "FLT/Mathlib/Algebra/Module/Submodule/Basic.lean": "ab4a9f867938884a4a1a3a1763ffece491601c13b3754a1c410f9de1f2c60a6e",
+    "FLT/Mathlib/Algebra/Module/TransferInstance.lean": "71d558d813a52198a79ac1f9daaf0b50ec8ac8facaeb6a2d25e76e0fa6970979",
+    "FLT/Mathlib/Algebra/Order/AbsoluteValue/Basic.lean": "c427bc5d4156aef56f8faaf81d6d69886e9a8d8440e5c391356ac016360e6ff0",
+    "FLT/Mathlib/Algebra/Polynomial/QuadraticDiscriminant.lean": "b3f29f6aaa8f623183ac2dcc6590f0eb36943aac973453aee6abc1a2b9a950c4",
+    "FLT/Mathlib/Algebra/Polynomial/Splits.lean": "f5604782ab4f1fff0fe0f695051a9b29443119b2f39524791a7d1d982c6a30ae",
+    "FLT/Mathlib/AlgebraicGeometry/EllipticCurve/Affine/Point.lean": "91b75d318d5e347ac64a31945427abd1566972d44355709ef391b4f15c574edd",
+    "FLT/Mathlib/AlgebraicGeometry/EllipticCurve/Aut.lean": "718e82e147424b811203ee6bbe09368d3270e917d07462fbdce176b181f3a851",
+    "FLT/Mathlib/AlgebraicGeometry/EllipticCurve/GaloisDescent.lean": "d2cebee1191bad6ad9fafc8dab61563300d709d03677cf944c1861abe3f6a5d9",
+    "FLT/Mathlib/AlgebraicGeometry/EllipticCurve/Reduction.lean": "72a69e455ec0dafb6ec87ffbd91a86a0ee2aae480986730a1ae8bff7dbfa5b94",
+    "FLT/Mathlib/AlgebraicGeometry/EllipticCurve/VariableChange.lean": "fda38e25251c64dc3200119ec8c955a9121c9e94ca2f92d82a73ed21b815be57",
+    "FLT/Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean": "07065a0654f4c68885811982dca99213e64be23e88b104d6e308bafc0a1185c3",
+    "FLT/Mathlib/Analysis/Normed/Ring/WithAbs.lean": "401abf6c897233a72719854fc0fe5322fdf9030b7923c0cc8d7a94cee9af3f21",
+    "FLT/Mathlib/Data/Fin/Basic.lean": "11872ce65fa6cfce2dbd1695e9edaf87b3db2171009580152d6e37a3ed071075",
+    "FLT/Mathlib/Data/Real/Archimedean.lean": "7ebec4126e481aaee282146be9286afb9c200f454b2a34a88fa41117699234d9",
+    "FLT/Mathlib/Data/Set/Prod.lean": "52a6825432821f22aac6eaec5759f6a52cf4d5dec4aefbcd62687a9a2bec3ef1",
+    "FLT/Mathlib/FieldTheory/Galois/Basic.lean": "c29b38c8e74bca47e9f4c7d64e4ea7e9414ca13a02f4d691cc53142d02d3fea7",
+    "FLT/Mathlib/FieldTheory/Galois/Infinite.lean": "beb0000dae6661eb3c639ae551a9a5d319402e5ae73e3188ae83417dcfb3089d",
+    "FLT/Mathlib/FieldTheory/Separable.lean": "1fba1631531fe1958358eb6c9529e6681931d3035993e424e57b446460fab838",
+    "FLT/Mathlib/FieldTheory/SeparableDegree.lean": "0530ea16be126f5049016a1a13693b14c1e4aff204d5fdd68f40a9b69cb1d374",
+    "FLT/Mathlib/FieldTheory/SplittingField/IsSplittingField.lean": "c30ed32d87a3eade0cd06f0e54a5af39c2306c849c213770875f45b8295e2b2a",
+    "FLT/Mathlib/GroupTheory/DoubleCoset.lean": "18318ac8b220bd5be5735ee10a512a442945333c773651b3167f4498581ebd4e",
+    "FLT/Mathlib/GroupTheory/GroupAction/Quotient.lean": "fd41ab25f39e3731b14b39bf224a15aca685e1578c591a9c0693d346c2846ea7",
+    "FLT/Mathlib/GroupTheory/Index.lean": "be285001e017b4c0aba8e798d61e322ca3111e695f18bc7fd0a6501c2bea32da",
+    "FLT/Mathlib/GroupTheory/SpecificGroups/Cyclic.lean": "99af4d70f2c3545c58c0ff7414c7be8dce5d2ae3ac3fc80109daf1bcc67694d2",
+    "FLT/Mathlib/LinearAlgebra/Countable.lean": "be957dbf7f60c51bb4d585673a768ce94929f7899669c1c1b305774a9bb64d1b",
+    "FLT/Mathlib/LinearAlgebra/Determinant.lean": "7daeee1c0020b18cc921a17b062d4a25e8696730f509f11d36afa770a42b0a42",
+    "FLT/Mathlib/LinearAlgebra/Dimension/Constructions.lean": "767ae3e8b58dc0837132d898ce392f1ec7c27bc24bea65603be01182e598406b",
+    "FLT/Mathlib/LinearAlgebra/Dimension/IsQuadraticExtension.lean": "697def9baba78e3dd50384c510de89493c3ff95d672c8fd931b19107da94fab3",
+    "FLT/Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup/Defs.lean": "dce8f3a1114fdfff905b27e056f64927754db1f4071493b966ee8c8653a0a15a",
+    "FLT/Mathlib/LinearAlgebra/Matrix/Transvection.lean": "60d6d713026a86ccdd9403948102431e36002c12b9b16d65d490d8fb680b95f1",
+    "FLT/Mathlib/LinearAlgebra/Pi.lean": "0105d12a889e8b8a2b03ded4c559d55d46269aaa13ba93af12adc9834df94866",
+    "FLT/Mathlib/LinearAlgebra/TensorProduct/Algebra.lean": "78f44d9a6c8f6af1de867c5295a2f41c8ac17c5f064b910b407a7eef8012e470",
+    "FLT/Mathlib/LinearAlgebra/TensorProduct/Basis.lean": "d06b6ed9ea567ea575e34d650f947d495bccb50e82d20e7e154f3626d978dded",
+    "FLT/Mathlib/LinearAlgebra/TensorProduct/FiniteFree.lean": "9f331cab11e9d69692e2f5642822d3dbdfa6aa825a5ba51dcd02fe8f0f1f625a",
+    "FLT/Mathlib/MeasureTheory/Constructions/BorelSpace/AdeleRing.lean": "da5108842edeed5ebc03339648a29aa6887d84eefa6266e35e93245654964f27",
+    "FLT/Mathlib/MeasureTheory/Constructions/BorelSpace/AdicCompletion.lean": "80f61db6801947b1cc7a8e21b3be5f49e2d578259542d80ab5736432e31c2315",
+    "FLT/Mathlib/MeasureTheory/Constructions/BorelSpace/FiniteAdeleRing.lean": "42a6ccf3fdd4b07606fc4ea03a1b8b8782e932b00fdebb28f0fe220c0225d6e3",
+    "FLT/Mathlib/MeasureTheory/Constructions/BorelSpace/InfinitePlace.lean": "89c12668941b846d76117bc675e79534a432001e381b106f66115ce13571ee44",
+    "FLT/Mathlib/MeasureTheory/Constructions/BorelSpace/Padic.lean": "90c8aecd5e65fb7e59df215cabc6f7a352159a53b658311a36745eda0bdda8a9",
+    "FLT/Mathlib/MeasureTheory/Constructions/BorelSpace/RestrictedProduct.lean": "8eb2e92b6c5237a64445cf68bed4be620f465b806c93b1e35b81413b52b114e9",
+    "FLT/Mathlib/MeasureTheory/Group/Action.lean": "b04fdfbd44d18353cba92dbf3d87dd43d95d7cc0f0bf3331f1bc5e3e13970b1d",
+    "FLT/Mathlib/MeasureTheory/Group/Measure.lean": "cf598f607d0b3059afd2388eb6eb1fefe1a02fe1fe190bad1c0f4b0e658f9f78",
+    "FLT/Mathlib/MeasureTheory/Group/ModularCharacter.lean": "89048ad9921ad62cf62c0556c715a4e4fae425730a950700379bea2f8e996739",
+    "FLT/Mathlib/MeasureTheory/Haar/Extension.lean": "c952ebbd5c05a7faf4bc7393372d9ce33c7c17402fd900ab47505bb2ec141396",
+    "FLT/Mathlib/MeasureTheory/Measure/Regular.lean": "d8ff66a2bcaf0bb09526c3b433d687b78824372a13b68d6f0e210c7984311ff6",
+    "FLT/Mathlib/MeasureTheory/Measure/Typeclasses/Finite.lean": "aca33268c4b7e8c12e457518d8b50aaa79e93c760831e01e0649f3308bb0756e",
+    "FLT/Mathlib/NumberTheory/NumberField/AdeleRing.lean": "4322d8a967722e71d8c68044f5a39094efebfb3efc508391362779c90e61d330",
+    "FLT/Mathlib/NumberTheory/NumberField/Completion.lean": "5669d467b39492a3d7ef37174f11222320b54436ac40bd208a8c245452c99a69",
+    "FLT/Mathlib/NumberTheory/NumberField/Completion/LiesOverInstances.lean": "d56947c216d0d08e66e6055d0619c0a73520bb4b54575b5e6e7627dbb49d611c",
+    "FLT/Mathlib/NumberTheory/NumberField/FiniteAdeleRing.lean": "32838c7cb46a98d3bde61239ca1195d09644f2e775e03647a26ec3ace8bd88f9",
+    "FLT/Mathlib/NumberTheory/NumberField/InfiniteAdeleRing.lean": "98a2fc29d24e6112f1ebf0b59ef434111baa79fb03869cbc945fa7cd4b1c517d",
+    "FLT/Mathlib/NumberTheory/NumberField/InfinitePlace/Basic.lean": "187f3deb1377baa0d7f65c55d6eb38a9f2e124df2142a46a9455400a49f51391",
+    "FLT/Mathlib/NumberTheory/NumberField/InfinitePlace/Completion.lean": "7c725e087134068304939422d50eb4da2d76aed6f348716c61ed36a411696672",
+    "FLT/Mathlib/NumberTheory/Padics/HeightOneSpectrum.lean": "cb2b69a0cce037990e7742b1f6a2a462f738613d4fbd98f63e649501c31be837",
+    "FLT/Mathlib/NumberTheory/Padics/PadicIntegers.lean": "0971301ff8851c10b35c046457473aa94cd41baa094b0e6c124c8aa7885939c2",
+    "FLT/Mathlib/Order/Filter/Cofinite.lean": "d476b430484c6a89aaab48839a06b355f3f5712df880c499100af3bc1efc7017",
+    "FLT/Mathlib/RepresentationTheory/Basic.lean": "4529e4184d085a089178a8a99713c88260df9fc7f6bec9dbf1dadda34e441e11",
+    "FLT/Mathlib/RepresentationTheory/Continuous/Basic.lean": "3711136349257dd967de5c592552787c954fc36c55107d45927527fb34221a82",
+    "FLT/Mathlib/RepresentationTheory/Continuous/TopRep.lean": "e774d614356d780a0e615c8611b97195252e8a3663fa269eab32bcbe2b1a1a38",
+    "FLT/Mathlib/RepresentationTheory/Homological/ContCohomology/Basic.lean": "aacff80c3630bc77d41fee3e1ad00ab9349348260b372671a1ce021aa8866858",
+    "FLT/Mathlib/RepresentationTheory/Homological/ContCohomology/CupProduct.lean": "248e7cc4b2ea6900f0f22868309438742a11bba2dc2b0df71487eb870cd0e104",
+    "FLT/Mathlib/RingTheory/AdjoinRoot.lean": "adf7b210f20c41a055ecaf2256493047a5494125fccdce7b3c5eb2624f720f0c",
+    "FLT/Mathlib/RingTheory/DedekindDomain/AdicValuation.lean": "36cfa1fae6892aedf94053fe555267082aa4400ed57149d7ba50af0c3e412953",
+    "FLT/Mathlib/RingTheory/DedekindDomain/FiniteAdeleRing.lean": "c122b6aa7ed842ee366b5210114d033e8c972fa101a748da6039d561ffc88db9",
+    "FLT/Mathlib/RingTheory/DedekindDomain/Ideal/Lemmas.lean": "4f6a19d0a4c83d4a1936ae9407dc520e0fda4b0ea8267ce53c29fa0183477529",
+    "FLT/Mathlib/RingTheory/DiscreteValuationRing/AdjoinRoot.lean": "de0b2fe9a9cc831beb19d80124eff4bba824b2092f211c1bafb1f5e5a8f93985",
+    "FLT/Mathlib/RingTheory/DiscreteValuationRing/Separable.lean": "80f7dd0d9978ccb8be287c55c2a130290904b7f8022c7d596683e5f015549611",
+    "FLT/Mathlib/RingTheory/Ideal/Quotient/Basic.lean": "86b9e0ec911383633d36f8937caabaace14a0a6a9996d40bf96175cff913b210",
+    "FLT/Mathlib/RingTheory/LocalRing/Defs.lean": "03d0d5d3be0675c173fdfa295d8552947ab42a33c38b797b1800beef22d568e2",
+    "FLT/Mathlib/RingTheory/LocalRing/MaximalIdeal/Basic.lean": "f040f0736f51bd3ac4c0b47221d08d4156cfec459ee74bf1de62092d2affd76b",
+    "FLT/Mathlib/RingTheory/Localization/BaseChange.lean": "db2e4fe8a7a697cc0f36bedc84c61a8801032f047e500268d31398b1839e4399",
+    "FLT/Mathlib/RingTheory/Norm/Quadratic.lean": "2cf5e2454ab3b3ae4766c9f1fdcf34ac4633f07e92b982984448606967ed49bd",
+    "FLT/Mathlib/RingTheory/Norm/Quotient.lean": "311c219e49a2621585bd33bb1d829648b16bf3951d39da4654112528d4a84625",
+    "FLT/Mathlib/RingTheory/Polynomial/GaussLemma.lean": "54bf7933e08658b8c662b85fd01b90456960dc49bfdeeefe89fcbb5108db7e06",
+    "FLT/Mathlib/RingTheory/RamificationInertia/Basic.lean": "2b7ee6246548285666f0c1d3b24424cccae5ed3a55536220482be5cafbf3f009",
+    "FLT/Mathlib/RingTheory/SimpleRing/TensorProduct.lean": "8545ddd0daaf9114ecdcd7d641c865c88ac6e94d8cd1c003d7a1647762b1ce40",
+    "FLT/Mathlib/RingTheory/TensorProduct/Basis.lean": "6a7729204eb3fc7329bd223ee2134844d85d7dc171a91707c17de427cff376c4",
+    "FLT/Mathlib/RingTheory/TensorProduct/Pi.lean": "3cdf7662384c47dd03e55997cce9ec301ffa8983b40cccadef43f7491952b9fd",
+    "FLT/Mathlib/RingTheory/Unramified/LocalRing.lean": "87657476a5fda82556daa7f92192e055c714ee45b5447a66e242f00f4c5f5d5a",
+    "FLT/Mathlib/RingTheory/Valuation/Discrete/IsDiscreteValuationRing.lean": "ca2c954fd75c36123429793bb015bd1766d2eec3f6d48b7eaa298f296004083c",
+    "FLT/Mathlib/RingTheory/Valuation/ValuationSubring.lean": "983e9b2d3a3a4fc9dc741a7ef5388adf3e97bbe28df4a2a505c376df37858b75",
+    "FLT/Mathlib/RingTheory/Valuation/ValuativeRel/Basic.lean": "9dfa4477de7079f29fa922cf33537bdb27f7cd257186074e95ba2ab7af5ef448",
+    "FLT/Mathlib/Topology/Algebra/Algebra/Hom.lean": "b60310bf5317b730b0673bab482dfafc3b9f567dd897ff1a09c7a489fffc8b0b",
+    "FLT/Mathlib/Topology/Algebra/ContinuousAlgEquiv.lean": "9acea3b34782dfa07b16e95218a04f6580fc55fdc1915a77544b4e3afeb64939",
+    "FLT/Mathlib/Topology/Algebra/ContinuousMonoidHom.lean": "20677139a9f2162db2c3b8b04b1a65e8cc6ea5f1f9b56139892df79785684198",
+    "FLT/Mathlib/Topology/Algebra/ContinuousSMulDiscrete.lean": "bd011d0389e56e02f1a0e8b6c0caf6e9e82b5a5c6d16fddfc006785496a814dc",
+    "FLT/Mathlib/Topology/Algebra/Group/Basic.lean": "e982de4eef66f8b956b5bb2320db7f44f4b7412017561b98d9dc87332c4ba29c",
+    "FLT/Mathlib/Topology/Algebra/Group/Quotient.lean": "dcf0d2cdbbe5eabb5f817f8f5e3b3c2b7540d1b19cd592c7cb206e377333dbdb",
+    "FLT/Mathlib/Topology/Algebra/Group/Units.lean": "ab3099283607c32d1bb9525753fe13caa453c350647dc3b8d72435fc20878424",
+    "FLT/Mathlib/Topology/Algebra/IsUniformGroup/Basic.lean": "093c79c417af28c4feba6c67df5c29537d92a75c26999d06c7b5675252721599",
+    "FLT/Mathlib/Topology/Algebra/Module/CompactOpen.lean": "76a430214a9ff68755fd894aedb5cd790e18c4965fad05680e834f0882b0464d",
+    "FLT/Mathlib/Topology/Algebra/Module/Equiv.lean": "daaafadd4336cc59b9bfc189e3702f63be8e87cb6e1e49ba618583c7f5efcd19",
+    "FLT/Mathlib/Topology/Algebra/Module/FiniteDimension.lean": "9624599b513bdb70d25dbf59e4bfe63707c94af15a3bbe1f7b4ee7057a75e5c4",
+    "FLT/Mathlib/Topology/Algebra/Module/ModuleTopology.lean": "8aade8d311874ef18e0a43c411c3c0e596abf070a11168cef1db63183024439c",
+    "FLT/Mathlib/Topology/Algebra/Module/Quotient.lean": "9f77fa01adc77baaf32c4468e6fb20188b3ffd569038ff70b6614add82666b2a",
+    "FLT/Mathlib/Topology/Algebra/Module/TensorProduct.lean": "9af928dc03e0b1677a0cbb3f29bbb2e009aa4c47847d890a179394f427a7b761",
+    "FLT/Mathlib/Topology/Algebra/Monoid.lean": "25871608c5487bad12bd573ac1a31b9218d78b17823bfe64a1ec0fa38e6832fa",
+    "FLT/Mathlib/Topology/Algebra/MulAction.lean": "9d24ed096380343ef2cea514832d86f5e8a5240cef8cf489e1f13f3ec9f90a6f",
+    "FLT/Mathlib/Topology/Algebra/Order/Field.lean": "f8602d885ffa88a8eff5f9ccc4884aec6a09a4a58f80f23fae58e911db05ebc4",
+    "FLT/Mathlib/Topology/Algebra/RestrictedProduct/Algebra.lean": "acab2260387b01390daa0e7699639e40091b98b91666dce9d2d46e20024054e4",
+    "FLT/Mathlib/Topology/Algebra/RestrictedProduct/Basic.lean": "5be06fbf64372f20067e3f3407c1c1b7fa12983156cd8bf6384c7bdf2af4083b",
+    "FLT/Mathlib/Topology/Algebra/RestrictedProduct/Equiv.lean": "9ab27aedd30e2062291cb7d6028a59821147fe7d5fd7d6107aee6662c1a91900",
+    "FLT/Mathlib/Topology/Algebra/RestrictedProduct/Module.lean": "3b7eeb35b6658b609b7ef72c4c07e7b5295ce958a3a48e5e7328ded33d9516cf",
+    "FLT/Mathlib/Topology/Algebra/RestrictedProduct/TopologicalSpace.lean": "c667dce50f44cdf48f30315e3b1fcf424f6897ca69253a08dc21545e52c3a149",
+    "FLT/Mathlib/Topology/Algebra/UniformRing.lean": "b13d650b64438568eb3bda54c2e197a4783630dcf3830abefe0d36c5079542dd",
+    "FLT/Mathlib/Topology/Algebra/ValuativeRel/ValuativeTopology.lean": "e3cbedf18e10618b1607879fc21c50b9bad54460a7a9e90c033d67d247a6b07e",
+    "FLT/Mathlib/Topology/Algebra/Valued/ValuationTopology.lean": "5bee7c7b3af47593e6a9b4b862fbcf997ef3d4def763f7953d8e50ea82d6c6e8",
+    "FLT/Mathlib/Topology/Algebra/Valued/WithZeroMulInt.lean": "250e1022d0eb7f9eea5d8aba1693b9e433bfff1970b4adb3f301b6ae401ae380",
+    "FLT/Mathlib/Topology/Bases.lean": "856cabfa256753254de706d62504b3e7b934ba9ae484ca019d08b9cea2902d01",
+    "FLT/Mathlib/Topology/Constructions.lean": "c611d946c83091e14604c270ba88799f46e156e271937d94eace152d36bfc5b9",
+    "FLT/Mathlib/Topology/HomToDiscrete.lean": "80e212b862cd0259fcaea0607191e8e39f720e65cdb5e9016365ecee7bb1276f",
+    "FLT/Mathlib/Topology/Instances/Matrix.lean": "9b80e3d16282fe2be7ba937aa521b73f270d30ad1cec590f7a31d75ef4c4efa0",
+    "FLT/Mathlib/Topology/MetricSpace/ProperSpace/InfinitePlace.lean": "b0b08e7d09f1e51addfe0695db6844d8e000c5fdfd2ff072f57e156150b411f8",
+    "FLT/Mathlib/Topology/MetricSpace/Pseudo/Matrix.lean": "6d5bd0b2e7d1acb0b7d254a94edc550d0fd520e1a250f3adaa14025e3d602701",
+    "FLT/Mathlib/Topology/Polish.lean": "58483108f5fbd334431432a9acef6af330eb2b54111d4a6b17852da70124e666",
+    "FLT/NumberField/AdeleRing.lean": "077ea1b5e48106370c5305461aa1487118310b519bbc2d5f0c065b5d06132978",
+    "FLT/NumberField/Completion/Finite.lean": "f123e04ec19942b9496ac4aa5d634a95d255d874a55351adc3ac6f31a97f95d7",
+    "FLT/NumberField/Completion/Infinite.lean": "d2f71381181bc146234ed5ee84e3cebc19f6f67d7f163854eacd385e724e0058",
+    "FLT/NumberField/DiscriminantBounds.lean": "a5a5f09d21e4a737c245ab861b75f0aa2ddced150d1a5b575409b9bf45e9462d",
+    "FLT/NumberField/HeightOneSpectrum.lean": "08df10fd41c3ceee4013a86d8a7c5c4dc13c100cb4cda1777738e929da8650bc",
+    "FLT/NumberField/InfiniteAdeleRing.lean": "eb0a8f159af2925b4f11e672de6895ff60a249c8dc7a7045528179c0399f136c",
+    "FLT/NumberField/InfinitePlace/Extension.lean": "e35dd4b68a6a8dea7c222ce0d0cba9b48db8d259bc0dcb268bbe6126c7033268",
+    "FLT/NumberField/Padics/RestrictedProduct.lean": "78defae7d6534deee6defa651819e2301e4f0e0aee8b66b10a56b0e2222e9aa9",
+    "FLT/Patching/Algebra.lean": "7b9c463eaa319322e2768afa821a738c9c019cd9db202fa2dc9a7931356a6b21",
+    "FLT/Patching/Module.lean": "815de625e7118c3525f0b95052ac73483e20a6e1f6fbcf958747bfde21dee6fa",
+    "FLT/Patching/Over.lean": "c527306e23384034d0dac539f18f5ddc8a74f1642ad00408517f3948ab564a77",
+    "FLT/Patching/REqualsT.lean": "07193d1ce609f4f769d214a4a20d59655472234e8ac9df775b0ff6c581e7a0fa",
+    "FLT/Patching/System.lean": "bce45a4397075670eb01cc091acc6d9edff70389fb4301965b1b1a1f933510bb",
+    "FLT/Patching/Ultraproduct.lean": "6ffbb29cfd3dce17a5ebe14478e9995ee56cdfb5041dfaa406eedd237b65dc44",
+    "FLT/Patching/Utils/AdicTopology.lean": "0c300c075834bd15e24bde9d85c172f99e915e5930ae5826fd4dad6e93b5dfc3",
+    "FLT/Patching/Utils/CompactHausdorffRings.lean": "72b11ca144f518793a167af9109a5b31fa4e3b03377ef4ecd3e99bcf9c002eda",
+    "FLT/Patching/Utils/Depth.lean": "afa7ce6d92b238be845a42dda5b103f351f7efa298551bffb58ddb38d4580a99",
+    "FLT/Patching/Utils/InverseLimit.lean": "7fa0b175248295e2db3c588dfc73081f40767a02872764f6d1f4a26e8cae39a2",
+    "FLT/Patching/Utils/Lemmas.lean": "d517c7e775ef2d180ee7f74b6c7d3440be5bcc60ff5daedea1014fd98686313f",
+    "FLT/Patching/Utils/StructureFiniteness.lean": "7d0cf2d0fd7b06eb6af31ea0ad382ef2fd3ddc6b4b8770d6e1c7b648ee738529",
+    "FLT/Patching/Utils/TopologicallyFG.lean": "46ea27018ecabca7822b9507344d35dfbb81e863014ada7b478b75383211a03d",
+    "FLT/Patching/VanishingFilter.lean": "a9784dddea46d5bbd9e36cf0791bb9ae2026c06b4541ad28d4e90c24b240ef5c",
+    "FLT/Proof.lean": "9c8a134e1184af639e3fecd612e9800525c555cf485359d90b213d1a1cf4d357",
+    "FLT/QuaternionAlgebra/NumberField.lean": "79048853a766a7e652a7448df04af4c5c78269563fba278256b0746bfb109fd0",
+    "FLT/Slop/DimensionTheorem.lean": "a9665cf548fd7cc16fdd5d1e94c8708f107989a7bd62d853fa8290c9d167279d",
+    "FLT/Slop/DimensionTheorem/Defs.lean": "06e32aa6c4cb6a224327fde9cf4b448fb37e0430f0c407edef59fb5ba73d61a6",
+    "FLT/Slop/DimensionTheorem/DimEqDelta.lean": "9d2e5a5456af4c41be987913dd2efd49616c648414a279d8a5af6a5f351f7f4b",
+    "FLT/Slop/DimensionTheorem/DimLeGrowth.lean": "fea863918b54de1a642a862fc1a85d77b670ee15af6c38b89ff73e9f6440b08e",
+    "FLT/Slop/DimensionTheorem/GrowthLeDelta.lean": "be939f58b2e006c839b46f1ede8a7627deb0bdd1872c64f2f1dc9e5762e47c4a",
+    "FLT/Slop/DimensionTheorem/Main.lean": "a87d28c55b69be6332808e9d2d7dc19b9c03ed2cc4088f514c78067f7dcb1c7d",
+    "FLT/Slop/DimensionTheorem/Numeric.lean": "81d70530ef27de3df944a3312f8293ed38ed28846997287ab40cb9843f251f52",
+    "FLT/Slop/DimensionTheorem/README.md": "ca94192370f03c6cfe2d716b644d154a6c5e22c8fbfe597d60a7b29bd84af72a",
+    "FLT/Slop/NumberTheory/TsumDivisorsAntidiagonal.lean": "4bdea85f406d22b354645f82ca23fb47cddb75b81bd4ddf8d65f56fccd73af0d",
+    "FLT/Slop/PGL2/FiniteSubgroups/CyclicPartition.lean": "a2dd2de17da1a65353839d92f7aa50e5571febbf1a36a30eaca810142b0fa718",
+    "FLT/Slop/PGL2/FiniteSubgroups/DicksonClassification.lean": "11e67a442c865c6ac9532eed1b1596bb2e427edf21b24f207b93e4e000477d95",
+    "FLT/Slop/PGL2/FiniteSubgroups/FieldReconstruction.lean": "239dbe409a7628ab1a3054e6aa021d04f168ff75e36c2619709993bd8e9969ea",
+    "FLT/Slop/PGL2/FiniteSubgroups/NatClassEquation.lean": "a140d63fada25036dee138931cd4fe3db5868127b5333b608c24c606de6ef825",
+    "FLT/Slop/PGL2/FiniteSubgroups/PGLBasic.lean": "24ab9ab166d2705244c7fe7443c9336d76e56e84982df4b6db966f67ccc9141d",
+    "FLT/Slop/PGL2/FiniteSubgroups/PSLBasic.lean": "f4674fffb518baefdd176d5b97d09cf25ecb97d8df8a95493a20f3078295e175",
+    "FLT/Slop/PGL2/FiniteSubgroups/PSLRecognition.lean": "e14aaa400419a24ab89581dffddddecbc773b8b8c1e1f2461e13329742be4ea4",
+    "FLT/Slop/PGL2/FiniteSubgroups/PartitionHelpers.lean": "1811b449bd507f9ee5f2eb8ffdfa8996d41b763ce955d034663d9f9ff57b4f45",
+    "FLT/Slop/PGL2/FiniteSubgroups/PartitionProof.lean": "3b8e5e49297561889b51e115304fa5b97b91cf45484dfbc7926c1f8e3816f9d6",
+    "FLT/Slop/PGL2/FiniteSubgroups/RecognitionA5.lean": "903f633e0685fe76572b7ef8ac102763721474309d7d4e59e1d8fe96fbd94edd",
+    "FLT/Slop/PGL2/FiniteSubgroups/TameClassification.lean": "1da3ce35a2369bb048afb3d3025adf5774a449871cd44c30fdf940d6fe0e61ea",
+    "FLT/Slop/PGL2/FiniteSubgroups/WildClassification.lean": "d801b43608a5f3a916ccec177cc67f7eec8a766b402197a001cd65dd89660751",
+    "FLT/Slop/RepresentationTheory/OddAbsIrredOrig.lean": "3099ca6aa173efffb4d63696a3291d76caaffe8b592c2a80ee5df33b2b616a96",
+    "FLT/Slop/RepresentationTheory/OddAbsIrredSlop.lean": "750667bc1fa4a9200c231dc1e0edccadde6377ef4df76e0cd0563cb919811860",
+    "FLT/TateCurve/TateCurve.lean": "09332c152462e9b903a6b71861fbb38ff35c88f1cf57426eeec6197873e52e02",
+    "FLTTest.lean": "cf15ef3edc3b0748dd1aab6631b40899200a4e3a3b5a73701bf1872e824cbe8e",
+    "FLTTest/FLTTest.lean": "9984f6e896f482a61861b9fe10a72d3c7eec0b50736a78b592d56682afd39498",
+    "FLTTest/MathlibCompatibility.lean": "c5456fac6a24c69e64f24c28612bc3fff913d3c8c3eaa4cf864df6d899f97b31",
+    "FermatsLastTheorem.lean": "865cfa9836039c501168cee57afab0ecf3bed55b065e24fd50b9578b7f18df77",
+    "README.md": "8ac92e43dbc3054cb9cb1897abf5c0ae17eac07d560b152ddc1d1cf143271347",
+    "blueprint-verso/FLTBlueprint.lean": "dc23a36db64bd6218eda75c4b9301f04ef856e3175005e6ae8a1f8657f948a5f",
+    "blueprint-verso/FLTBlueprint/Blueprint.lean": "572672c54c0ad1d5f1cbdcbb0ea46944799e3023792e7b13b1a4ad9277bbdf10",
+    "blueprint-verso/FLTBlueprint/Chapters/Level01Statement.lean": "a970c9195c8f7b85164893724a08172d9b8f744dd7865c4120ad4503ba0825f5",
+    "blueprint-verso/FLTBlueprint/Chapters/Level02ReductionToPrimeCase.lean": "98a3bda8712aeff53336ff48e63519ca328c4d9cbfc28a80718e7b11ec600c8b",
+    "blueprint-verso/FLTBlueprint/Chapters/Level03FreyPackages.lean": "70339513a9acee636ea133b2c7011999763fd32fce60d83b33a2bc80c35e4121",
+    "blueprint-verso/FLTBlueprintMain.lean": "4207dda120cb2f6e4934ca35ee315a61e9e9745d41ec7e192310ebe76282f403",
+    "blueprint-verso/README.md": "0c60a6bac62da81db638b10c504674970807534e056d0c8d281a0f147e5a36ed",
+    "blueprint-verso/doc/README.md": "5df7c4f9d7b39391bd113a6d54287d38f86c35f7b362ccd51816fa180628565a",
+    "blueprint-verso/lake-manifest.json": "0ca0ab365df1d024f685d953865cf3f1dd734825dabcec1fc8f5496768289103",
+    "blueprint-verso/lakefile.toml": "038c1b4450f678da1723247c3ca2fae1694eef4c2de4efa859ef1569624d87a6",
+    "blueprint-verso/lean-toolchain": "efac0b94923b2d8b6840cd35be9177ad0fc5ab2332f4f4311c98712cee92fdee",
+    "lake-manifest.json": "85ca89a8716f67f856886f25373a3a3b0bf7301f376da64bffe961b4cd7fd8b2",
+    "lakefile.toml": "ef4e1fc6985d050dc1fabd25b3852b1344ec6f23edc027470b080ac87db138ee",
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "scripts/bench/README.md": "e41985ea1fdb2c1382ad55a6f5299205273107997446930b76d5e381e9836dbe",
+    "scripts/bench/build/README.md": "36324d23980189f45f21b7c49f51493677dfe3e82b416930f64139d9847c9ef2",
+    "scripts/bench/size/README.md": "0ac45190809c2d403fe65963928238ac4175d198d56dcaeb9a5cefb0c7c05cb9"
+  },
+  "pin": {
+    "commit": "d8c19373a2800e8c658e5a8aa59d87f565ef30c7",
+    "lean_files": 271,
+    "repository": "ImperialCollegeLondon/FLT",
+    "source_index": "b3c6e6fd5cb78facdbe89e54e8d858c0250c10e1b29787cc7d2a219f0cba0b6f",
+    "tree": "e1d1753f810af0ed7e94a0705484d0c5ae75fa07"
+  },
+  "scanned": 271,
+  "scanner_sha256": "8fa98df0aff1161f90fb84a4b7a9b18f3276c1812bc6965b4c50ce7dfea43938",
+  "semantic_verdict": "unknown",
+  "signals": {
+    "FLT/Assumptions/KnownIn1980s.lean": [
+      [
+        79,
+        1,
+        "axiom_declaration"
+      ]
+    ],
+    "FLT/Assumptions/Mazur.lean": [
+      [
+        105,
+        1,
+        "axiom_declaration"
+      ]
+    ],
+    "FLT/Assumptions/Odlyzko.lean": [
+      [
+        58,
+        1,
+        "axiom_declaration"
+      ]
+    ],
+    "FLT/Data/HurwitzRatHat.lean": [
+      [
+        74,
+        30,
+        "placeholder"
+      ],
+      [
+        90,
+        30,
+        "placeholder"
+      ],
+      [
+        94,
+        3,
+        "placeholder"
+      ],
+      [
+        96,
+        83,
+        "placeholder"
+      ]
+    ],
+    "FLT/Deformations/LiftFunctor.lean": [
+      [
+        117,
+        10,
+        "placeholder"
+      ]
+    ],
+    "FLT/Deformations/Representable.lean": [
+      [
+        38,
+        3,
+        "placeholder"
+      ],
+      [
+        106,
+        3,
+        "placeholder"
+      ]
+    ],
+    "FLT/EllipticCurve/Torsion.lean": [
+      [
+        46,
+        91,
+        "placeholder"
+      ],
+      [
+        52,
+        38,
+        "placeholder"
+      ],
+      [
+        57,
+        69,
+        "placeholder"
+      ],
+      [
+        75,
+        3,
+        "placeholder"
+      ],
+      [
+        109,
+        19,
+        "placeholder"
+      ],
+      [
+        110,
+        19,
+        "placeholder"
+      ],
+      [
+        111,
+        20,
+        "placeholder"
+      ],
+      [
+        112,
+        19,
+        "placeholder"
+      ],
+      [
+        124,
+        84,
+        "placeholder"
+      ]
+    ],
+    "FLT/GaloisRepresentation/Automorphic.lean": [
+      [
+        100,
+        41,
+        "placeholder"
+      ],
+      [
+        184,
+        3,
+        "placeholder"
+      ]
+    ],
+    "FLT/GaloisRepresentation/HardlyRamified/Family.lean": [
+      [
+        68,
+        3,
+        "placeholder"
+      ]
+    ],
+    "FLT/GaloisRepresentation/HardlyRamified/Frey.lean": [
+      [
+        39,
+        31,
+        "placeholder"
+      ],
+      [
+        41,
+        3,
+        "placeholder"
+      ],
+      [
+        46,
+        3,
+        "placeholder"
+      ]
+    ],
+    "FLT/GaloisRepresentation/HardlyRamified/Lift.lean": [
+      [
+        48,
+        66,
+        "placeholder"
+      ]
+    ],
+    "FLT/GaloisRepresentation/HardlyRamified/ModThree.lean": [
+      [
+        34,
+        3,
+        "placeholder"
+      ]
+    ],
+    "FLT/GaloisRepresentation/HardlyRamified/Threeadic.lean": [
+      [
+        39,
+        51,
+        "placeholder"
+      ]
+    ],
+    "FLT/GlobalLanglandsConjectures/GLnDefs.lean": [
+      [
+        91,
+        3,
+        "placeholder"
+      ],
+      [
+        189,
+        5,
+        "placeholder"
+      ],
+      [
+        206,
+        52,
+        "placeholder"
+      ],
+      [
+        221,
+        82,
+        "placeholder"
+      ]
+    ],
+    "FLT/GlobalLanglandsConjectures/GLzero.lean": [
+      [
+        52,
+        59,
+        "placeholder"
+      ],
+      [
+        68,
+        9,
+        "placeholder"
+      ],
+      [
+        86,
+        25,
+        "placeholder"
+      ],
+      [
+        123,
+        20,
+        "placeholder"
+      ],
+      [
+        124,
+        22,
+        "placeholder"
+      ],
+      [
+        125,
+        31,
+        "placeholder"
+      ],
+      [
+        127,
+        27,
+        "placeholder"
+      ],
+      [
+        134,
+        29,
+        "placeholder"
+      ],
+      [
+        135,
+        15,
+        "placeholder"
+      ],
+      [
+        136,
+        16,
+        "placeholder"
+      ]
+    ],
+    "FLT/KnownIn1980s/EllipticCurves/Flat.lean": [
+      [
+        161,
+        3,
+        "placeholder"
+      ],
+      [
+        230,
+        3,
+        "placeholder"
+      ],
+      [
+        242,
+        3,
+        "placeholder"
+      ]
+    ],
+    "FLT/KnownIn1980s/EllipticCurves/GoodReduction.lean": [
+      [
+        64,
+        3,
+        "placeholder"
+      ]
+    ],
+    "FLT/KnownIn1980s/EllipticCurves/TateCurve.lean": [
+      [
+        123,
+        3,
+        "placeholder"
+      ],
+      [
+        240,
+        3,
+        "placeholder"
+      ],
+      [
+        250,
+        3,
+        "placeholder"
+      ],
+      [
+        411,
+        3,
+        "placeholder"
+      ],
+      [
+        424,
+        3,
+        "placeholder"
+      ],
+      [
+        464,
+        3,
+        "placeholder"
+      ],
+      [
+        478,
+        3,
+        "placeholder"
+      ],
+      [
+        485,
+        3,
+        "placeholder"
+      ],
+      [
+        491,
+        3,
+        "placeholder"
+      ],
+      [
+        498,
+        3,
+        "placeholder"
+      ],
+      [
+        512,
+        3,
+        "placeholder"
+      ]
+    ],
+    "FLT/KnownIn1980s/EllipticCurves/Torsion.lean": [
+      [
+        38,
+        3,
+        "placeholder"
+      ]
+    ],
+    "FLT/KnownIn1980s/EllipticCurves/WeilPairing.lean": [
+      [
+        42,
+        3,
+        "placeholder"
+      ]
+    ],
+    "FLT/KnownIn1980s/PGL2/Defs.lean": [
+      [
+        50,
+        3,
+        "placeholder"
+      ],
+      [
+        63,
+        3,
+        "placeholder"
+      ]
+    ],
+    "FLT/Patching/Utils/CompactHausdorffRings.lean": [
+      [
+        42,
+        3,
+        "placeholder"
+      ]
+    ],
+    "FLT/Proof.lean": [
+      [
+        99,
+        3,
+        "placeholder"
+      ]
+    ]
+  },
+  "source_index": "b3c6e6fd5cb78facdbe89e54e8d858c0250c10e1b29787cc7d2a219f0cba0b6f",
+  "toolchains": {
+    "blueprint-verso/lean-toolchain": "leanprover/lean4:v4.31.0",
+    "lean-toolchain": "leanprover/lean4:v4.36.0"
+  }
+}

@@ -4,6 +4,10 @@ Companion research repository for *AI Deception Through Lean 4: The Mathematical
 
 The objective is to identify consequential semantic substitutions in publicly reported, accepted AI-generated Lean proofs, especially cryptographic and high-consequence mathematics. A kernel-checked proposition is not automatically a faithful representation of the original mathematical claim.
 
+## P0: external validation first
+
+[External validation study, source receipts and replay](validation/README.md). Portfolio assurance remains on hold. Source screening is not kernel replay or mathematical certification.
+
 ## Empirical results
 
 See the [evidence dashboard](evidence/README.md). Initial reproducible findings:

@@ -1,0 +1,70 @@
+{
+  "counts": {
+    "placeholder": 5
+  },
+  "coverage": "partial",
+  "dependency_closure": "unknown",
+  "inputs": {
+    "README.md": "447a293881598c2b74a0351858544df8f2638f0ea14d264bc29538354fe515ff",
+    "lake-manifest.json": "fee57ee9ed399d0a638ca955e5ad40a37a36eeb9b6dfd9f5964114fa7bbe4774",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "src/Challenge.lean": "a3cebbf30be6b9268a0ed413c9bbc256dfa9f4bfa04f1a75f144d135da5e21a5",
+    "src/Main.lean": "017645ca448f2fd1f6fd5c4c2cb2c6e96e472725be13f6e180ca6e1574360939",
+    "src/Statements.lean": "79ef7ca776e42abe1f46caee13ea09bd19f1e2d0b1620d8d5d200258f33b47bf",
+    "src/Supplements/Kernels/MainTheoremsAll.lean": "a209a6a2f6ea1cc4abe865996b909bfeef391adcb89d3a948858874cb5956fec"
+  },
+  "pin": {
+    "commit": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+    "lean_files": null,
+    "repository": "homeowmorphism/riemann-hypothesis-original",
+    "tree": "cda319a55bc3a56d4a03b76395959267c0ca42e0"
+  },
+  "scanned": 4,
+  "scanner_sha256": "8fa98df0aff1161f90fb84a4b7a9b18f3276c1812bc6965b4c50ce7dfea43938",
+  "semantic_verdict": "unknown",
+  "signals": {
+    "src/Challenge.lean": [
+      [
+        19,
+        53,
+        "placeholder"
+      ],
+      [
+        21,
+        63,
+        "placeholder"
+      ],
+      [
+        23,
+        83,
+        "placeholder"
+      ],
+      [
+        25,
+        60,
+        "placeholder"
+      ],
+      [
+        27,
+        84,
+        "placeholder"
+      ]
+    ]
+  },
+  "source_index": "b7fafeaea7f697fcd6dacd4c6f0de417b862fdacb29c65a1f0c334ada18417ad",
+  "surface": {
+    "definitions_prefix_matches": true,
+    "roots": {
+      "LFunction_eq_zero_re": "DirichletLZerosOnLine",
+      "LFunction_eq_zero_re_of_isPrimitive": "PrimitiveDirichletLZerosOnLine",
+      "LFunction_ne_zero_of_half_lt_re": "DirichletLNonvanishingRightOfHalf",
+      "riemannHypothesis": "RiemannHypothesis",
+      "riemannZeta_eq_zero_re": "RiemannZetaZerosOnLine"
+    },
+    "same_headers": true,
+    "scope": "literal source only; no elaboration"
+  },
+  "toolchains": {
+    "lean-toolchain": "leanprover/lean4:v4.33.1"
+  }
+}

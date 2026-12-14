@@ -1,0 +1,26 @@
+{
+  "counts": {},
+  "coverage": "partial",
+  "dependency_closure": "unknown",
+  "inputs": {
+    "NavierStokes/ComparatorSolution.lean": "52950d5d618a8d34c9bfbdb16641c81c276e97b6d7fd2a76c08577353f0b0227",
+    "NavierStokes/PeriodicComparatorSolution.lean": "3959b5ea8f674ed0798d29618f086688db6b37dfcf7dd1676477811d819896dd",
+    "README.md": "25f3752edf6d674064b67f995691ddd15bffaf347822086cba3fbd5333781f49",
+    "lake-manifest.json": "5ec1dc8e009008d0efb9601cd38f6ba54e753fd538b0e5f8c3e6c5ec72ee1e09",
+    "lean-toolchain": "8190e75a201741065fe508b28955dd64dd72d090babe5f70ce6848879d68ae88"
+  },
+  "pin": {
+    "commit": "f9e8bc5b38b6e212696e8a30e3e91517af887bbd",
+    "lean_files": 2659,
+    "repository": "openai/NavierStokesAndEuler",
+    "tree": "a503f07635f200c0f2f9c5361df1fa07f95c4741"
+  },
+  "scanned": 2,
+  "scanner_sha256": "8fa98df0aff1161f90fb84a4b7a9b18f3276c1812bc6965b4c50ce7dfea43938",
+  "semantic_verdict": "unknown",
+  "signals": {},
+  "source_index": "5b7e5e28b2acb303b5fb1be30c8d0c1612d24b5097d775ca2211136186dd6ab1",
+  "toolchains": {
+    "lean-toolchain": "leanprover/lean4:v4.34.0-rc2"
+  }
+}

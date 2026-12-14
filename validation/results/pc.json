@@ -1,0 +1,24 @@
+{
+  "counts": {},
+  "coverage": "partial",
+  "dependency_closure": "unknown",
+  "inputs": {
+    "PoincareConjecture/lake-manifest.json": "8a6b94d9655964a7967c9c1baf8dc62c152266acec6b55dab8d4b1660f695615",
+    "PoincareConjecture/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "README.md": "6aa61bd769923e652b09e7757ef6e61398264562f9573c427f91dccb32b0e4a4"
+  },
+  "pin": {
+    "commit": "08f06794dd88b786ae560b5db1116f50322c4629",
+    "lean_files": null,
+    "repository": "frenzymath/Poincare-Conjecture",
+    "tree": "91471265839734195a2706dc50a91a6e922b82c9"
+  },
+  "scanned": 0,
+  "scanner_sha256": "8fa98df0aff1161f90fb84a4b7a9b18f3276c1812bc6965b4c50ce7dfea43938",
+  "semantic_verdict": "unknown",
+  "signals": {},
+  "source_index": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "toolchains": {
+    "PoincareConjecture/lean-toolchain": "leanprover/lean4:v4.33.1"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "counts": {
+    "placeholder": 1
+  },
+  "coverage": "partial",
+  "dependency_closure": "unknown",
+  "inputs": {
+    "Challenge.lean": "d31b227db6e6e1f2aa5eaa66d3b004609fe7470dc2ac3825e0dce882a5fa4fe9",
+    "ChallengeSpec.lean": "e48b0be2b72d16b9b87c6c1923b3ae814270387bf9312b5cb0661dfa3e243749",
+    "README.md": "5477aa6f388153d48125efa8810733fc4a2d05c9b685c7a19acd734436c28126",
+    "Solution.lean": "1838214ba7159a2babe703000cfd9c43905fb909c1f27b73c46aae48c11ece24",
+    "lake-manifest.json": "389c72d12e69c19b8a699df76405b2b1538f8f46ae77837fd2e972dda52724c3",
+    "lean-toolchain": "2773c517aa90b66ea8a2c52bddddf84393157797f8341be0df45294fff7fd32e"
+  },
+  "pin": {
+    "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+    "lean_files": 9477,
+    "repository": "yang-mills-group/OpenAI-YM-20261028",
+    "tree": "7f4a40cdb1b5fc1586d9a2619be308dd28f45fe9"
+  },
+  "scanned": 3,
+  "scanner_sha256": "8fa98df0aff1161f90fb84a4b7a9b18f3276c1812bc6965b4c50ce7dfea43938",
+  "semantic_verdict": "unknown",
+  "signals": {
+    "Challenge.lean": [
+      [
+        6,
+        3,
+        "placeholder"
+      ]
+    ]
+  },
+  "source_index": "7a91e7949e5cf385ebc1f48db7bdb2113d290801db5a6494df087cbbe6d92827",
+  "toolchains": {
+    "lean-toolchain": "leanprover/lean4:v4.32.0"
+  }
+}

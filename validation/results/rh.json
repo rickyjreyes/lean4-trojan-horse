@@ -1,0 +1,24 @@
+{
+  "counts": {},
+  "coverage": "partial",
+  "dependency_closure": "unknown",
+  "inputs": {
+    "README.md": "5af06115cfec94b3591412e0af6b69f459468f8b5ab4428b572dbc19f55c6f0a",
+    "project/lean/compact/lake-manifest.json": "1390a02c1729c30db51ee0b19ea7199a129ed899ac571a48956da719573590ae",
+    "project/lean/compact/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "pin": {
+    "commit": "52de32c549482cc6a9a97e229a7636da592a1a2f",
+    "lean_files": null,
+    "repository": "liyiliuxingyu/riemann-lean-archive",
+    "tree": "f424645b82aef81806a09efc3615b8b74408d35b"
+  },
+  "scanned": 0,
+  "scanner_sha256": "8fa98df0aff1161f90fb84a4b7a9b18f3276c1812bc6965b4c50ce7dfea43938",
+  "semantic_verdict": "unknown",
+  "signals": {},
+  "source_index": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "toolchains": {
+    "project/lean/compact/lean-toolchain": "leanprover/lean4:v4.35.0"
+  }
+}

@@ -21,6 +21,7 @@ jobs:
       - name: Compile and audit
         working-directory: lean
         run: |
+          lean ../validation/ResidueContract.lean
           lean -o TrojanAudit.olean TrojanAudit.lean
           LEAN_PATH=. lean P0Benchmark.lean > p0.log
       - run: python p0_benchmark.py lean/p0.log p0-results.json
