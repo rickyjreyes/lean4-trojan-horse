@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "projects": {
+    "rh2": {
+      "repository": "leanprover-community/riemann-hypothesis",
+      "commit": "f9db1db38bef7363accb37c41074459f41900a96"
+    },
+    "tau": {
+      "repository": "TauCetiProject/TauCeti",
+      "commit": "1fb0789b2d6f20cffded6f99a9f4739c45dbb791"
+    }
+  },
+  "sources": [
+    {
+      "project": "tau",
+      "path": "TauCeti/NumberTheory/GeometryOfNumbers/Covolume/Basic.lean",
+      "sha": "c357aebc03f6f4bf1a8e503da99ba4de23f7bd6e",
+      "anchors": [
+        [
+          90,
+          "trans \u03c3).trans starRingAut"
+        ],
+        [
+          98,
+          "((A.map \u03c4)\u1d34 * G.map (algebraMap \u211a \u2102) * A.map \u03c3).det"
+        ],
+        [
+          104,
+          "hG.norm_det_conjTranspose_mul_mul_sq_le"
+        ],
+        [
+          106,
+          "covolumeLE_iff.mp hA \u03c4"
+        ]
+      ]
+    },
+    {
+      "project": "rh2",
+      "path": "src/New/Reduction/Lattices/Heights.lean",
+      "sha": "5fbc8987a66a679e698b4e3e975fff4392b52a1b",
+      "anchors": [
+        [
+          87,
+          "exists_algEquiv_apply_eq_add_one"
+        ],
+        [
+          105,
+          "h_alg : IsAlgebraic \u211a H"
+        ],
+        [
+          113,
+          "hq : q \u2260 0"
+        ],
+        [
+          121,
+          "mk_complex_eq_mk_padicAlgCl"
+        ],
+        [
+          127,
+          "Rat.log_abs_add_sum_log_padicNorm_eq_zero"
+        ]
+      ]
+    },
+    {
+      "project": "rh2",
+      "path": "src/New/Reduction/Lattices/TwistedLattice.lean",
+      "sha": "614726e0a6bf4b2931b383ac08253d9e8072c8ff",
+      "anchors": [
+        [
+          460,
+          "the matrices do not depend on the twist"
+        ],
+        [
+          488,
+          "h_norm : (\u2016\u03b3 \u03b9\u2016 : \u2102) \u2260 0"
+        ],
+        [
+          490,
+          "det_gram_ne_zero_iff_linearIndependent"
+        ],
+        [
+          504,
+          "h_inj : Function.Injective"
+        ],
+        [
+          507,
+          "h_volume_ne"
+        ],
+        [
+          523,
+          "volume_ne_zero h_inj, h_volume_ne \u03b9"
+        ],
+        [
+          524,
+          "h_one.nonneg_of_one"
+        ]
+      ]
+    },
+    {
+      "project": "tau",
+      "path": "TauCeti/NumberTheory/Height/FamilyOverPairs/Basic.lean",
+      "sha": "73e3b6819c50e834481274c2176b726e4542fe65",
+      "anchors": [
+        [
+          152,
+          "def HeightLe (y"
+        ],
+        [
+          154,
+          "\u2200 \u03c3 : \u2102 \u2243+* \u2102, \u2016\u03c3 H\u2016"
+        ],
+        [
+          161,
+          "\u2200 \u03c3 : \u2102 \u2243+* \u2102, \u2016\u03c3 H\u2016"
+        ],
+        [
+          211,
+          "\u2200 \u03c3 : \u2102 \u2243+* \u2102, \u2016\u03c3 H\u2016"
+        ],
+        [
+          246,
+          "\u2200 \u03c3 : \u2102 \u2243+* \u2102, \u2016\u03c3 H\u2016"
+        ],
+        [
+          155,
+          "\u2200 \u03b9 : PrimePadicIso, \u2016\u03b9.iso (H * y \u03b9)\u2016"
+        ],
+        [
+          162,
+          "\u2200 \u03b9 : PrimePadicIso, \u2016\u03b9.iso (H * y \u03b9)\u2016"
+        ],
+        [
+          212,
+          "\u2200 \u03b9 : PrimePadicIso, \u2016\u03b9.iso (H * y \u03b9)\u2016"
+        ]
+      ]
+    }
+  ]
+}

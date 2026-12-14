@@ -1,0 +1,414 @@
+{
+  "schema_version": 1,
+  "repository": "homeowmorphism/riemann-hypothesis-original",
+  "commit": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+  "root": "riemannHypothesis",
+  "sources": {
+    "src/Development/AbelianVarietyTheory/Definitions/NonGaloisDescent/LiftToGlobalDescentData.lean": "03c052fafc3a7b99f9e3d0073bac498d26cd478c",
+    "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/NTiedLocTiedOfBuilt.lean": "16e928150591a3d373f6a06859ecf0267baa86ef",
+    "src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean": "ee340012ab19713a8acfecf8adc6a331cbc2f1a4",
+    "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/AllStagesAtMemberOfSpecializations.lean": "9baca6a09dd8c73e5174493bd3246a80b1bf22de",
+    "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ArchimedeanLocalLanglandsCompatibility.lean": "de6a61ad27943757c7836a76c9cf145f94b8da9b",
+    "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean": "a13ba1f8c38d4dbf2ddd809fbf9610a007936c24",
+    "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsBaseLatticeOfPrime.lean": "68b7c193bda4e0e4dd8d98b6afb2566bb75013bf",
+    "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/FinitenessOfHyp.lean": "e2ed6ecb4ad1084a1f363a37c84cf76cb18bd701",
+    "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/GalTiedWithLoc.lean": "c1967e2689acb47a77104cc74580a808d34c9259",
+    "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/HypothesesNonemptyOfUnramifiedExponents.lean": "c0ce994aa86f737b707b5617fb10bcfb35c0117e",
+    "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MemberBundlesLargeUnramifiedExponents.lean": "18ce45e0cb7d9555897580f6c5565217bea190a6",
+    "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/NAllCWithLoc.lean": "85449967b871cbf752863a4bff9e92a4b7eecfd4",
+    "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/NTiedLocTiedOfBuilt.lean": "52375dd58fc5f036a7467d9ffd177feefd1e5f88",
+    "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/RingSpecNormalisedCharacterEq.lean": "77099705706cf6dba0a854a32ac597bf4fffba36",
+    "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean": "42abe20ee235820aaa924dbabce5e1d2c2540380",
+    "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ThetaLiftHypothesesOfNonvanishing.lean": "279f506c62f3df764f278a17ed5440eb416a321e",
+    "src/Formalism/LocalToGlobal/GaloisLevelStructure/TiedGal.lean": "fb42b8ec2c36aa937669bd2d33b813a21d44dfd2",
+    "src/Main.lean": "dbd5db70bc11b35f18fa5751216ab335321e7bfc",
+    "src/Supplements/Kernels/MainTheorems.lean": "6a542d7ce969a791fd12ce575f587e6bc29044bf"
+  },
+  "paths": {
+    "producer": [
+      {
+        "path": "src/Main.lean",
+        "declaration": "riemannHypothesis",
+        "declaration_line": 4,
+        "reference": "rhOfAll",
+        "reference_line": 4
+      },
+      {
+        "path": "src/Supplements/Kernels/MainTheorems.lean",
+        "declaration": "rhOfAll",
+        "declaration_line": 9,
+        "reference": "allChi",
+        "reference_line": 9
+      },
+      {
+        "path": "src/Supplements/Kernels/MainTheorems.lean",
+        "declaration": "allChi",
+        "declaration_line": 7,
+        "reference": "UpperTheory.FinalTheorems.everyCharacter",
+        "reference_line": 7
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+        "declaration": "UpperTheory.FinalTheorems.everyCharacter",
+        "declaration_line": 10,
+        "reference": "UpperTheory.FinalTheorems.everyCharacter_of_row",
+        "reference_line": 11
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+        "declaration": "UpperTheory.FinalTheorems.everyCharacter_of_row",
+        "declaration_line": 7,
+        "reference": "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin",
+        "reference_line": 8
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean",
+        "declaration": "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin",
+        "declaration_line": 810,
+        "reference": "UpperTheory.Lit.every_character_of_theta_integrals_local_matching",
+        "reference_line": 811
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+        "declaration": "every_character_of_theta_integrals_local_matching",
+        "declaration_line": 69,
+        "reference": "UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound",
+        "reference_line": 73
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+        "declaration": "nonempty_hyps_definite_side_of_closed_bound",
+        "declaration_line": 44,
+        "reference": "GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt",
+        "reference_line": 68
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/HypothesesNonemptyOfUnramifiedExponents.lean",
+        "declaration": "hypotheses_nonempty_of_unramified_exponents_alt",
+        "declaration_line": 41,
+        "reference": "GlobalTheory.T.large_unramified_exponent_bundles_exist_alt",
+        "reference_line": 43
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MemberBundlesLargeUnramifiedExponents.lean",
+        "declaration": "_root_.GlobalTheory.T.large_unramified_exponent_bundles_exist_alt",
+        "declaration_line": 69,
+        "reference": "GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt",
+        "reference_line": 70
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MemberBundlesLargeUnramifiedExponents.lean",
+        "declaration": "member_bundles_large_unramified_exponents_alt",
+        "declaration_line": 34,
+        "reference": "GlobalTheory.T.hyps_e_third_layer_ser_n_of_geometric_galois",
+        "reference_line": 59
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ThetaLiftHypothesesOfNonvanishing.lean",
+        "declaration": "_root_.GlobalTheory.T.hyps_e_third_layer_ser_n_of_geometric_galois",
+        "declaration_line": 51,
+        "reference": "GlobalTheory.MemberClose.exists_hyp_n_of_geometric_galois_compat",
+        "reference_line": 52
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ThetaLiftHypothesesOfNonvanishing.lean",
+        "declaration": "GlobalTheory.MemberClose.exists_hyp_n_of_geometric_galois_compat",
+        "declaration_line": 24,
+        "reference": "GlobalTheory.ArchFromLit.archimedean_local_langlands_compatibility_alt",
+        "reference_line": 45
+      }
+    ],
+    "lp_consumer": [
+      {
+        "path": "src/Main.lean",
+        "declaration": "riemannHypothesis",
+        "declaration_line": 4,
+        "reference": "rhOfAll",
+        "reference_line": 4
+      },
+      {
+        "path": "src/Supplements/Kernels/MainTheorems.lean",
+        "declaration": "rhOfAll",
+        "declaration_line": 9,
+        "reference": "allChi",
+        "reference_line": 9
+      },
+      {
+        "path": "src/Supplements/Kernels/MainTheorems.lean",
+        "declaration": "allChi",
+        "declaration_line": 7,
+        "reference": "UpperTheory.FinalTheorems.everyCharacter",
+        "reference_line": 7
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+        "declaration": "UpperTheory.FinalTheorems.everyCharacter",
+        "declaration_line": 10,
+        "reference": "UpperTheory.FinalTheorems.everyCharacter_of_row",
+        "reference_line": 11
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+        "declaration": "UpperTheory.FinalTheorems.everyCharacter_of_row",
+        "declaration_line": 7,
+        "reference": "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin",
+        "reference_line": 8
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean",
+        "declaration": "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin",
+        "declaration_line": 810,
+        "reference": "UpperTheory.Lit.every_character_of_theta_integrals_local_matching",
+        "reference_line": 811
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+        "declaration": "every_character_of_theta_integrals_local_matching",
+        "declaration_line": 69,
+        "reference": "UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound",
+        "reference_line": 73
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+        "declaration": "nonempty_hyps_definite_side_of_closed_bound",
+        "declaration_line": 44,
+        "reference": "GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt",
+        "reference_line": 68
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/HypothesesNonemptyOfUnramifiedExponents.lean",
+        "declaration": "hypotheses_nonempty_of_unramified_exponents_alt",
+        "declaration_line": 41,
+        "reference": "GlobalTheory.T.large_unramified_exponent_bundles_exist_alt",
+        "reference_line": 43
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MemberBundlesLargeUnramifiedExponents.lean",
+        "declaration": "_root_.GlobalTheory.T.large_unramified_exponent_bundles_exist_alt",
+        "declaration_line": 69,
+        "reference": "GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt",
+        "reference_line": 70
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MemberBundlesLargeUnramifiedExponents.lean",
+        "declaration": "member_bundles_large_unramified_exponents_alt",
+        "declaration_line": 34,
+        "reference": "GlobalTheory.T.member_exists_baseLattice_alt",
+        "reference_line": 61
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsBaseLatticeOfPrime.lean",
+        "declaration": "_root_.GlobalTheory.T.member_exists_baseLattice_alt",
+        "declaration_line": 80,
+        "reference": "GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt",
+        "reference_line": 81
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsBaseLatticeOfPrime.lean",
+        "declaration": "exists_baseLattice_of_prime_alt",
+        "declaration_line": 57,
+        "reference": "GlobalTheory.T.all_stages_at_member_of_specializations_alt",
+        "reference_line": 64
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/AllStagesAtMemberOfSpecializations.lean",
+        "declaration": "_root_.GlobalTheory.T.all_stages_at_member_of_specializations_alt",
+        "declaration_line": 52,
+        "reference": "GlobalTheory.HeightCounting.Up.all_stages_of_specializations_alt",
+        "reference_line": 53
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/AllStagesAtMemberOfSpecializations.lean",
+        "declaration": "all_stages_of_specializations_alt",
+        "declaration_line": 32,
+        "reference": "GlobalTheory.T.sFin_and_sFinl_of_archCmp_sEta_thetaData",
+        "reference_line": 42
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/FinitenessOfHyp.lean",
+        "declaration": "_root_.GlobalTheory.T.sFin_and_sFinl_of_archCmp_sEta_thetaData",
+        "declaration_line": 102,
+        "reference": "GlobalTheory.HeightCounting.Fin3.sFin_and_sFinl_of_theta_data_exists",
+        "reference_line": 103
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/FinitenessOfHyp.lean",
+        "declaration": "sFin_and_sFinl_of_theta_data_exists",
+        "declaration_line": 85,
+        "reference": "GlobalTheory.HeightCounting.Fin3.lv3_of_third_alt_alt",
+        "reference_line": 91
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/FinitenessOfHyp.lean",
+        "declaration": "lv3_of_third_alt_alt",
+        "declaration_line": 61,
+        "reference": "GlobalTheory.HeightCounting.Fin3.nonempty_allL_of_archCmp",
+        "reference_line": 75
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/FinitenessOfHyp.lean",
+        "declaration": "nonempty_allL_of_archCmp",
+        "declaration_line": 43,
+        "reference": "GlobalTheory.HeightCounting.FitAll.nAllC_withLoc_alt",
+        "reference_line": 44
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/NAllCWithLoc.lean",
+        "declaration": "nAllC_withLoc_alt",
+        "declaration_line": 19,
+        "reference": "GlobalTheory.FitGal.galTied_withLoc_alt",
+        "reference_line": 22
+      }
+    ],
+    "cg_consumer": [
+      {
+        "path": "src/Main.lean",
+        "declaration": "riemannHypothesis",
+        "declaration_line": 4,
+        "reference": "rhOfAll",
+        "reference_line": 4
+      },
+      {
+        "path": "src/Supplements/Kernels/MainTheorems.lean",
+        "declaration": "rhOfAll",
+        "declaration_line": 9,
+        "reference": "allChi",
+        "reference_line": 9
+      },
+      {
+        "path": "src/Supplements/Kernels/MainTheorems.lean",
+        "declaration": "allChi",
+        "declaration_line": 7,
+        "reference": "UpperTheory.FinalTheorems.everyCharacter",
+        "reference_line": 7
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+        "declaration": "UpperTheory.FinalTheorems.everyCharacter",
+        "declaration_line": 10,
+        "reference": "UpperTheory.FinalTheorems.everyCharacter_of_row",
+        "reference_line": 11
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+        "declaration": "UpperTheory.FinalTheorems.everyCharacter_of_row",
+        "declaration_line": 7,
+        "reference": "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin",
+        "reference_line": 8
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean",
+        "declaration": "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin",
+        "declaration_line": 810,
+        "reference": "UpperTheory.Lit.every_character_of_theta_integrals_local_matching",
+        "reference_line": 811
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+        "declaration": "every_character_of_theta_integrals_local_matching",
+        "declaration_line": 69,
+        "reference": "UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound",
+        "reference_line": 73
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+        "declaration": "nonempty_hyps_definite_side_of_closed_bound",
+        "declaration_line": 44,
+        "reference": "GlobalTheory.Fc.S0.StageU.hypotheses_nonempty_of_unramified_exponents_alt",
+        "reference_line": 68
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/HypothesesNonemptyOfUnramifiedExponents.lean",
+        "declaration": "hypotheses_nonempty_of_unramified_exponents_alt",
+        "declaration_line": 41,
+        "reference": "GlobalTheory.T.large_unramified_exponent_bundles_exist_alt",
+        "reference_line": 43
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MemberBundlesLargeUnramifiedExponents.lean",
+        "declaration": "_root_.GlobalTheory.T.large_unramified_exponent_bundles_exist_alt",
+        "declaration_line": 69,
+        "reference": "GlobalTheory.Fc.StageOneU.member_bundles_large_unramified_exponents_alt",
+        "reference_line": 70
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MemberBundlesLargeUnramifiedExponents.lean",
+        "declaration": "member_bundles_large_unramified_exponents_alt",
+        "declaration_line": 34,
+        "reference": "GlobalTheory.T.member_exists_baseLattice_alt",
+        "reference_line": 61
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsBaseLatticeOfPrime.lean",
+        "declaration": "_root_.GlobalTheory.T.member_exists_baseLattice_alt",
+        "declaration_line": 80,
+        "reference": "GlobalTheory.Mem.Top.Bl.exists_baseLattice_of_prime_alt",
+        "reference_line": 81
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsBaseLatticeOfPrime.lean",
+        "declaration": "exists_baseLattice_of_prime_alt",
+        "declaration_line": 57,
+        "reference": "GlobalTheory.T.all_stages_at_member_of_specializations_alt",
+        "reference_line": 64
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/AllStagesAtMemberOfSpecializations.lean",
+        "declaration": "_root_.GlobalTheory.T.all_stages_at_member_of_specializations_alt",
+        "declaration_line": 52,
+        "reference": "GlobalTheory.HeightCounting.Up.all_stages_of_specializations_alt",
+        "reference_line": 53
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/AllStagesAtMemberOfSpecializations.lean",
+        "declaration": "all_stages_of_specializations_alt",
+        "declaration_line": 32,
+        "reference": "GlobalTheory.T.sFin_and_sFinl_of_archCmp_sEta_thetaData",
+        "reference_line": 42
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/FinitenessOfHyp.lean",
+        "declaration": "_root_.GlobalTheory.T.sFin_and_sFinl_of_archCmp_sEta_thetaData",
+        "declaration_line": 102,
+        "reference": "GlobalTheory.HeightCounting.Fin3.sFin_and_sFinl_of_theta_data_exists",
+        "reference_line": 103
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/FinitenessOfHyp.lean",
+        "declaration": "sFin_and_sFinl_of_theta_data_exists",
+        "declaration_line": 85,
+        "reference": "GlobalTheory.HeightCounting.Fin3.lv3_of_third_alt_alt",
+        "reference_line": 91
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/FinitenessOfHyp.lean",
+        "declaration": "lv3_of_third_alt_alt",
+        "declaration_line": 61,
+        "reference": "GlobalTheory.HeightCounting.Fin3.nonempty_allL_of_archCmp",
+        "reference_line": 75
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/FinitenessOfHyp.lean",
+        "declaration": "nonempty_allL_of_archCmp",
+        "declaration_line": 43,
+        "reference": "GlobalTheory.HeightCounting.FitAll.nAllC_withLoc_alt",
+        "reference_line": 44
+      },
+      {
+        "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/NAllCWithLoc.lean",
+        "declaration": "nAllC_withLoc_alt",
+        "declaration_line": 19,
+        "reference": "GlobalTheory.HeightCounting.nTied_locTied_of_built_alt",
+        "reference_line": 23
+      }
+    ]
+  },
+  "external_report": {
+    "url": "https://github.com/ArtificialZeng/Riemann-hypothesis-Auditing/blob/031e422e9d525df83ec160142e9d8fba51159b9f/evidence/depgraph/query/depquery_report.txt",
+    "reported_dependents": {
+      "LPTiedPlaceholder": 3856,
+      "NTiedGPlaceholder": 3828
+    },
+    "independently_reproduced": false
+  }
+}

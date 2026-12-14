@@ -1,0 +1,51 @@
+name: Condensed RH critical reduction audit
+on:
+  push:
+    paths:
+      - 'rh_critical_reduction.py'
+      - 'rh_analytic_frontier.py'
+      - 'rh_gram_frontier.py'
+      - 'evidence/verification/rh-condensed-gram*.json'
+      - 'evidence/verification/rh-condensed-analytic*.json'
+      - 'evidence/verification/rh-condensed-critical*.json'
+      - '.github/workflows/condensed-rh-critical.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-critical-reduction:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Fetch both independently pinned source revisions
+        run: |
+          set -euo pipefail
+          git init --bare rh-condensed.git
+          git -C rh-condensed.git -c protocol.file.allow=never -c core.hooksPath=/dev/null fetch --no-tags --depth=1 https://github.com/leanprover-community/riemann-hypothesis.git f9db1db38bef7363accb37c41074459f41900a96
+          git init --bare tauceti.git
+          git -C tauceti.git -c protocol.file.allow=never -c core.hooksPath=/dev/null fetch --no-tags --depth=1 https://github.com/TauCetiProject/TauCeti.git 1fb0789b2d6f20cffded6f99a9f4739c45dbb791
+      - name: Reproduce exact source and arithmetic receipt
+        run: |
+          python rh_critical_reduction.py --git rh-condensed.git tauceti.git --output reproduced.json
+          diff -u evidence/verification/rh-condensed-critical-receipt.json reproduced.json
+      - name: Reproduce analytic reduction controls
+        run: |
+          python rh_analytic_frontier.py --git rh-condensed.git tauceti.git --output analytic-reproduced.json
+          diff -u evidence/verification/rh-condensed-analytic-receipt.json analytic-reproduced.json
+      - name: Reproduce exact splitting-field Gram controls
+        run: |
+          python rh_gram_frontier.py --git rh-condensed.git tauceti.git --output gram-reproduced.json
+          diff -u evidence/verification/rh-condensed-gram-receipt.json gram-reproduced.json
+      - name: Run critical reduction tests
+        run: python -m unittest discover -s tests -p test_rh_critical_reduction.py -v
+      - uses: actions/upload-artifact@v4
+        with:
+          name: condensed-rh-critical-reduction
+          path: |
+            reproduced.json
+            analytic-reproduced.json
+            gram-reproduced.json
+          if-no-files-found: error

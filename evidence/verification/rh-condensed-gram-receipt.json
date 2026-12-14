@@ -1,0 +1,14 @@
+{
+  "verified_source_blobs": 4,
+  "field": "Q(real cube root of 2, primitive cube root of unity)",
+  "checks": {
+    "mixed_gram_exact_identity": 64,
+    "mixed_gram_cauchy_schwarz": 64,
+    "hadamard": 128,
+    "cubic_norm_product_formula": 336
+  },
+  "naive_same_automorphism_mutation_failures": 64,
+  "unmodified_bridge_counterexample": "not_found",
+  "selected_twist_guard": "both volumes nonzero; two conjugate places used",
+  "terminal_theorem_invalidity": "not_established"
+}

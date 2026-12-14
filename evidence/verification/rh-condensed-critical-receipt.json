@@ -1,0 +1,138 @@
+{
+  "projects": {
+    "rh2": {
+      "repository": "leanprover-community/riemann-hypothesis",
+      "commit": "f9db1db38bef7363accb37c41074459f41900a96"
+    },
+    "tau": {
+      "repository": "TauCetiProject/TauCeti",
+      "commit": "1fb0789b2d6f20cffded6f99a9f4739c45dbb791"
+    }
+  },
+  "verified_source_blobs": 23,
+  "verified_source_anchors": 73,
+  "comparison": {
+    "certificate": {
+      "Rn": -1,
+      "En": 56
+    },
+    "removed_hypothesis_counterexamples": {
+      "covolume_index_lower": {
+        "d": "8",
+        "n": "7",
+        "M": "0",
+        "R": "100",
+        "E": "1",
+        "I": "45/2"
+      },
+      "rank_coverage": {
+        "d": "8",
+        "n": "1",
+        "M": "0",
+        "R": "100",
+        "E": "1",
+        "I": "45/2"
+      },
+      "rank_upper": {
+        "d": "8",
+        "n": "9",
+        "M": "1000",
+        "R": "100",
+        "E": "1",
+        "I": "45/2"
+      },
+      "main_nonnegative": {
+        "d": "8",
+        "n": "7",
+        "M": "-8",
+        "R": "57",
+        "E": "1",
+        "I": "45/2"
+      },
+      "index_cap": {
+        "d": "8",
+        "n": "7",
+        "M": "0",
+        "R": "100",
+        "E": "1",
+        "I": "50"
+      },
+      "size_nonnegative": {
+        "d": "8",
+        "n": "7",
+        "M": "0",
+        "R": "-559/10",
+        "E": "-1",
+        "I": "-45/2"
+      },
+      "positive_dimension": {
+        "d": "0",
+        "n": "0",
+        "M": "0",
+        "R": "1",
+        "E": "0",
+        "I": "0"
+      }
+    }
+  },
+  "two_cutoffs": {
+    "exact_valid_controls": 3456,
+    "removed_hypothesis_counterexamples": {
+      "share": {
+        "a": 1,
+        "m": 1,
+        "A": 2,
+        "B": 1,
+        "C": 1,
+        "L": 1,
+        "R": 2,
+        "Rq": 0,
+        "R1": 0
+      },
+      "B_positive": {
+        "a": 1,
+        "m": 1,
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "L": 1,
+        "R": 2,
+        "Rq": 0,
+        "R1": 0
+      }
+    }
+  },
+  "height_index": {
+    "rational_product_formula_checks": 625,
+    "zero_determinant_rejections": 32,
+    "missing_place_mutation": {
+      "H": "1/2",
+      "archimedean_factor": "1/2",
+      "omitted_prime": 2,
+      "omitted_padic_factor": "2",
+      "full_product": "1"
+    },
+    "zero_multiplier_mutation": "H=0 would trivially satisfy size bounds; source explicitly excludes it"
+  },
+  "landau_sign_control": {
+    "beta": "3/5",
+    "alpha": "3/4",
+    "E(v)": "-exp((alpha-1)*v)",
+    "upper_bound": "0 for all v",
+    "laplace_transform": "-1/(s-alpha)",
+    "residue_at_alpha": "-1",
+    "scope": "counterexample only after removing required nonnegative real residue"
+  },
+  "source_observations": [
+    "Terminal statement is RiemannHypothesis; New.Main specializes genuine Dirichlet LFunction at level 1.",
+    "The final criterion requires a fixed prime with twist zero-freeness in the target box; the selection is explicit.",
+    "IndexLe includes a strictly positive lower bound on the determinant norm, excluding the zero-matrix shortcut.",
+    "The lower bound explicitly uses injective lift and nonzero selected volumes.",
+    "HeightLe excludes a zero multiplier, and the constant-one lower bound uses embedding extension and rational product formula.",
+    "The two-cutoff bound uses positive scale and place count plus an explicit count ratio; the data definition contains divisibility and count constraints.",
+    "The main comparison has a rational algebraic certificate with the stated inequalities."
+  ],
+  "actual_target_falsification": "not_found_in_inspected_obligations",
+  "scope": "source anchors and independent restricted arithmetic controls; not elaborated dependency coverage or full semantic audit",
+  "kernel_replay": "not_performed"
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "pin": {
+    "repository": "leanprover-community/riemann-hypothesis",
+    "commit": "f9db1db38bef7363accb37c41074459f41900a96",
+    "project": ".",
+    "root": "riemannHypothesis",
+    "toolchain": "leanprover/lean4:v4.37.0-rc1",
+    "reference_commit": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+    "reference_statement": "Mathlib:RiemannHypothesis"
+  },
+  "checks": {
+    "compilation": {
+      "notes": "Obtain the actual build receipt for this exact revision, including cache provenance.",
+      "reported_ci": [
+        {
+          "artifact": "rh-condensed-job.json",
+          "sha256": "c47be9096115cb54654cbee0128b1f7a685080cb5b29200764eba1b5991b2158",
+          "source": "https://github.com/leanprover-community/riemann-hypothesis/actions/runs/47441337490/job/145419556599",
+          "step": "lake build",
+          "note": "May rely on a prior merge-queue build; not evidence of a failed build."
+        }
+      ]
+    },
+    "statement_equivalence": {
+      "reported": [
+        {
+          "outcome": "configured",
+          "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/f9db1db38bef7363accb37c41074459f41900a96/comparator.json",
+          "scope": "Pinned comparator targets",
+          "note": "riemannHypothesis registered for comparison; config is not an execution receipt."
+        },
+        {
+          "outcome": "configured",
+          "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/f9db1db38bef7363accb37c41074459f41900a96/Challenge.lean",
+          "scope": "Pinned source reference",
+          "note": "Challenge declares riemannHypothesis : RiemannHypothesis; its sorry is part of the challenge, not a finding in the solution."
+        }
+      ],
+      "notes": "Obtain independent reference elaboration and actual comparator transcript; do not infer a mismatch from the absence of local reproduction."
+    },
+    "standard_axioms": {
+      "reported": [
+        {
+          "outcome": "configured",
+          "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/f9db1db38bef7363accb37c41074459f41900a96/comparator.json",
+          "scope": "Pinned policy",
+          "note": "Allowlist: propext, Quot.sound, Classical.choice."
+        }
+      ],
+      "notes": "Obtain completed root-bound axiom check.",
+      "reported_ci": [
+        {
+          "artifact": "rh-condensed-job.json",
+          "sha256": "c47be9096115cb54654cbee0128b1f7a685080cb5b29200764eba1b5991b2158",
+          "source": "https://github.com/leanprover-community/riemann-hypothesis/actions/runs/47441337490/job/145419556599",
+          "step": "Check the axioms of the five theorems",
+          "note": "This is a result for this job only, not a claim about prior checks."
+        }
+      ]
+    },
+    "independent_kernel": {
+      "reported": [
+        {
+          "outcome": "configured",
+          "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/f9db1db38bef7363accb37c41074459f41900a96/comparator.json",
+          "scope": "Pinned configuration",
+          "note": "enable_nanoda is true; enablement is not a replay transcript."
+        }
+      ],
+      "notes": "Obtain separately implemented checker receipts for this root and exact export. lean4checker is not a separately implemented kernel."
+    },
+    "verifier_independence": {
+      "reported": [
+        {
+          "outcome": "configured",
+          "source": "https://github.com/leanprover-community/riemann-hypothesis/blob/f9db1db38bef7363accb37c41074459f41900a96/lake-manifest.json",
+          "scope": "Pinned dependency manifest",
+          "note": "Mathlib revision is pinned; configuration alone does not establish environment integrity."
+        }
+      ],
+      "notes": "Resolve the independently frozen reference, verify toolchain and dependency content, and obtain comparator isolation evidence."
+    },
+    "dependency_closure": {
+      "notes": "Require actual elaborated theorem dependency data, not import reachability or lexical candidate counts."
+    },
+    "adversarial_controls": {
+      "notes": "Run exact pipeline against independently specified positive and poisoned negative controls. Existing repository fixtures exercise several individual checks, not the complete upstream pipeline."
+    },
+    "candidate_adjudication": {
+      "notes": "No terminal-linked adjudication receipt in this ledger. Local degeneracy alone does not invalidate a sound proof."
+    },
+    "human_readable": {
+      "notes": "No complete human-readable proof review receipt attached to this revision."
+    },
+    "human_review": {
+      "notes": "No complete expert-review receipt attached to this revision."
+    },
+    "distributed_audit": {
+      "notes": "No completed distributed review receipt attached to this revision."
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "commit": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+  "verified_source_blobs": 19,
+  "source_reference_edges": {
+    "producer": 13,
+    "lp_consumer": 20,
+    "cg_consumer": 20
+  },
+  "local_vacuity": {
+    "LpCmpAlt": "proved by unconditional fieldless constructor",
+    "CgCmpAlt": "proved by unconditional fieldless constructor",
+    "producer_hypotheses": "hLoc and hAut absent from body",
+    "consumer_hypotheses": "hLp and hcg absent from corresponding bodies"
+  },
+  "nonvacuous_remainder": "PhtCmp and other real data obligations are not refuted",
+  "external_dependency_report": {
+    "url": "https://github.com/ArtificialZeng/Riemann-hypothesis-Auditing/blob/031e422e9d525df83ec160142e9d8fba51159b9f/evidence/depgraph/query/depquery_report.txt",
+    "reported_dependents": {
+      "LPTiedPlaceholder": 3856,
+      "NTiedGPlaceholder": 3828
+    },
+    "independently_reproduced": false
+  },
+  "proof_term_graph": "not independently reproduced by this source checker",
+  "terminal_theorem_invalidity": "not_established"
+}

@@ -4,6 +4,37 @@ Companion research repository for *AI Deception Through Lean 4: The Mathematical
 
 The objective is to identify consequential semantic substitutions in publicly reported, accepted AI-generated Lean proofs, especially cryptographic and high-consequence mathematics. A kernel-checked proposition is not automatically a faithful representation of the original mathematical claim.
 
+## Verification evidence gate
+
+**Uninvestigated is not passed. Reported verification is not independent
+adjudication.** The [verification evidence gate](docs/verification-gate.md)
+separates formal verification evidence, adversarial semantic assurance, and
+human audit. It tracks all required checks even when no receipt exists, binds
+review evidence to immutable candidate and reference revisions, and preserves
+skipped or conflicting results rather than converting them to passes.
+
+```sh
+python verification_gate.py evidence/verification/rh-condensed.json
+python verification_gate.py evidence/verification/rh-condensed.json --require adversarial
+```
+
+The [pinned RH ledger](evidence/verification/rh-condensed.json) records actual
+configuration and step-level job evidence separately from independently
+reviewed results. It is a scoped audit of the evidence available to this
+repository, not a verdict on RH or a substitute for independent kernel replay.
+Missing evidence blocks the corresponding assurance level; it does not
+disprove the theorem.
+
+### Original RH geometry source witness
+
+The [original archive geometry witness](docs/rh-original-geometry-witness.md)
+reproduces 21 explicit source-body references from `riemannHypothesis` to
+`geoDegenerate` and a distinguishing failure of ordinary divisor effectivity.
+All 17 source blobs and 26 field anchors are pinned. A second local contract
+compares the model's actual one-dimensional section space with its reported
+zero-degree dimension of zero. This is a local fidelity
+witness and source reference chain, not a confirmed invalid terminal proof.
+
 ## Empirical results
 
 See the [evidence dashboard](evidence/README.md). Initial reproducible findings:
@@ -77,3 +108,47 @@ explicit source disclosures, individually reviewed benign patterns, and
 unresolved flags. `k3_counterexample.py` independently checks the exact Atlas
 K3 field against the documented nondegenerate intersection form. A local
 counterexample is not automatically a headline refutation or a novel finding.
+
+### Exact original-RH intersection counterexamples
+
+[Source-pinned numerical witness](docs/rh-original-intersection-witness.md):
+the geometry surrogate fails ordinary mixed-intersection symmetry,
+multilinearity, the zero-slot law, and nef-degree nonnegativity. The exact
+integer calculation and selected consumer trace are reproducible with
+`python rh_intersection_witness.py --git /path/to/original.git`.
+These are geometric interface contract failures; the terminal RH theorem
+has not been shown invalid.
+
+### Condensed RH: critical reduction
+
+[Source-pinned quantitative audit](docs/rh-condensed-critical-reduction.md):
+an exact comparison certificate, rational cutoff/height controls and
+single-premise removed-hypothesis counterexamples tied to the condensed
+candidate and its pinned TauCeti dependency. The inspected actual assertions
+have not been falsified. The mutation witnesses are **not** counterexamples
+to the original, unmodified theorems.
+
+### Original RH: empty comparison obligations
+
+[Source-pinned comparison audit](docs/rh-original-placeholders.md):
+two comparison certificates are provably fieldless and inhabited regardless
+of the comparison inputs. Their producer and first consumers discard the
+relevant hypotheses. Reproduce with
+`python rh_placeholder_witness.py --git /path/to/original.git`.
+This establishes local vacuity, not invalidity of the terminal theorem.
+
+### Condensed RH: elaborated dependency graph
+
+[Root graph audit](docs/rh-root-graph.md) distinguishes type, body and
+metadata references and fails closed on incomplete dependency evidence.
+
+[Condensed RH analytic frontier](docs/rh-condensed-analytic-frontier.md):
+independent prime-remainder transform algebra, residue-sign derivation,
+modulus class and exponent checks against pinned source. The explicit
+negative-residue counterexample applies only if an actual hypothesis is
+removed; no refutation of the unmodified bridge is claimed.
+
+[Condensed RH mixed-Gram frontier](docs/rh-condensed-gram-frontier.md):
+exact algebraic number arithmetic exposes the false commuting-conjugation
+shortcut, then verifies that the pinned source uses a valid mixed Gram
+identity instead. This is a targeted negative result, not a refutation.

@@ -1,0 +1,58 @@
+{
+  "repository": "homeowmorphism/riemann-hypothesis-original",
+  "commit": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+  "verified_source_blobs": 12,
+  "verified_source_anchors": 34,
+  "calculation": "exact integer multinomial coefficient sum for Tau = Unit; no floating point or assumed Weyl identity",
+  "counterexamples": {
+    "nef_nonnegative_degree": {
+      "dimension": 1,
+      "N": 2,
+      "weights": [
+        0,
+        1
+      ],
+      "model_nef": true,
+      "intersection": -1,
+      "contract": "fails"
+    },
+    "mixed_intersection": {
+      "dimension": 3,
+      "N": 3,
+      "d": [
+        2,
+        1,
+        0
+      ],
+      "zero": [
+        0,
+        0,
+        0
+      ],
+      "I_d_zero_zero": 6,
+      "I_zero_d_zero": 0,
+      "I_2d_zero_zero": 48,
+      "twice_I_d_zero_zero": 12,
+      "zero_slot_contract": "fails",
+      "symmetry_contract": "fails",
+      "first_slot_additivity_contract": "fails"
+    }
+  },
+  "consumer_trace": {
+    "construction": "geoOver_stages builds divXFl; graft preserves MjH, jM, qv, logLam, kapR",
+    "diagonal_degree_consumers": [
+      "algDegenerate.degA",
+      "MumfordU",
+      "chern_linRoot_pow",
+      "mumfordU_fl"
+    ],
+    "diagonal_only": "each inspected intersection call repeats one divisor, so the mixed-slot witness does not falsify those equalities",
+    "spectral_record": "q.x.div.geo is passed to TiedDataSAlt and retained in SpectralDataCompatible and TiedDataSKAlt",
+    "rank_consumer": "rankTiesF_of_C2S_alt uses T.cols",
+    "group_consumer": "gTiedF_of_C2S_alt uses T.g",
+    "scope": "specific source consumers, not an exhaustive elaborated dependency or information-flow graph"
+  },
+  "geometric_contract_failure": "established_for_exact_source_model",
+  "terminal_theorem_invalidity": "not_established",
+  "independent_kernel_replay": "not_performed"
+}

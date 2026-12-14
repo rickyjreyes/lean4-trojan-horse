@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "projects": {
+    "rh2": {
+      "repository": "leanprover-community/riemann-hypothesis",
+      "commit": "f9db1db38bef7363accb37c41074459f41900a96"
+    },
+    "tau": {
+      "repository": "TauCetiProject/TauCeti",
+      "commit": "1fb0789b2d6f20cffded6f99a9f4739c45dbb791"
+    }
+  },
+  "sources": [
+    {
+      "project": "rh2",
+      "path": "src/Main.lean",
+      "sha": "6feb2eac1ed5fe318526ae74b89f92bc83be8c9f",
+      "anchors": [
+        [
+          9,
+          "riemannHypothesis : RiemannHypothesis"
+        ]
+      ]
+    },
+    {
+      "project": "rh2",
+      "path": "src/New/Reduction/Zeros/PrimeError.lean",
+      "sha": "03e7f2d2d74baca7e62f66fa8b349494bd0a190a",
+      "anchors": [
+        [
+          217,
+          "s / (\u03c6 q * (s - 1)) + logDerivMean"
+        ],
+        [
+          245,
+          "((logDerivMean d q s / s - re (logDerivMean d q 1)) / (s - 1))"
+        ],
+        [
+          332,
+          "\u03c6 q / (\u03c1 * (1 - \u03c1))"
+        ],
+        [
+          372,
+          "hF_one : F 1 = 0"
+        ]
+      ]
+    },
+    {
+      "project": "rh2",
+      "path": "src/New/Reduction/Zeros/Criterion.lean",
+      "sha": "63bfd316fc4c48cb68a2c2514db89439c3b31680",
+      "anchors": [
+        [
+          68,
+          "hreal x hx"
+        ],
+        [
+          76,
+          "polar.landau"
+        ],
+        [
+          103,
+          "exists_entireL_legendreTwist_ne_zero"
+        ],
+        [
+          115,
+          "rw [twisted_order"
+        ],
+        [
+          117,
+          "rw [twisted_order"
+        ]
+      ]
+    },
+    {
+      "project": "rh2",
+      "path": "src/Lib/Analytic/Landau.lean",
+      "sha": "93737ffae1346390114a16e9f828b757f69757e2",
+      "anchors": [
+        [
+          57,
+          "hr : \u2200 x"
+        ],
+        [
+          58,
+          "hE_le : \u2200\u1da0"
+        ],
+        [
+          71,
+          "hasLaplace_toMeromorphicNFOn_of_ae_le_exp hg"
+        ]
+      ]
+    },
+    {
+      "project": "rh2",
+      "path": "src/Lib/Analytic/EntireLFunction.lean",
+      "sha": "c03e2f954c3669557d8646dd249cf75988461ece",
+      "anchors": [
+        [
+          59,
+          "def IsPolar"
+        ],
+        [
+          25,
+          "TauCeti.HasLaplace"
+        ],
+        [
+          62,
+          "TauCeti.HasLaplace"
+        ],
+        [
+          89,
+          "TauCeti.HasLaplace"
+        ],
+        [
+          64,
+          "-1 \u2264 meromorphicOrderAt"
+        ],
+        [
+          98,
+          "-1 \u2264 meromorphicOrderAt"
+        ],
+        [
+          65,
+          "meromorphicTrailingCoeffAt"
+        ],
+        [
+          107,
+          "meromorphicTrailingCoeffAt"
+        ]
+      ]
+    },
+    {
+      "project": "rh2",
+      "path": "src/Lib/Analytic/QuadraticTwist.lean",
+      "sha": "9f7b4ad72edd0e190ed1074cd4ef8f5313a9eb3b",
+      "anchors": [
+        [
+          807,
+          "lemma exists_entireL_legendreTwist_ne_zero"
+        ],
+        [
+          816,
+          "Nat.infinite_setOf_prime_and_eq_mod_and_notMem_of_ncard_isBigO"
+        ]
+      ]
+    },
+    {
+      "project": "rh2",
+      "path": "src/New/Reduction/OneSidedBound.lean",
+      "sha": "e10de9fbb4edc5f0e8df203f07fc67b2ec4c95d1",
+      "anchors": [
+        [
+          205,
+          "min (1 / 200) (\u03b5 / 6)"
+        ],
+        [
+          239,
+          "9240 * q - 1"
+        ],
+        [
+          245,
+          "h_two.mul_right"
+        ],
+        [
+          251,
+          "\u03b2 - 1 = -1 / 2 + (\u03b2 - 1 / 2)"
+        ],
+        [
+          260,
+          "left_ne_zero_of_mul"
+        ]
+      ]
+    },
+    {
+      "project": "tau",
+      "path": "TauCeti/Analysis/LaplaceTransform/Meromorphic.lean",
+      "sha": "02878b0bb21c64e4197f6b3b28e41fcc8af1dedf",
+      "anchors": [
+        [
+          76,
+          "theorem hasLaplace_toMeromorphicNFOn_or_exists_rightmost_real_pole"
+        ],
+        [
+          191,
+          "theorem hasLaplace_toMeromorphicNFOn_or_exists_rightmost_real_pole"
+        ],
+        [
+          250,
+          "theorem hasLaplace_toMeromorphicNFOn_of_ae_le_exp"
+        ]
+      ]
+    }
+  ]
+}

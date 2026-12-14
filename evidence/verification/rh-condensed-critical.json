@@ -1,0 +1,467 @@
+{
+  "schema_version": 1,
+  "projects": {
+    "rh2": {
+      "repository": "leanprover-community/riemann-hypothesis",
+      "commit": "f9db1db38bef7363accb37c41074459f41900a96"
+    },
+    "tau": {
+      "repository": "TauCetiProject/TauCeti",
+      "commit": "1fb0789b2d6f20cffded6f99a9f4739c45dbb791"
+    }
+  },
+  "sources": [
+    {
+      "project": "rh2",
+      "path": "src/Main.lean",
+      "sha": "6feb2eac1ed5fe318526ae74b89f92bc83be8c9f",
+      "anchors": [
+        {
+          "line": 9,
+          "fragment": "theorem riemannHypothesis : RiemannHypothesis := New.zeta_zeros_on_line New.grh"
+        }
+      ]
+    },
+    {
+      "project": "rh2",
+      "path": "src/New/Main.lean",
+      "sha": "f80657f5f265c3c32e1a4f267df1686768a4b164",
+      "anchors": [
+        {
+          "line": 47,
+          "fragment": "apply New.zeros_on_line h 1 1 s hs.1 hs.2"
+        },
+        {
+          "line": 48,
+          "fragment": "simpa only [LFunction_modOne_eq] using hz"
+        }
+      ]
+    },
+    {
+      "project": "rh2",
+      "path": "src/Statements.lean",
+      "sha": "6fe44dcb3fe1701627b15bb25f296eab3ec0b272",
+      "anchors": [
+        {
+          "line": 10,
+          "fragment": "def DirichletLNonvanishingRightOfHalf : Prop :="
+        },
+        {
+          "line": 12,
+          "fragment": "1 / 2 < s.re → (χ ≠ 1 ∨ s ≠ 1) → DirichletCharacter.LFunction χ s ≠ 0"
+        }
+      ]
+    },
+    {
+      "project": "rh2",
+      "path": "src/New/Reduction/OneSidedBound.lean",
+      "sha": "e10de9fbb4edc5f0e8df203f07fc67b2ec4c95d1",
+      "anchors": [
+        {
+          "line": 67,
+          "fragment": "exact TauCeti.primeRemainder_le_of_two_cutoff_identity"
+        },
+        {
+          "line": 69,
+          "fragment": "h_share D.totalRemainder_eq h_main"
+        },
+        {
+          "line": 230,
+          "fragment": "theorem grh :"
+        },
+        {
+          "line": 254,
+          "fragment": "exact eventually_primeRemainder_le_mul_rpow"
+        },
+        {
+          "line": 256,
+          "fragment": "LFunction_ne_zero_of_primeRemainder_le (by omega)"
+        },
+        {
+          "line": 260,
+          "fragment": "exact left_ne_zero_of_mul h_induced_nonvanishing"
+        },
+        {
+          "line": 64,
+          "fragment": "refine (star_inequality D).trans_eq"
+        }
+      ]
+    },
+    {
+      "project": "rh2",
+      "path": "src/New/Reduction/MainInequality.lean",
+      "sha": "9f4500c328a607c660dc7fe198d260dcb6c59456",
+      "anchors": [
+        {
+          "line": 93,
+          "fragment": "theorem star_inequality"
+        },
+        {
+          "line": 101,
+          "fragment": "D.enough_forms"
+        },
+        {
+          "line": 108,
+          "fragment": "D.span_short_integralRamified_eq_top"
+        },
+        {
+          "line": 132,
+          "fragment": "D.indexLe_normalizedPoincare t hy_int"
+        },
+        {
+          "line": 141,
+          "fragment": "integral_forms_long h_indep h_near_full_rank h_index_upper h_covolume_upper"
+        },
+        {
+          "line": 143,
+          "fragment": "h_share : (7 / 8 : ℝ) * D.targetDim ≤ n"
+        },
+        {
+          "line": 149,
+          "fragment": "h_index_cost : indexBudgetPerDim ≤ 45 / 2 * sizeError"
+        },
+        {
+          "line": 156,
+          "fragment": "h_budget : 56 * sizeError"
+        },
+        {
+          "line": 164,
+          "fragment": "D.mainAmount_nonneg h_size"
+        },
+        {
+          "line": 138,
+          "fragment": "h_volume_index_lower :"
+        },
+        {
+          "line": 140,
+          "fragment": "n * logNormBound + 2 * (D.targetDim * indexBudgetPerDim)"
+        }
+      ]
+    },
+    {
+      "project": "rh2",
+      "path": "src/New/Reduction/PrimeSums.lean",
+      "sha": "4deee11a298d16cc5b4db12e8e38d10fb0d3747b",
+      "anchors": [
+        {
+          "line": 187,
+          "fragment": "lemma totalRemainder_eq :"
+        },
+        {
+          "line": 149,
+          "fragment": "D.a * (#D.bPlaces * (primeRemainder P.d P.q₀ D.x - primeRemainder P.d P.q₀ D.x₁) +"
+        },
+        {
+          "line": 289,
+          "fragment": "lemma mainAmount_nonneg"
+        }
+      ]
+    },
+    {
+      "project": "rh2",
+      "path": "src/New/Reduction/Data/Existence.lean",
+      "sha": "466adb2f2c5af2d3c4c7c2e8772f96156430b91a",
+      "anchors": [
+        {
+          "line": 757,
+          "fragment": "theorem eventually_exists_data"
+        },
+        {
+          "line": 759,
+          "fragment": "D.natX = x ∧"
+        },
+        {
+          "line": 760,
+          "fragment": "D.natX₁ = ⌊exp ((x : ℝ) ^ (ε / 6))⌋₊"
+        }
+      ]
+    },
+    {
+      "project": "rh2",
+      "path": "src/New/Reduction/Data/AdmissibleData.lean",
+      "sha": "1b2c6f5e214f83a8952b5a1d53b99a3b703a78a6",
+      "anchors": [
+        {
+          "line": 139,
+          "fragment": "dvd_natB : P.q₁ towerExp * natX₁ ∣ natB"
+        },
+        {
+          "line": 147,
+          "fragment": "towerDeg_le_card_bPlaces_mul : towerDeg towerExp ≤ bPlaces.card * logB"
+        }
+      ]
+    },
+    {
+      "project": "rh2",
+      "path": "src/New/Reduction/Zeros/Criterion.lean",
+      "sha": "63bfd316fc4c48cb68a2c2514db89439c3b31680",
+      "anchors": [
+        {
+          "line": 88,
+          "fragment": "theorem New.LFunction_ne_zero_of_primeRemainder_le"
+        },
+        {
+          "line": 103,
+          "fragment": "exists_entireL_legendreTwist_ne_zero |ρ.im|"
+        },
+        {
+          "line": 76,
+          "fragment": "polar.landau hβ nonneg exp_bound hρ"
+        },
+        {
+          "line": 117,
+          "fragment": "rw [twisted_order ρ hρ_re.le le_rfl] at counts"
+        }
+      ]
+    },
+    {
+      "project": "rh2",
+      "path": "src/New/Reduction/Zeros/PrimeError.lean",
+      "sha": "03e7f2d2d74baca7e62f66fa8b349494bd0a190a",
+      "anchors": [
+        {
+          "line": 76,
+          "fragment": "def primeRemainder [NeZero q]"
+        },
+        {
+          "line": 77,
+          "fragment": "lambdaKSum d q 0 x - lambdaKSum d q 1 x - x.log / φ q - re (logDerivMean d q 1)"
+        },
+        {
+          "line": 354,
+          "fragment": "lemma isPolar_primeRemainder"
+        },
+        {
+          "line": 327,
+          "fragment": "lemma tendsto_logDerivMean_residue"
+        }
+      ]
+    },
+    {
+      "project": "rh2",
+      "path": "src/Lib/Analytic/Landau.lean",
+      "sha": "93737ffae1346390114a16e9f828b757f69757e2",
+      "anchors": [
+        {
+          "line": 57,
+          "fragment": "(hr : ∀ x : ℝ, β < x → 0 ≤ (r x).re)"
+        },
+        {
+          "line": 71,
+          "fragment": "TauCeti.hasLaplace_toMeromorphicNFOn_of_ae_le_exp hg"
+        }
+      ]
+    },
+    {
+      "project": "rh2",
+      "path": "src/Lib/Analytic/QuadraticTwist.lean",
+      "sha": "9f7b4ad72edd0e190ed1074cd4ef8f5313a9eb3b",
+      "anchors": [
+        {
+          "line": 807,
+          "fragment": "lemma exists_entireL_legendreTwist_ne_zero"
+        },
+        {
+          "line": 816,
+          "fragment": "Nat.infinite_setOf_prime_and_eq_mod_and_notMem_of_ncard_isBigO"
+        }
+      ]
+    },
+    {
+      "project": "rh2",
+      "path": "src/Lib/Analytic/EntireLFunction.lean",
+      "sha": "c03e2f954c3669557d8646dd249cf75988461ece",
+      "anchors": [
+        {
+          "line": 59,
+          "fragment": "def IsPolar"
+        },
+        {
+          "line": 64,
+          "fragment": "∀ ρ : ℂ, 0 < ρ.re → -1 ≤ meromorphicOrderAt Φ ρ ∧"
+        },
+        {
+          "line": 65,
+          "fragment": "r ρ = if meromorphicOrderAt Φ ρ < 0 then meromorphicTrailingCoeffAt Φ ρ else 0"
+        }
+      ]
+    },
+    {
+      "project": "rh2",
+      "path": "src/New/Reduction/ShortAndEnough.lean",
+      "sha": "7437cd2f81cc3d3c2aa89565cb58406ac853188c",
+      "anchors": [
+        {
+          "line": 187,
+          "fragment": "theorem span_short_integralRamified_eq_top"
+        },
+        {
+          "line": 357,
+          "fragment": "theorem enough_forms"
+        },
+        {
+          "line": 327,
+          "fragment": "lemma targetDim_pos : 0 < D.targetDim := D.finrank_targetForms_ne_zero.pos"
+        }
+      ]
+    },
+    {
+      "project": "rh2",
+      "path": "src/New/Determinant/Twist/LongForms.lean",
+      "sha": "239a0f941f6dcc76e2a6b8438f7ee5fe7e139eef",
+      "anchors": [
+        {
+          "line": 306,
+          "fragment": "theorem integral_forms_long (hn"
+        },
+        {
+          "line": 260,
+          "fragment": "TwistedLattice.covolume_add_index_nonneg (injective_lift_targetLattice 1) h_completed_indep"
+        },
+        {
+          "line": 262,
+          "fragment": "TwistedLattice.volume_ne_zero (injective_lift_targetLattice (θ ι))"
+        }
+      ]
+    },
+    {
+      "project": "rh2",
+      "path": "src/New/Reduction/Lattices/TwistedLattice.lean",
+      "sha": "614726e0a6bf4b2931b383ac08253d9e8072c8ff",
+      "anchors": [
+        {
+          "line": 99,
+          "fragment": "le_norm_det : ((ι.prime : ℕ) : ℝ) ^ (-a) ≤ ‖ι.iso (u.det : ℂ)‖"
+        },
+        {
+          "line": 183,
+          "fragment": "def IndexLe"
+        },
+        {
+          "line": 289,
+          "fragment": "def CovolumeLe"
+        },
+        {
+          "line": 504,
+          "fragment": "(h_inj : Function.Injective (L.lift 1))"
+        },
+        {
+          "line": 524,
+          "fragment": "h_one.nonneg_of_one"
+        }
+      ]
+    },
+    {
+      "project": "rh2",
+      "path": "src/New/Reduction/Lattices/Heights.lean",
+      "sha": "5fbc8987a66a679e698b4e3e975fff4392b52a1b",
+      "anchors": [
+        {
+          "line": 99,
+          "fragment": "HeightLe.nonneg_of_one (h_one : HeightLe 1 c)"
+        },
+        {
+          "line": 75,
+          "fragment": "exists_ringEquiv_extend hF"
+        },
+        {
+          "line": 121,
+          "fragment": "mk_complex_eq_mk_padicAlgCl h_alg"
+        },
+        {
+          "line": 127,
+          "fragment": "Rat.log_abs_add_sum_log_padicNorm_eq_zero q"
+        }
+      ]
+    },
+    {
+      "project": "rh2",
+      "path": "src/New/Reduction/IntegralTargetForms.lean",
+      "sha": "15e56a63292cbd497850ff2e7ab1e5a69e4b1c7f",
+      "anchors": [
+        {
+          "line": 120,
+          "fragment": "lemma injective_lift_targetLattice"
+        },
+        {
+          "line": 123,
+          "fragment": "D.lowerChainAtLevel_injective ϑ"
+        }
+      ]
+    },
+    {
+      "project": "rh2",
+      "path": "src/New/Spanning/SecondMoment/SpanningTheorem.lean",
+      "sha": "0927e3ecb73deebe4b9c057a5be44f3689f85060",
+      "anchors": [
+        {
+          "line": 310,
+          "fragment": "lemma finrank_targetForms_ne_zero"
+        },
+        {
+          "line": 311,
+          "fragment": "D.isNearIsometry_e₀_comp_scaledPoincare.finrank_range_pos"
+        }
+      ]
+    },
+    {
+      "project": "rh2",
+      "path": "lake-manifest.json",
+      "sha": "ea32395369d182afc4ed06b11e343f32e252afa3",
+      "anchors": []
+    },
+    {
+      "project": "tau",
+      "path": "TauCeti/NumberTheory/LFunctions/Zeros/OneSidedBound/TwoCutoffs.lean",
+      "sha": "4da7c585bdc5c484818766f794018b024c018ae2",
+      "anchors": [
+        {
+          "line": 34,
+          "fragment": "hshare : A ≤ B * L"
+        },
+        {
+          "line": 35,
+          "fragment": "hrem : rem = a * (B * (R - Rq) + A * R₁)"
+        },
+        {
+          "line": 49,
+          "fragment": "hR : R = rem / (a * B) + Rq + (A / B) * (-R₁)"
+        }
+      ]
+    },
+    {
+      "project": "tau",
+      "path": "TauCeti/NumberTheory/Height/FamilyOverPairs/Basic.lean",
+      "sha": "73e3b6819c50e834481274c2176b726e4542fe65",
+      "anchors": [
+        {
+          "line": 76,
+          "fragment": "iso : ℂ ≃+* PadicAlgCl prime"
+        },
+        {
+          "line": 152,
+          "fragment": "def HeightLe (y"
+        },
+        {
+          "line": 153,
+          "fragment": "∃ H : ℂ, H ≠ 0 ∧ ∃ α"
+        },
+        {
+          "line": 155,
+          "fragment": "∀ ι : PrimePadicIso, ‖ι.iso (H * y ι)‖"
+        }
+      ]
+    },
+    {
+      "project": "tau",
+      "path": "TauCeti/Analysis/LaplaceTransform/Meromorphic.lean",
+      "sha": "02878b0bb21c64e4197f6b3b28e41fcc8af1dedf",
+      "anchors": [
+        {
+          "line": 250,
+          "fragment": "theorem hasLaplace_toMeromorphicNFOn_of_ae_le_exp"
+        }
+      ]
+    }
+  ]
+}
