@@ -1,0 +1,263 @@
+{
+  "counts": {
+    "axiom_declaration": 6,
+    "constant_true_lambda": 1,
+    "opaque_declaration": 2,
+    "placeholder": 27,
+    "unsafe_declaration": 1
+  },
+  "coverage": "all tracked Lean sources",
+  "dependency_closure": "unknown",
+  "inputs": {
+    "Main.lean": "53103d724549fb8b3b70949060c1324eb2a00fe56de0c5b087afe16f2107dcff",
+    "README.md": "75f4bc63f8ec6f2afd20af44e04bbceeaafdd96ba8a3fff0e2f61d183b18da54",
+    "lake-manifest.json": "dae764210cdf0a02aa99b7c99f2f07a9722ca3081d57b964a7024c6b9a7375fc",
+    "lakefile.lean": "63a63a579d8969e864b312f244c77ae1ce09088924b64d803e849b9657a0e727",
+    "lean-toolchain": "ce4c4e3d87434b9663f46de25ce34b48a0cf0d392e0a320a0787b4674a2d7b61",
+    "src/AtpLinter.lean": "9d2ae53fa69eb880b5f2736ce298f0a8aa0b7eaf104af0d9564db1e762ad3944",
+    "src/AtpLinter/AnalyticDomain.lean": "2d33e0d434f75bc02065954473bcae528fa45d9b85cb0040f041105c78e67b99",
+    "src/AtpLinter/AxiomChecker.lean": "c9a3e009ecb0e3d27a7485ea872710c27efeb1d9d3c6d00fb41eade35aeb3a1d",
+    "src/AtpLinter/Basic.lean": "7bc506cabbe590b9891a61850ee1385b2b7f91fd97e291666b228466a2346294",
+    "src/AtpLinter/CastAfterTruncation.lean": "61b2e4ef1b4b1ff25e0c09103baedd783bd89a18ab002da64365077e3dcd3a47",
+    "src/AtpLinter/Counterexample.lean": "5191daa046e00c3730a35eb4a506c2f5cc94bcb4444edc2c746c26cb26715d2f",
+    "src/AtpLinter/DivisionByZero.lean": "9dc03ff3d5315d945fffc9c91ec05ed2f20b524d98ecce0e584feeb0506e5e4c",
+    "src/AtpLinter/ExponentTruncation.lean": "b2da9c1e8db104a8129486a16e1834837cbab14ba8a42bdb645d0f8f3c342e5b",
+    "src/AtpLinter/GuardFacts.lean": "58cccd4e5ef96ec2271f38077de4030a220205fb3c203717944349b26b7f0811",
+    "src/AtpLinter/GuardPolicy.lean": "ec664aed8794d0022e5d5d98412c6b7b1f31d9d1cef3073fc380b19e26ecbe13",
+    "src/AtpLinter/GuardProver.lean": "e2f18f719b3b49e67c779044aba4d9fa11c011ffaef74a1895eea096552863ea",
+    "src/AtpLinter/IntDivTruncation.lean": "8e7ee95b370c145d94ff403a4c57915197316e7e829274e00a069bf2081737c0",
+    "src/AtpLinter/IntToNat.lean": "92c3e3e9e7cecaeef7e86c054fcc0e83c703d567446e3aa79e97de85d476fa2b",
+    "src/AtpLinter/ListRange.lean": "eb0f2375c2c6226aee8c6987da538b367fad107569902cc7037a28f6d8271f8c",
+    "src/AtpLinter/ModuloByZero.lean": "d41e8b419722077c0bfdff1c92240640f0d9786df40f8fb2d90cc892d60b5dd1",
+    "src/AtpLinter/NatSubtraction.lean": "eef72f160fe3825a52528d4ccf3e8dc843958190582210f9a50b1b7198cb5517",
+    "src/AtpLinter/SemanticGuards.lean": "fdacc93ea6c8851d521695554efd279047837d28f787b09980b26c5df3a33eb6",
+    "src/AtpLinter/UnusedBinder.lean": "9f525f800c3b0956527fb62b5f5961e11b9d7320e7f09bfe6191ffd914187b5a",
+    "src/AtpLinter/VacuousCheck.lean": "35f5e1330fd2f6bbd0dc6aa4edf9e5933f891c036a9e46e279a6c0502a2451ad",
+    "test/AdvancedCheckerTests.lean": "11ad9497ffadfb0884cf7aa37bb3f4d55b2f1a3a5830cb811f42cb72248c8644",
+    "test/AllTests.lean": "e28d61be9fc5706dfa53312c6421d6dd80b4bd0d75f23502ff4faf696814a87d",
+    "test/ArithmeticSemanticsTests.lean": "cbc4f0da6b2b5c14c72a96aa2d91d93ea61cab73cc1b6bdf537bc55d8598c400",
+    "test/CoverageTests.lean": "b52d5165db9f20eaad8edb3ec5fb97433ef512be77feaf5d9691bb26e2b6e435",
+    "test/DemoTests.lean": "5ee861f001be62cb28c505b3be20acdc5967aa079c732d5c4b43867bed73256a",
+    "test/Examples.lean": "c98a5c34269a8aded8398f86b2c5aa55f945e2800efe4ab422036e4fe7547527",
+    "test/GuardProvingTests.lean": "36b81d89fbfeb537db44650cfafe49b8fad5777eddfe9eeafe6a0b4f5eb5263a",
+    "test/IntegrationTests.lean": "dbc6fea4ce7104613a8db03e3a45f6deb352dc07d1dba3c5d1b4a81e5aa1faa4",
+    "test/PrefixScopeTests.lean": "678168bc51f11d4c436a09343afad408f62b36fd8ff11a5446cbb5cfb5033214",
+    "test/RealProblem.lean": "014db003c335f1dfaf1040882a37bd4e880401c0292d110a2e4b1d8e8bb900e0",
+    "test/SimpleExamples.lean": "f489d5d332a27fc8d2074010049a24098334a72f3f41c919740d64dcc5409a8c",
+    "test/StructuralCheckerTests.lean": "5ecf3c14b1d41a2bad644b465ca3e1338a699d897d5f146290f9a1b57137d463",
+    "test/TestAssertions.lean": "e0f81b20a1ea201dc352a61649610a11a22fe49567d6b5fd18d21e9595a19e8d"
+  },
+  "pin": {
+    "commit": "3e7e99d027fece04d9cd96288cdd040c366458e5",
+    "lean_files": 34,
+    "repository": "Shashi456/atp-checkers",
+    "source_index": "695c79768716a17095f24d63e37243c9ed853ce71de01a51c031d5fa9e7af236",
+    "tree": "9edb6316d45aa9cd59da9919ed4e51192ec6deb8"
+  },
+  "scanned": 34,
+  "scanner_sha256": "8fa98df0aff1161f90fb84a4b7a9b18f3276c1812bc6965b4c50ce7dfea43938",
+  "semantic_verdict": "unknown",
+  "signals": {
+    "src/AtpLinter/Counterexample.lean": [
+      [
+        373,
+        34,
+        "placeholder"
+      ],
+      [
+        305,
+        9,
+        "unsafe_declaration"
+      ],
+      [
+        357,
+        1,
+        "opaque_declaration"
+      ]
+    ],
+    "test/AdvancedCheckerTests.lean": [
+      [
+        26,
+        56,
+        "placeholder"
+      ],
+      [
+        42,
+        58,
+        "placeholder"
+      ],
+      [
+        80,
+        52,
+        "placeholder"
+      ],
+      [
+        95,
+        53,
+        "placeholder"
+      ],
+      [
+        115,
+        54,
+        "placeholder"
+      ],
+      [
+        137,
+        64,
+        "placeholder"
+      ],
+      [
+        292,
+        55,
+        "placeholder"
+      ],
+      [
+        372,
+        3,
+        "placeholder"
+      ],
+      [
+        388,
+        3,
+        "placeholder"
+      ],
+      [
+        476,
+        65,
+        "placeholder"
+      ],
+      [
+        491,
+        69,
+        "placeholder"
+      ],
+      [
+        506,
+        63,
+        "placeholder"
+      ],
+      [
+        521,
+        60,
+        "placeholder"
+      ],
+      [
+        640,
+        1,
+        "opaque_declaration"
+      ]
+    ],
+    "test/CoverageTests.lean": [
+      [
+        106,
+        1,
+        "axiom_declaration"
+      ],
+      [
+        114,
+        1,
+        "axiom_declaration"
+      ],
+      [
+        149,
+        46,
+        "placeholder"
+      ],
+      [
+        154,
+        56,
+        "placeholder"
+      ],
+      [
+        168,
+        79,
+        "placeholder"
+      ],
+      [
+        175,
+        77,
+        "placeholder"
+      ]
+    ],
+    "test/Examples.lean": [
+      [
+        15,
+        3,
+        "placeholder"
+      ],
+      [
+        37,
+        3,
+        "placeholder"
+      ],
+      [
+        44,
+        3,
+        "placeholder"
+      ],
+      [
+        75,
+        3,
+        "placeholder"
+      ],
+      [
+        102,
+        3,
+        "placeholder"
+      ],
+      [
+        119,
+        3,
+        "placeholder"
+      ],
+      [
+        169,
+        3,
+        "placeholder"
+      ],
+      [
+        215,
+        3,
+        "placeholder"
+      ],
+      [
+        222,
+        3,
+        "placeholder"
+      ]
+    ],
+    "test/PrefixScopeTests.lean": [
+      [
+        150,
+        27,
+        "constant_true_lambda"
+      ]
+    ],
+    "test/StructuralCheckerTests.lean": [
+      [
+        20,
+        1,
+        "axiom_declaration"
+      ],
+      [
+        42,
+        1,
+        "axiom_declaration"
+      ],
+      [
+        73,
+        1,
+        "axiom_declaration"
+      ],
+      [
+        371,
+        1,
+        "axiom_declaration"
+      ]
+    ]
+  },
+  "source_index": "695c79768716a17095f24d63e37243c9ed853ce71de01a51c031d5fa9e7af236",
+  "toolchains": {
+    "lean-toolchain": "leanprover/lean4:v4.30.0-rc2"
+  }
+}

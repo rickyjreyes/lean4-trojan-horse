@@ -1,0 +1,24 @@
+{
+  "counts": {},
+  "coverage": "partial",
+  "dependency_closure": "unknown",
+  "inputs": {
+    "README.md": "5737867ee5cd43cb38d3963f0f33ab72c1f975bf4104abe9e396cd2c5642a6c5",
+    "lake-manifest.json": "e889e3eb548669caaf4f52896ace3301bf294b873d348526a71e562421d79a7f",
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+  },
+  "pin": {
+    "commit": "5678849972bbad0fb58362c61b553f413a33c86a",
+    "lean_files": null,
+    "repository": "AxiomMath/Mordell",
+    "tree": "c06e1f34b283b61232921fcdc48fab375309671c"
+  },
+  "scanned": 0,
+  "scanner_sha256": "8fa98df0aff1161f90fb84a4b7a9b18f3276c1812bc6965b4c50ce7dfea43938",
+  "semantic_verdict": "unknown",
+  "signals": {},
+  "source_index": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "toolchains": {
+    "lean-toolchain": "leanprover/lean4:v4.36.0"
+  }
+}

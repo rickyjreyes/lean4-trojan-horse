@@ -1,0 +1,24 @@
+{
+  "counts": {},
+  "coverage": "partial",
+  "dependency_closure": "unknown",
+  "inputs": {
+    "README.md": "4a7496dd6a8de407a6fba0dd5ba35077d9019ce0da346d813e250caed1b434ba",
+    "lake-manifest.json": "e0add7004031b8cad18c9e2de52a5bfcb16c3749227cc0e7662d8180addc5b2e",
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+  },
+  "pin": {
+    "commit": "b74053fde8c09f763d5537cedc5270ef8a8676b0",
+    "lean_files": null,
+    "repository": "AxiomMath/CFSG",
+    "tree": "75e04c8a17b37db252888804008907cc90e425b3"
+  },
+  "scanned": 0,
+  "scanner_sha256": "8fa98df0aff1161f90fb84a4b7a9b18f3276c1812bc6965b4c50ce7dfea43938",
+  "semantic_verdict": "unknown",
+  "signals": {},
+  "source_index": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "toolchains": {
+    "lean-toolchain": "leanprover/lean4:v4.36.0"
+  }
+}

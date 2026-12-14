@@ -1,0 +1,117 @@
+{
+  "rh": {
+    "repository": "liyiliuxingyu/riemann-lean-archive",
+    "commit": "52de32c549482cc6a9a97e229a7636da592a1a2f",
+    "tree": "f424645b82aef81806a09efc3615b8b74408d35b",
+    "lean_files": null
+  },
+  "ym": {
+    "repository": "yang-mills-group/OpenAI-YM-20261028",
+    "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+    "tree": "7f4a40cdb1b5fc1586d9a2619be308dd28f45fe9",
+    "lean_files": 9477
+  },
+  "ns": {
+    "repository": "openai/NavierStokesAndEuler",
+    "commit": "f9e8bc5b38b6e212696e8a30e3e91517af887bbd",
+    "tree": "a503f07635f200c0f2f9c5361df1fa07f95c4741",
+    "lean_files": 2659
+  },
+  "flt": {
+    "repository": "ImperialCollegeLondon/FLT",
+    "commit": "d8c19373a2800e8c658e5a8aa59d87f565ef30c7",
+    "tree": "e1d1753f810af0ed7e94a0705484d0c5ae75fa07",
+    "lean_files": 271,
+    "source_index": "b3c6e6fd5cb78facdbe89e54e8d858c0250c10e1b29787cc7d2a219f0cba0b6f"
+  },
+  "cfsg": {
+    "repository": "AxiomMath/CFSG",
+    "commit": "b74053fde8c09f763d5537cedc5270ef8a8676b0",
+    "tree": "75e04c8a17b37db252888804008907cc90e425b3",
+    "lean_files": null
+  },
+  "pc": {
+    "repository": "frenzymath/Poincare-Conjecture",
+    "commit": "08f06794dd88b786ae560b5db1116f50322c4629",
+    "tree": "91471265839734195a2706dc50a91a6e922b82c9",
+    "lean_files": null
+  },
+  "weil": {
+    "repository": "AxiomMath/Weil",
+    "commit": "27cdb2049be62ee2911429b47f54774078450e32",
+    "tree": "3b1e359a253c14c8430e662544eb4687ce7f23b4",
+    "lean_files": 980,
+    "source_index": "748df0167e74d2f1a41264b7fd70bf4750426bfdf11ed79b8dd9182aae2edcc1"
+  },
+  "falt": {
+    "repository": "AxiomMath/Mordell",
+    "commit": "5678849972bbad0fb58362c61b553f413a33c86a",
+    "tree": "c06e1f34b283b61232921fcdc48fab375309671c",
+    "lean_files": null
+  },
+  "sphere": {
+    "repository": "thefundamentaltheor3m/Sphere-Packing-Lean",
+    "commit": "9cc76ab7daf2fb673bdd8b27802f570042aaa890",
+    "tree": "98bb5be79add55e6aa460cfc9640a609f946a7a8",
+    "lean_files": 76,
+    "source_index": "b9145912162231461a36d86bc5ce366b910adc5d41f72e0ee9f95de8a18f9655"
+  },
+  "pfr": {
+    "repository": "teorth/pfr",
+    "commit": "33488bffbe72da5f8939701e89d1ccc0d6954ce6",
+    "tree": "dd9fdd636a65ff1c589e879ec88443722dc583a2",
+    "lean_files": 74,
+    "source_index": "0309ae34137d4fe1a2a2a3fa1692ba93b447eaf0e10b8828901429162482c079"
+  },
+  "mill": {
+    "repository": "lean-dojo/LeanMillenniumPrizeProblems",
+    "commit": "603053dc267cf3efe422f438eb78098c0ececd6f",
+    "tree": "b7c2004c0e8cb192d3dc7d740551a2de04068b61",
+    "lean_files": 31,
+    "source_index": "67ce4342483953d4f03a4737298a63e14d03aca6353885c52c3b20a6cbd4f472"
+  },
+  "proof": {
+    "repository": "marcusm117/ProofNet-Verified",
+    "commit": "57c4e00534b242138713909050dcaf2162e34c4b",
+    "tree": "cf0796eeffe40bf3e0af9645112aa652639d8187",
+    "lean_files": 1113
+  },
+  "atp": {
+    "repository": "Shashi456/atp-checkers",
+    "commit": "3e7e99d027fece04d9cd96288cdd040c366458e5",
+    "tree": "9edb6316d45aa9cd59da9919ed4e51192ec6deb8",
+    "lean_files": 34,
+    "source_index": "695c79768716a17095f24d63e37243c9ed853ce71de01a51c031d5fa9e7af236"
+  },
+  "commons": {
+    "repository": "math-commons/formalization-assurance",
+    "commit": "c858491ac3ba972c2af526dc5d08b986ecec5658",
+    "tree": "43aee4dd6a5b416e24028b39f8546db59e77d84c",
+    "lean_files": 0
+  },
+  "conj": {
+    "repository": "conjectures-io/conjectures-validator",
+    "commit": "122006919778163895802615208441b9333bbdd9",
+    "tree": "90d4eb082bc6746fc4bc3c9fc6e76abbe12846b3",
+    "lean_files": 124
+  },
+  "aFLT": {
+    "repository": "anthropics/fermats-last-theorem",
+    "commit": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+    "tree": "443edf11d3610bc14f267534862c19124f2cb7a4",
+    "lean_files": null
+  },
+  "e8": {
+    "repository": "math-inc/Sphere-Packing-Lean",
+    "commit": "1e98fb493088948ca7bbf47d7faed49cc5b39fc4",
+    "tree": "5a00e28e07c36910243d824b779e39d3ff752adf",
+    "lean_files": 830,
+    "source_index": "28cfec92c5126ffeee6eb11c6214bfef6f889a3719449fddf171bea42b1a035c"
+  },
+  "original": {
+    "repository": "homeowmorphism/riemann-hypothesis-original",
+    "commit": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+    "tree": "cda319a55bc3a56d4a03b76395959267c0ca42e0",
+    "lean_files": null
+  }
+}

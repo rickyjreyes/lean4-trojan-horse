@@ -1,0 +1,462 @@
+{
+  "counts": {
+    "axiom_declaration": 2,
+    "constant_boolean_lambda": 2,
+    "placeholder": 59
+  },
+  "coverage": "all tracked Lean sources",
+  "dependency_closure": "unknown",
+  "inputs": {
+    "README.md": "2cc2d2d07c36ae65597e9e779403a3cbb8c8fa81c6b00c37fe6777d03991942f",
+    "SpherePacking.lean": "03e56518acb735275b6228b30193185650d40a6a7333def12f19cb356b431274",
+    "SpherePacking/Basic/E8.lean": "0ab9e49606873beb85b6c5179a7533b24c64c0f179e605f5d75a20524a7cc581",
+    "SpherePacking/Basic/PeriodicPacking.lean": "5471470811cb9b64333c76ac6e952173565f4f01bfa925d643765d5427d6f96d",
+    "SpherePacking/Basic/SpherePacking.lean": "e659936c99004b29912ecd26d488511590184e50df60c9afbc5eb3e9ffe1a61a",
+    "SpherePacking/CohnElkies/LPBound.lean": "30910fa6e2eb817f90a880fcfdcfd96674ce62be2bf33e6cab70c45e4e359315",
+    "SpherePacking/CohnElkies/Prereqs.lean": "ebecaf1a1c7e37e302bea3a8ed208bb5d63704d9629aa2953affe69dc572057d",
+    "SpherePacking/ForMathlib/AtImInfty.lean": "c56ff4888953f662dd9dac423ac53f88ad97ab3500c4684473d1a8c347afa95c",
+    "SpherePacking/ForMathlib/Cusps.lean": "eb13bf00afc8dad7f0124f3ad8b321790a76f0014d26057c8eff308b86792b85",
+    "SpherePacking/ForMathlib/ENNReal.lean": "d140ac82727f9b36f19fb596ff5ced063a3ea9b9e375413a68b5af2494ead5cf",
+    "SpherePacking/ForMathlib/ENat.lean": "04628ed1154d4ab390b23013845074cb1e8ed8e3874c1144f3d586597d5d3726",
+    "SpherePacking/ForMathlib/Encard.lean": "c0ec9a0e97359409deb491fe7c8eee51de486abc94b82a3b14401ceefc2dd54e",
+    "SpherePacking/ForMathlib/Fourier.lean": "02a80e427cf05dcb2be6474c25bc5a07b39c85187e732a565570ba21459335aa",
+    "SpherePacking/ForMathlib/InvPowSummability.lean": "eb4be2ba5a8eab0d135334b300f3866f3827878f2ad6513b8edca00a6941a99d",
+    "SpherePacking/ForMathlib/MDifferentiableFunProp.lean": "07c66ce1491e6fa7eb5cdb5af63daae72fea933bf4f965b28945365ec0d40be6",
+    "SpherePacking/ForMathlib/QExpansionBounds.lean": "57348cbed3888ce8e0677c9e02bb1685f6c4313090e91c620b2114bdf66f466d",
+    "SpherePacking/ForMathlib/QSeriesBounds.lean": "fe273a03ede19cf1616877f97ff917381ea58328587171f8df20049bcd91b68e",
+    "SpherePacking/ForMathlib/RadialSchwartz/Basic.lean": "3a1064ad741233127f41902ccabddd90ef5ab9c639aa3b3986b52220f14db6b3",
+    "SpherePacking/ForMathlib/RadialSchwartz/Multidimensional.lean": "26a33e94192f422f8b11a66d61f6ff35b9cc4b9a6e8ee2d9d63249d51c0fdeaa",
+    "SpherePacking/ForMathlib/RadialSchwartz/SchwartzMap.lean": "6bc2d127b64c82a173c70c83e3e021715e8a708b73d6c699885a2f38bc639561",
+    "SpherePacking/ForMathlib/SlashActions.lean": "68e9f66caca538ea307ba0ddea6aae62aa81c9590b0aea640143c6dd397a5a5d",
+    "SpherePacking/ForMathlib/SpecificLimits.lean": "6f3330c8f9cb4f4ad33ecc071632433e9c5081830ad3e685493400adca12456c",
+    "SpherePacking/ForMathlib/VolumeOfBalls.lean": "876fe154a6439e0f091a3776a96a75b30e9c4ac347f8c2f0e9c3c70793fcb9a8",
+    "SpherePacking/ForMathlib/ZLattice.lean": "8ede890f8dac9e7d0c249dc0a09f84cda041d600ebd3af23cb6081784ca76b07",
+    "SpherePacking/ForMathlib/tprod.lean": "a125733f7b215b05061107fdc83cf4b47c99a5b04a15dfae04e440f0a0229e9f",
+    "SpherePacking/MagicFunction/IntegralParametrisations.lean": "e0e6d445aea62aefeb71c3059e133e32ce270ed40b68f5d93039b83438a8dfa7",
+    "SpherePacking/MagicFunction/PolyFourierCoeffBound.lean": "1b4d7de8b93298f6b9d3b6a093c8f7e2edfceef65790cbbdc742a5059b816248",
+    "SpherePacking/MagicFunction/a/Basic.lean": "817306c81ddcca04be01b565bcd83bdc05e0c33faa9a425720682a3a12af749e",
+    "SpherePacking/MagicFunction/a/Defs.lean": "f32e4bc928ae32a64a002e72b6f5d79ca035fc2b7c534ca27f9ceac8dbc45ff1",
+    "SpherePacking/MagicFunction/a/Eigenfunction.lean": "1c2e5ba21c4fa80046a92848c31020bb3bc11a093efc2b683b4d172df799cec6",
+    "SpherePacking/MagicFunction/a/Integrability/ComplexIntegrands.lean": "9ccfd251082f83818463c1123b05d121576dc0715a307db918d61084137de824",
+    "SpherePacking/MagicFunction/a/Integrability/CuspPath.lean": "5d356e8edf08bdc237a5a94210776139bccd1731440de71ceab7a0e4bf5fd576",
+    "SpherePacking/MagicFunction/a/Integrability/Integrability.lean": "493ca34182ecc5fff2bd0da193f48a8e3a72116506f2e8a9014d0354029a142d",
+    "SpherePacking/MagicFunction/a/Integrability/RealDecay.lean": "b30c3acdcf768f9977a187a1f988a6f1e8b9c3062a67c907b369d6c7c8a3577d",
+    "SpherePacking/MagicFunction/a/Integrability/RealIntegrands.lean": "aad773f6e360a48c60b4021ff454276a1250e4fce6c4a70844e19a68602b7cbc",
+    "SpherePacking/MagicFunction/a/IntegralEstimates/I1.lean": "928e9b902de10ae1eb2aa0bb7dede3ca77116b75f0c5834d0cccf00cf9d42312",
+    "SpherePacking/MagicFunction/a/IntegralEstimates/I2.lean": "f62c233e146293f1d7d2e681d0d95b4661a46d711619d948d2b659c8aacac0ae",
+    "SpherePacking/MagicFunction/a/IntegralEstimates/I3.lean": "d9eae58634e9098be2f52e2a6cb601ea829d15aae6738b3bad64c770cf28869c",
+    "SpherePacking/MagicFunction/a/IntegralEstimates/I4.lean": "d15d986254b445183cd5563be943ee6f8dc3b0b733225d8d8b3832ee3bc8b87e",
+    "SpherePacking/MagicFunction/a/IntegralEstimates/I5.lean": "e622de70c01aea6eca98fe89afa19212bbd39145d1bff27cb55de91c7d9c4f76",
+    "SpherePacking/MagicFunction/a/IntegralEstimates/I6.lean": "30728aaf3cc7d801b742a31c28934975272c95bd0cd01970619d148c4d387955",
+    "SpherePacking/MagicFunction/a/Phi.lean": "5652050c46fb3517cf97317e5b1a887724153781177bd19770fcdfe8f49b4254",
+    "SpherePacking/MagicFunction/a/Schwartz.lean": "83c434cf7a04ad350e120b3e7865c892a94285f83157e8bc96c9d4a894c4d32f",
+    "SpherePacking/MagicFunction/a/SpecialValues.lean": "1d8d99c5323970330bce8b6f9c975aa893893d024b84fa7249ecf0d1956b93f3",
+    "SpherePacking/MagicFunction/b/Basic.lean": "9beea0ddc7de43ba68e44ff693407d2e032ed05ea8eff302cbdf405c88c3cbcf",
+    "SpherePacking/MagicFunction/b/Defs.lean": "945458ebfc9b9f4ea874efdf8f83f9bf4486a412ff33a95fc8ab61d847c683bc",
+    "SpherePacking/MagicFunction/b/Eigenfunction.lean": "aeb65da2402b44c244db970ef9d21364af0be2937d935b2b2632a5ce5f107818",
+    "SpherePacking/MagicFunction/b/Psi.lean": "7ae537f2745341362c70c621f427d0f8a960f1f42933594cfe7c45ad1f325b35",
+    "SpherePacking/MagicFunction/b/PsiBounds.lean": "868d7eb56a0a37a6a3ab7b2e9cd7ac356c0da16772c3df95f6e22ee23fd5dab4",
+    "SpherePacking/MagicFunction/b/Schwartz.lean": "4c120262e152062d16ca7867b3f63b5fec21137adf3a3abd4a1799de18c6d552",
+    "SpherePacking/MagicFunction/b/SpecialValues.lean": "3ae344645772cc9878abcb9cb064d40db3b1d7065157490a7c07134499a4bb0d",
+    "SpherePacking/MagicFunction/g/Basic.lean": "5b9095d08ba2ac71bbfc5932247c020831f4801b01d09837c4aad95d7d93f501",
+    "SpherePacking/MainTheorem.lean": "29bd6863578e9046fe3b67198cb933b6d10be71bef7ca845c491b3d48d5e65c0",
+    "SpherePacking/ModularForms/Delta.lean": "9f759f78933163c48db1f0e326e0e52e343aa15a8d94b17bf8371bb9b99870d9",
+    "SpherePacking/ModularForms/Derivative.lean": "b530ffa108969d6204ac60049ec6c6d3b66e7328d1a009225af2123f32e63b93",
+    "SpherePacking/ModularForms/DimensionFormulas.lean": "450604ee7c5affc7580c8943b7fe798b8f696466f58eee63cf64caaf478cc2ff",
+    "SpherePacking/ModularForms/E2.lean": "f25c0a96095b6abd4d0a7d639d4b99b823baf07192bddbe956a460d252171f37",
+    "SpherePacking/ModularForms/Eisenstein.lean": "b5ec273aa274babac692119045663f6373810c5944afd1d05064f9ad6846b353",
+    "SpherePacking/ModularForms/EisensteinAsymptotics.lean": "2539b30492cd4647e6b1c5eb80197c32b2d5748933bba94be655bd169c98a8a8",
+    "SpherePacking/ModularForms/FG.lean": "434f9e5affea0444d8e56d82a9a8db62f18822e06a1599b3bef3bf4c43f0ed4e",
+    "SpherePacking/ModularForms/IsCuspForm.lean": "481343be69649f7ed60f94a7aa61a35e52db25666994a3d2790611d00be3d264",
+    "SpherePacking/ModularForms/JacobiTheta/Basic.lean": "96b8277111cf4c37849d7821741a168742698b779bf6c43200f8f28095078e68",
+    "SpherePacking/ModularForms/JacobiTheta/Defs.lean": "79164f406bd84b62f0250b72cfcfc7f9642352736e4fd389346366ff13bb73fb",
+    "SpherePacking/ModularForms/JacobiTheta/Derivative.lean": "e7554ff01a3f8bad6eb7a284c101f4b8dc997eba33e9ea6c0494b7f8ce527a87",
+    "SpherePacking/ModularForms/JacobiTheta/JacobiIdentity.lean": "c494ae8f3df089bffd00a9db06862a6545c11d6ff96493badef0aaea3b2815d6",
+    "SpherePacking/ModularForms/JacobiTheta/MDifferentiable.lean": "fbb064591b42b1eecab45d81cd4917e9d677fb8c0686ee64cfb884b992778a35",
+    "SpherePacking/ModularForms/PhiTransform.lean": "fe27a83fc96dcec96b647940fd51820cff201209df79df6376b1c7a0b79e9ce4",
+    "SpherePacking/ModularForms/QExpansion.lean": "514c74e138d0d14f3d96d81aa6fb51e5fa8cee73fb55827d92e4d3d03563e068",
+    "SpherePacking/ModularForms/ResToImagAxis.lean": "e3e315f5e2829e50e73728184f4831dbee0694ef4eb5cf6c1ad81d5b42eb02c7",
+    "SpherePacking/ModularForms/SlashActionAuxil.lean": "7102ff31b33e286d520f0a3f242a353b9d584476d93fb3fb157b6f4557aeceff",
+    "SpherePacking/ModularForms/exp_lems.lean": "63dcfb3b140f6aa10f3686864ab8fe2c7e2252bd4ba77cfd48abaa4766a17c6f",
+    "SpherePacking/ModularForms/tsumderivWithin.lean": "dd8efdc3dbf2fe9c3012933c88955e7f0a1d7c995eceea7e20b22c7d41000309",
+    "SpherePacking/Tactic/NormNumI.lean": "e42d2f26a6073ced8b1ab9a7d6e89a4c65827bb48502f143371c0a42a8615dee",
+    "SpherePacking/Tactic/TendstoCont.lean": "a5a852cbf8ba2a950540b0fd1d2f631e4fe95847ae4f1fdf158375820c408632",
+    "SpherePacking/Tactic/TendstoContAttr.lean": "6cbc44dae1171b7275038de93e3fa54e0506b3156ab8455d532a6f958700cc79",
+    "SpherePacking/Tactic/Test/NormNumI.lean": "c1b53a752e8c99d9f4b8a09906ec9b430268e74d1774d478dbe0c44cc292ee5a",
+    "SpherePacking/Tactic/Test/TendstoCont.lean": "66a81e990e22206771ec769f084e3e57a6e69a70fe83f128f318b322c1e1a13c",
+    "lake-manifest.json": "d075da961ba44209b8b51976f16a6cce8b542436ea226eb0d1fca9501ea16b9b",
+    "lakefile.toml": "9603f603e13fc53d8fd6fbf1701f9b7aab464c860f9a67c4981b585e32b6de3c",
+    "lean-toolchain": "f11739c25d1640e2b3fda8a98af6d64e97d7b2b1c99840535587a9079b3afee7"
+  },
+  "pin": {
+    "commit": "9cc76ab7daf2fb673bdd8b27802f570042aaa890",
+    "lean_files": 76,
+    "repository": "thefundamentaltheor3m/Sphere-Packing-Lean",
+    "source_index": "b9145912162231461a36d86bc5ce366b910adc5d41f72e0ee9f95de8a18f9655",
+    "tree": "98bb5be79add55e6aa460cfc9640a609f946a7a8"
+  },
+  "scanned": 76,
+  "scanner_sha256": "8fa98df0aff1161f90fb84a4b7a9b18f3276c1812bc6965b4c50ce7dfea43938",
+  "semantic_verdict": "unknown",
+  "signals": {
+    "SpherePacking/Basic/PeriodicPacking.lean": [
+      [
+        1221,
+        3,
+        "placeholder"
+      ]
+    ],
+    "SpherePacking/CohnElkies/LPBound.lean": [
+      [
+        355,
+        15,
+        "placeholder"
+      ],
+      [
+        385,
+        15,
+        "placeholder"
+      ],
+      [
+        389,
+        30,
+        "placeholder"
+      ],
+      [
+        464,
+        15,
+        "placeholder"
+      ]
+    ],
+    "SpherePacking/CohnElkies/Prereqs.lean": [
+      [
+        102,
+        3,
+        "placeholder"
+      ],
+      [
+        109,
+        3,
+        "placeholder"
+      ],
+      [
+        125,
+        3,
+        "placeholder"
+      ]
+    ],
+    "SpherePacking/ForMathlib/InvPowSummability.lean": [
+      [
+        269,
+        3,
+        "placeholder"
+      ]
+    ],
+    "SpherePacking/MagicFunction/PolyFourierCoeffBound.lean": [
+      [
+        177,
+        5,
+        "placeholder"
+      ],
+      [
+        178,
+        5,
+        "placeholder"
+      ]
+    ],
+    "SpherePacking/MagicFunction/a/Eigenfunction.lean": [
+      [
+        44,
+        82,
+        "placeholder"
+      ],
+      [
+        46,
+        69,
+        "placeholder"
+      ]
+    ],
+    "SpherePacking/MagicFunction/a/Integrability/Integrability.lean": [
+      [
+        31,
+        3,
+        "placeholder"
+      ],
+      [
+        36,
+        3,
+        "placeholder"
+      ],
+      [
+        41,
+        3,
+        "placeholder"
+      ],
+      [
+        46,
+        3,
+        "placeholder"
+      ],
+      [
+        51,
+        3,
+        "placeholder"
+      ],
+      [
+        56,
+        3,
+        "placeholder"
+      ]
+    ],
+    "SpherePacking/MagicFunction/a/IntegralEstimates/I2.lean": [
+      [
+        206,
+        3,
+        "placeholder"
+      ],
+      [
+        214,
+        3,
+        "placeholder"
+      ]
+    ],
+    "SpherePacking/MagicFunction/a/IntegralEstimates/I4.lean": [
+      [
+        213,
+        3,
+        "placeholder"
+      ],
+      [
+        220,
+        3,
+        "placeholder"
+      ]
+    ],
+    "SpherePacking/MagicFunction/a/IntegralEstimates/I6.lean": [
+      [
+        175,
+        3,
+        "placeholder"
+      ],
+      [
+        183,
+        3,
+        "placeholder"
+      ]
+    ],
+    "SpherePacking/MagicFunction/a/Schwartz.lean": [
+      [
+        49,
+        3,
+        "placeholder"
+      ],
+      [
+        52,
+        3,
+        "placeholder"
+      ],
+      [
+        72,
+        3,
+        "placeholder"
+      ],
+      [
+        75,
+        3,
+        "placeholder"
+      ],
+      [
+        78,
+        3,
+        "placeholder"
+      ],
+      [
+        91,
+        3,
+        "placeholder"
+      ],
+      [
+        95,
+        3,
+        "placeholder"
+      ],
+      [
+        99,
+        3,
+        "placeholder"
+      ],
+      [
+        103,
+        3,
+        "placeholder"
+      ],
+      [
+        107,
+        3,
+        "placeholder"
+      ],
+      [
+        111,
+        3,
+        "placeholder"
+      ]
+    ],
+    "SpherePacking/MagicFunction/a/SpecialValues.lean": [
+      [
+        24,
+        44,
+        "placeholder"
+      ]
+    ],
+    "SpherePacking/MagicFunction/b/Eigenfunction.lean": [
+      [
+        26,
+        85,
+        "placeholder"
+      ],
+      [
+        28,
+        70,
+        "placeholder"
+      ]
+    ],
+    "SpherePacking/MagicFunction/b/Schwartz.lean": [
+      [
+        49,
+        3,
+        "placeholder"
+      ],
+      [
+        52,
+        3,
+        "placeholder"
+      ],
+      [
+        55,
+        3,
+        "placeholder"
+      ],
+      [
+        58,
+        3,
+        "placeholder"
+      ],
+      [
+        61,
+        3,
+        "placeholder"
+      ],
+      [
+        64,
+        3,
+        "placeholder"
+      ],
+      [
+        77,
+        3,
+        "placeholder"
+      ],
+      [
+        81,
+        3,
+        "placeholder"
+      ],
+      [
+        85,
+        3,
+        "placeholder"
+      ],
+      [
+        89,
+        3,
+        "placeholder"
+      ],
+      [
+        93,
+        3,
+        "placeholder"
+      ],
+      [
+        97,
+        3,
+        "placeholder"
+      ]
+    ],
+    "SpherePacking/MagicFunction/b/SpecialValues.lean": [
+      [
+        24,
+        32,
+        "placeholder"
+      ]
+    ],
+    "SpherePacking/MagicFunction/g/Basic.lean": [
+      [
+        81,
+        3,
+        "placeholder"
+      ],
+      [
+        88,
+        3,
+        "placeholder"
+      ],
+      [
+        91,
+        57,
+        "placeholder"
+      ],
+      [
+        94,
+        57,
+        "placeholder"
+      ]
+    ],
+    "SpherePacking/MainTheorem.lean": [
+      [
+        16,
+        3,
+        "placeholder"
+      ]
+    ],
+    "SpherePacking/ModularForms/DimensionFormulas.lean": [
+      [
+        58,
+        49,
+        "placeholder"
+      ]
+    ],
+    "SpherePacking/Tactic/Test/NormNumI.lean": [
+      [
+        49,
+        3,
+        "placeholder"
+      ]
+    ],
+    "SpherePacking/Tactic/Test/TendstoCont.lean": [
+      [
+        432,
+        31,
+        "constant_boolean_lambda"
+      ],
+      [
+        474,
+        32,
+        "constant_boolean_lambda"
+      ],
+      [
+        341,
+        9,
+        "axiom_declaration"
+      ],
+      [
+        342,
+        9,
+        "axiom_declaration"
+      ]
+    ]
+  },
+  "source_index": "b9145912162231461a36d86bc5ce366b910adc5d41f72e0ee9f95de8a18f9655",
+  "toolchains": {
+    "lean-toolchain": "leanprover/lean4:v4.37.0-rc1"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "counts": {
+    "constant_boolean_lambda": 4,
+    "constant_false_lambda": 1,
+    "placeholder": 3
+  },
+  "coverage": "all tracked Lean sources",
+  "dependency_closure": "unknown",
+  "inputs": {
+    "Problems.lean": "65389ac9a7b04ef6fd72778fa6baf62ad316ccac484f6bc4229f37bd3d95a2eb",
+    "Problems/BirchSwinnertonDyer/Millennium.lean": "4bce00d779da12da93341259be36615c48517661a5d100cd2b20120d9375ffa9",
+    "Problems/BirchSwinnertonDyer/RankSupport.lean": "6380c813f807ab10676dcfeeb47cb1e0697ff19de3ff7019822845591c5110e2",
+    "Problems/BirchSwinnertonDyer/references/clay/README.md": "5d6731c85b8d4b9081adcecac2d3486f89ac7867fc55e8f1b70072087d2e3448",
+    "Problems/Common.lean": "24dc93a1767b80a538b18a4404c292c71fc3b175e5a26071ba774209d7023755",
+    "Problems/Common/Euclidean.lean": "5b68e0ba35aac9b61a8d675fac2c8b6a3d6d4b9585f9bdd74808c382ae5cd11b",
+    "Problems/Common/Registry.lean": "903a2ff6efec6bb72aabb6e9f948788e469ae7c926765b8038a7491e9af6f36a",
+    "Problems/Hodge/Millennium.lean": "b286742f777eb3858ee0e6f9723445188d3226b2c832304b4156c946e8acc9e0",
+    "Problems/Hodge/Variety.lean": "2880c5131b5b58b3d0912ad04b2dc7e0cd783bd44f9aba728f66c2fffc536542",
+    "Problems/Hodge/references/clay/README.md": "24598e5ee22e0f0fff76eba3e0307bf689dd055cd95a3b477cdd244174d5aaf2",
+    "Problems/NavierStokes/Equations.lean": "975b51c6f1243ca452649cf6a68f56abe0216358a25b494c9e81234f3706e5a4",
+    "Problems/NavierStokes/Imports.lean": "c592635e8b212c3edf8ab0c5d7ce5c4f979eb239069e373e7bbfa8bad7023b16",
+    "Problems/NavierStokes/Millennium.lean": "8e9fa4cbed07e850f7ca1e1a29e9c384a29ff36cd3b8e0bbd842801d9ff27306",
+    "Problems/NavierStokes/MillenniumBoundedDomain.lean": "950eabbee66f865ae6fa9766ce7697b7c82fde7ef8472ff5d4b5a21fa24e7723",
+    "Problems/NavierStokes/MillenniumRDomain.lean": "95752b1dc20cfe6a2b12f8268beee8ba6f39eb6c4610e56f3c8abb9bb3ba09cb",
+    "Problems/NavierStokes/Torus.lean": "c4a4a496c8eed45d12b38f6dcd7cfb9fe985f7349fb0d29435051cf0f418d2b6",
+    "Problems/NavierStokes/references/clay/README.md": "b6462aad313dab1da67bd7f98bb8e21bdfa6faa10c0c6cefa1554402b4dd08f5",
+    "Problems/PVersusNP/Millennium.lean": "ec9849582f5246b45e16e62542cc88ce72c70674d75bff0817ea1935bb86a826",
+    "Problems/PVersusNP/PolynomialHierarchy.lean": "fdff56bc098aa9507db75739e5be43cc759645ec77573d90bdc87f45fe47afbe",
+    "Problems/PVersusNP/references/clay/README.md": "9683de87fc31ee581695c60ea1899a113c69812cfd9401ff8783adfb805cc06e",
+    "Problems/Poincare/Millennium.lean": "d32002a5b6a2e9061967dc13636dc0d4b3e8b1734fc64c95e5ca6784d10a1876",
+    "Problems/Poincare/references/clay/README.md": "bbed27a605c6c645454d00bb29e6232317214871022d7b7308fd69e976c97639",
+    "Problems/Registry.lean": "c88f3dfc41bf3c8d2cb1b4dbad2c544be51f9df8ce2b8847822c6077174a6ae8",
+    "Problems/RiemannHypothesis/Millennium.lean": "cae7c072d7551faca263675cdcd9e8faf564be0f2cb58280ea7b766c23e03ee8",
+    "Problems/RiemannHypothesis/references/clay/README.md": "464632a3d3bae78fb9fe6224dc19c05b95b4b939ef0f422c213bf50cb9480c48",
+    "Problems/YangMills/HamiltonianSpectrum.lean": "8ad335b6e19124dce4bb01541a721d2337ea9f27c9c7f4f01d89017116829194",
+    "Problems/YangMills/LorentzCovariance.lean": "035270e5575f858ad774faeb4134b2c584c9012888708586378ee43b6c83e324",
+    "Problems/YangMills/Millennium.lean": "02b83b8e7d645c3e8f520a195184aaa460a28efeaec9060795b0013fc02267de",
+    "Problems/YangMills/Quantum.lean": "61218102573a9705a1829659515a5181f384759a1c74aba9c5f7126f486c3e40",
+    "Problems/YangMills/references/clay/README.md": "03935f5525030dbae3e75afb455604ffe55ce3b2a47b948d766783d72a2281b2",
+    "README.md": "a85c967b1172ab1f5b8868c1a1a1896b41abec1a06dd55a2fe0c220695ccd852",
+    "Tests/AggregateTargets.lean": "3859ed9f8b56ed59bbb2cb989fbdb457223b8a583cdc3e15711ed32f406e46d6",
+    "Tests/BirchSwinnertonDyer/Sanity.lean": "1bfad420df84110107f4f36e9a725b83751931b143d1d80700a9719548b85a9b",
+    "Tests/Hodge/CycleClassUnconstrained.lean": "9a61ca19f035c4a94c79449f2f1205c93fa40ba86960add8a834143ecc390b33",
+    "Tests/Hodge/StatementIsVacuous.lean": "7846e978c05d3f2ae0635064b695eeb2ec675165b7fa412c99160b4ee80c2c1f",
+    "Tests/NavierStokes/AggregateIsTrivial.lean": "91b99fa58bdd17bb56e595af7e28794990c44158ba2dfc23e687f89a12284d93",
+    "Tests/PVersusNP/Sanity.lean": "633484e13e7fc8ec3d80b6d948dbc4fde75242eab677f829060294b55899a482",
+    "Tests/Poincare/Sanity.lean": "c4d558a57ecf437f72e5203c099e65cd8c67963b57427a02bf3c768d97d6e9fd",
+    "Tests/RiemannHypothesis/Sanity.lean": "a9e070699e182c8f4592b1c87e5653833f28bc7cd5248c892e38c5e2107f4d0d",
+    "lake-manifest.json": "20296449ea47fc99d5032c3057c572c666a7ea5145cf25661bcbef7138c60729",
+    "lakefile.toml": "bad8e82642cdbecd269bb117ee93d414fd67f9a3393efb5ca9e312449c80f8d8",
+    "lean-toolchain": "efac0b94923b2d8b6840cd35be9177ad0fc5ab2332f4f4311c98712cee92fdee",
+    "scripts/README.md": "2c16601a33283d6ac4adb967822ea699f59b49f5ad9fc955b46b57c205222dee"
+  },
+  "pin": {
+    "commit": "603053dc267cf3efe422f438eb78098c0ececd6f",
+    "lean_files": 31,
+    "repository": "lean-dojo/LeanMillenniumPrizeProblems",
+    "source_index": "67ce4342483953d4f03a4737298a63e14d03aca6353885c52c3b20a6cbd4f472",
+    "tree": "b7c2004c0e8cb192d3dc7d740551a2de04068b61"
+  },
+  "scanned": 31,
+  "scanner_sha256": "8fa98df0aff1161f90fb84a4b7a9b18f3276c1812bc6965b4c50ce7dfea43938",
+  "semantic_verdict": "unknown",
+  "signals": {
+    "Problems/BirchSwinnertonDyer/Millennium.lean": [
+      [
+        2284,
+        3,
+        "placeholder"
+      ]
+    ],
+    "Problems/Poincare/Millennium.lean": [
+      [
+        253,
+        3,
+        "placeholder"
+      ]
+    ],
+    "Problems/RiemannHypothesis/Millennium.lean": [
+      [
+        739,
+        3,
+        "placeholder"
+      ]
+    ],
+    "Tests/PVersusNP/Sanity.lean": [
+      [
+        144,
+        25,
+        "constant_false_lambda"
+      ],
+      [
+        53,
+        31,
+        "constant_boolean_lambda"
+      ],
+      [
+        53,
+        63,
+        "constant_boolean_lambda"
+      ],
+      [
+        138,
+        4,
+        "constant_boolean_lambda"
+      ],
+      [
+        145,
+        6,
+        "constant_boolean_lambda"
+      ]
+    ]
+  },
+  "source_index": "67ce4342483953d4f03a4737298a63e14d03aca6353885c52c3b20a6cbd4f472",
+  "toolchains": {
+    "lean-toolchain": "leanprover/lean4:v4.31.0"
+  }
+}

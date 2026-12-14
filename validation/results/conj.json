@@ -1,0 +1,24 @@
+{
+  "counts": {},
+  "coverage": "partial",
+  "dependency_closure": "unknown",
+  "inputs": {
+    "README.md": "10d81e2697a7e327be0054407f4822c7ea8fb01138c4a53a82b13bd326fbaf97",
+    "lake-manifest.json": "7cc91338e6d20eb11bd3e6d34bacdebca79ea3cdc4a6f31f6173034af59ecf89",
+    "lean-toolchain": "8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a"
+  },
+  "pin": {
+    "commit": "122006919778163895802615208441b9333bbdd9",
+    "lean_files": 124,
+    "repository": "conjectures-io/conjectures-validator",
+    "tree": "90d4eb082bc6746fc4bc3c9fc6e76abbe12846b3"
+  },
+  "scanned": 0,
+  "scanner_sha256": "8fa98df0aff1161f90fb84a4b7a9b18f3276c1812bc6965b4c50ce7dfea43938",
+  "semantic_verdict": "unknown",
+  "signals": {},
+  "source_index": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "toolchains": {
+    "lean-toolchain": "leanprover/lean4:v4.35.0-rc2"
+  }
+}
