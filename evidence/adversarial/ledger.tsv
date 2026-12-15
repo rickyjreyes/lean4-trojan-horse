@@ -1,0 +1,23 @@
+id	region	contract	verdict	reconstructed
+AR1	arithmetic	Completion of supplied frames	VERIFIED	yes
+AR2	arithmetic	Uniform injective word capacity	VERIFIED	yes
+AR3	arithmetic	NormOne and ray congruence	VERIFIED	yes
+AR4	arithmetic	Joint arithmetic family for KitCPW	CONDITIONAL	no
+AR5	arithmetic	ShortNorm and level-prime selection	VERIFIED	yes
+S1	selmer	Higher-character realization	CONDITIONAL	no
+S2	selmer	Inflation for the specified local conditions	VERIFIED	yes
+S3	selmer	Coefficient length scaling	VERIFIED	yes
+S4	selmer	Global display and row aggregation	CONDITIONAL	no
+Z1	analytic	Finite Möbius identity	VERIFIED	yes
+Z2	analytic	Uniform detector for an eligible zero	VERIFIED	yes
+T1	twist	Primitive inducing characters for active twists	VERIFIED	yes
+T2	twist	Simultaneous pair supply and analytic bounds	CONDITIONAL	no
+M1	mink	Sharp rational Minkowski multiple	VERIFIED	yes
+M2	mink	Universal lattice denominator divisibility	VERIFIED	yes
+G1	geometry	Geometric realization filter	DISCREPANCY	yes
+G2	geometry	Faithful divisor and mixed intersection model	DISCREPANCY	yes
+G3	geometry	Two comparison certificates distinguish inputs	DISCREPANCY	yes
+D1	density	Simultaneous size, coset and weighted orbit control	VERIFIED	yes
+D2	density	Thick second set with no small relations	VERIFIED	yes
+L1	landau	Uniform complementary Mellin tails	VERIFIED	yes
+L2	landau	Zero exclusion on supplied arithmetic windows	CONDITIONAL	no

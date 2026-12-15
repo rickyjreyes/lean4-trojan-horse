@@ -6,6 +6,8 @@ The objective is to identify consequential semantic substitutions in publicly re
 
 ## Original RH closure audit
 
+See the [adversarial verification ledger](evidence/adversarial/README.md) for the independent proofs, counterexamples and remaining arithmetic obligations.
+
 The [closure report](docs/rh-closure.md) separates terminal statement fidelity, local geometry discrepancies and remaining mathematical obligations. It includes an [independent character-count derivation](docs/rh-closure-math.md) and [historical evidence reconciliation](docs/rh-closure-history.md).
 
 ## Verification evidence gate

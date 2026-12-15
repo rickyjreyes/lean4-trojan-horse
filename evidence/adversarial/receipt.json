@@ -1,0 +1,88 @@
+{
+  "source": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+  "published": "40e56bab026552e089d7afcfeff08d2defb9c005",
+  "source_delta": "A\tsrc/Challenge.lean",
+  "source_spans_sha256": "e3ca07ae9898ab17b8673482bbb1511f81e0aa5b9610273f05a890501ab2cf4e",
+  "identified": 22,
+  "examined": 22,
+  "adversarially_tested": 22,
+  "independently_reconstructed": 17,
+  "verdicts": {
+    "VERIFIED": 14,
+    "CONDITIONAL": 5,
+    "UNRESOLVED": 0,
+    "DISCREPANCY": 3,
+    "INVALIDATED": 0
+  },
+  "tests": {
+    "analytic": [
+      "MollId products=504, Q=20 first block nonzero=97280, real characters=22, cutoff/height checks=26, diagonal and guard controls reproduced"
+    ],
+    "arithmetic": [
+      "8 exact rank tuples, 24 code bounds, 8 growing-CG failures",
+      "M,A,B,p 3 68 6 2083",
+      "M,A,B,p 4 42 8 2089",
+      "M,A,B,p 103 1032 206 1358983",
+      "M,A,B,p 3708 66746 7416 2529931321",
+      "14884 ring comparisons. Progression prime 619 excluded by NormOne.",
+      "4 exact T_win endpoints, repeated level, empty/mismatched levels, 27 sign triples, window controls",
+      "AR5 distinct (d,M,p) cases 574"
+    ],
+    "density": [
+      "3 shells, 12 log regimes, 70 cells, 1024 subsets. Conditional short failure 280443/524288",
+      "Lower-density forced failure 39763779/268435456 and 28 forced tile positions checked"
+    ],
+    "geometry": [
+      "3 old receipts identical. All 343 diagonals agree. Mixed disagreements 12402 of 19683"
+    ],
+    "landau": [
+      "Landau source anchors 19",
+      "768 Mellin kernels, 21 Laurent substitutions, 108 multiplicities, 40 window pairs",
+      "25 gamma certificates, 6 Poisson cross-checks",
+      "15 finite ramp / logarithmic derivative comparisons"
+    ],
+    "mink": [
+      "M(0..8) [1, 2, 24, 48, 5760, 11520, 2903040, 5806080, 1393459200] matrix orders [1, 2, 8, 48, 384, 4, 3, 5, 162]"
+    ],
+    "selmer": [
+      "Eight exact sequences: lengths 1,2,1. Reduced dimensions 1,1,1. Reduced injection zero.",
+      "Checked source anchors and 9 exact blobs",
+      "Z/ 3 : classes without Q, at Q, strict Q = 9 3 1",
+      "Z/ 9 : classes without Q, at Q, strict Q = 9 3 1",
+      "Z/ 27 : classes without Q, at Q, strict Q = 9 3 1",
+      "Ramified filtration [9, 3, 1] O-length 2, reduction dimension 1",
+      "72 higher-character branches, 1329 exact row reindexing tests",
+      "18 Selmer source anchors including hB use",
+      "7 S4 display anchors"
+    ],
+    "twist": [
+      "552 character/index triples checked, guard deletions reproduced",
+      "Normalized prime contribution: one exceptional product 6 <= 8, three products 10 > 8",
+      "PPset size 304, normalized total over q for best shared sign vector 1248, adaptive 4864"
+    ]
+  },
+  "sha256": {
+    "Geometry.lean": "10bc8a36c79eaf43c6f53f1eea62657551e05d7e984476686873d10c421bb1e6",
+    "README.md": "7680ca7c78d12340fc450d802133c50b53a3d2abfe8653a011103d517d3b68a1",
+    "analytic.md": "bb08a569fad087ccdd5779c4db68f8a888d8155a4d2694a19d2bef1a98883963",
+    "analytic.py": "0ac5203febaf92de194fde741af68947a01f4a6771a55ee3c93697ba29452e75",
+    "arithmetic.md": "92e95d258446ac2d2484beb0b7d0ab877e7c3a8bbf2183e0d655036eb0803f20",
+    "arithmetic.py": "e7911b198d9011baafda50fd3b9439fb67ebc0cfe677a4dde8aa152abfef66c3",
+    "density.md": "638d439062b74b977200cd60a9caa4599b26ee6be448a44650c85ff5a81ec04b",
+    "density.py": "874077247e50714aa91f1c9e9ce34e7a4370065136e1f5466f0d7edbfa63658b",
+    "geometry.md": "b654da1ec5ffd9b413307b600e3059d4eefa89f70eec51b468321fa553f414aa",
+    "geometry.py": "36eb43b20be6d3085ebcdd4b8734ef0ca6392af2fb2c793a7340ad9a5519adb4",
+    "landau.md": "ed1f303dd85fcfdf87f156b6a420631600f3f8b7c5c85f2f9c8dcf66c5577e3e",
+    "landau.py": "9925f949813b74b4ce3dc4ec4b33c59b72d10c6d1a128dfe2f221e4a83035ab3",
+    "ledger.tsv": "bf62a7031a9a9aacb7eeb7b20d9ec1c7d056b76e5850c03251bfe43468b1f283",
+    "mink.md": "cd9ec83db6a2a745eecc1b7276a292984213737cbe0da91f4810797006fe431e",
+    "mink.py": "1c706e1ad2d9d7724538edaa733ed87d5989008d7ba716ac44b83a355ab6fe24",
+    "replay.py": "4f68e2fdc26e710ca1bb29bd63b4998214a83fe851cb4261c864bdf244f45d1b",
+    "selmer.md": "644032c1525f82158fda568cff36b0bb77cc45e7d8e40094bfc4e087a71263f6",
+    "selmer.py": "5fae18bd02e91982c7236d8cca24f08140655c52b880b76cf2a5e577a00450c6",
+    "statements.py": "400a41faab6f302240fb69e5498fef4b65f3a5c6bb6cc965eaa0291485af57f4",
+    "twist.md": "c0001b108638acafbc7bad11167922ca651c00f98dbac0fadf80f986f5edd259",
+    "twist.py": "555667f40baf814e06c21b5b460966171cc4e4f53baec617b69958245a6a0781"
+  },
+  "scope": "Manual contract counts. Execution checks mathematical models and source anchors only."
+}
