@@ -1,0 +1,100 @@
+{
+  "assembly_terms": [
+    "final_bound_of_assembly",
+    "coefficient_square_bound",
+    "divisor_weight_bound",
+    "zero_detection",
+    "mollifier_identity",
+    "blockCountOf_statement",
+    "duality_inequality",
+    "pair_twist_bound",
+    "pair_sum_bound",
+    "numeric_constants"
+  ],
+  "blob_count": 67,
+  "bounded_controls": {
+    "coefficients": 146168,
+    "divisor_energy": 512,
+    "dyadic_boundaries": 72,
+    "family_guards": 16,
+    "finite_rows": 7000,
+    "levels": 1598,
+    "ordered_prime_pairs": 90
+  },
+  "complete_region_certificates": 0,
+  "historical_display_clips": {
+    "def": [
+      "MollId",
+      "Detect",
+      "PairTwist",
+      "BlockCount",
+      "ZeroDensityBox",
+      "LPartialSum"
+    ],
+    "theorem": [
+      "zero_detection",
+      "norm_character_sum_Icc_le",
+      "count_bad_core",
+      "l_function_partial_sum"
+    ]
+  },
+  "historical_ordered_markers": {
+    "CoeffSq": [
+      "Neg.neg",
+      "HDiv.hDiv",
+      "Real 197 ",
+      "Real 200 "
+    ],
+    "DetectOf": [
+      ".MollId ->",
+      ".Detect"
+    ],
+    "pJ": [
+      "HMul.hMul",
+      "Nat 8 ",
+      "HAdd.hAdd",
+      "Nat.log",
+      "Nat 2 ",
+      ".q0 Q",
+      "Nat 1 "
+    ],
+    "pN": [
+      "HPow.hPow",
+      "Nat Nat Nat",
+      "Nat 2 ",
+      ".pJ Q"
+    ],
+    "pY": [
+      "HPow.hPow",
+      "Nat Nat Nat",
+      ".q0 Q",
+      "Nat 4 "
+    ],
+    "q0": [
+      "Nat.ceil",
+      "Real.instFloorRing"
+    ],
+    "s0": [
+      "HSub.hSub",
+      "Real 1 ",
+      "HDiv.hDiv",
+      "Real 1 ",
+      "Real 400 "
+    ]
+  },
+  "new_elaborations": 0,
+  "new_kernel_runs": 0,
+  "proofnet_provability": {
+    "false": 106,
+    "independent": 1,
+    "true": 98
+  },
+  "proofnet_strength": {
+    "incomparable": 66,
+    "nl_ambiguous": 9,
+    "nl_wrong": 1,
+    "stronger": 75,
+    "weaker": 54
+  },
+  "source_reference_steps": 20
+}

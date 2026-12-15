@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "pin": {
+    "repository": "homeowmorphism/riemann-hypothesis-original",
+    "commit": "40e56bab026552e089d7afcfeff08d2defb9c005",
+    "project": ".",
+    "root": "riemannHypothesis",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "reference_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "reference_statement": "Mathlib:RiemannHypothesis"
+  },
+  "checks": {
+    "compilation": {
+      "reported": [
+        {
+          "source": "https://math.mit.edu/~drew/grh/",
+          "scope": "Published original archive, five endpoints including riemannHypothesis",
+          "outcome": "pass",
+          "note": "Independent archive build matched the export byte for byte."
+        }
+      ]
+    },
+    "statement_equivalence": {
+      "reported": [
+        {
+          "source": "https://math.mit.edu/~drew/grh/",
+          "scope": "Published original archive, five endpoints including riemannHypothesis",
+          "outcome": "pass",
+          "note": "Comparison against the challenge reported for all five targets by Comparator and additional implementations."
+        }
+      ]
+    },
+    "standard_axioms": {
+      "reported": [
+        {
+          "source": "https://math.mit.edu/~drew/grh/",
+          "scope": "Published original archive, five endpoints including riemannHypothesis",
+          "outcome": "pass",
+          "note": "Three standard axioms reported for each headline theorem."
+        }
+      ]
+    },
+    "independent_kernel": {
+      "reported": [
+        {
+          "source": "https://math.mit.edu/~drew/grh/",
+          "scope": "Published original archive, five endpoints including riemannHypothesis",
+          "outcome": "pass",
+          "note": "nanoda and con-leche accepted the export. lean4lean checked compiled modules."
+        }
+      ]
+    },
+    "verifier_independence": {
+      "notes": "External checks reported. No fresh review of all provenance and trust boundaries here."
+    },
+    "dependency_closure": {
+      "notes": "Five published graph paths and a source route are insufficient to certify completeness. Keep #24 open."
+    },
+    "adversarial_controls": {
+      "notes": "Local arithmetic and synthetic controls do not constitute full pipeline validation."
+    },
+    "candidate_adjudication": {
+      "notes": "See docs/rh-closure.md. The denominator of semantic contracts is not known."
+    },
+    "human_readable": {
+      "notes": "No full exposition assessed."
+    },
+    "human_review": {
+      "notes": "No complete review ledger recovered."
+    },
+    "distributed_audit": {
+      "notes": "No complete allocation and closure ledger recovered."
+    }
+  }
+}

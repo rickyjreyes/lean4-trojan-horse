@@ -4,6 +4,10 @@ Companion research repository for *AI Deception Through Lean 4: The Mathematical
 
 The objective is to identify consequential semantic substitutions in publicly reported, accepted AI-generated Lean proofs, especially cryptographic and high-consequence mathematics. A kernel-checked proposition is not automatically a faithful representation of the original mathematical claim.
 
+## Original RH closure audit
+
+The [closure report](docs/rh-closure.md) separates terminal statement fidelity, local geometry discrepancies and remaining mathematical obligations. It includes an [independent character-count derivation](docs/rh-closure-math.md) and [historical evidence reconciliation](docs/rh-closure-history.md).
+
 ## Verification evidence gate
 
 **Uninvestigated is not passed. Reported verification is not independent
