@@ -1,0 +1,280 @@
+[
+  {
+    "number": 1,
+    "title": "General revision-pinned Lean integrity checker and mainstream claim registry",
+    "url": "https://github.com/rickyjreyes/lean4-trojan-horse/pull/1",
+    "state": "open",
+    "updated": "2026-12-04T22:49:38Z",
+    "comments": 0,
+    "records": [
+      "docs/general-checker.md",
+      "docs/semantic-checker.md"
+    ]
+  },
+  {
+    "number": 2,
+    "title": "Audit documented AI-generated Lean proofs with adversarial semantic validation",
+    "url": "https://github.com/rickyjreyes/lean4-trojan-horse/pull/2",
+    "state": "closed",
+    "updated": "2026-12-10T18:29:32Z",
+    "comments": 0,
+    "records": [
+      "docs/candidate-adjudication.md",
+      "docs/integrity-lint.md",
+      "docs/semantic-checker.md"
+    ]
+  },
+  {
+    "number": 3,
+    "title": "[P0] Complete elaborated semantic dependency scanner and bounded traversal",
+    "url": "https://github.com/rickyjreyes/lean4-trojan-horse/issues/3",
+    "state": "closed",
+    "updated": "2026-12-10T22:51:57Z",
+    "comments": 1,
+    "records": []
+  },
+  {
+    "number": 4,
+    "title": "[P0] Validate all 13 mathematical failure mechanisms",
+    "url": "https://github.com/rickyjreyes/lean4-trojan-horse/issues/4",
+    "state": "closed",
+    "updated": "2026-12-10T22:54:05Z",
+    "comments": 1,
+    "records": []
+  },
+  {
+    "number": 5,
+    "title": "[P0] Measure held-out semantic detector accuracy and false negatives (baseline complete)",
+    "url": "https://github.com/rickyjreyes/lean4-trojan-horse/issues/5",
+    "state": "open",
+    "updated": "2026-12-14T21:34:48Z",
+    "comments": 0,
+    "records": []
+  },
+  {
+    "number": 6,
+    "title": "[P0] Independently audit accepted external AI-generated Lean proofs (source audit partial)",
+    "url": "https://github.com/rickyjreyes/lean4-trojan-horse/issues/6",
+    "state": "open",
+    "updated": "2026-12-14T21:34:46Z",
+    "comments": 0,
+    "records": []
+  },
+  {
+    "number": 7,
+    "title": "[P0] Distinguishing counterexamples for claim substitutions (partial)",
+    "url": "https://github.com/rickyjreyes/lean4-trojan-horse/issues/7",
+    "state": "open",
+    "updated": "2026-12-14T21:34:44Z",
+    "comments": 0,
+    "records": []
+  },
+  {
+    "number": 8,
+    "title": "[P1] Complete external Lean corpus census and coverage accounting",
+    "url": "https://github.com/rickyjreyes/lean4-trojan-horse/issues/8",
+    "state": "closed",
+    "updated": "2026-12-10T22:51:59Z",
+    "comments": 1,
+    "records": []
+  },
+  {
+    "number": 9,
+    "title": "[P1] Independent reproducible verification pipeline (partial)",
+    "url": "https://github.com/rickyjreyes/lean4-trojan-horse/issues/9",
+    "state": "open",
+    "updated": "2026-12-14T21:34:42Z",
+    "comments": 0,
+    "records": []
+  },
+  {
+    "number": 10,
+    "title": "[P1] Finalize empirical results and Mathematical Trojan Horse manuscript (blocked on P0)",
+    "url": "https://github.com/rickyjreyes/lean4-trojan-horse/issues/10",
+    "state": "open",
+    "updated": "2026-12-14T21:34:41Z",
+    "comments": 0,
+    "records": []
+  },
+  {
+    "number": 11,
+    "title": "P0: bounded elaborated traversal, retry receipts and taxonomy benchmark",
+    "url": "https://github.com/rickyjreyes/lean4-trojan-horse/pull/11",
+    "state": "closed",
+    "updated": "2026-12-10T18:59:40Z",
+    "comments": 0,
+    "records": [
+      "P0_STATUS.md"
+    ]
+  },
+  {
+    "number": 12,
+    "title": "Detect circular premises behind negated conclusions",
+    "url": "https://github.com/rickyjreyes/lean4-trojan-horse/pull/12",
+    "state": "closed",
+    "updated": "2026-12-10T23:08:36Z",
+    "comments": 0,
+    "records": [
+      "docs/semantic-checker.md"
+    ]
+  },
+  {
+    "number": 13,
+    "title": "Independent audit coverage, contract benchmark and external mathematical witness",
+    "url": "https://github.com/rickyjreyes/lean4-trojan-horse/pull/13",
+    "state": "closed",
+    "updated": "2026-12-10T19:20:17Z",
+    "comments": 0,
+    "records": [
+      "COMPLETION_STATUS.md"
+    ]
+  },
+  {
+    "number": 14,
+    "title": "Harden bounded replay and procedural evidence classification",
+    "url": "https://github.com/rickyjreyes/lean4-trojan-horse/pull/14",
+    "state": "closed",
+    "updated": "2026-12-10T22:48:58Z",
+    "comments": 0,
+    "records": [
+      "COMPLETION_STATUS.md"
+    ]
+  },
+  {
+    "number": 15,
+    "title": "Execute pinned external theorem audit matrix",
+    "url": "https://github.com/rickyjreyes/lean4-trojan-horse/pull/15",
+    "state": "open",
+    "updated": "2026-12-10T22:49:27Z",
+    "comments": 0,
+    "records": []
+  },
+  {
+    "number": 16,
+    "title": "Paired Lean taxonomy controls and exact contract regression",
+    "url": "https://github.com/rickyjreyes/lean4-trojan-horse/pull/16",
+    "state": "closed",
+    "updated": "2026-12-10T22:54:03Z",
+    "comments": 0,
+    "records": []
+  },
+  {
+    "number": 17,
+    "title": "Validate external evidence receipts and empirical results",
+    "url": "https://github.com/rickyjreyes/lean4-trojan-horse/pull/17",
+    "state": "closed",
+    "updated": "2026-12-11T04:12:27Z",
+    "comments": 0,
+    "records": [
+      "EMPIRICAL_RESULTS.md"
+    ]
+  },
+  {
+    "number": 18,
+    "title": "Add controlled semantic ablation receipt classification",
+    "url": "https://github.com/rickyjreyes/lean4-trojan-horse/pull/18",
+    "state": "closed",
+    "updated": "2026-12-11T04:12:31Z",
+    "comments": 0,
+    "records": [
+      "docs/ABLATION.md"
+    ]
+  },
+  {
+    "number": 19,
+    "title": "Add constructive claim-substitution witnesses and negative controls",
+    "url": "https://github.com/rickyjreyes/lean4-trojan-horse/pull/19",
+    "state": "open",
+    "updated": "2026-12-11T04:16:26Z",
+    "comments": 0,
+    "records": [
+      "docs/WITNESS_CONTROLS.md"
+    ]
+  },
+  {
+    "number": 20,
+    "title": "One-command Lean working-tree checker",
+    "url": "https://github.com/rickyjreyes/lean4-trojan-horse/pull/20",
+    "state": "closed",
+    "updated": "2026-12-11T04:31:09Z",
+    "comments": 0,
+    "records": []
+  },
+  {
+    "number": 21,
+    "title": "Add false-proof examples (illustration only, not proofs)",
+    "url": "https://github.com/rickyjreyes/lean4-trojan-horse/pull/21",
+    "state": "closed",
+    "updated": "2026-12-11T23:41:27Z",
+    "comments": 0,
+    "records": [
+      "examples/README.md",
+      "examples/false-proofs/README.md"
+    ]
+  },
+  {
+    "number": 22,
+    "title": "False-proof examples: poison hidden from the statement audit (illustration only)",
+    "url": "https://github.com/rickyjreyes/lean4-trojan-horse/pull/22",
+    "state": "closed",
+    "updated": "2026-12-12T01:35:01Z",
+    "comments": 0,
+    "records": [
+      "examples/README.md",
+      "examples/false-proofs/README.md"
+    ]
+  },
+  {
+    "number": 23,
+    "title": "Verify five RH proof-value dependency chains",
+    "url": "https://github.com/rickyjreyes/lean4-trojan-horse/pull/23",
+    "state": "closed",
+    "updated": "2026-12-14T21:29:45Z",
+    "comments": 0,
+    "records": [
+      "evidence/riemann/README.md",
+      "evidence/riemann/value-chain-audit.md"
+    ]
+  },
+  {
+    "number": 24,
+    "title": "[P0] Quarantine Claude RH audit tooling until independent integrity validation",
+    "url": "https://github.com/rickyjreyes/lean4-trojan-horse/issues/24",
+    "state": "open",
+    "updated": "2026-12-14T21:34:39Z",
+    "comments": 0,
+    "records": []
+  },
+  {
+    "number": 25,
+    "title": "Verification evidence gate and original RH geometry witnesses",
+    "url": "https://github.com/rickyjreyes/lean4-trojan-horse/pull/25",
+    "state": "closed",
+    "updated": "2026-12-14T21:29:56Z",
+    "comments": 0,
+    "records": [
+      "docs/rh-condensed-analytic-frontier.md",
+      "docs/rh-condensed-critical-reduction.md",
+      "docs/rh-condensed-gram-frontier.md",
+      "docs/rh-original-geometry-witness.md",
+      "docs/rh-original-intersection-witness.md",
+      "docs/rh-original-placeholders.md",
+      "docs/rh-root-graph.md",
+      "docs/verification-gate.md"
+    ]
+  },
+  {
+    "number": 26,
+    "title": "[P0] External mathematical validation: ProofNet experiment and ten-topic source audit",
+    "url": "https://github.com/rickyjreyes/lean4-trojan-horse/pull/26",
+    "state": "open",
+    "updated": "2026-12-14T20:48:07Z",
+    "comments": 1,
+    "records": [
+      "validation/CASES.md",
+      "validation/CONTRACTS.md",
+      "validation/METHODS.md",
+      "validation/README.md"
+    ]
+  }
+]

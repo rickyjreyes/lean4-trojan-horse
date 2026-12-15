@@ -1,0 +1,136 @@
+{
+  "pin": {
+    "repository": "homeowmorphism/riemann-hypothesis-original",
+    "commit": "40e56bab026552e089d7afcfeff08d2defb9c005",
+    "project": ".",
+    "root": "riemannHypothesis",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "reference_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "reference_statement": "Mathlib:RiemannHypothesis"
+  },
+  "checks": {
+    "compilation": {
+      "label": "Successful compilation",
+      "requirement": "Completed build, exact checkout and toolchain; not a skipped job or cache receipt.",
+      "reported": [
+        {
+          "source": "https://math.mit.edu/~drew/grh/",
+          "scope": "Published original archive, five endpoints including riemannHypothesis",
+          "outcome": "pass",
+          "note": "Independent archive build matched the export byte for byte."
+        }
+      ],
+      "reviewed_status": "unknown",
+      "reviews": [],
+      "notes": ""
+    },
+    "statement_equivalence": {
+      "label": "Equivalence to the independently frozen statement",
+      "requirement": "Exact terminal type compared with the authentic reference and pinned definition closure.",
+      "reported": [
+        {
+          "source": "https://math.mit.edu/~drew/grh/",
+          "scope": "Published original archive, five endpoints including riemannHypothesis",
+          "outcome": "pass",
+          "note": "Comparison against the challenge reported for all five targets by Comparator and additional implementations."
+        }
+      ],
+      "reviewed_status": "unknown",
+      "reviews": [],
+      "notes": ""
+    },
+    "standard_axioms": {
+      "label": "Standard axioms only",
+      "requirement": "Full proof-root axiom closure checked against the auditor's allowlist.",
+      "reported": [
+        {
+          "source": "https://math.mit.edu/~drew/grh/",
+          "scope": "Published original archive, five endpoints including riemannHypothesis",
+          "outcome": "pass",
+          "note": "Three standard axioms reported for each headline theorem."
+        }
+      ],
+      "reviewed_status": "unknown",
+      "reviews": [],
+      "notes": ""
+    },
+    "independent_kernel": {
+      "label": "Independent kernel verification",
+      "requirement": "Successful root-bound replay by a separately implemented kernel, with identified version and input.",
+      "reported": [
+        {
+          "source": "https://math.mit.edu/~drew/grh/",
+          "scope": "Published original archive, five endpoints including riemannHypothesis",
+          "outcome": "pass",
+          "note": "nanoda and con-leche accepted the export. lean4lean checked compiled modules."
+        }
+      ],
+      "reviewed_status": "unknown",
+      "reviews": [],
+      "notes": ""
+    },
+    "verifier_independence": {
+      "label": "Verifier and reference independence",
+      "requirement": "Reviewer-controlled reference, dependencies, comparator and replay environment; candidate cannot alter the decision procedure.",
+      "reported": [],
+      "reviewed_status": "unknown",
+      "reviews": [],
+      "notes": "External checks reported. No fresh review of all provenance and trust boundaries here."
+    },
+    "dependency_closure": {
+      "label": "Complete theorem-root dependency audit",
+      "requirement": "All reachable type, proof-value and metadata edges accounted for, with no truncated or missing nodes.",
+      "reported": [],
+      "reviewed_status": "unknown",
+      "reviews": [],
+      "notes": "Five published graph paths and a source route are insufficient to certify completeness. Keep #24 open."
+    },
+    "adversarial_controls": {
+      "label": "Resistance to semantic substitutions",
+      "requirement": "Negative and positive controls run through the exact verification pipeline, including statement comparison, not a different checker.",
+      "reported": [],
+      "reviewed_status": "unknown",
+      "reviews": [],
+      "notes": "Local arithmetic and synthetic controls do not constitute full pipeline validation."
+    },
+    "candidate_adjudication": {
+      "label": "Consequential candidate adjudication",
+      "requirement": "Every in-scope root-reachable candidate has a documented disposition, distinguishing local mismatch from a terminal proof defect.",
+      "reported": [],
+      "reviewed_status": "unknown",
+      "reviews": [],
+      "notes": "See docs/rh-closure.md. The denominator of semantic contracts is not known."
+    },
+    "human_readable": {
+      "label": "Complete human-readable mathematical proof",
+      "requirement": "Central implications and cited results independently mapped to mathematical explanations.",
+      "reported": [],
+      "reviewed_status": "unknown",
+      "reviews": [],
+      "notes": "No full exposition assessed."
+    },
+    "human_review": {
+      "label": "Comprehensive human review",
+      "requirement": "Documented expert review with explicit coverage and unresolved obligations.",
+      "reported": [],
+      "reviewed_status": "unknown",
+      "reviews": [],
+      "notes": "No complete review ledger recovered."
+    },
+    "distributed_audit": {
+      "label": "Distributed human audit",
+      "requirement": "Independent reviewer assignments, coverage and closure of outstanding review obligations.",
+      "reported": [],
+      "reviewed_status": "unknown",
+      "reviews": [],
+      "notes": "No complete allocation and closure ledger recovered."
+    }
+  },
+  "assurance_levels": {
+    "formal": "unknown",
+    "adversarial": "unknown",
+    "human": "unknown"
+  },
+  "proof_validity": "not_determined_by_ledger",
+  "note": "An unknown or failed audit criterion is not a mathematical disproof. A pass is scoped to the reviewed evidence; human review is a separate assurance level."
+}

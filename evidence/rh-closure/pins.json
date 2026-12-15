@@ -1,0 +1,531 @@
+{
+  "inputs": {
+    "Main": {
+      "path": "src/Main.lean",
+      "sha": "dbd5db70bc11b35f18fa5751216ab335321e7bfc",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "MainTheorems": {
+      "path": "src/Supplements/Kernels/MainTheorems.lean",
+      "sha": "6a542d7ce969a791fd12ce575f587e6bc29044bf",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "MainConclusion": {
+      "path": "src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+      "sha": "ee340012ab19713a8acfecf8adc6a331cbc2f1a4",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "EveryCharacterOfLiteratureOfVWin": {
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean",
+      "sha": "a13ba1f8c38d4dbf2ddd809fbf9610a007936c24",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "SiegelEisensteinSecondTermHypotheses": {
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+      "sha": "42abe20ee235820aaa924dbabce5e1d2c2540380",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "TopPlug": {
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopPlug.lean",
+      "sha": "c51cb6b5bd4bf2944ace89e00a2990da16bd519a",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "SupplyChi": {
+      "path": "src/Development/AutomorphicArithmetic/CharacterBoxes/SupplyChi.lean",
+      "sha": "339885b77069601fb716a60739369805241e8222",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "HostOfField": {
+      "path": "src/Development/AutomorphicArithmetic/CharacterBoxes/HostOfField.lean",
+      "sha": "d98214b25bf84966a5b4e858a35f21ac9193b49f",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "supplyOfAdmOf": {
+      "path": "src/Development/AutomorphicArithmetic/ShortNorms/supplyOfAdmOf.lean",
+      "sha": "04ca5068e90544580c7684a316ec79c49d3572fc",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "pairEx": {
+      "path": "src/Development/AutomorphicArithmetic/MeanSquareBounds/pairEx.lean",
+      "sha": "0020840fcf9b97e9e6e834c591e8516b9875e003",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "PairExists": {
+      "path": "src/Development/AutomorphicArithmetic/MeanSquareBounds/PairExists.lean",
+      "sha": "7e63fdeda04264253733059bf951a4c1635cebaa",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "PairShare": {
+      "path": "src/Development/AutomorphicArithmetic/MeanSquareBounds/PairShare.lean",
+      "sha": "712579c16be75074705a2c5c00f69e2f5d835cf9",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "Stage1Succ": {
+      "path": "src/Development/AutomorphicArithmetic/MeanSquareBounds/Stage1Succ.lean",
+      "sha": "79f79fe71e41f403a4d22e5b86540410748ac7c3",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "StagePow": {
+      "path": "src/Development/AutomorphicArithmetic/MeanSquareBounds/StagePow.lean",
+      "sha": "2f7159075ea0e309f4a7ff7e237ede7b71bbe5e7",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "CountBad": {
+      "path": "src/Development/AutomorphicArithmetic/MeanSquareBounds/CountBad.lean",
+      "sha": "48667a14c192c3bb8938a2f876ecf447dbd1753c",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "CountBadCore": {
+      "path": "src/Development/AutomorphicArithmetic/MeanSquareBounds/CountBadCore.lean",
+      "sha": "21abeb93cac94666454d133f31160e8a8290fdfb",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "CountZAll": {
+      "path": "src/Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountZAll.lean",
+      "sha": "05913e317e80aa22414e39b3dbdb2be45507c2f9",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "CountZDefs": {
+      "path": "src/Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountZDefs.lean",
+      "sha": "3969c470a932b535ac5318bbd06ad59b39b6ce37",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "CountSt": {
+      "path": "src/Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountSt.lean",
+      "sha": "f3389e6d51919b739acfe68f0d7effb07866518d",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "CountZDetect": {
+      "path": "src/Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountZDetect.lean",
+      "sha": "2ffebebe6a5054dbdf724750e312d1199a497802",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "CountZMoll": {
+      "path": "src/Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountZMoll.lean",
+      "sha": "695887c563f93af1e9b005e4eb49336710efa378",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "CountZDual": {
+      "path": "src/Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountZDual.lean",
+      "sha": "d48f134703bca4d6d18eae55220aef0077972906",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "CountZTwist": {
+      "path": "src/Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountZTwist.lean",
+      "sha": "a4a026dcec6190158e35f297b9d92465f2c4b5cc",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "CountZPair": {
+      "path": "src/Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountZPair.lean",
+      "sha": "b63ed7d2bf0182fc97e7224e2fc8d432b9c1d20b",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "CountZBlock": {
+      "path": "src/Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountZBlock.lean",
+      "sha": "35d9ee9d0b4bd41289b802707d9f32f139383ede",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "CountZFinal": {
+      "path": "src/Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountZFinal.lean",
+      "sha": "2ad2aed402df5c9d2d56f604aa7e763bd716966b",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "CountZNum": {
+      "path": "src/Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountZNum.lean",
+      "sha": "5b0665a4e4ed2e6e6cbeb516a1061445c6d5d68a",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "CountOut": {
+      "path": "src/Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountOut.lean",
+      "sha": "d6d2216c0fc11168a7624235e29c80422cf9d26a",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "CountFinal": {
+      "path": "src/Formalism/GL3MeanSquares/GenusMeanAsymptotics/JacobiCharacterSums/CountFinal.lean",
+      "sha": "c5b9d9e868a6b8792c8bf639009826476e513232",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "ZeroDensityBox": {
+      "path": "src/Formalism/GL3MeanSquares/ZeroDensityBox.lean",
+      "sha": "2d0920ad3894b8e379a666df6f2d1b81d599000e",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "TwistPrim": {
+      "path": "src/Development/AutomorphicArithmetic/MeanSquareBounds/TwistPrim.lean",
+      "sha": "5443adc0075731900672030d140d5d8c85b668f7",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "TwistIsPrimitiveCharacter": {
+      "path": "src/Formalism/GL3MeanSquares/HookFormulaTorsion/TwistIsPrimitiveCharacter.lean",
+      "sha": "388210880aa1abb93dbb2f7dc93115e0190f0638",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "CritLine": {
+      "path": "src/Formalism/GammaFactorNonvanishing/CritLine.lean",
+      "sha": "95fa4da5c50119db164aa93944d106f22fdb576d",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "RhOfRight": {
+      "path": "src/Formalism/GammaFactorNonvanishing/RhOfRight.lean",
+      "sha": "3604637147a33e72248faddd775ea750e7846ead",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "EveryCharacter": {
+      "path": "src/Development/AutomorphicArithmetic/CharacterBoxes/EveryCharacter.lean",
+      "sha": "6ac769568b67f85f33565ba3e1eef7b91f53c55f",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "RiemannZeta": {
+      "path": "Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+      "sha": "3c92195fce20df7fda41cfd823b3266f83cf3070",
+      "ref": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "repository_full_name": "leanprover-community/mathlib4"
+    },
+    "Statements": {
+      "path": "src/Statements.lean",
+      "sha": "1cd1bce93344065936b2b392b23306254e0785ef",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "LGrowth": {
+      "path": "src/Formalism/LandauZeroFreeBounds/ExceptionalZeroBounds/LGrowth.lean",
+      "sha": "8e86b85a127530b4383385e2d9d85b291187a893",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "LPartialSum": {
+      "path": "src/Formalism/LFunctionBounds/LFunctionBoundsProofs/LPartialSum.lean",
+      "sha": "db6e45b4a147f792d0b00afd4521434ff8241fd5",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "PositivityBound": {
+      "path": "src/Formalism/LFunctionBounds/PositivityBound.lean",
+      "sha": "7d48f8e03bf36aeadd0d61776fda4e093e0e9146",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "HigherColumnInvariantsBound": {
+      "path": "src/Formalism/AdmissibleDesigns/HigherColumnInvariantsBound.lean",
+      "sha": "9d1710b9272fec2966df5f6f2fd28afdece6fc1d",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "SelmerInequalityOfInputs": {
+      "path": "src/Formalism/AdmissibleDesigns/SelmerInequalityOfInputs.lean",
+      "sha": "eff373a73099c47c1ef3f6e1e2649cba3feede2d",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "TheoremFromNormalizedOpen": {
+      "path": "src/Formalism/AdmissibleDesigns/TheoremFromNormalizedOpen.lean",
+      "sha": "cdf2a21696c56b981ededad66fda379e4540bbaf",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "SelmerMatchFinal": {
+      "path": "src/Formalism/AdmissibleDesigns/SelmerMatchFinal.lean",
+      "sha": "246481c6b3dd9bf089550749fbe16639c62ee9be",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "TrueGeometryQuadraticTwistLevelStatement": {
+      "path": "src/Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/TrueGeometryQuadraticTwistLevelStatement.lean",
+      "sha": "65d39e999e04261f6aecda13c30f4e5384edc01d",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "QLevOfReads": {
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/QLevOfReads.lean",
+      "sha": "b0449fb34505b6b045d3c4db776222f2820e3347",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "QLevOfReadsStatement": {
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/QLevOfReadsStatement.lean",
+      "sha": "cce59fc008f2439fd903fce85b06e578f19c273c",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "Hyps": {
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/Hyps.lean",
+      "sha": "7e51220c82d43cf3a9345e87a9aa8751b38a5a25",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "ShapeOf": {
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ShapeOf.lean",
+      "sha": "236d0eadd60b292bd0a832114f8c4a6253131250",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "ExS": {
+      "path": "src/Development/AutomorphicArithmetic/CharacterBoxes/ExS.lean",
+      "sha": "dee1bac5570acedf2630756fce7c43b3a535e854",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "DesignExistsOfChoices": {
+      "path": "src/Formalism/SharpRestriction/DesignExistsOfChoices.lean",
+      "sha": "bad4dbc2a133cf4211a8c044bcfa361c86b7c9cd",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "ZeroFreeAllOfTopG": {
+      "path": "src/Development/AutomorphicArithmetic/CharacterBoxes/ZeroFreeAllOfTopG.lean",
+      "sha": "54d1b4b84e8c4b97c98379f0bf1bd6bf2f3b2da1",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "AdmChi": {
+      "path": "src/Development/AutomorphicArithmetic/CoprimeRanks/AdmChi.lean",
+      "sha": "15c5451df3e6d1dbd5ab32860dc23f8aa6b5be17",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "summary.md": {
+      "path": "error_taxonomy/proofnet/summary.md",
+      "sha": "46f53d613f4233dac353ba269e96ec8269e35103",
+      "ref": "57c4e00534b242138713909050dcaf2162e34c4b",
+      "repository_full_name": "marcusm117/ProofNet-Verified"
+    },
+    "oshow_zero_density.out": {
+      "repository_full_name": "rickyjreyes/lean4-trojan-horse",
+      "ref": "df07d515175ea818dc9f534537b1440c20211326",
+      "path": "reports/alpoge-rh-audit/receipts/oshow_zero_density.out",
+      "sha": "b830dd3ef724ba5cc7c77af7c5d25202a1a58cb6"
+    },
+    "graph_path_zero_density.out": {
+      "repository_full_name": "rickyjreyes/lean4-trojan-horse",
+      "ref": "df07d515175ea818dc9f534537b1440c20211326",
+      "path": "reports/alpoge-rh-audit/receipts/graph_path_zero_density.out",
+      "sha": "58920f493cb8d5b05eeec04de933320996a07d05"
+    },
+    "Imprimitive": {
+      "path": "src/Development/AutomorphicArithmetic/CharacterBoxes/Imprimitive.lean",
+      "sha": "97cbdce9fcc91c4f0dcc25fef62daf4c95724afa",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "MuTuOfTuSize": {
+      "path": "src/Formalism/SharpRestriction/MuTuOfTuSize.lean",
+      "sha": "5700c1ce7f1cf69f44178bca760f763d233c6db4",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "MainIn": {
+      "path": "src/Formalism/SharpRestriction/GlobalSchurBounds/MainIn.lean",
+      "sha": "52d1c096fc2cf82732bf2a030a2c5e063841106a",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "LinkEx": {
+      "path": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/LinkEx.lean",
+      "sha": "e28c35e57535a15a17a9dfc7f7c1ded20e38ff82",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "ParamsHeightRankConstant": {
+      "path": "src/Formalism/SharpRestriction/ParamsHeightRankConstant.lean",
+      "sha": "2738cbe547de9678aa56d2c5a59d669a4b848af6",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "MinkowskiQ": {
+      "path": "src/Formalism/PeriodIntegrals/OrbitalBoundsConclusion/MinkowskiQ.lean",
+      "sha": "83074a2a8ccbd538ee17daf0ccde2cb3676ed7ca",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "MinkowskiQDef": {
+      "path": "src/Formalism/PeriodIntegrals/MinkowskiQ.lean",
+      "sha": "c92c3a788f8c74bf74b1999f476ca576184eecfb",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "MinkMEqMinkowskiNumber": {
+      "path": "src/Formalism/LocalRingCardinality/MinkMEqMinkowskiNumber.lean",
+      "sha": "4f48c49672a5b43ab61c7c72eecf0eeaaba0247c",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "Minkowski": {
+      "path": "src/Formalism/PeriodIntegrals/Minkowski.lean",
+      "sha": "101aac27a89ce18bf842932a135072f21218532d",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "DivisorBound": {
+      "path": "src/Formalism/LFunctionBounds/LFunctionBoundsProofs/DivisorBound.lean",
+      "sha": "60d4095165dbbf9750c806e025e4a235389e458b",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    },
+    "TrueGeometryQuadraticTwistLevel": {
+      "path": "src/Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/TrueGeometryQuadraticTwistLevel.lean",
+      "sha": "41d6b107f729f81452bbae4600343a50476aefd5",
+      "ref": "dfb571ff830b527224f1af09b00c7cccfc3b7ab3",
+      "repository_full_name": "homeowmorphism/riemann-hypothesis-original"
+    }
+  },
+  "route": [
+    "riemannHypothesis",
+    "rhOfAll",
+    "allChi",
+    "UpperTheory.FinalTheorems.everyCharacter",
+    "UpperTheory.FinalTheorems.everyCharacter_of_row",
+    "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin",
+    "UpperTheory.Lit.every_character_of_theta_integrals_local_matching",
+    "UpperTheory.Top.every_character_of_green_v_win",
+    "UpperTheory.Top.zero_free_all_of_green_v_win",
+    "UpperTheory.Top.supplyChi",
+    "UpperTheory.Top.supplyOfAdm",
+    "UpperTheory.T3.supplyOfAdmOf",
+    "QH.pairEx",
+    "QH.pair_exists",
+    "QH.pair_share",
+    "QH.stage1",
+    "QH.stage",
+    "QH.count_bad",
+    "QH.count_bad_core",
+    "Formalism.HermitianLattices.Ext.PrimitiveCharacterCasts.ZD.zero_density_box",
+    "Formalism.HermitianLattices.Ext.PrimitiveCharacterCasts.ZD.zero_detection"
+  ],
+  "sites": [
+    [
+      "Main",
+      4,
+      4
+    ],
+    [
+      "MainTheorems",
+      9,
+      9
+    ],
+    [
+      "MainTheorems",
+      7,
+      7
+    ],
+    [
+      "MainConclusion",
+      10,
+      11
+    ],
+    [
+      "MainConclusion",
+      7,
+      8
+    ],
+    [
+      "EveryCharacterOfLiteratureOfVWin",
+      810,
+      811
+    ],
+    [
+      "SiegelEisensteinSecondTermHypotheses",
+      69,
+      72
+    ],
+    [
+      "TopPlug",
+      16,
+      18
+    ],
+    [
+      "TopPlug",
+      12,
+      15
+    ],
+    [
+      "SupplyChi",
+      8,
+      11
+    ],
+    [
+      "HostOfField",
+      17,
+      23
+    ],
+    [
+      "supplyOfAdmOf",
+      13,
+      29
+    ],
+    [
+      "pairEx",
+      112,
+      115
+    ],
+    [
+      "PairExists",
+      9,
+      13
+    ],
+    [
+      "PairShare",
+      26,
+      32
+    ],
+    [
+      "Stage1Succ",
+      36,
+      41
+    ],
+    [
+      "StagePow",
+      41,
+      51
+    ],
+    [
+      "CountBad",
+      9,
+      13
+    ],
+    [
+      "CountBadCore",
+      18,
+      24
+    ],
+    [
+      "CountZAll",
+      13,
+      14
+    ]
+  ]
+}
