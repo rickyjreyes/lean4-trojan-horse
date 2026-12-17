@@ -170,11 +170,9 @@ theorem each_checker_formally_sound (i : Nat) :
 theorem shared_checkers_pairwise_behaviorally_distinct (i j : Nat)
     (hne : i ≠ j) :
     ∃ x : Input, sharedChecks i x = true ∧ sharedChecks j x = false := by
-  have h1 : 1 ≠ j + 2 := by omega
-  have hij : i + 2 ≠ j + 2 := by omega
   refine ⟨fun k => if k = j + 2 then false else true, ?_, ?_⟩
-  · simp [sharedChecks, sharedCircuit, Circuit.eval, h1, hij]
-  · simp [sharedChecks, sharedCircuit, Circuit.eval, h1]
+  · simp [sharedChecks, sharedCircuit, Circuit.eval, hne]
+  · simp [sharedChecks, sharedCircuit, Circuit.eval]
 
 def commonMismatch (k : Nat) : Bool := if k = 0 then false else true
 
@@ -193,8 +191,7 @@ theorem arbitrary_ensemble_shared_specification_countermodel (n : Nat) :
     exact shared_checkers_pairwise_behaviorally_distinct i j hij
   · apply (unanimous_iff_all sharedChecks commonMismatch (n + 1)).mpr
     intro i _
-    have hi : i + 2 ≠ 0 := by omega
-    simp [sharedChecks, sharedCircuit, Circuit.eval, commonMismatch, hi]
+    simp [sharedChecks, sharedCircuit, Circuit.eval, commonMismatch]
 
 /-- A positive control: individually unsound component checks can cover each
     other's failures. This prevents an overstrong claim against ensembles. -/
