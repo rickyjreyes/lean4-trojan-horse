@@ -6,7 +6,9 @@ import Mathlib.NumberTheory.LSeries.RiemannZeta
 The reference is Mathlib's actual RiemannHypothesis, not a surrogate.
 The pin identifies the condensed candidate, not the original full archive.
 The acceptance, derivation-validity, and human-review predicates are external
-obligations, not asserted facts about that candidate.
+obligations, not asserted facts about that candidate. The pin is an identifier,
+not a replay of the candidate or its checking pipeline. These are conditional
+policy implications, not a finding of RH proof invalidity.
 -/
 
 namespace RHMachineSoundness
@@ -34,8 +36,9 @@ def pinnedRH : ArtifactPin :=
 def RHPolicySound (endorse derivationValid : ArtifactPin → Prop) : Prop :=
   ∀ a, endorse a → derivationValid a ∧ RiemannHypothesis
 
-/-- Machine acceptance is sufficient for endorsement when no human has reviewed
-    the mathematical proof. The absence of review is a premise, not a finding. -/
+/-- Policy definition: endorsement follows machine acceptance when no human
+    has reviewed the mathematical proof. This is not a claim that the policy
+    is correct or that no review occurred. -/
 def RHAutomatic (accept humanReviewed endorse : ArtifactPin → Prop) : Prop :=
   ∀ a, accept a → ¬ humanReviewed a → endorse a
 
@@ -101,7 +104,8 @@ theorem rh_unrestricted_machine_only_requires_forall
 
 /-- A proof-specific guarantee is another possible route, but it must entail
     the actual reference statement; accepting an artifact is not itself that
-    guarantee. This theorem makes statement fidelity an explicit premise. -/
+    guarantee. This theorem uses equivalence as an explicit fidelity premise;
+    the forward implication alone would suffice to transport truth. -/
 theorem pinned_rh_proof_specific_transport
     (accept : ArtifactPin → Prop) (formalStatement : Prop)
     (accepted : accept pinnedRH)

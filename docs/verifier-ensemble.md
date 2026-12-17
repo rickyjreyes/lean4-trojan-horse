@@ -8,7 +8,8 @@ explicit countermodels. See [VerifierEnsemble.lean](../lean/VerifierEnsemble.lea
 
 A total Boolean checker is a terminating decision on an input, which may encode
 a proof artifact and a statement. An ensemble of size n accepts exactly when
-all n checkers return true. An independently specified Boolean contract labels
+all n checkers return true (the empty ensemble accepts by convention; the
+countermodel is nonempty). An independently specified Boolean contract labels
 valid inputs. The generic theorem quantifies over arbitrary total Boolean
 decision functions; it does not model divergence, a particular type theory,
 kernel implementation, or real-world fault probabilities.
@@ -18,6 +19,10 @@ is rejection coverage: every input violating the intended contract is rejected
 by at least one member. Thus one sound member suffices, and even two individually
 unsound checkers can jointly be sound if their rejection coverage is complementary.
 A proof-specific coverage condition also suffices for a single accepted input.
+Once acceptance is fixed, the local coverage hypothesis is equivalent to
+validity: it is impossible for an accepting ensemble to contain a rejecting
+member, and if validity holds the invalidity premise is false. This identifies
+the obligation, but does not supply independent evidence for it.
 A separate classical theorem extends the exact criterion to arbitrary validity
 predicates (not necessarily decidable).
 
@@ -37,9 +42,12 @@ CI additionally executes the 5- and 100-checker instances.
 Behavioral distinctness is not organizational or probabilistic independence.
 The countermodel shows that multiple distinct correct checkers may share a
 specification mismatch; it does not show that any particular set of real
-checkers has such a mismatch. To apply the model to RH requires independent
-evidence of an actual root-relevant fidelity failure, or an actual soundness
-failure. No such failure is asserted here.
+checkers has such a mismatch. An RH-specific negative finding would require independent evidence of an
+actual root-relevant fidelity or soundness failure, neither of which is
+asserted here. Positive verification may use proof-specific soundness and
+sufficient fidelity without proving universal soundness. See the
+[RH obligation file](../lean/RHMachineSoundness.lean) and
+[collection index](../lean/README.md).
 
 ## Verification
 

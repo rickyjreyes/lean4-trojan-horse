@@ -4,13 +4,38 @@ Companion research repository for *AI Deception Through Lean 4: The Mathematical
 
 The objective is to identify consequential semantic substitutions in publicly reported, accepted AI-generated Lean proofs, especially cryptographic and high-consequence mathematics. A kernel-checked proposition is not automatically a faithful representation of the original mathematical claim.
 
-## Machine-only verification obligation
+## Machine verification: soundness and statement fidelity
 
-The [universal soundness theorem](docs/machine-soundness.md) formalizes the
-necessary and sufficient condition for a sound policy that endorses arbitrary
-machine-accepted claims without additional review. The Lean source includes
-finite-test and semantic-fidelity countermodels; it is a conditional logical
-result, not an unconditional soundness guarantee for Lean.
+**Kernel acceptance, soundness of the checked derivation, and fidelity to the
+intended mathematical statement are distinct questions.** This project
+formalizes the corresponding obligations, not a finding that a real kernel
+or the RH proof is invalid.
+
+Start with the [Lean formalization index](lean/README.md), which links the
+three files and their distinct roles:
+
+- [MachineSoundness.lean](lean/MachineSoundness.lean): conditional policy
+  implications for arbitrary acceptance relations.
+- [VerifierEnsemble.lean](lean/VerifierEnsemble.lean): necessary and sufficient
+  rejection coverage for finite ensembles of total Boolean checkers and
+  executable shared-specification countermodels.
+- [RHMachineSoundness.lean](lean/RHMachineSoundness.lean): application of the
+  obligations to the pinned condensed RH artifact and actual Mathlib
+  reference proposition, without assuming that the obligations are satisfied.
+
+When checkers share a formal contract, arbitrarily many pairwise behaviorally
+distinct, formally sound checkers can unanimously accept an input that violates
+a separate intended contract. The construction uses finite Boolean circuits;
+it is not a model of actual Lean kernels or evidence of a specific RH flaw.
+
+Universal soundness is required for **unrestricted** automatic endorsement.
+For one proof, proof-specific soundness and sufficient statement fidelity
+may instead suffice. More verification receipts can increase confidence, but
+their number alone does not prove the external semantic bridge.
+
+See [soundness and RH scope](docs/machine-soundness.md) and
+[the executable ensemble model](docs/verifier-ensemble.md) for the exact
+hypotheses, scope and CI receipts.
 
 ## Verification evidence gate
 
