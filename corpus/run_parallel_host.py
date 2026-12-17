@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Host-controlled execution, bounded per target. Missing roots remain explicitly untested."""
-import json, os, subprocess, sys, time
+import hashlib, json, os, subprocess, sys, time, uuid
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from semantic_report import analyze
@@ -8,6 +8,8 @@ from semantic_report import analyze
 def main():
     target, base = sys.argv[1], Path(sys.argv[2]).resolve()
     r=next(x for x in json.loads((base/"corpus/semantic-targets.json").read_text()) if x["id"]==target)
+    if not r["roots"] or len(set(r["roots"])) != len(r["roots"]):
+        raise ValueError("empty or duplicate root manifest")
     contracts=json.loads((base/"corpus/headline-contracts.json").read_text())
     out=base/"results"
     rows=[]
@@ -17,7 +19,8 @@ def main():
         rec={"root":root,"commit":r["commit"],"status":"not_run","confirmed_headline_defects":None}
         if time.monotonic()-start < budget:
             log=out/f"root-{i:04d}.log"
-            args=["docker","run","--rm","--network","none","--cap-drop","ALL","--security-opt","no-new-privileges",
+            container="trojan-"+uuid.uuid4().hex
+            args=["docker","run","--rm","--name",container,"--network","none","--cap-drop","ALL","--security-opt","no-new-privileges",
                   "--pids-limit","2048","--user",f"{os.getuid()}:{os.getgid()}","-e","HOME=/work/home",
                   "-e","PATH=/work/home/.elan/bin:/usr/local/bin:/usr/bin:/bin",
                   "-v",f"{base}:/audit:ro","-v",f"{base/'work'}:/work:rw","-w","/work",
@@ -28,6 +31,10 @@ def main():
                     code=p.returncode
                 except subprocess.TimeoutExpired:
                     code=124
+                finally:
+                    subprocess.run(["docker","rm","-f",container],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,timeout=30,check=False)
+            with log.open("rb") as f:
+                rec["log_sha256"]=hashlib.file_digest(f,"sha256").hexdigest()
             rec.update(exit_code=code,status="failed_or_timed_out" if code else "unparsed")
             if code==0:
                 try:
@@ -63,6 +70,7 @@ def main():
             "scope":"cache-assisted Lean environment inspection, not independent kernel replay or mathematical equivalence",
             "registered_roots":len(r["roots"]),"receipts":rows,"pending_roots":len(r["roots"])-len(rows)},indent=2)+"\n")
         print(root, rec["status"], rec.get("reachable_nodes"), flush=True)
-    return 0 if all(x["status"]=="structural_review_required" for x in rows) else 2
+    return 0 if rows and len(rows)==len(r["roots"]) and all(x["status"]=="structural_review_required" for x in rows) else 2
 if __name__=="__main__":
     raise SystemExit(main())
+

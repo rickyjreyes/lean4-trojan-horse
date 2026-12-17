@@ -4,6 +4,11 @@ on:
   push:
     paths:
       - '.github/workflows/parallel-semantic.yml'
+  pull_request:
+    paths:
+      - '.github/workflows/parallel-semantic.yml'
+      - 'corpus/run_parallel_host.py'
+      - 'corpus/run_semantic_target.py'
 permissions:
   contents: read
 jobs:
@@ -59,3 +64,4 @@ jobs:
           path: results/
           if-no-files-found: warn
           retention-days: 90
+
