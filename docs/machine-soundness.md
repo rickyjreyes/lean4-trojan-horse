@@ -75,3 +75,10 @@ dependencies, compares the seven pin fields with the evidence ledger, and
 reports actual independently reviewed evidence status. It permits only
 standard Mathlib axioms. A passing job does not prove RH or invalidate the
 candidate; it verifies the conditional argument and the reference binding.
+
+## Executable verifier-ensemble extension
+
+[The verifier ensemble model](verifier-ensemble.md) gives an exact rejection-coverage
+criterion, concrete executable countermodels for every nonempty finite ensemble
+size, and a positive control showing how complementary verifiers can establish
+collective soundness. It separates formal contract soundness from fidelity.
