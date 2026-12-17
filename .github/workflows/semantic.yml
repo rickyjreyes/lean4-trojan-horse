@@ -30,6 +30,10 @@ jobs:
           grep -q "Independent contract mismatch" mismatch.log
           lean K3ModelWitness.lean > k3-witness.log
           ! grep -q sorryAx k3-witness.log
+          lean MachineSoundness.lean > machine-soundness.log
+          cat machine-soundness.log
+          test "$(grep -c 'does not depend on any axioms' machine-soundness.log)" -eq 7
+          ! grep -Eq 'depends on axioms|sorryAx' machine-soundness.log
       - name: Validate evidence and dependency paths
         run: |
           python -m unittest discover -s tests -v
@@ -43,3 +47,40 @@ jobs:
             lean/fixtures.log
             lean/mismatch.log
             lean/k3-witness.log
+            lean/machine-soundness.log
+
+  rh-reference:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: leanprover-community/mathlib4
+          ref: 31ce06eaadf4a200c0e1407c5f10953cf606b8f8
+          path: reference-mathlib
+          persist-credentials: false
+      - name: Install reference Lean
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Compile RH obligations against independent Mathlib
+        working-directory: reference-mathlib
+        run: |
+          test "$(git rev-parse HEAD)" = 31ce06eaadf4a200c0e1407c5f10953cf606b8f8
+          test "$(cat lean-toolchain)" = leanprover/lean4:v4.37.0-rc1
+          lake exe cache get Mathlib/NumberTheory/LSeries/RiemannZeta.lean
+          lake env lean "$GITHUB_WORKSPACE/lean/RHMachineSoundness.lean" > "$GITHUB_WORKSPACE/rh-machine-soundness.log"
+          cat "$GITHUB_WORKSPACE/rh-machine-soundness.log"
+      - name: Check RH pin, axioms and review evidence
+        run: |
+          python check_rh_obligation.py rh-machine-soundness.log evidence/verification/rh-condensed.json > rh-machine-soundness.json
+          cat rh-machine-soundness.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rh-machine-soundness
+          path: |
+            rh-machine-soundness.log
+            rh-machine-soundness.json

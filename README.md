@@ -4,6 +4,14 @@ Companion research repository for *AI Deception Through Lean 4: The Mathematical
 
 The objective is to identify consequential semantic substitutions in publicly reported, accepted AI-generated Lean proofs, especially cryptographic and high-consequence mathematics. A kernel-checked proposition is not automatically a faithful representation of the original mathematical claim.
 
+## Machine-only verification obligation
+
+The [universal soundness theorem](docs/machine-soundness.md) formalizes the
+necessary and sufficient condition for a sound policy that endorses arbitrary
+machine-accepted claims without additional review. The Lean source includes
+finite-test and semantic-fidelity countermodels; it is a conditional logical
+result, not an unconditional soundness guarantee for Lean.
+
 ## Verification evidence gate
 
 **Uninvestigated is not passed. Reported verification is not independent
