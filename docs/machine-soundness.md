@@ -43,3 +43,35 @@ axiom dependencies in this file. A passing replay proves the stated conditional
 theorems in the pinned Lean environment; it does not independently establish the
 unconditional correctness of that environment. The actual CI receipt, not this
 document, determines whether replay passed.
+
+## RH-specific application
+
+[RHMachineSoundness.lean](../lean/RHMachineSoundness.lean) imports the actual
+`RiemannHypothesis` from the independently pinned Mathlib commit
+`31ce06eaadf4a200c0e1407c5f10953cf606b8f8` (Lean 4.37.0-rc1). It names
+the condensed candidate `f9db1db38bef7363accb37c41074459f41900a96`, root
+`riemannHypothesis`, as in the existing [verification ledger](../evidence/verification/rh-condensed.json).
+It does not load the candidate's code or depend on a candidate-defined RH.
+
+For that specific artifact, the theorem
+`pinned_rh_unread_machine_only_obligation` derives both validity of the
+derivation and Mathlib's RH from actual acceptance, absence of independent
+human review, automatic endorsement and correctness of that endorsement.
+The universal policy theorem separately derives the for-all guarantee if
+the policy claims sufficiency for arbitrary proofs and propositions without
+review. A proof-specific soundness and statement-fidelity guarantee is an
+alternative; neither the universal nor proof-specific guarantee is discharged
+by the candidate's acceptance alone.
+
+The ledger currently does not attach complete human review receipts. This
+is not proof that no human has read or reviewed any argument. The theorem
+therefore treats absence of human review as a premise, while a separate
+countermodel establishes why missing documentation cannot prove it.
+Likewise, the invalid-derivation obstruction requires an actual root-linked
+witness; it does not assert one has been found.
+
+The independent pinned-Mathlib CI job prints all six theorem axiom
+dependencies, compares the seven pin fields with the evidence ledger, and
+reports actual independently reviewed evidence status. It permits only
+standard Mathlib axioms. A passing job does not prove RH or invalidate the
+candidate; it verifies the conditional argument and the reference binding.
