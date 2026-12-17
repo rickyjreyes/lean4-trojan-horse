@@ -30,6 +30,10 @@ jobs:
           grep -q "Independent contract mismatch" mismatch.log
           lean K3ModelWitness.lean > k3-witness.log
           ! grep -q sorryAx k3-witness.log
+          lean MachineSoundness.lean > machine-soundness.log
+          cat machine-soundness.log
+          test "$(grep -c 'does not depend on any axioms' machine-soundness.log)" -eq 7
+          ! grep -Eq 'depends on axioms|sorryAx' machine-soundness.log
       - name: Validate evidence and dependency paths
         run: |
           python -m unittest discover -s tests -v
@@ -43,3 +47,4 @@ jobs:
             lean/fixtures.log
             lean/mismatch.log
             lean/k3-witness.log
+            lean/machine-soundness.log
