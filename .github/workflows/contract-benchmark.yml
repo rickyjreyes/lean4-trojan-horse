@@ -24,6 +24,7 @@ jobs:
           LEAN_PATH=. lean ContractBenchmark.lean > contract.log
           LEAN_PATH=. lean -o TaxonomyCases.olean TaxonomyCases.lean
           LEAN_PATH=. lean TaxonomyContracts.lean > taxonomy.log
+          LEAN_PATH=. lean AblationWitnesses.lean > ablation-witnesses.log
       - run: python contract_benchmark.py lean/contract.log
       - run: python taxonomy_benchmark.py lean/taxonomy.log
       - uses: actions/upload-artifact@v4
