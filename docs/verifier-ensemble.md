@@ -18,6 +18,8 @@ is rejection coverage: every input violating the intended contract is rejected
 by at least one member. Thus one sound member suffices, and even two individually
 unsound checkers can jointly be sound if their rejection coverage is complementary.
 A proof-specific coverage condition also suffices for a single accepted input.
+A separate classical theorem extends the exact criterion to arbitrary validity
+predicates (not necessarily decidable).
 
 ## Constructive countermodel for every positive ensemble size
 
@@ -48,7 +50,7 @@ cd ..
 python check_verifier_ensemble.py lean/verifier-ensemble.log
 ```
 
-The check requires ten terminal axiom reports with only the standard allowed
+The check requires eleven terminal axiom reports with only the standard allowed
 axioms and both executable witnesses. A passing receipt establishes the
 mathematical model, not the unconditional soundness of Lean itself or a
 verdict on the RH candidate.

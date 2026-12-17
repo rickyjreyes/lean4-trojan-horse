@@ -9,6 +9,7 @@ THEOREMS = {
     "unanimous_iff_all",
     "unanimous_false_has_reject",
     "collective_sound_iff_rejection_coverage",
+    "collective_prop_sound_iff_rejection_coverage",
     "one_sound_member_suffices",
     "collective_formal_soundness_and_fidelity",
     "proof_specific_rejection_coverage",

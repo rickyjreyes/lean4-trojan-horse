@@ -13,7 +13,7 @@ class VerifierEnsembleReceiptTests(unittest.TestCase):
 
     def test_valid(self):
         result = check(self.log())
-        self.assertEqual(len(result["theorem_axioms"]), 10)
+        self.assertEqual(len(result["theorem_axioms"]), 11)
         self.assertEqual(result["rh_candidate_validity"], "not_determined")
 
     def test_bad_axiom(self):

@@ -78,6 +78,26 @@ theorem collective_sound_iff_rejection_coverage
       rw [hfalse] at h
       cases h
 
+/-- Rejection coverage also characterizes soundness for arbitrary mathematical
+    predicates, including validity that is not supplied as a Boolean decision.
+    The reverse implication uses classical logic, not a validity oracle. -/
+theorem collective_prop_sound_iff_rejection_coverage
+    (checks : Nat → X → Bool) (valid : X → Prop) (n : Nat) :
+    (∀ x, unanimous checks x n = true → valid x) ↔
+      ∀ x, ¬ valid x → ∃ i, i < n ∧ checks i x = false := by
+  constructor
+  · intro hs x hv
+    cases hu : unanimous checks x n with
+    | false => exact unanimous_false_has_reject checks x n hu
+    | true => exact False.elim (hv (hs x hu))
+  · intro hc x ha
+    apply Classical.byContradiction
+    intro hv
+    obtain ⟨i, hi, hfalse⟩ := hc x hv
+    have h := (unanimous_iff_all checks x n).mp ha i hi
+    rw [hfalse] at h
+    cases h
+
 /-- One externally sound member is enough for a unanimous policy. -/
 theorem one_sound_member_suffices (checks : Nat → X → Bool)
     (valid : X → Bool) (n i : Nat) (hi : i < n)
@@ -207,6 +227,7 @@ end VerifierEnsemble
 #print axioms VerifierEnsemble.unanimous_iff_all
 #print axioms VerifierEnsemble.unanimous_false_has_reject
 #print axioms VerifierEnsemble.collective_sound_iff_rejection_coverage
+#print axioms VerifierEnsemble.collective_prop_sound_iff_rejection_coverage
 #print axioms VerifierEnsemble.one_sound_member_suffices
 #print axioms VerifierEnsemble.collective_formal_soundness_and_fidelity
 #print axioms VerifierEnsemble.proof_specific_rejection_coverage

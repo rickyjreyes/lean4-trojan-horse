@@ -34,7 +34,7 @@ jobs:
           cat machine-soundness.log
           test "$(grep -c 'does not depend on any axioms' machine-soundness.log)" -eq 7
           ! grep -Eq 'depends on axioms|sorryAx' machine-soundness.log
-          lean VerifierEnsemble.lean > verifier-ensemble.log
+          lean VerifierEnsemble.lean > verifier-ensemble.log || { cat verifier-ensemble.log; exit 1; }
           cat verifier-ensemble.log
       - name: Validate evidence and dependency paths
         run: |
