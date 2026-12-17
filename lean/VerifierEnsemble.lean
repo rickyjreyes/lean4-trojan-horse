@@ -5,7 +5,7 @@ import Lean
 
 Total Boolean checkers represent terminating decisions on an input (which can
 encode an artifact and a statement). The generic results cover arbitrary
-checker functions and finite nonempty ensembles; the countermodels below are
+checker functions and finite ensembles; the nonempty countermodels below are
 finite executable Boolean circuits, not models of any particular Lean kernel.
 -/
 
@@ -116,8 +116,10 @@ theorem collective_formal_soundness_and_fidelity
   intro x h
   exact faithful x (hs x h)
 
-/-- Local soundness requires only a rejecting witness for this invalid input,
-    not necessarily universal soundness over all inputs. -/
+/-- With unanimous acceptance fixed, local rejection coverage is equivalent
+    to validity: a hypothetical invalid input would need a rejecting member.
+    Coverage is an explicit premise, not an independently checked certificate
+    for a real artifact. Universal soundness is not required for this result. -/
 theorem proof_specific_rejection_coverage
     (checks : Nat → X → Bool) (valid : X → Bool) (n : Nat) (x : X)
     (accepted : unanimous checks x n = true)

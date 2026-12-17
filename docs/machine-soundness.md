@@ -44,6 +44,13 @@ theorems in the pinned Lean environment; it does not independently establish the
 unconditional correctness of that environment. The actual CI receipt, not this
 document, determines whether replay passed.
 
+## Scope of the result
+
+The basic policy implications are elementary compositions of implications
+over uninterpreted predicates. Their purpose is a precise obligation ledger,
+not a new soundness proof for any kernel. The cumulative theorem count is
+documented in the [Lean index](../lean/README.md), not a measure of novelty.
+
 ## RH-specific application
 
 [RHMachineSoundness.lean](../lean/RHMachineSoundness.lean) imports the actual
@@ -61,7 +68,10 @@ The universal policy theorem separately derives the for-all guarantee if
 the policy claims sufficiency for arbitrary proofs and propositions without
 review. A proof-specific soundness and statement-fidelity guarantee is an
 alternative; neither the universal nor proof-specific guarantee is discharged
-by the candidate's acceptance alone.
+by the candidate's acceptance alone. The transport theorem assumes an
+explicit soundness implication and a statement equivalence; for truth
+transport, the forward implication from the formal proposition to RH would
+also suffice. The pin is an identifier, not evidence that these premises hold.
 
 The ledger currently does not attach complete human review receipts. This
 is not proof that no human has read or reviewed any argument. The theorem
@@ -75,6 +85,8 @@ dependencies, compares the seven pin fields with the evidence ledger, and
 reports actual independently reviewed evidence status. It permits only
 standard Mathlib axioms. A passing job does not prove RH or invalidate the
 candidate; it verifies the conditional argument and the reference binding.
+An unresolved evidence ledger does not establish that the necessary
+justification is nonexistent elsewhere.
 
 ## Executable verifier-ensemble extension
 
@@ -82,3 +94,5 @@ candidate; it verifies the conditional argument and the reference binding.
 criterion, concrete executable countermodels for every nonempty finite ensemble
 size, and a positive control showing how complementary verifiers can establish
 collective soundness. It separates formal contract soundness from fidelity.
+The ensemble countermodel is an elementary executable illustration of a
+shared specification mismatch, not a simulated Lean kernel failure.
