@@ -34,11 +34,15 @@ jobs:
           cat machine-soundness.log
           test "$(grep -c 'does not depend on any axioms' machine-soundness.log)" -eq 7
           ! grep -Eq 'depends on axioms|sorryAx' machine-soundness.log
+          lean VerifierEnsemble.lean > verifier-ensemble.log
+          cat verifier-ensemble.log
       - name: Validate evidence and dependency paths
         run: |
           python -m unittest discover -s tests -v
           python semantic_report.py lean/fixtures.log --output semantic-fixtures.json
           python tests/check_semantic_fixtures.py semantic-fixtures.json
+          python check_verifier_ensemble.py lean/verifier-ensemble.log > verifier-ensemble.json
+          cat verifier-ensemble.json
       - uses: actions/upload-artifact@v4
         with:
           name: semantic-fixtures
@@ -48,6 +52,8 @@ jobs:
             lean/mismatch.log
             lean/k3-witness.log
             lean/machine-soundness.log
+            lean/verifier-ensemble.log
+            verifier-ensemble.json
 
   rh-reference:
     runs-on: ubuntu-latest
